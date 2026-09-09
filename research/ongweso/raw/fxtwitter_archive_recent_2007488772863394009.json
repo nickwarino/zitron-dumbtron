@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/evanhill/status/2007478314638753893",
+    "id": "2007478314638753893",
+    "text": "New from The Post: Delta Force units had established a “pattern of life” on Maduro in advance of the operation, mapping out his location and daily movements, according to a person familiar. A CIA covert operations unit identified where he and his wife were staying",
+    "raw_text": {
+      "text": "New from The Post: Delta Force units had established a “pattern of life” on Maduro in advance of the operation, mapping out his location and daily movements, according to a person familiar. A CIA covert operations unit identified where he and his wife were staying https://t.co/n50CKb0rVn",
+      "display_text_range": [
+        0,
+        264
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            265,
+            288
+          ],
+          "id": "2007478311333634048",
+          "display": "pic.x.com/n50CKb0rVn",
+          "original": "https://t.co/n50CKb0rVn",
+          "replacement": "https://x.com/evanhill/status/2007478314638753893/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            265,
+            288
+          ],
+          "id": "2007478311325241345",
+          "display": "pic.x.com/n50CKb0rVn",
+          "original": "https://t.co/n50CKb0rVn",
+          "replacement": "https://x.com/evanhill/status/2007478314638753893/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "evanhill",
+      "url": "https://x.com/evanhill",
+      "id": "21675256",
+      "followers": 127477,
+      "following": 1245,
+      "likes": 12609,
+      "media_count": 1304,
+      "name": "Evan Hill",
+      "description": "Open source and visual forensic investigations @washingtonpost.",
+      "raw_description": {
+        "text": "Open source and visual forensic investigations @washingtonpost.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/21675256/1702011475",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1732987847932575744/7bvnQnLL_200x200.jpg",
+      "joined": "Mon Feb 23 18:08:56 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://letterboxd.com/Evan_C_Hill/",
+        "display_url": "letterboxd.com/Evan_C_Hill/"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 44,
+    "retweets": 180,
+    "likes": 1065,
+    "bookmarks": 312,
+    "quotes": 45,
+    "created_at": "Sat Jan 03 15:45:02 +0000 2026",
+    "created_timestamp": 1767455102,
+    "possibly_sensitive": false,
+    "views": 366826,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2007478311333634048",
+          "url": "https://pbs.twimg.com/media/G9v-41lXoAAjaaI.jpg?name=orig",
+          "width": 828,
+          "height": 1002
+        },
+        {
+          "type": "photo",
+          "id": "2007478311325241345",
+          "url": "https://pbs.twimg.com/media/G9v-41jXkAErC7P.jpg?name=orig",
+          "width": 828,
+          "height": 1309
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2007478311333634048",
+          "url": "https://pbs.twimg.com/media/G9v-41lXoAAjaaI.jpg?name=orig",
+          "width": 828,
+          "height": 1002
+        },
+        {
+          "type": "photo",
+          "id": "2007478311325241345",
+          "url": "https://pbs.twimg.com/media/G9v-41jXkAErC7P.jpg?name=orig",
+          "width": 828,
+          "height": 1309
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2007478314638753893/G9v-41lXoAAjaaI/G9v-41jXkAErC7P",
+          "webp": "https://mosaic.fxtwitter.com/webp/2007478314638753893/G9v-41lXoAAjaaI/G9v-41jXkAErC7P"
+        }
+      }
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2007488772863394009"
+}

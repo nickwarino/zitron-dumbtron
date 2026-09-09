@@ -1,0 +1,105 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/BostonReview/status/1883955234990616978",
+    "id": "1883955234990616978",
+    "text": "“Behind the AI boom looms an expanding asset bubble. Big Tech firms, venture capitalists, and the fossil fuel sector all work to ratchet up investment.” @bigblackjacobin \n\nhttps://www.bostonreview.net/forum_response/the-plot-against-finance/",
+    "raw_text": {
+      "text": "“Behind the AI boom looms an expanding asset bubble. Big Tech firms, venture capitalists, and the fossil fuel sector all work to ratchet up investment.” @bigblackjacobin \n\nhttps://t.co/KeMOEmNGq3",
+      "display_text_range": [
+        0,
+        195
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            153,
+            169
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "url",
+          "indices": [
+            172,
+            195
+          ],
+          "original": "https://t.co/KeMOEmNGq3",
+          "replacement": "https://www.bostonreview.net/forum_response/the-plot-against-finance/",
+          "display": "bostonreview.net/forum_response…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "BostonReview",
+      "url": "https://x.com/BostonReview",
+      "id": "36969470",
+      "followers": 44631,
+      "following": 3648,
+      "likes": 26544,
+      "media_count": 7326,
+      "name": "Boston Review",
+      "description": "A magazine of ideas, politics, and culture, independent and nonprofit since 1975. Find us on Bluesky at @bostonreview.bsky.social",
+      "raw_description": {
+        "text": "A magazine of ideas, politics, and culture, independent and nonprofit since 1975. Find us on Bluesky at @bostonreview.bsky.social",
+        "facets": []
+      },
+      "location": "Cambridge, MA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/36969470/1755544706",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1932905027271626752/-OFk5npo_200x200.jpg",
+      "joined": "Fri May 01 15:42:57 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://www.bostonreview.net",
+        "display_url": "bostonreview.net"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 5,
+    "likes": 12,
+    "bookmarks": 9,
+    "quotes": 1,
+    "created_at": "Mon Jan 27 19:08:24 +0000 2025",
+    "created_timestamp": 1738004904,
+    "possibly_sensitive": false,
+    "views": 3805,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.bostonreview.net/forum_response/the-plot-against-finance/",
+      "title": "The Plot Against Finance",
+      "description": "Any public agenda will have to take on Wall Street.",
+      "domain": "www.bostonreview.net",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096647149198934022/g9ZUViJA?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1884070475783168463"
+}

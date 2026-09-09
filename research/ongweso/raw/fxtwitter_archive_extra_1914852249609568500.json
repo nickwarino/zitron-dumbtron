@@ -1,0 +1,150 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1914852249609568500",
+    "id": "1914852249609568500",
+    "text": "Increasingly convinced Jesus just showed John deks",
+    "raw_text": {
+      "text": "Increasingly convinced Jesus just showed John deks",
+      "display_text_range": [
+        0,
+        50
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 12,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Wed Apr 23 01:22:07 +0000 2025",
+    "created_timestamp": 1745371327,
+    "views": 3266,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/TechCrunch/status/1914711719747662246",
+      "id": "1914711719747662246",
+      "text": "Ex-Meta engineer raises $14M for Lace AI, a revenue generation software startup https://tcrn.ch/4cMuW0L",
+      "raw_text": {
+        "text": "Ex-Meta engineer raises $14M for Lace AI, a revenue generation software startup https://t.co/WDvICJCcTT",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              80,
+              103
+            ],
+            "original": "https://t.co/WDvICJCcTT",
+            "replacement": "https://tcrn.ch/4cMuW0L",
+            "display": "tcrn.ch/4cMuW0L"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "TechCrunch",
+        "url": "https://x.com/TechCrunch",
+        "id": "816653",
+        "followers": 10963054,
+        "following": 460,
+        "likes": 7350,
+        "media_count": 51866,
+        "name": "TechCrunch",
+        "description": "Technology news and analysis with a focus on founders and startup teams. Got a tip? http://techcrunch.com/tips",
+        "raw_description": {
+          "text": "Technology news and analysis with a focus on founders and startup teams. Got a tip? https://t.co/J0WxnZxSRY",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                84,
+                107
+              ],
+              "original": "https://t.co/J0WxnZxSRY",
+              "replacement": "http://techcrunch.com/tips",
+              "display": "techcrunch.com/tips"
+            }
+          ]
+        },
+        "location": "San Francisco, CA",
+        "banner_url": "https://pbs.twimg.com/profile_banners/816653/1785364757",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1096066608034918401/m8wnTWsX_200x200.png",
+        "joined": "Wed Mar 07 01:27:09 +0000 2007",
+        "protected": false,
+        "website": {
+          "url": "https://techcrunch.com/newsletters",
+          "display_url": "techcrunch.com/newsletters"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "organization"
+        },
+        "avatar_color": null
+      },
+      "replies": 253,
+      "retweets": 68,
+      "likes": 1246,
+      "bookmarks": 771,
+      "quotes": 764,
+      "created_at": "Tue Apr 22 16:03:42 +0000 2025",
+      "created_timestamp": 1745337822,
+      "possibly_sensitive": false,
+      "views": 7297348,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Sprout Social",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1914852249609568500"
+}

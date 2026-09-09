@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/RickClaypool/status/1896924374961361297",
+    "id": "1896924374961361297",
+    "text": "Brace yourself for the corporate crime spree--\n\nMy new @Public_Citizen report shows the Trump administration is already dropping & halting investigations & cases for alleged lawbreaking against scores of corporations. (Link in next post) 1/11",
+    "raw_text": {
+      "text": "Brace yourself for the corporate crime spree--\n\nMy new @Public_Citizen report shows the Trump administration is already dropping &amp; halting investigations &amp; cases for alleged lawbreaking against scores of corporations. (Link in next post) 1/11 https://t.co/8uEiyR8K52",
+      "display_text_range": [
+        0,
+        250
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            55,
+            70
+          ],
+          "original": "Public_Citizen",
+          "id": "14335586"
+        },
+        {
+          "type": "media",
+          "indices": [
+            251,
+            274
+          ],
+          "id": "1896923375781416960",
+          "display": "pic.x.com/8uEiyR8K52",
+          "original": "https://t.co/8uEiyR8K52",
+          "replacement": "https://x.com/RickClaypool/status/1896924374961361297/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "RickClaypool",
+      "url": "https://x.com/RickClaypool",
+      "id": "16955809",
+      "followers": 3394,
+      "following": 2916,
+      "likes": 16841,
+      "media_count": 1072,
+      "name": "Rick Claypool",
+      "description": "Rustbelt-raised corporate power researcher for @Public_Citizen. he/him",
+      "raw_description": {
+        "text": "Rustbelt-raised corporate power researcher for @Public_Citizen. he/him",
+        "facets": []
+      },
+      "location": "Rhode Island",
+      "banner_url": "https://pbs.twimg.com/profile_banners/16955809/1754425367",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1306935349109829633/n6ExISgO_200x200.jpg",
+      "joined": "Fri Oct 24 20:02:56 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.citizen.org/article/corporate-enforcement-trump-tracker/",
+        "display_url": "citizen.org/article/corpor…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 34,
+    "likes": 51,
+    "bookmarks": 9,
+    "quotes": 1,
+    "created_at": "Tue Mar 04 14:03:08 +0000 2025",
+    "created_timestamp": 1741096988,
+    "possibly_sensitive": false,
+    "views": 6634,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1896923375781416960",
+          "url": "https://pbs.twimg.com/media/GlM5wouWEAAavaH.jpg?name=orig",
+          "width": 960,
+          "height": 1342
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1896923375781416960",
+          "url": "https://pbs.twimg.com/media/GlM5wouWEAAavaH.jpg?name=orig",
+          "width": 960,
+          "height": 1342
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1897317942112739420"
+}

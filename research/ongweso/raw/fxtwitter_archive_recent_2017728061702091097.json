@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/mehdirhasan/status/2017705687808163967",
+    "id": "2017705687808163967",
+    "text": "In 2013, I won a debate on Islam and peace at the Oxford Union. It went viral across the world, millions of views, and apparently an Emirati business then emailed the YouTube link to it to… Jeffrey Epstein. So now I’m in the damn DOJ files lol 🤦🏽‍♂️\n\nNeed to go take a shower now.",
+    "raw_text": {
+      "text": "In 2013, I won a debate on Islam and peace at the Oxford Union. It went viral across the world, millions of views, and apparently an Emirati business then emailed the YouTube link to it to… Jeffrey Epstein. So now I’m in the damn DOJ files lol 🤦🏽‍♂️\n\nNeed to go take a shower now. https://t.co/NMDWUBu2EL",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            281,
+            304
+          ],
+          "id": "2017705684012269568",
+          "display": "pic.x.com/NMDWUBu2EL",
+          "original": "https://t.co/NMDWUBu2EL",
+          "replacement": "https://x.com/mehdirhasan/status/2017705687808163967/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "mehdirhasan",
+      "url": "https://x.com/mehdirhasan",
+      "id": "130557513",
+      "followers": 2323753,
+      "following": 4923,
+      "likes": 5425,
+      "media_count": 7171,
+      "name": "Mehdi Hasan",
+      "description": "British-American journalist. Editor-in-chief and CEO of new media company @zeteo_news. Subscribe here: http://zeteo.com/subscribe.",
+      "raw_description": {
+        "text": "British-American journalist. Editor-in-chief and CEO of new media company @zeteo_news. Subscribe here: https://t.co/sEC1ETzeiV.",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              103,
+              126
+            ],
+            "original": "https://t.co/sEC1ETzeiV",
+            "replacement": "http://zeteo.com/subscribe",
+            "display": "zeteo.com/subscribe"
+          }
+        ]
+      },
+      "location": "Washington DC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/130557513/1783313919",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1946967919188996096/RX142lgr_200x200.jpg",
+      "joined": "Wed Apr 07 16:57:33 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "http://zeteo.com",
+        "display_url": "zeteo.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 828,
+    "retweets": 4901,
+    "likes": 90094,
+    "bookmarks": 7357,
+    "quotes": 473,
+    "created_at": "Sat Jan 31 21:04:57 +0000 2026",
+    "created_timestamp": 1769893497,
+    "possibly_sensitive": false,
+    "views": 4167130,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2017705684012269568",
+          "url": "https://pbs.twimg.com/media/HABUoRzWgAATuk5.jpg?name=orig",
+          "width": 1320,
+          "height": 1782
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2017705684012269568",
+          "url": "https://pbs.twimg.com/media/HABUoRzWgAATuk5.jpg?name=orig",
+          "width": 1320,
+          "height": 1782
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2017728061702091097"
+}

@@ -1,0 +1,143 @@
+{
+  "scope": {
+    "input": "research/ongweso/tweets_new_claim_context_input.json",
+    "purpose": "one-hop parent and quoted status context",
+    "endpoint": "api.fxtwitter.com/status/{id}",
+    "max_concurrency": 2
+  },
+  "captured_at": "2026-09-09T01:57:43.071530+00:00",
+  "relationships": {
+    "1901778928525849024": [
+      {
+        "source_id": "1901795668412239948",
+        "relationship": "parent"
+      }
+    ],
+    "1897876711661818194": [
+      {
+        "source_id": "1897878296471519604",
+        "relationship": "parent"
+      }
+    ],
+    "1897857121984618683": [
+      {
+        "source_id": "1897859323453194262",
+        "relationship": "parent"
+      }
+    ],
+    "1897858922540941648": [
+      {
+        "source_id": "1897859323453194262",
+        "relationship": "quote"
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "1901778928525849024",
+      "url": "https://x.com/holmesworcester/status/1901778928525849024",
+      "author": {
+        "name": "Holmes Wilson",
+        "screen_name": "holmesworcester",
+        "id": "17022152"
+      },
+      "timestamp": "Mon Mar 17 23:33:24 +0000 2025",
+      "timestamp_epoch": 1742254404,
+      "text": "@bigblackjacobin Yeah but a car that can drive itself or a robot that can show up and fix your sink doesn't necessarily need a lot of expensive compute per unit sold. It needs a lot of training compute, and it needs a big GPU, but once it works sufficiently well that's it, it's useful.",
+      "quote": null,
+      "parent": {
+        "replying_to": null,
+        "replying_to_status": null
+      },
+      "media": null,
+      "relationships": [
+        {
+          "source_id": "1901795668412239948",
+          "relationship": "parent"
+        }
+      ],
+      "is_ongweso": false
+    },
+    {
+      "id": "1897876711661818194",
+      "url": "https://x.com/holmesworcester/status/1897876711661818194",
+      "author": {
+        "name": "Holmes Wilson",
+        "screen_name": "holmesworcester",
+        "id": "17022152"
+      },
+      "timestamp": "Fri Mar 07 05:07:23 +0000 2025",
+      "timestamp_epoch": 1741324043,
+      "text": "@bigblackjacobin Is this belief based on anything beyond vibes?\n\nEven if true, the field isn't just adding compute.\n\nHow can you be sure that there aren't aspects of the field that you're not aware of yet?\n\n10-15 years seems pretty conservative at this rate.",
+      "quote": null,
+      "parent": {
+        "replying_to": "bigblackjacobin",
+        "replying_to_status": "1897859323453194262"
+      },
+      "media": null,
+      "relationships": [
+        {
+          "source_id": "1897878296471519604",
+          "relationship": "parent"
+        }
+      ],
+      "is_ongweso": false
+    },
+    {
+      "id": "1897858922540941648",
+      "url": "https://x.com/ba7694/status/1897858922540941648",
+      "author": {
+        "name": "james johnson",
+        "screen_name": "ba7694",
+        "id": "1715996843203506176"
+      },
+      "timestamp": "Fri Mar 07 03:56:42 +0000 2025",
+      "timestamp_epoch": 1741319802,
+      "text": "@bigblackjacobin Why ?",
+      "quote": null,
+      "parent": {
+        "replying_to": "bigblackjacobin",
+        "replying_to_status": "1897857121984618683"
+      },
+      "media": null,
+      "relationships": [
+        {
+          "source_id": "1897859323453194262",
+          "relationship": "quote"
+        }
+      ],
+      "is_ongweso": false
+    },
+    {
+      "id": "1897857121984618683",
+      "url": "https://x.com/bigblackjacobin/status/1897857121984618683",
+      "author": {
+        "name": "Edward Ongweso Jr",
+        "screen_name": "bigblackjacobin",
+        "id": "1135622396"
+      },
+      "timestamp": "Fri Mar 07 03:49:33 +0000 2025",
+      "timestamp_epoch": 1741319373,
+      "text": "I genuinely believe anyone saying AGI is coming soon is an idiot of the highest order. Write their name down, then in five years throw paint and pies at them.",
+      "quote": null,
+      "parent": {
+        "replying_to": null,
+        "replying_to_status": null
+      },
+      "media": null,
+      "relationships": [
+        {
+          "source_id": "1897859323453194262",
+          "relationship": "parent"
+        }
+      ],
+      "is_ongweso": true
+    }
+  ],
+  "failures": [],
+  "stats": {
+    "references": 4,
+    "success": 4,
+    "failure": 0
+  }
+}

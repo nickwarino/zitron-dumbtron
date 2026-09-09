@@ -1,0 +1,90 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1924646222658171228",
+    "id": "1924646222658171228",
+    "text": "Resharing my review of Kara Swisher’s memoir for no reason in particular https://thebaffler.com/latest/the-miseducation-of-kara-swisher-ongweso",
+    "raw_text": {
+      "text": "Resharing my review of Kara Swisher’s memoir for no reason in particular https://t.co/BZEY12E5bn",
+      "display_text_range": [
+        0,
+        96
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            73,
+            96
+          ],
+          "original": "https://t.co/BZEY12E5bn",
+          "replacement": "https://thebaffler.com/latest/the-miseducation-of-kara-swisher-ongweso",
+          "display": "thebaffler.com/latest/the-mis…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 15,
+    "likes": 145,
+    "bookmarks": 47,
+    "quotes": 0,
+    "created_at": "Tue May 20 01:59:52 +0000 2025",
+    "created_timestamp": 1747706392,
+    "possibly_sensitive": false,
+    "views": 13790,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://thebaffler.com/latest/the-miseducation-of-kara-swisher-ongweso",
+      "title": "The Miseducation of Kara Swisher | Edward Ongweso Jr.",
+      "description": "Kara Swisher made a career of dumbing down tech reporting and criticism. She’s a little sorry!",
+      "domain": "thebaffler.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095610053701009408/Prg6vKNv?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1924646222658171228"
+}

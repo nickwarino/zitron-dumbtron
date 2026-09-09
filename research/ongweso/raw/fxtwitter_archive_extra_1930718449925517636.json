@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TrueAnonPod/status/1930711958044528872",
+    "id": "1930711958044528872",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/qdbv61yxw6",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1930711954714157056",
+          "display": "pic.x.com/qdbv61yxw6",
+          "original": "https://t.co/qdbv61yxw6",
+          "replacement": "https://x.com/TrueAnonPod/status/1930711958044528872/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "TrueAnonPod",
+      "url": "https://x.com/TrueAnonPod",
+      "id": "1151947743188774912",
+      "followers": 185513,
+      "following": 22,
+      "likes": 14962,
+      "media_count": 4164,
+      "name": "TrueAnon",
+      "description": "A show about your enemies made by your friends\n @Liz_Franczak Brace Belden @yungchomsky\n http://www.trueanon.com \n ace/aro",
+      "raw_description": {
+        "text": "A show about your enemies made by your friends\n @Liz_Franczak Brace Belden @yungchomsky\n https://t.co/fs72hdMBv3 \n ace/aro",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              89,
+              112
+            ],
+            "original": "https://t.co/fs72hdMBv3",
+            "replacement": "http://www.trueanon.com",
+            "display": "trueanon.com"
+          }
+        ]
+      },
+      "location": "#1 Podcast in Heaven",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1151947743188774912/1632246970",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1440377518163312646/Uifm67Op_200x200.jpg",
+      "joined": "Thu Jul 18 20:11:58 +0000 2019",
+      "protected": false,
+      "website": {
+        "url": "https://www.patreon.com/TrueAnonPod",
+        "display_url": "patreon.com/TrueAnonPod"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 50,
+    "retweets": 811,
+    "likes": 8598,
+    "bookmarks": 379,
+    "quotes": 84,
+    "created_at": "Thu Jun 05 19:42:56 +0000 2025",
+    "created_timestamp": 1749152576,
+    "possibly_sensitive": false,
+    "views": 402061,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1930711954714157056",
+          "url": "https://pbs.twimg.com/media/GstESyBWYAAqLMu.jpg?name=orig",
+          "width": 720,
+          "height": 960
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1930711954714157056",
+          "url": "https://pbs.twimg.com/media/GstESyBWYAAqLMu.jpg?name=orig",
+          "width": 720,
+          "height": 960
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1930718449925517636"
+}

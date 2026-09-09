@@ -1,0 +1,126 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/JoshuaCitarella/status/1935438403065041100",
+    "id": "1935438403065041100",
+    "text": "Welcome to a very special episode of Doomscroll. My guest is @FukuyamaFrancis a scholar and political scientist",
+    "raw_text": {
+      "text": "Welcome to a very special episode of Doomscroll. My guest is @FukuyamaFrancis a scholar and political scientist https://t.co/Zhh1Gal4Dn",
+      "display_text_range": [
+        0,
+        111
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            61,
+            77
+          ],
+          "original": "FukuyamaFrancis",
+          "id": "430250670"
+        },
+        {
+          "type": "media",
+          "indices": [
+            112,
+            135
+          ],
+          "id": "1935438399076282368",
+          "display": "pic.x.com/Zhh1Gal4Dn",
+          "original": "https://t.co/Zhh1Gal4Dn",
+          "replacement": "https://x.com/JoshuaCitarella/status/1935438403065041100/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "JoshuaCitarella",
+      "url": "https://x.com/JoshuaCitarella",
+      "id": "891178067967840256",
+      "followers": 16507,
+      "following": 711,
+      "likes": 3235,
+      "media_count": 390,
+      "name": "Joshua Citarella",
+      "description": "Artist and internet culture writer. http://joshuacitarella.substack.com",
+      "raw_description": {
+        "text": "Artist and internet culture writer. https://t.co/MCS4Vj94hW",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              36,
+              59
+            ],
+            "original": "https://t.co/MCS4Vj94hW",
+            "replacement": "http://joshuacitarella.substack.com",
+            "display": "joshuacitarella.substack.com"
+          }
+        ]
+      },
+      "location": "New York, USA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/891178067967840256/1725368048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1830913542578413570/MTJIcMW0_200x200.jpg",
+      "joined": "Sat Jul 29 06:06:23 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://youtube.com/@doomscrollpodcast",
+        "display_url": "youtube.com/@doomscrollpod…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 40,
+    "retweets": 32,
+    "likes": 519,
+    "bookmarks": 60,
+    "quotes": 21,
+    "created_at": "Wed Jun 18 20:44:08 +0000 2025",
+    "created_timestamp": 1750279448,
+    "possibly_sensitive": false,
+    "views": 33436,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1935438399076282368",
+          "url": "https://pbs.twimg.com/media/GtwO-DWXsAAJ2DR.jpg?name=orig",
+          "width": 1732,
+          "height": 974
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1935438399076282368",
+          "url": "https://pbs.twimg.com/media/GtwO-DWXsAAJ2DR.jpg?name=orig",
+          "width": 1732,
+          "height": 974
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1935440597914907043"
+}

@@ -1,0 +1,217 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/NathanTankus/status/1802689153995325479",
+    "id": "1802689153995325479",
+    "text": "Immaculate",
+    "raw_text": {
+      "text": "Immaculate https://t.co/sefe8yWxoL",
+      "display_text_range": [
+        0,
+        10
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            11,
+            34
+          ],
+          "id": "1802689141206892544",
+          "display": "pic.x.com/sefe8yWxoL",
+          "original": "https://t.co/sefe8yWxoL",
+          "replacement": "https://x.com/NathanTankus/status/1802689153995325479/video/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "NathanTankus",
+      "url": "https://x.com/NathanTankus",
+      "id": "1117369118",
+      "followers": 106617,
+      "following": 1290,
+      "likes": 163322,
+      "media_count": 2575,
+      "name": "Nathan FOIA Tankus",
+      "description": "I am no longer on this website since I'm shadowbanned. Find me elsewhere\n\nhttps://linktr.ee/crisesnotes\nemail: crisesnotes@gmail(dot)com\nSignal: NathanTankus.01",
+      "raw_description": {
+        "text": "I am no longer on this website since I'm shadowbanned. Find me elsewhere\n\nhttps://t.co/e8ikG2gzW0\nemail: crisesnotes@gmail(dot)com\nSignal: NathanTankus.01",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              74,
+              97
+            ],
+            "original": "https://t.co/e8ikG2gzW0",
+            "replacement": "https://linktr.ee/crisesnotes",
+            "display": "linktr.ee/crisesnotes"
+          }
+        ]
+      },
+      "location": "New York, New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1117369118/1732924363",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1918544947638054912/DU1q9LWd_200x200.jpg",
+      "joined": "Thu Jan 24 17:55:15 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.crisesnotes.com/#/portal",
+        "display_url": "crisesnotes.com/#/portal"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 101,
+    "likes": 848,
+    "bookmarks": 150,
+    "quotes": 3,
+    "created_at": "Mon Jun 17 13:06:01 +0000 2024",
+    "created_timestamp": 1718629561,
+    "possibly_sensitive": false,
+    "views": 55132,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "id": "1802689141206892544",
+          "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/vid/avc1/576x1024/herKOvlpNbH7lEWq.mp4?tag=12",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1802689141206892544/pu/img/gy759-EDyVyb6k_Z.jpg",
+          "duration": 17.693,
+          "width": 576,
+          "height": 1024,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/pl/uDtdZ3pXKy8ixZcr.m3u8?tag=12&v=58a",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/vid/avc1/320x568/PeFsYBuJLl9Pc1De.mp4?tag=12",
+              "bitrate": 632000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/vid/avc1/480x852/nAEKwhE0d6dDBCSP.mp4?tag=12",
+              "bitrate": 950000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/vid/avc1/576x1024/herKOvlpNbH7lEWq.mp4?tag=12",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/pl/uDtdZ3pXKy8ixZcr.m3u8?tag=12&v=58a",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/vid/avc1/320x568/PeFsYBuJLl9Pc1De.mp4?tag=12",
+              "bitrate": 632000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/vid/avc1/480x852/nAEKwhE0d6dDBCSP.mp4?tag=12",
+              "bitrate": 950000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/vid/avc1/576x1024/herKOvlpNbH7lEWq.mp4?tag=12",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "1802689141206892544",
+          "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/vid/avc1/576x1024/herKOvlpNbH7lEWq.mp4?tag=12",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1802689141206892544/pu/img/gy759-EDyVyb6k_Z.jpg",
+          "duration": 17.693,
+          "width": 576,
+          "height": 1024,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/pl/uDtdZ3pXKy8ixZcr.m3u8?tag=12&v=58a",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/vid/avc1/320x568/PeFsYBuJLl9Pc1De.mp4?tag=12",
+              "bitrate": 632000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/vid/avc1/480x852/nAEKwhE0d6dDBCSP.mp4?tag=12",
+              "bitrate": 950000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/vid/avc1/576x1024/herKOvlpNbH7lEWq.mp4?tag=12",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/pl/uDtdZ3pXKy8ixZcr.m3u8?tag=12&v=58a",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/vid/avc1/320x568/PeFsYBuJLl9Pc1De.mp4?tag=12",
+              "bitrate": 632000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/vid/avc1/480x852/nAEKwhE0d6dDBCSP.mp4?tag=12",
+              "bitrate": 950000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1802689141206892544/pu/vid/avc1/576x1024/herKOvlpNbH7lEWq.mp4?tag=12",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1802728892056191455"
+}

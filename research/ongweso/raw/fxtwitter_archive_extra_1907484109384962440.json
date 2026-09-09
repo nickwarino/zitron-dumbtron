@@ -1,0 +1,161 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thedrift_mag/status/1907481048595747247",
+    "id": "1907481048595747247",
+    "text": "Twitter has been declared dead many times over — and yet, we’re still here. On April 16, join The Drift, @bigblackjacobin, @willystaley, @SamAdlerBell, and @delia_cai in considering why — and what’s next. Moderated by @elenasb_. RSVP below!\n\nhttps://events.nyu.edu/event/359260-what-was-twitter-on-still-being-logged-on",
+    "raw_text": {
+      "text": "Twitter has been declared dead many times over — and yet, we’re still here. On April 16, join The Drift, @bigblackjacobin, @willystaley, @SamAdlerBell, and @delia_cai in considering why — and what’s next. Moderated by @elenasb_. RSVP below!\n\nhttps://t.co/XOGUpPzXy5 https://t.co/98YVJFp5JU",
+      "display_text_range": [
+        0,
+        265
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            105,
+            121
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            123,
+            135
+          ],
+          "original": "willystaley",
+          "id": "17974586"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            137,
+            150
+          ],
+          "original": "SamAdlerBell",
+          "id": "142386580"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            156,
+            166
+          ],
+          "original": "delia_cai",
+          "id": "31319241"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            218,
+            227
+          ],
+          "original": "elenasb_",
+          "id": "304205302"
+        },
+        {
+          "type": "url",
+          "indices": [
+            242,
+            265
+          ],
+          "original": "https://t.co/XOGUpPzXy5",
+          "replacement": "https://events.nyu.edu/event/359260-what-was-twitter-on-still-being-logged-on",
+          "display": "events.nyu.edu/event/359260-w…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            266,
+            289
+          ],
+          "id": "1907477128213573634",
+          "display": "pic.x.com/98YVJFp5JU",
+          "original": "https://t.co/98YVJFp5JU",
+          "replacement": "https://x.com/thedrift_mag/status/1907481048595747247/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thedrift_mag",
+      "url": "https://x.com/thedrift_mag",
+      "id": "1155907653002022912",
+      "followers": 26028,
+      "following": 574,
+      "likes": 5681,
+      "media_count": 636,
+      "name": "The Drift",
+      "description": "A magazine of culture and politics \n\nPitch us at: pitches@thedriftmag.com",
+      "raw_description": {
+        "text": "A magazine of culture and politics \n\nPitch us at: pitches@thedriftmag.com",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1155907653002022912/1776783993",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1257531525136035842/UhIOch-4_200x200.jpg",
+      "joined": "Mon Jul 29 18:27:14 +0000 2019",
+      "protected": false,
+      "website": {
+        "url": "http://thedriftmag.com",
+        "display_url": "thedriftmag.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 21,
+    "likes": 38,
+    "bookmarks": 12,
+    "quotes": 7,
+    "created_at": "Wed Apr 02 17:11:35 +0000 2025",
+    "created_timestamp": 1743613895,
+    "possibly_sensitive": false,
+    "views": 32520,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1907477128213573634",
+          "url": "https://pbs.twimg.com/media/Gni4V4RaMAIr1Yw.jpg?name=orig",
+          "width": 3000,
+          "height": 3000
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1907477128213573634",
+          "url": "https://pbs.twimg.com/media/Gni4V4RaMAIr1Yw.jpg?name=orig",
+          "width": 3000,
+          "height": 3000
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1907484109384962440"
+}

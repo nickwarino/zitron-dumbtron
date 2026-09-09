@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/williambanks_/status/1905271625580151115",
+    "id": "1905271625580151115",
+    "text": "We made a movie set in real life.",
+    "raw_text": {
+      "text": "We made a movie set in real life. https://t.co/NEEkJgJTWO",
+      "display_text_range": [
+        0,
+        33
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            34,
+            57
+          ],
+          "id": "1905271620412858368",
+          "display": "pic.x.com/NEEkJgJTWO",
+          "original": "https://t.co/NEEkJgJTWO",
+          "replacement": "https://x.com/williambanks_/status/1905271625580151115/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "williambanks_",
+      "url": "https://x.com/williambanks_",
+      "id": "956670516",
+      "followers": 84507,
+      "following": 827,
+      "likes": 51757,
+      "media_count": 2883,
+      "name": "William Banks",
+      "description": "0-2🇦🇷",
+      "raw_description": {
+        "text": "0-2🇦🇷",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/956670516/1766447334",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1961031118326534144/4V6A9YV0_200x200.jpg",
+      "joined": "Mon Nov 19 03:34:49 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "http://williambanks.net",
+        "display_url": "williambanks.net"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 85,
+    "retweets": 293,
+    "likes": 9523,
+    "bookmarks": 1107,
+    "quotes": 120,
+    "created_at": "Thu Mar 27 14:52:08 +0000 2025",
+    "created_timestamp": 1743087128,
+    "possibly_sensitive": false,
+    "views": 465453,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1905271620412858368",
+          "url": "https://pbs.twimg.com/media/GnDicbdXYAAnnw4.jpg?name=orig",
+          "width": 1500,
+          "height": 1500
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1905271620412858368",
+          "url": "https://pbs.twimg.com/media/GnDicbdXYAAnnw4.jpg?name=orig",
+          "width": 1500,
+          "height": 1500
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1905342822179356758"
+}

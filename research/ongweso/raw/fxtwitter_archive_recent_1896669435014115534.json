@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/_cingraham/status/1896575153993347415",
+    "id": "1896575153993347415",
+    "text": "Incredible things are happening in centrist punditry",
+    "raw_text": {
+      "text": "Incredible things are happening in centrist punditry https://t.co/iAuQlSIDcB",
+      "display_text_range": [
+        0,
+        52
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            53,
+            76
+          ],
+          "id": "1896574687716483073",
+          "display": "pic.x.com/iAuQlSIDcB",
+          "original": "https://t.co/iAuQlSIDcB",
+          "replacement": "https://x.com/_cingraham/status/1896575153993347415/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "_cingraham",
+      "url": "https://x.com/_cingraham",
+      "id": "452521774",
+      "followers": 86649,
+      "following": 1175,
+      "likes": 23750,
+      "media_count": 13936,
+      "name": "Christopher Ingraham🦗",
+      "description": "Investigative reporter, Institute for Justice. Ex MN Reformer, Washington Post.",
+      "raw_description": {
+        "text": "Investigative reporter, Institute for Justice. Ex MN Reformer, Washington Post.",
+        "facets": []
+      },
+      "location": "Upstate New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/452521774/1611333736",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1105133182574223360/m_h-lhSu_200x200.jpg",
+      "joined": "Sun Jan 01 23:27:55 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://ij.org",
+        "display_url": "ij.org"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 95,
+    "retweets": 1767,
+    "likes": 17358,
+    "bookmarks": 1080,
+    "quotes": 121,
+    "created_at": "Mon Mar 03 14:55:28 +0000 2025",
+    "created_timestamp": 1741013728,
+    "possibly_sensitive": false,
+    "views": 468139,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1896574687716483073",
+          "url": "https://pbs.twimg.com/media/GlH8oUdWoAEgb8j.jpg?name=orig",
+          "width": 1238,
+          "height": 564
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1896574687716483073",
+          "url": "https://pbs.twimg.com/media/GlH8oUdWoAEgb8j.jpg?name=orig",
+          "width": 1238,
+          "height": 564
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1896669435014115534"
+}

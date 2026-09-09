@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DouglasLFarrar/status/1907756033432285447",
+    "id": "1907756033432285447",
+    "text": "The abundance project should not be in conflict with the anti-monopoly movement… because it actually needs a corporate power strategy to achieve its objective. \n\nRead this great piece by Hannah Garden-Monheit via @politico",
+    "raw_text": {
+      "text": "The abundance project should not be in conflict with the anti-monopoly movement… because it actually needs a corporate power strategy to achieve its objective. \n\nRead this great piece by Hannah Garden-Monheit via @politico https://t.co/T3pBU60ATy",
+      "display_text_range": [
+        0,
+        222
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            213,
+            222
+          ],
+          "original": "politico",
+          "id": "9300262"
+        },
+        {
+          "type": "media",
+          "indices": [
+            223,
+            246
+          ],
+          "id": "1907756029841940481",
+          "display": "pic.x.com/T3pBU60ATy",
+          "original": "https://t.co/T3pBU60ATy",
+          "replacement": "https://x.com/DouglasLFarrar/status/1907756033432285447/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DouglasLFarrar",
+      "url": "https://x.com/DouglasLFarrar",
+      "id": "25720798",
+      "followers": 5125,
+      "following": 988,
+      "likes": 11649,
+      "media_count": 515,
+      "name": "Douglas Farrar",
+      "description": "Former Director of Public Affairs @FTC 🇺🇸 | Opinions are mine and should be adopted by you immediately.",
+      "raw_description": {
+        "text": "Former Director of Public Affairs @FTC 🇺🇸 | Opinions are mine and should be adopted by you immediately.",
+        "facets": []
+      },
+      "location": "Washington, D.C.",
+      "banner_url": "https://pbs.twimg.com/profile_banners/25720798/1540391141",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1935773927453704192/-Qd9oEdm_200x200.jpg",
+      "joined": "Sat Mar 21 20:06:28 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://www.maywoodstrategies.com",
+        "display_url": "maywoodstrategies.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 14,
+    "likes": 50,
+    "bookmarks": 18,
+    "quotes": 4,
+    "created_at": "Thu Apr 03 11:24:17 +0000 2025",
+    "created_timestamp": 1743679457,
+    "possibly_sensitive": false,
+    "views": 24998,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1907756029841940481",
+          "url": "https://pbs.twimg.com/media/Gnm2AFzWoAEQeZN.jpg?name=orig",
+          "width": 1179,
+          "height": 1818
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1907756029841940481",
+          "url": "https://pbs.twimg.com/media/Gnm2AFzWoAEQeZN.jpg?name=orig",
+          "width": 1179,
+          "height": 1818
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1907861001485037930"
+}

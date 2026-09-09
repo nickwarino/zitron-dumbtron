@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jjvincent/status/1929843270432993283",
+    "id": "1929843270432993283",
+    "text": "It's no surprise, but reading Curtis Yarvin's plan for his ideal polity (which includes a secret fraternity of airline pilots and a magic button that disarms all weapons) is like listening to an imaginative child explain how their lego fort is governed http://archive.is/4zSZT",
+    "raw_text": {
+      "text": "It's no surprise, but reading Curtis Yarvin's plan for his ideal polity (which includes a secret fraternity of airline pilots and a magic button that disarms all weapons) is like listening to an imaginative child explain how their lego fort is governed https://t.co/x2hbQxy5Bf https://t.co/zbwpKH4wHJ",
+      "display_text_range": [
+        0,
+        276
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            253,
+            276
+          ],
+          "original": "https://t.co/x2hbQxy5Bf",
+          "replacement": "http://archive.is/4zSZT",
+          "display": "archive.is/4zSZT"
+        },
+        {
+          "type": "media",
+          "indices": [
+            277,
+            300
+          ],
+          "id": "1929843010973335552",
+          "display": "pic.x.com/zbwpKH4wHJ",
+          "original": "https://t.co/zbwpKH4wHJ",
+          "replacement": "https://x.com/jjvincent/status/1929843270432993283/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jjvincent",
+      "url": "https://x.com/jjvincent",
+      "id": "237920763",
+      "followers": 20537,
+      "following": 835,
+      "likes": 22717,
+      "media_count": 126,
+      "name": "James Vincent",
+      "description": "author and journalist. wrote a history of measurement, BEYOND MEASURE; a New Yorker, Times, Economist book of the year. former senior editor @verge",
+      "raw_description": {
+        "text": "author and journalist. wrote a history of measurement, BEYOND MEASURE; a New Yorker, Times, Economist book of the year. former senior editor @verge",
+        "facets": []
+      },
+      "location": "UK",
+      "banner_url": "https://pbs.twimg.com/profile_banners/237920763/1424182137",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2081732508580732928/3LOrN0gM_200x200.jpg",
+      "joined": "Thu Jan 13 23:23:11 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "http://www.jamesvincent.info",
+        "display_url": "jamesvincent.info"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 51,
+    "retweets": 300,
+    "likes": 2591,
+    "bookmarks": 280,
+    "quotes": 47,
+    "created_at": "Tue Jun 03 10:11:05 +0000 2025",
+    "created_timestamp": 1748945465,
+    "possibly_sensitive": false,
+    "views": 141112,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1929843010973335552",
+          "url": "https://pbs.twimg.com/media/Gsgt_mVWAAAVPCl.png?name=orig",
+          "width": 712,
+          "height": 376
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1929843010973335552",
+          "url": "https://pbs.twimg.com/media/Gsgt_mVWAAAVPCl.png?name=orig",
+          "width": 712,
+          "height": 376
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1929930472970203137"
+}

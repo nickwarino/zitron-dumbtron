@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/lhfang/status/2012329262242513228",
+    "id": "2012329262242513228",
+    "text": "The New York Times attempts to create a racism scandal for Mamdani because of the skin color of his deputy mayors. The Black civic leaders they quote are all corporate lobbyists and influence peddlers -- a conflict not disclosed in the piece. https://www.leefang.com/p/the-new-york-times-masks-lobbyist",
+    "raw_text": {
+      "text": "The New York Times attempts to create a racism scandal for Mamdani because of the skin color of his deputy mayors. The Black civic leaders they quote are all corporate lobbyists and influence peddlers -- a conflict not disclosed in the piece. https://t.co/r8Gix1x1Rv https://t.co/uNBlfbmASe",
+      "display_text_range": [
+        0,
+        266
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            243,
+            266
+          ],
+          "original": "https://t.co/r8Gix1x1Rv",
+          "replacement": "https://www.leefang.com/p/the-new-york-times-masks-lobbyist",
+          "display": "leefang.com/p/the-new-york…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            267,
+            290
+          ],
+          "id": "2012328869596905473",
+          "display": "pic.x.com/uNBlfbmASe",
+          "original": "https://t.co/uNBlfbmASe",
+          "replacement": "https://x.com/lhfang/status/2012329262242513228/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "lhfang",
+      "url": "https://x.com/lhfang",
+      "id": "7900962",
+      "followers": 329488,
+      "following": 2978,
+      "likes": 37095,
+      "media_count": 1216,
+      "name": "Lee Fang",
+      "description": "Independent Journalist. Reporting primarily on Substack via http://www.leefang.com Contact email on my website.",
+      "raw_description": {
+        "text": "Independent Journalist. Reporting primarily on Substack via https://t.co/6OY0EhDPV8 Contact email on my website.",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              60,
+              83
+            ],
+            "original": "https://t.co/6OY0EhDPV8",
+            "replacement": "http://www.leefang.com",
+            "display": "leefang.com"
+          }
+        ]
+      },
+      "location": "San Francisco",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1735433505541386240/AkUOI7pu_200x200.jpg",
+      "joined": "Thu Aug 02 06:21:38 +0000 2007",
+      "protected": false,
+      "website": {
+        "url": "http://www.leefang.com",
+        "display_url": "leefang.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 88,
+    "retweets": 401,
+    "likes": 3447,
+    "bookmarks": 247,
+    "quotes": 35,
+    "created_at": "Sat Jan 17 01:00:58 +0000 2026",
+    "created_timestamp": 1768611658,
+    "possibly_sensitive": false,
+    "views": 135071,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2012328869596905473",
+          "url": "https://pbs.twimg.com/media/G-06cfOWQAEz9TI.png?name=orig",
+          "width": 1628,
+          "height": 936
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2012328869596905473",
+          "url": "https://pbs.twimg.com/media/G-06cfOWQAEz9TI.png?name=orig",
+          "width": 1628,
+          "height": 936
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2012445496560738808"
+}

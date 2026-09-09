@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/dee_of_e/status/1928077528595411423",
+    "id": "1928077528595411423",
+    "text": "wild I hadn’t read this earlier! So rare nowadays for a manuscript to exhibit such snark and bile toward its named intellectual enemies — extremely refreshing",
+    "raw_text": {
+      "text": "wild I hadn’t read this earlier! So rare nowadays for a manuscript to exhibit such snark and bile toward its named intellectual enemies — extremely refreshing https://t.co/97ckGJY51s",
+      "display_text_range": [
+        0,
+        158
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            159,
+            182
+          ],
+          "id": "1928077524531097600",
+          "display": "pic.x.com/97ckGJY51s",
+          "original": "https://t.co/97ckGJY51s",
+          "replacement": "https://x.com/dee_of_e/status/1928077528595411423/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "dee_of_e",
+      "url": "https://x.com/dee_of_e",
+      "id": "1679167839230660609",
+      "followers": 11849,
+      "following": 1178,
+      "likes": 43167,
+      "media_count": 1119,
+      "name": "Diabetic of Enlightenment",
+      "description": "no crepehangers at the party",
+      "raw_description": {
+        "text": "no crepehangers at the party",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1679167839230660609/1700630038",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2016400121856999424/e_PdrKWk_200x200.jpg",
+      "joined": "Wed Jul 12 16:36:38 +0000 2023",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 17,
+    "retweets": 98,
+    "likes": 2069,
+    "bookmarks": 1774,
+    "quotes": 28,
+    "created_at": "Thu May 29 13:14:39 +0000 2025",
+    "created_timestamp": 1748524479,
+    "possibly_sensitive": false,
+    "views": 136150,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1928077524531097600",
+          "url": "https://pbs.twimg.com/media/GsHoSw0XMAAhZew.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1928077524531097600",
+          "url": "https://pbs.twimg.com/media/GsHoSw0XMAAhZew.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1928124980593561714"
+}

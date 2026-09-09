@@ -1,0 +1,105 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MorePerfectUS/status/1932477147920433449",
+    "id": "1932477147920433449",
+    "text": "A data broker owned by the major airlines, including Delta, American, and United, collected travelers’ flight records, sold access to them to Customs and Border Protection, and in the contract told CBP not to reveal where the data came from.\n\nFrom @WIRED: https://www.wired.com/story/airlines-dont-want-you-to-know-they-sold-your-flight-data-to-dhs/.",
+    "raw_text": {
+      "text": "A data broker owned by the major airlines, including Delta, American, and United, collected travelers’ flight records, sold access to them to Customs and Border Protection, and in the contract told CBP not to reveal where the data came from.\n\nFrom @WIRED: https://t.co/oyiLlUkSaY.",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            248,
+            254
+          ],
+          "original": "WIRED",
+          "id": "1344951"
+        },
+        {
+          "type": "url",
+          "indices": [
+            256,
+            279
+          ],
+          "original": "https://t.co/oyiLlUkSaY",
+          "replacement": "https://www.wired.com/story/airlines-dont-want-you-to-know-they-sold-your-flight-data-to-dhs/",
+          "display": "wired.com/story/airlines…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "MorePerfectUS",
+      "url": "https://x.com/MorePerfectUS",
+      "id": "1321935792416149505",
+      "followers": 379575,
+      "following": 2231,
+      "likes": 73358,
+      "media_count": 6003,
+      "name": "More Perfect Union",
+      "description": "Media that builds power for working people. Emmy-winning nonprofit newsroom.\n\nReach out: stories@perfectunion.us \nVoicemail/text: 202-505-4556",
+      "raw_description": {
+        "text": "Media that builds power for working people. Emmy-winning nonprofit newsroom.\n\nReach out: stories@perfectunion.us \nVoicemail/text: 202-505-4556",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1321935792416149505/1775007781",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1500885670524502016/ADeatm_2_200x200.jpg",
+      "joined": "Thu Oct 29 22:04:04 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "https://linktr.ee/moreperfectunion",
+        "display_url": "linktr.ee/moreperfectuni…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "organization"
+      },
+      "avatar_color": null
+    },
+    "replies": 35,
+    "retweets": 1562,
+    "likes": 3102,
+    "bookmarks": 489,
+    "quotes": 142,
+    "created_at": "Tue Jun 10 16:37:10 +0000 2025",
+    "created_timestamp": 1749573430,
+    "possibly_sensitive": false,
+    "views": 464512,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.wired.com/story/airlines-dont-want-you-to-know-they-sold-your-flight-data-to-dhs/",
+      "title": "Airlines Don’t Want You to Know They Sold Your Flight Data to DHS",
+      "description": "A contract obtained by 404 Media shows that an airline-owned data broker forbids the feds from revealing it sold them detailed passenger data.",
+      "domain": "www.wired.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095288008467775490/u24nJOgr?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1932518083886735486"
+}

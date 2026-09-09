@@ -1,0 +1,104 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/alexnpress/status/1911916095235104855",
+    "id": "1911916095235104855",
+    "text": "big day for Zas-heads https://nymag.com/intelligencer/article/warner-bros-ceo-david-zaslav-hollywood-mogul.html",
+    "raw_text": {
+      "text": "big day for Zas-heads https://t.co/S2OvLni6y8",
+      "display_text_range": [
+        0,
+        45
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            22,
+            45
+          ],
+          "original": "https://t.co/S2OvLni6y8",
+          "replacement": "https://nymag.com/intelligencer/article/warner-bros-ceo-david-zaslav-hollywood-mogul.html",
+          "display": "nymag.com/intelligencer/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "alexnpress",
+      "url": "https://x.com/alexnpress",
+      "id": "2789857374",
+      "followers": 82933,
+      "following": 2052,
+      "likes": 124240,
+      "media_count": 4638,
+      "name": "Alex Press",
+      "description": "labor reporter 📬: saxlepres@gmail.com 📝 https://jacobin.com/author/alex-press @radio_cio",
+      "raw_description": {
+        "text": "labor reporter 📬: saxlepres@gmail.com 📝 https://t.co/KVgxqVezeL @radio_cio",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              40,
+              63
+            ],
+            "original": "https://t.co/KVgxqVezeL",
+            "replacement": "https://jacobin.com/author/alex-press",
+            "display": "jacobin.com/author/alex-pr…"
+          }
+        ]
+      },
+      "location": "New York City",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2789857374/1564282690",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1832853101088264192/3h_1ISnF_200x200.jpg",
+      "joined": "Thu Sep 04 14:28:22 +0000 2014",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 6,
+    "likes": 68,
+    "bookmarks": 22,
+    "quotes": 1,
+    "created_at": "Mon Apr 14 22:54:53 +0000 2025",
+    "created_timestamp": 1744671293,
+    "possibly_sensitive": false,
+    "views": 12145,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://nymag.com/intelligencer/article/warner-bros-ceo-david-zaslav-hollywood-mogul.html",
+      "title": "David Zaslav’s Shaky Hollywood Empire",
+      "description": "In a declining industry, the Warner Bros. chief has defied the odds — for now, anyway — based on an unlikely set of attributes.",
+      "domain": "nymag.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096010287786721283/7N0TqxKb?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1911931648364696054"
+}

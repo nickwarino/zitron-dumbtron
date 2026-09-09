@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DanielDenvir/status/1891629929759932710",
+    "id": "1891629929759932710",
+    "text": "https://www.thedigradio.com/podcast/psychiatric-struggle-w-danielle-carr/",
+    "raw_text": {
+      "text": "https://t.co/IbqAv9PHF0",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            0,
+            23
+          ],
+          "original": "https://t.co/IbqAv9PHF0",
+          "replacement": "https://www.thedigradio.com/podcast/psychiatric-struggle-w-danielle-carr/",
+          "display": "thedigradio.com/podcast/psychi…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DanielDenvir",
+      "url": "https://x.com/DanielDenvir",
+      "id": "226963044",
+      "followers": 52183,
+      "following": 3631,
+      "likes": 77262,
+      "media_count": 1525,
+      "name": "Daniel Denvir",
+      "description": "Host Jacobin's @thedigradio podcast. Author of All-American Nativism from @versobooks. Organizing for housing justice @reclaimri.",
+      "raw_description": {
+        "text": "Host Jacobin's @thedigradio podcast. Author of All-American Nativism from @versobooks. Organizing for housing justice @reclaimri.",
+        "facets": []
+      },
+      "location": "Providence, RI",
+      "banner_url": "https://pbs.twimg.com/profile_banners/226963044/1639957102",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2047793350980571136/KIdPWgcm_200x200.jpg",
+      "joined": "Wed Dec 15 15:03:05 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "http://thedigradio.com",
+        "display_url": "thedigradio.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 3,
+    "likes": 21,
+    "bookmarks": 14,
+    "quotes": 0,
+    "created_at": "Mon Feb 17 23:24:54 +0000 2025",
+    "created_timestamp": 1739834694,
+    "possibly_sensitive": false,
+    "views": 5352,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": "DanielDenvir",
+    "replying_to_status": "1891629926597447769",
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.thedigradio.com/podcast/psychiatric-struggle-w-danielle-carr/",
+      "title": "Psychiatric Struggle w/ Danielle Carr",
+      "description": "Featuring Danielle Carr on the history and present state of American unwellness and how that’s been shaped by psychiatry, prescription drugs, neuroscience, popular culture, smartphones and social...",
+      "domain": "thedigradio.com",
+      "image": {
+        "width": 420,
+        "height": 420,
+        "url": "https://pbs.twimg.com/card_img/2094294762555596800/bZusz0lv?format=jpg&name=420x420_2"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1892640241615294943"
+}

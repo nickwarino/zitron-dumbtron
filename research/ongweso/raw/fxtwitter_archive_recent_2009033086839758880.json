@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/alexbronzini/status/2008948647283523911",
+    "id": "2008948647283523911",
+    "text": "Apropos of nothing in particular, this is an excellent essay https://www.phenomenalworld.org/analysis/stabilization-and-speculation/",
+    "raw_text": {
+      "text": "Apropos of nothing in particular, this is an excellent essay https://t.co/96i1JEi8pe",
+      "display_text_range": [
+        0,
+        84
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            61,
+            84
+          ],
+          "original": "https://t.co/96i1JEi8pe",
+          "replacement": "https://www.phenomenalworld.org/analysis/stabilization-and-speculation/",
+          "display": "phenomenalworld.org/analysis/stabi…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "alexbronzini",
+      "url": "https://x.com/alexbronzini",
+      "id": "1668050038809829377",
+      "followers": 10375,
+      "following": 701,
+      "likes": 185215,
+      "media_count": 838,
+      "name": "alex bronzini-vender",
+      "description": "freelance writer — @harvard ’28",
+      "raw_description": {
+        "text": "freelance writer — @harvard ’28",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1668050038809829377/1777947401",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2056102946396344320/g-N6M1V9_200x200.jpg",
+      "joined": "Mon Jun 12 00:19:35 +0000 2023",
+      "protected": false,
+      "website": {
+        "url": "http://alexbronzini.com",
+        "display_url": "alexbronzini.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 8,
+    "likes": 70,
+    "bookmarks": 58,
+    "quotes": 0,
+    "created_at": "Wed Jan 07 17:07:36 +0000 2026",
+    "created_timestamp": 1767805656,
+    "possibly_sensitive": false,
+    "views": 8398,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.phenomenalworld.org/analysis/stabilization-and-speculation/",
+      "title": "Stabilization and Speculation | Cea Weaver",
+      "description": "Struggles over New York City’s housing policy",
+      "domain": "phenomenalworld.org",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095873259250364416/Nlk_yykh?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2009033086839758880"
+}

@@ -1,0 +1,166 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/LeCinephiles/status/1797398149067354547",
+    "id": "1797398149067354547",
+    "text": "this is the dream Caesar died for",
+    "raw_text": {
+      "text": "this is the dream Caesar died for",
+      "display_text_range": [
+        0,
+        33
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "LeCinephiles",
+      "url": "https://x.com/LeCinephiles",
+      "id": "964778778143555585",
+      "followers": 82306,
+      "following": 444,
+      "likes": 28922,
+      "media_count": 4558,
+      "name": "Le Cinéphiles",
+      "description": "“Journalist” seen in @LATimes. For media and advertising opportunities DM or email: lecinephilesplus@gmail.com\nBack Up @LeCinephilePlus (Satire/“Parody” page)",
+      "raw_description": {
+        "text": "“Journalist” seen in @LATimes. For media and advertising opportunities DM or email: lecinephilesplus@gmail.com\nBack Up @LeCinephilePlus (Satire/“Parody” page)",
+        "facets": []
+      },
+      "location": "i want a24 to hire me",
+      "banner_url": "https://pbs.twimg.com/profile_banners/964778778143555585/1704116486",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1714799321726767104/n9qRLh-0_200x200.jpg",
+      "joined": "Sat Feb 17 08:29:20 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "http://disney.com",
+        "display_url": "disney.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 22,
+    "retweets": 1864,
+    "likes": 32390,
+    "bookmarks": 762,
+    "quotes": 13,
+    "created_at": "Sun Jun 02 22:41:27 +0000 2024",
+    "created_timestamp": 1717368087,
+    "views": 1077043,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/soberseas/status/1796725738596638871",
+      "id": "1796725738596638871",
+      "text": "i guess it really is gonna be ok",
+      "raw_text": {
+        "text": "i guess it really is gonna be ok https://t.co/lsOIVOZTxE",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              33,
+              56
+            ],
+            "id": "1796725734310076416",
+            "display": "pic.x.com/lsOIVOZTxE",
+            "original": "https://t.co/lsOIVOZTxE",
+            "replacement": "https://x.com/soberseas/status/1796725738596638871/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "soberseas",
+        "url": "https://x.com/soberseas",
+        "id": "1094880279729078272",
+        "followers": 1463,
+        "following": 890,
+        "likes": 34834,
+        "media_count": 568,
+        "name": "josé",
+        "description": "the real deal",
+        "raw_description": {
+          "text": "the real deal",
+          "facets": []
+        },
+        "location": "LA",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1094880279729078272/1779465765",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2057854436375166977/gp82eVtM_200x200.jpg",
+        "joined": "Mon Feb 11 08:46:15 +0000 2019",
+        "protected": false,
+        "website": {
+          "url": "http://soberseas.net",
+          "display_url": "soberseas.net"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 110,
+      "retweets": 12125,
+      "likes": 80390,
+      "bookmarks": 5714,
+      "quotes": 581,
+      "created_at": "Sat Jun 01 02:09:32 +0000 2024",
+      "created_timestamp": 1717207772,
+      "possibly_sensitive": false,
+      "views": 5060361,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1796725734310076416",
+            "url": "https://pbs.twimg.com/media/GO9AiTBa4AAMrF3.jpg?name=orig",
+            "width": 968,
+            "height": 891
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1796725734310076416",
+            "url": "https://pbs.twimg.com/media/GO9AiTBa4AAMrF3.jpg?name=orig",
+            "width": 968,
+            "height": 891
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1797693087684399183"
+}

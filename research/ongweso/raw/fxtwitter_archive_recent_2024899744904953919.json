@@ -1,0 +1,97 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/gabydvj/status/2024851708648497164",
+    "id": "2024851708648497164",
+    "text": "riding in cars with stancil (i rode in a car with stancil)\nhttps://www.theverge.com/policy/881024/will-stancil-minneapolis-ice-commuting-profile",
+    "raw_text": {
+      "text": "riding in cars with stancil (i rode in a car with stancil)\nhttps://t.co/7IAiQbxE5g",
+      "display_text_range": [
+        0,
+        82
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            59,
+            82
+          ],
+          "original": "https://t.co/7IAiQbxE5g",
+          "replacement": "https://www.theverge.com/policy/881024/will-stancil-minneapolis-ice-commuting-profile",
+          "display": "theverge.com/policy/881024/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "gabydvj",
+      "url": "https://x.com/gabydvj",
+      "id": "585905313",
+      "followers": 13828,
+      "following": 2041,
+      "likes": 105833,
+      "media_count": 2928,
+      "name": "g a b y",
+      "description": "policy @verge ✨ other writing elsewhere ✨ working on a book",
+      "raw_description": {
+        "text": "policy @verge ✨ other writing elsewhere ✨ working on a book",
+        "facets": []
+      },
+      "location": "🇨🇴",
+      "banner_url": "https://pbs.twimg.com/profile_banners/585905313/1665075457",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2030834891513118720/nP6zVB-7_200x200.jpg",
+      "joined": "Sun May 20 17:11:50 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "http://gabydelvalle.substack.com",
+        "display_url": "gabydelvalle.substack.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 9,
+    "likes": 104,
+    "bookmarks": 23,
+    "quotes": 2,
+    "created_at": "Fri Feb 20 14:20:41 +0000 2026",
+    "created_timestamp": 1771597241,
+    "possibly_sensitive": false,
+    "views": 7860,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.theverge.com/policy/881024/will-stancil-minneapolis-ice-commuting-profile",
+      "title": "Will Stancil is agitating in Minneapolis",
+      "description": "In Minneapolis, he pursues ICE and annoys some of his neighbors.",
+      "domain": "www.theverge.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096502475692101632/MJl74XnX?format=jpg&name=800x419",
+        "alt": "Minneapolis ICE Raids (The Verge)"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2024899744904953919"
+}

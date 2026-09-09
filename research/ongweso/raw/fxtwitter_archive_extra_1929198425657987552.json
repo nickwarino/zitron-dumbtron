@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/texhnolyzedfish/status/1928661863014830444",
+    "id": "1928661863014830444",
+    "text": "first good bluesky post",
+    "raw_text": {
+      "text": "first good bluesky post https://t.co/Tykg9R38tJ",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            24,
+            47
+          ],
+          "id": "1928661857167892480",
+          "display": "pic.x.com/Tykg9R38tJ",
+          "original": "https://t.co/Tykg9R38tJ",
+          "replacement": "https://x.com/texhnolyzedfish/status/1928661863014830444/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "texhnolyzedfish",
+      "url": "https://x.com/texhnolyzedfish",
+      "id": "1655186886573408257",
+      "followers": 1710,
+      "following": 547,
+      "likes": 61611,
+      "media_count": 3115,
+      "name": "sam",
+      "description": "only one warmth",
+      "raw_description": {
+        "text": "only one warmth",
+        "facets": []
+      },
+      "location": "he/him nyc 23",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1655186886573408257/1782253774",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2089511628924727297/aiVApIQe_200x200.jpg",
+      "joined": "Sun May 07 12:24:58 +0000 2023",
+      "protected": false,
+      "website": {
+        "url": "https://boxd.it/24v59",
+        "display_url": "boxd.it/24v59"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 46,
+    "retweets": 4158,
+    "likes": 44598,
+    "bookmarks": 2089,
+    "quotes": 81,
+    "created_at": "Sat May 31 03:56:35 +0000 2025",
+    "created_timestamp": 1748663795,
+    "possibly_sensitive": false,
+    "views": 1147103,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1928661857167892480",
+          "url": "https://pbs.twimg.com/media/GsP7vZhWYAAX6TN.jpg?name=orig",
+          "width": 1179,
+          "height": 757
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1928661857167892480",
+          "url": "https://pbs.twimg.com/media/GsP7vZhWYAAX6TN.jpg?name=orig",
+          "width": 1179,
+          "height": 757
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1929198425657987552"
+}

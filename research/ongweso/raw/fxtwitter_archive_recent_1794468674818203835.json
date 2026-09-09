@@ -1,0 +1,147 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/edzitron/status/1794434861346001391",
+    "id": "1794434861346001391",
+    "text": "I can't get over this interview from The Verge with Sundar Pichai - he made Google integrate generative AI into search despite hallucinations being \"unsolved,\" because it makes them \"very creative.\"\nI don't want Google to be creative!!! I NEED AN ANSWER!!!\nhttps://www.theverge.com/24158374/google-ceo-sundar-pichai-ai-search-gemini-future-of-the-internet-web-openai-decoder-interview",
+    "raw_text": {
+      "text": "I can't get over this interview from The Verge with Sundar Pichai - he made Google integrate generative AI into search despite hallucinations being \"unsolved,\" because it makes them \"very creative.\"\nI don't want Google to be creative!!! I NEED AN ANSWER!!!\nhttps://t.co/2J3oK1WwOu https://t.co/UiHl7q38MQ",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            257,
+            280
+          ],
+          "original": "https://t.co/2J3oK1WwOu",
+          "replacement": "https://www.theverge.com/24158374/google-ceo-sundar-pichai-ai-search-gemini-future-of-the-internet-web-openai-decoder-interview",
+          "display": "theverge.com/24158374/googl…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            281,
+            304
+          ],
+          "id": "1794434656370339840",
+          "display": "pic.x.com/UiHl7q38MQ",
+          "original": "https://t.co/UiHl7q38MQ",
+          "replacement": "https://x.com/edzitron/status/1794434861346001391/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "edzitron",
+      "url": "https://x.com/edzitron",
+      "id": "18359716",
+      "followers": 149314,
+      "following": 5579,
+      "likes": 238588,
+      "media_count": 9255,
+      "name": "Ed Zitron",
+      "description": "Newsletter http://wheresyoured.at - Better Offline Podcast - http://betteroffline.com - CEO at http://EZPR.com",
+      "raw_description": {
+        "text": "Newsletter https://t.co/D5qDgUKaNR - Better Offline Podcast - https://t.co/pUoGsuaQTw - CEO at https://t.co/5idt8AyPqr",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              11,
+              34
+            ],
+            "original": "https://t.co/D5qDgUKaNR",
+            "replacement": "http://wheresyoured.at",
+            "display": "wheresyoured.at"
+          },
+          {
+            "type": "url",
+            "indices": [
+              62,
+              85
+            ],
+            "original": "https://t.co/pUoGsuaQTw",
+            "replacement": "http://betteroffline.com",
+            "display": "betteroffline.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              95,
+              118
+            ],
+            "original": "https://t.co/5idt8AyPqr",
+            "replacement": "http://EZPR.com",
+            "display": "EZPR.com"
+          }
+        ]
+      },
+      "location": "Beautful Las Vegas Nevada",
+      "banner_url": "https://pbs.twimg.com/profile_banners/18359716/1664415649",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2070326703281553408/ILxQjQF7_200x200.jpg",
+      "joined": "Wed Dec 24 16:04:52 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://www.ezpr.com",
+        "display_url": "ezpr.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 22,
+    "retweets": 169,
+    "likes": 1019,
+    "bookmarks": 75,
+    "quotes": 15,
+    "created_at": "Sat May 25 18:26:24 +0000 2024",
+    "created_timestamp": 1716661584,
+    "possibly_sensitive": false,
+    "views": 60870,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1794434656370339840",
+          "url": "https://pbs.twimg.com/media/GOcc0AmasAAe2DZ.jpg?name=orig",
+          "width": 1608,
+          "height": 898
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1794434656370339840",
+          "url": "https://pbs.twimg.com/media/GOcc0AmasAAe2DZ.jpg?name=orig",
+          "width": 1608,
+          "height": 898
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1794468674818203835"
+}

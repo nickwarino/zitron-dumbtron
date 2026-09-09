@@ -1,0 +1,94 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DorotheaBaur/status/1931664307621900610",
+    "id": "1931664307621900610",
+    "text": "Many Silicon Valley technologies „have been promoted as a way to increase human happiness, connection, and self-understanding“ when in fact they „maximize shareholder value while minimizing attention spans, literacy, and social cohesion“  @Tyler_A_Harper https://www.theatlantic.com/culture/archive/2025/06/artificial-intelligence-illiteracy/683021/",
+    "raw_text": {
+      "text": "Many Silicon Valley technologies „have been promoted as a way to increase human happiness, connection, and self-understanding“ when in fact they „maximize shareholder value while minimizing attention spans, literacy, and social cohesion“  @Tyler_A_Harper https://t.co/CgwPYRrTad",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            239,
+            254
+          ],
+          "original": "Tyler_A_Harper",
+          "id": "1589263790830505990"
+        },
+        {
+          "type": "url",
+          "indices": [
+            255,
+            278
+          ],
+          "original": "https://t.co/CgwPYRrTad",
+          "replacement": "https://www.theatlantic.com/culture/archive/2025/06/artificial-intelligence-illiteracy/683021/",
+          "display": "theatlantic.com/culture/archiv…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DorotheaBaur",
+      "url": "https://x.com/DorotheaBaur",
+      "id": "966263603576889345",
+      "followers": 10164,
+      "following": 4764,
+      "likes": 63177,
+      "media_count": 2854,
+      "name": "Dorothea Baur (Dr.)",
+      "description": "Straight Talk and Strategic Clarity on AI Ethics & Sustainability | Speaker · Consultant · Writer\nalso -  @dorotheabaur.bsky.social",
+      "raw_description": {
+        "text": "Straight Talk and Strategic Clarity on AI Ethics & Sustainability | Speaker · Consultant · Writer\nalso -  @dorotheabaur.bsky.social",
+        "facets": []
+      },
+      "location": "Zürich, Schweiz ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/966263603576889345/1612695293",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1798339541922619392/ZL7FHRMO_200x200.jpg",
+      "joined": "Wed Feb 21 10:49:30 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "http://www.dorotheabaur.ch",
+        "display_url": "dorotheabaur.ch"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 22,
+    "likes": 88,
+    "bookmarks": 23,
+    "quotes": 1,
+    "created_at": "Sun Jun 08 10:47:14 +0000 2025",
+    "created_timestamp": 1749379634,
+    "possibly_sensitive": false,
+    "views": 7433,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPad",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1931906443713917173"
+}

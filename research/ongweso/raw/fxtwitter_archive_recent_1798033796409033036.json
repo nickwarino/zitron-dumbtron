@@ -1,0 +1,137 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1798033796409033036",
+    "id": "1798033796409033036",
+    "text": "He should’ve ducked faster!",
+    "raw_text": {
+      "text": "He should’ve ducked faster!",
+      "display_text_range": [
+        0,
+        27
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 55,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Tue Jun 04 16:47:17 +0000 2024",
+    "created_timestamp": 1717519637,
+    "views": 6765,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/GilesWatling/status/1797992282534408212",
+      "id": "1797992282534408212",
+      "text": "I'm sorry to hear @Nigel_Farage has had drinks thrown at him in Clacton-on-Sea today - we may disagree, but every candidate has the right to campaign without fear of violence or intimidation!",
+      "raw_text": {
+        "text": "I'm sorry to hear @Nigel_Farage has had drinks thrown at him in Clacton-on-Sea today - we may disagree, but every candidate has the right to campaign without fear of violence or intimidation!",
+        "display_text_range": [
+          0,
+          191
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              18,
+              31
+            ],
+            "original": "Nigel_Farage",
+            "id": "19017675"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "GilesWatling",
+        "url": "https://x.com/GilesWatling",
+        "id": "37891233",
+        "followers": 5715,
+        "following": 289,
+        "likes": 640,
+        "media_count": 745,
+        "name": "Giles Watling",
+        "description": "Erstwhile MP for Clacton: 8th June 2017 - 24th May 2024",
+        "raw_description": {
+          "text": "Erstwhile MP for Clacton: 8th June 2017 - 24th May 2024",
+          "facets": []
+        },
+        "location": "Clacton",
+        "banner_url": "https://pbs.twimg.com/profile_banners/37891233/1722432081",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1191727140305281024/IyYUyWPo_200x200.jpg",
+        "joined": "Tue May 05 09:28:50 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "http://www.gileswatling.co.uk",
+          "display_url": "gileswatling.co.uk"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 65,
+      "retweets": 81,
+      "likes": 1227,
+      "bookmarks": 9,
+      "quotes": 14,
+      "created_at": "Tue Jun 04 14:02:19 +0000 2024",
+      "created_timestamp": 1717509739,
+      "views": 80770,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for Android",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1798033796409033036"
+}

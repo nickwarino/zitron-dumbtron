@@ -1,0 +1,73 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/cd_hooks/status/2009083216490320248",
+    "id": "2009083216490320248",
+    "text": "This is a sick country and we’re in a bad place, but I just don’t believe that Americans are as fash as Stephen Miller thinks they are.",
+    "raw_text": {
+      "text": "This is a sick country and we’re in a bad place, but I just don’t believe that Americans are as fash as Stephen Miller thinks they are.",
+      "display_text_range": [
+        0,
+        135
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "cd_hooks",
+      "url": "https://x.com/cd_hooks",
+      "id": "349817494",
+      "followers": 39651,
+      "following": 1691,
+      "likes": 40552,
+      "media_count": 3729,
+      "name": "Christopher Hooks",
+      "description": "Journalist. Let me explain something to you, Walsh. This business requires a certain amount of finesse.\nchristopherdhooks@gmail.com",
+      "raw_description": {
+        "text": "Journalist. Let me explain something to you, Walsh. This business requires a certain amount of finesse.\nchristopherdhooks@gmail.com",
+        "facets": []
+      },
+      "location": "NYC/Austin",
+      "banner_url": "https://pbs.twimg.com/profile_banners/349817494/1728424200",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2026382867631050752/LSd3vEyh_200x200.jpg",
+      "joined": "Sat Aug 06 19:04:50 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "http://christopherhooks.com",
+        "display_url": "christopherhooks.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 71,
+    "retweets": 111,
+    "likes": 2329,
+    "bookmarks": 82,
+    "quotes": 21,
+    "created_at": "Thu Jan 08 02:02:20 +0000 2026",
+    "created_timestamp": 1767837740,
+    "views": 76878,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2009111433594999058"
+}

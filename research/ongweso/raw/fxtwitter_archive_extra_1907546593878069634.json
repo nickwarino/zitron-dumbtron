@@ -1,0 +1,180 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/gayest_tone/status/1907414720811802769",
+    "id": "1907414720811802769",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/BAz082J81Q",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1907414716617515009",
+          "display": "pic.x.com/BAz082J81Q",
+          "original": "https://t.co/BAz082J81Q",
+          "replacement": "https://x.com/gayest_tone/status/1907414720811802769/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "gayest_tone",
+      "url": "https://x.com/gayest_tone",
+      "id": "1514658748106694669",
+      "followers": 20045,
+      "following": 4262,
+      "likes": 208393,
+      "media_count": 3309,
+      "name": "Gayest Tone",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1514658748106694669/1702566842",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1728134509684543488/NzkWh8ET_200x200.jpg",
+      "joined": "Thu Apr 14 17:36:07 +0000 2022",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 518,
+    "likes": 8335,
+    "bookmarks": 189,
+    "quotes": 3,
+    "created_at": "Wed Apr 02 12:48:02 +0000 2025",
+    "created_timestamp": 1743598082,
+    "possibly_sensitive": false,
+    "views": 232123,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1907414716617515009",
+          "url": "https://pbs.twimg.com/media/Gnh_lC9W4AEOo92.jpg?name=orig",
+          "width": 1242,
+          "height": 1242
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1907414716617515009",
+          "url": "https://pbs.twimg.com/media/Gnh_lC9W4AEOo92.jpg?name=orig",
+          "width": 1242,
+          "height": 1242
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/AEiffel95/status/1907116389552333043",
+      "id": "1907116389552333043",
+      "text": "@igorbobic @daveweigel Did Trump just say he's placing tariffs ON FENTANYL",
+      "raw_text": {
+        "text": "@igorbobic @daveweigel Did Trump just say he's placing tariffs ON FENTANYL",
+        "display_text_range": [
+          23,
+          74
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              10
+            ],
+            "original": "igorbobic",
+            "id": "250492272"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              11,
+              22
+            ],
+            "original": "daveweigel",
+            "id": "13524182"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "AEiffel95",
+        "url": "https://x.com/AEiffel95",
+        "id": "1493950706432327683",
+        "followers": 523,
+        "following": 852,
+        "likes": 76515,
+        "media_count": 2698,
+        "name": "AlecEiffel",
+        "description": "",
+        "raw_description": {
+          "text": "",
+          "facets": []
+        },
+        "location": "Michigan, USA",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1618730323948306439/xpPA3xrT_200x200.jpg",
+        "joined": "Wed Feb 16 14:09:47 +0000 2022",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 5,
+      "retweets": 7,
+      "likes": 163,
+      "bookmarks": 4,
+      "quotes": 9,
+      "created_at": "Tue Apr 01 17:02:34 +0000 2025",
+      "created_timestamp": 1743526954,
+      "views": 287278,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "igorbobic",
+      "replying_to_status": "1907114199546814651",
+      "source": "Twitter for Android",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1907546593878069634"
+}

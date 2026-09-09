@@ -1,0 +1,225 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/uncledoomer/status/2012996552436920741",
+    "id": "2012996552436920741",
+    "text": "plato neglected to consider how nice it would be if the cave had wifi and bluetooth",
+    "raw_text": {
+      "text": "plato neglected to consider how nice it would be if the cave had wifi and bluetooth https://t.co/mgZ4AJt8Nc",
+      "display_text_range": [
+        0,
+        83
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            84,
+            107
+          ],
+          "id": "2012996455347130369",
+          "display": "pic.x.com/mgZ4AJt8Nc",
+          "original": "https://t.co/mgZ4AJt8Nc",
+          "replacement": "https://x.com/uncledoomer/status/2012996552436920741/video/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "uncledoomer",
+      "url": "https://x.com/uncledoomer",
+      "id": "1215077597798916102",
+      "followers": 226255,
+      "following": 1710,
+      "likes": 466311,
+      "media_count": 11700,
+      "name": "doomer",
+      "description": "do not post gently into that good night",
+      "raw_description": {
+        "text": "do not post gently into that good night",
+        "facets": []
+      },
+      "location": "the fishing hole",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1215077597798916102/1773805832",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2009727939198246913/l_KL7LEw_200x200.jpg",
+      "joined": "Thu Jan 09 01:07:33 +0000 2020",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 151,
+    "retweets": 1673,
+    "likes": 39857,
+    "bookmarks": 6408,
+    "quotes": 68,
+    "created_at": "Sun Jan 18 21:12:32 +0000 2026",
+    "created_timestamp": 1768770752,
+    "possibly_sensitive": false,
+    "views": 1333861,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "id": "2012996455347130369",
+          "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/1176x2066/YK0DLrmTdFsj76YZ.mp4?tag=21",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2012996455347130369/img/9l5htCu1LoxkVUWq.jpg",
+          "duration": 10.11,
+          "width": 1176,
+          "height": 2066,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/pl/_Icdheib2M_tGfbC.m3u8?tag=21&v=56a",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/320x562/CpnJpKFIzoXjqMR_.mp4?tag=21",
+              "bitrate": 632000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/480x842/KZdKQmD-Cugkr1KL.mp4?tag=21",
+              "bitrate": 950000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/720x1264/1iZlDdaO-TfRxMMA.mp4?tag=21",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/1176x2066/YK0DLrmTdFsj76YZ.mp4?tag=21",
+              "bitrate": 10368000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/pl/_Icdheib2M_tGfbC.m3u8?tag=21&v=56a",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/320x562/CpnJpKFIzoXjqMR_.mp4?tag=21",
+              "bitrate": 632000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/480x842/KZdKQmD-Cugkr1KL.mp4?tag=21",
+              "bitrate": 950000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/720x1264/1iZlDdaO-TfRxMMA.mp4?tag=21",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/1176x2066/YK0DLrmTdFsj76YZ.mp4?tag=21",
+              "bitrate": 10368000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "2012996455347130369",
+          "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/1176x2066/YK0DLrmTdFsj76YZ.mp4?tag=21",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2012996455347130369/img/9l5htCu1LoxkVUWq.jpg",
+          "duration": 10.11,
+          "width": 1176,
+          "height": 2066,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/pl/_Icdheib2M_tGfbC.m3u8?tag=21&v=56a",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/320x562/CpnJpKFIzoXjqMR_.mp4?tag=21",
+              "bitrate": 632000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/480x842/KZdKQmD-Cugkr1KL.mp4?tag=21",
+              "bitrate": 950000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/720x1264/1iZlDdaO-TfRxMMA.mp4?tag=21",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/1176x2066/YK0DLrmTdFsj76YZ.mp4?tag=21",
+              "bitrate": 10368000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/pl/_Icdheib2M_tGfbC.m3u8?tag=21&v=56a",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/320x562/CpnJpKFIzoXjqMR_.mp4?tag=21",
+              "bitrate": 632000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/480x842/KZdKQmD-Cugkr1KL.mp4?tag=21",
+              "bitrate": 950000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/720x1264/1iZlDdaO-TfRxMMA.mp4?tag=21",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012996455347130369/vid/avc1/1176x2066/YK0DLrmTdFsj76YZ.mp4?tag=21",
+              "bitrate": 10368000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2013317278503198774"
+}

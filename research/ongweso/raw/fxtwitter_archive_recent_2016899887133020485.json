@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/kakashiii111/status/2016777374852141345",
+    "id": "2016777374852141345",
+    "text": "OpenAI is so deeply integrated into Microsoft’s financials, and the structure is so complicated, that Microsoft was kind enough to provide measures to help investors better understand Microsoft’s “real” performance, excluding OpenAI.\n\nThank you, Microsoft. But I am not sure it will help you if a class action lawsuit is filed someday.",
+    "raw_text": {
+      "text": "OpenAI is so deeply integrated into Microsoft’s financials, and the structure is so complicated, that Microsoft was kind enough to provide measures to help investors better understand Microsoft’s “real” performance, excluding OpenAI.\n\nThank you, Microsoft. But I am not sure it will help you if a class action lawsuit is filed someday.",
+      "display_text_range": [
+        0,
+        335
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            278,
+            301
+          ],
+          "id": "2016776485554835462",
+          "display": "pic.x.com/reXqagadtd",
+          "original": "https://t.co/reXqagadtd",
+          "replacement": "https://x.com/kakashiii111/status/2016777374852141345/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "kakashiii111",
+      "url": "https://x.com/kakashiii111",
+      "id": "1296211919653736450",
+      "followers": 52532,
+      "following": 894,
+      "likes": 57956,
+      "media_count": 2849,
+      "name": "Kakashii",
+      "description": "Attorney | Due Diligence and Red Flags | AI, Semiconductors and the Magnificent 7 | Technology focusing on China | kakashiii111@proton.me",
+      "raw_description": {
+        "text": "Attorney | Due Diligence and Red Flags | AI, Semiconductors and the Magnificent 7 | Technology focusing on China | kakashiii111@proton.me",
+        "facets": []
+      },
+      "location": "Far Far Away",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1296211919653736450/1694297170",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1637548726930612225/BsWEu6Vt_200x200.jpg",
+      "joined": "Wed Aug 19 22:26:27 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "https://kakashiii111.substack.com/",
+        "display_url": "kakashiii111.substack.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 21,
+    "retweets": 65,
+    "likes": 619,
+    "bookmarks": 145,
+    "quotes": 6,
+    "created_at": "Thu Jan 29 07:36:10 +0000 2026",
+    "created_timestamp": 1769672170,
+    "possibly_sensitive": false,
+    "views": 59987,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2016776485554835462",
+          "url": "https://pbs.twimg.com/media/G_0HhzzbUAY5IgL.jpg?name=orig",
+          "width": 1038,
+          "height": 576
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2016776485554835462",
+          "url": "https://pbs.twimg.com/media/G_0HhzzbUAY5IgL.jpg?name=orig",
+          "width": 1038,
+          "height": 576
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2016899887133020485"
+}

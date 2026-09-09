@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1923374611963457739",
+    "id": "1923374611963457739",
+    "text": "I think the ending pops into my head at least once a week and I’ll watch it a few times when it does",
+    "raw_text": {
+      "text": "I think the ending pops into my head at least once a week and I’ll watch it a few times when it does",
+      "display_text_range": [
+        0,
+        100
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 1,
+    "likes": 34,
+    "bookmarks": 5,
+    "quotes": 0,
+    "created_at": "Fri May 16 13:46:56 +0000 2025",
+    "created_timestamp": 1747403216,
+    "views": 4316,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/intellegint/status/1923155991245287642",
+      "id": "1923155991245287642",
+      "text": "Kubrick said All That Jazz was maybe the best film he had ever seen and whenever I re-watch, I get it.",
+      "raw_text": {
+        "text": "Kubrick said All That Jazz was maybe the best film he had ever seen and whenever I re-watch, I get it.",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "intellegint",
+        "url": "https://x.com/intellegint",
+        "id": "35654618",
+        "followers": 44576,
+        "following": 818,
+        "likes": 74411,
+        "media_count": 7977,
+        "name": "andrew",
+        "description": "ICU nurse from Detroit. Art posts are my own. Listen to @e1podcast",
+        "raw_description": {
+          "text": "ICU nurse from Detroit. Art posts are my own. Listen to @e1podcast",
+          "facets": []
+        },
+        "location": "Denver, CO",
+        "banner_url": "https://pbs.twimg.com/profile_banners/35654618/1653946375",
+        "avatar_url": "https://pbs.twimg.com/profile_images/897272769708273664/2twb0RoG_200x200.jpg",
+        "joined": "Mon Apr 27 03:18:30 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "https://boxd.it/E6PP",
+          "display_url": "boxd.it/E6PP"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 17,
+      "retweets": 96,
+      "likes": 1992,
+      "bookmarks": 372,
+      "quotes": 24,
+      "created_at": "Thu May 15 23:18:13 +0000 2025",
+      "created_timestamp": 1747351093,
+      "views": 71457,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1923374611963457739"
+}

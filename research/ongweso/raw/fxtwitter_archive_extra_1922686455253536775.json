@@ -1,0 +1,97 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/halsinger/status/1922669534936199408",
+    "id": "1922669534936199408",
+    "text": "\"Last year, Uber drivers made an average of $513 a week in gross earnings, a 3.4% decline from the previous year, even as they worked six minutes more a week on average. For drivers in Los Angeles, average hourly earnings on Uber are down 21%.\"\n\nhttps://www.nytimes.com/2025/05/14/technology/lax-uber-driver-wages.html",
+    "raw_text": {
+      "text": "\"Last year, Uber drivers made an average of $513 a week in gross earnings, a 3.4% decline from the previous year, even as they worked six minutes more a week on average. For drivers in Los Angeles, average hourly earnings on Uber are down 21%.\"\n\nhttps://t.co/scc1yybM1f",
+      "display_text_range": [
+        0,
+        269
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            246,
+            269
+          ],
+          "original": "https://t.co/scc1yybM1f",
+          "replacement": "https://www.nytimes.com/2025/05/14/technology/lax-uber-driver-wages.html",
+          "display": "nytimes.com/2025/05/14/tec…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "halsinger",
+      "url": "https://x.com/halsinger",
+      "id": "431728429",
+      "followers": 17306,
+      "following": 2967,
+      "likes": 45010,
+      "media_count": 1734,
+      "name": "Hal Singer",
+      "description": "MD @ EconOne | Prof @EconUofU | ED @ UtahProject | NYTimes: \"one expert for the plaintiffs\" | Prospect:\"preeminent watchdog of The Economist's most wrong takes\"",
+      "raw_description": {
+        "text": "MD @ EconOne | Prof @EconUofU | ED @ UtahProject | NYTimes: \"one expert for the plaintiffs\" | Prospect:\"preeminent watchdog of The Economist's most wrong takes\"",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/431728429/1781513433",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2066275988405673985/dUQMK9GU_200x200.jpg",
+      "joined": "Thu Dec 08 16:33:37 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://www.thesling.org/author/hsinger/",
+        "display_url": "thesling.org/author/hsinger/"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 31,
+    "likes": 79,
+    "bookmarks": 10,
+    "quotes": 4,
+    "created_at": "Wed May 14 15:05:13 +0000 2025",
+    "created_timestamp": 1747235113,
+    "possibly_sensitive": false,
+    "views": 12110,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.nytimes.com/2025/05/14/technology/lax-uber-driver-wages.html",
+      "title": "At LAX Airport, Uber Drivers Wait. And Wait. And Wait. (Published 2025)",
+      "description": "One of the busiest airports in the world used to be a prime place for gig drivers to earn money. Now, it’s typical of their increasing desperation.",
+      "domain": "www.nytimes.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096162773722181634/9-NevGF7?format=jpg&name=800x419",
+        "alt": "At Los Angeles International Airport, drivers spend hours in a “holding pen” waiting to be matched with passengers."
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1922686455253536775"
+}

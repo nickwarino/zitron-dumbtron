@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/haymarketbooks/status/1884610878206595479",
+    "id": "1884610878206595479",
+    "text": "They plagiarized our trillion dollar plagiarism machine?!",
+    "raw_text": {
+      "text": "They plagiarized our trillion dollar plagiarism machine?! https://t.co/7bIiWzDu2j",
+      "display_text_range": [
+        0,
+        57
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            58,
+            81
+          ],
+          "id": "1884610872095432704",
+          "display": "pic.x.com/7bIiWzDu2j",
+          "original": "https://t.co/7bIiWzDu2j",
+          "replacement": "https://x.com/haymarketbooks/status/1884610878206595479/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "haymarketbooks",
+      "url": "https://x.com/haymarketbooks",
+      "id": "22846853",
+      "followers": 149274,
+      "following": 3725,
+      "likes": 101263,
+      "media_count": 5475,
+      "name": "Haymarket Books",
+      "description": "radical publisher of politics, culture, current events",
+      "raw_description": {
+        "text": "radical publisher of politics, culture, current events",
+        "facets": []
+      },
+      "location": "Chicago, IL",
+      "banner_url": "https://pbs.twimg.com/profile_banners/22846853/1531237057",
+      "avatar_url": "https://pbs.twimg.com/profile_images/959457254583005184/tt66b68O_200x200.jpg",
+      "joined": "Wed Mar 04 22:35:45 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://www.haymarketbooks.org",
+        "display_url": "haymarketbooks.org"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 26,
+    "retweets": 2408,
+    "likes": 31845,
+    "bookmarks": 752,
+    "quotes": 59,
+    "created_at": "Wed Jan 29 14:33:42 +0000 2025",
+    "created_timestamp": 1738161222,
+    "possibly_sensitive": false,
+    "views": 447303,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1884610872095432704",
+          "url": "https://pbs.twimg.com/media/Gid7mmMWYAALXNw.jpg?name=orig",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1884610872095432704",
+          "url": "https://pbs.twimg.com/media/Gid7mmMWYAALXNw.jpg?name=orig",
+          "width": 1600,
+          "height": 900
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1884730248148971743"
+}

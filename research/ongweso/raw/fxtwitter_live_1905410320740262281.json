@@ -1,0 +1,98 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1905410320740262281",
+    "id": "1905410320740262281",
+    "text": "@TaylorLorenz This piece! https://newsocialist.org.uk/transmissions/ai-the-new-aesthetics-of-fascism/",
+    "raw_text": {
+      "text": "@TaylorLorenz This piece! https://t.co/cdXb6LhCVf",
+      "display_text_range": [
+        14,
+        49
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            13
+          ],
+          "original": "TaylorLorenz",
+          "id": "208725869"
+        },
+        {
+          "type": "url",
+          "indices": [
+            26,
+            49
+          ],
+          "original": "https://t.co/cdXb6LhCVf",
+          "replacement": "https://newsocialist.org.uk/transmissions/ai-the-new-aesthetics-of-fascism/",
+          "display": "newsocialist.org.uk/transmissions/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 44,
+    "likes": 154,
+    "bookmarks": 98,
+    "quotes": 0,
+    "created_at": "Fri Mar 28 00:03:15 +0000 2025",
+    "created_timestamp": 1743120195,
+    "possibly_sensitive": false,
+    "views": 9477,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "TaylorLorenz",
+    "replying_to_status": "1905410108802433350",
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://newsocialist.org.uk/transmissions/ai-the-new-aesthetics-of-fascism/",
+      "title": "AI: The New Aesthetics of Fascism",
+      "description": "It's embarrassing, destructive, and looks like shit: AI-generated art is the perfect aesthetic form for the far right.",
+      "domain": "newsocialist.org.uk",
+      "image": {
+        "width": 798,
+        "height": 418,
+        "url": "https://pbs.twimg.com/card_img/2095402395400282115/eeoNxS4U?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200
+}

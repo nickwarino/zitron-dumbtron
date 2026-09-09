@@ -1,0 +1,77 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/tszzl/status/2044860434029687162",
+    "id": "2044860434029687162",
+    "text": "@TheStalwart crypto is loved on the hill. random congressional offices with Bitcoin logos, the crypto lobbyists clearly did a great job",
+    "raw_text": {
+      "text": "@TheStalwart crypto is loved on the hill. random congressional offices with Bitcoin logos, the crypto lobbyists clearly did a great job",
+      "display_text_range": [
+        13,
+        135
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            12
+          ],
+          "original": "TheStalwart",
+          "id": "14096763"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "tszzl",
+      "url": "https://x.com/tszzl",
+      "id": "1460283925",
+      "followers": 487459,
+      "following": 13513,
+      "likes": 1114672,
+      "media_count": 2385,
+      "name": "roon",
+      "description": "“ceterum censeo we must pace the frontier of global machine intelligence progress”",
+      "raw_description": {
+        "text": "“ceterum censeo we must pace the frontier of global machine intelligence progress”",
+        "facets": []
+      },
+      "location": "San Francisco, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1460283925/1744906517",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1918970926668054530/fy-ZsgJ7_200x200.jpg",
+      "joined": "Sun May 26 17:59:01 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "http://roonscape.ai",
+        "display_url": "roonscape.ai"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 14,
+    "retweets": 3,
+    "likes": 207,
+    "bookmarks": 9,
+    "quotes": 6,
+    "created_at": "Thu Apr 16 19:28:13 +0000 2026",
+    "created_timestamp": 1776367693,
+    "views": 46696,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "TheStalwart",
+    "replying_to_status": "2044841989267509687",
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2044860434029687162"
+}

@@ -1,0 +1,83 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/micahuetricht/status/2008975845202030861",
+    "id": "2008975845202030861",
+    "text": ".@SohrabAhmari's schtick is that he's on the Right but wants pro-worker policies. Many on the Left are suspicious of how genuine this is. With his leading a campaign against one of NYC's most effective tenant organizers, Cea Weaver, it seems they're right to be suspicious!",
+    "raw_text": {
+      "text": ".@SohrabAhmari's schtick is that he's on the Right but wants pro-worker policies. Many on the Left are suspicious of how genuine this is. With his leading a campaign against one of NYC's most effective tenant organizers, Cea Weaver, it seems they're right to be suspicious!",
+      "display_text_range": [
+        0,
+        273
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            1,
+            14
+          ],
+          "original": "SohrabAhmari",
+          "id": "472431999"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "micahuetricht",
+      "url": "https://x.com/micahuetricht",
+      "id": "195631270",
+      "followers": 31115,
+      "following": 1512,
+      "likes": 41201,
+      "media_count": 3117,
+      "name": "Micah Uetricht",
+      "description": "Editor at @jacobin, editor-at-large at @NewLaborForum. What force on earth is weaker than the feeble strength of one?",
+      "raw_description": {
+        "text": "Editor at @jacobin, editor-at-large at @NewLaborForum. What force on earth is weaker than the feeble strength of one?",
+        "facets": []
+      },
+      "location": "New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/195631270/1381010254",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1420856317913276425/hg3xhFrM_200x200.jpg",
+      "joined": "Mon Sep 27 05:28:18 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://micahuetricht.com",
+        "display_url": "micahuetricht.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 10,
+    "retweets": 18,
+    "likes": 232,
+    "bookmarks": 7,
+    "quotes": 2,
+    "created_at": "Wed Jan 07 18:55:41 +0000 2026",
+    "created_timestamp": 1767812141,
+    "views": 10915,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2009033984161010072"
+}

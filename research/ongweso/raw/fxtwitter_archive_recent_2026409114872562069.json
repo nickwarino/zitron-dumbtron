@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/GarrisonLovely/status/2026405702651228553",
+    "id": "2026405702651228553",
+    "text": "Welp, the inevitable ultimate backtracking just happened. Anthropic scrapped \"the promise to not release AI models if Anthropic can’t guarantee proper risk mitigations in advance.\"\n\nOnce you've decided the race is better with you in it, you can never decide not to race.",
+    "raw_text": {
+      "text": "Welp, the inevitable ultimate backtracking just happened. Anthropic scrapped \"the promise to not release AI models if Anthropic can’t guarantee proper risk mitigations in advance.\"\n\nOnce you've decided the race is better with you in it, you can never decide not to race. https://t.co/sTSHlTPY6u",
+      "display_text_range": [
+        0,
+        270
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            271,
+            294
+          ],
+          "id": "2026405700025655296",
+          "display": "pic.x.com/sTSHlTPY6u",
+          "original": "https://t.co/sTSHlTPY6u",
+          "replacement": "https://x.com/GarrisonLovely/status/2026405702651228553/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "GarrisonLovely",
+      "url": "https://x.com/GarrisonLovely",
+      "id": "370323535",
+      "followers": 10878,
+      "following": 5593,
+      "likes": 73504,
+      "media_count": 1602,
+      "name": "Garrison Lovely",
+      "description": "Author of Obsolete: The AI Industry's Trillion Dollar Race to Replace Us—and How to Stop It (Nation Books, Sept 29). Bylines: @NYTimes, @Nature, @BBC + others.",
+      "raw_description": {
+        "text": "Author of Obsolete: The AI Industry's Trillion Dollar Race to Replace Us—and How to Stop It (Nation Books, Sept 29). Bylines: @NYTimes, @Nature, @BBC + others.",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/370323535/1782342904",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1824166072620032001/Si-LBcmO_200x200.jpg",
+      "joined": "Thu Sep 08 20:44:21 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://www.amazon.com/dp/1682196305",
+        "display_url": "amazon.com/dp/1682196305"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 16,
+    "retweets": 77,
+    "likes": 400,
+    "bookmarks": 88,
+    "quotes": 19,
+    "created_at": "Tue Feb 24 21:15:42 +0000 2026",
+    "created_timestamp": 1771967742,
+    "possibly_sensitive": false,
+    "views": 39139,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2026405700025655296",
+          "url": "https://pbs.twimg.com/media/HB89P3DbIAA7cQx.jpg?name=orig",
+          "width": 1220,
+          "height": 1044
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2026405700025655296",
+          "url": "https://pbs.twimg.com/media/HB89P3DbIAA7cQx.jpg?name=orig",
+          "width": 1220,
+          "height": 1044
+        }
+      ]
+    },
+    "source": "Typefully",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2026409114872562069"
+}

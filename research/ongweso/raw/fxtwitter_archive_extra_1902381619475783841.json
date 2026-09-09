@@ -1,0 +1,145 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1902381619475783841",
+    "id": "1902381619475783841",
+    "text": "Jesus there are so many lol",
+    "raw_text": {
+      "text": "Jesus there are so many lol",
+      "display_text_range": [
+        0,
+        27
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 1,
+    "likes": 19,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Wed Mar 19 15:28:17 +0000 2025",
+    "created_timestamp": 1742398097,
+    "views": 4049,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/brazen_headd/status/1902380560279830865",
+      "id": "1902380560279830865",
+      "text": "@bigblackjacobin review of reviews from someone I presumably disagree with: https://bsky.app/profile/noahkazis.bsky.social/post/3lkoe6by7dc2i",
+      "raw_text": {
+        "text": "@bigblackjacobin review of reviews from someone I presumably disagree with: https://t.co/jTxApi9SdU",
+        "display_text_range": [
+          17,
+          99
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              16
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          },
+          {
+            "type": "url",
+            "indices": [
+              76,
+              99
+            ],
+            "original": "https://t.co/jTxApi9SdU",
+            "replacement": "https://bsky.app/profile/noahkazis.bsky.social/post/3lkoe6by7dc2i",
+            "display": "bsky.app/profile/noahka…"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "brazen_headd",
+        "url": "https://x.com/brazen_headd",
+        "id": "1436186635687895046",
+        "followers": 30,
+        "following": 471,
+        "likes": 60,
+        "media_count": 23,
+        "name": "crandall",
+        "description": "local communities",
+        "raw_description": {
+          "text": "local communities",
+          "facets": []
+        },
+        "location": "karnak",
+        "banner_url": "",
+        "avatar_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_200x200.png",
+        "joined": "Fri Sep 10 04:36:11 +0000 2021",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 1,
+      "retweets": 0,
+      "likes": 7,
+      "bookmarks": 7,
+      "quotes": 1,
+      "created_at": "Wed Mar 19 15:24:04 +0000 2025",
+      "created_timestamp": 1742397844,
+      "possibly_sensitive": false,
+      "views": 4819,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "bigblackjacobin",
+      "replying_to_status": "1902373750353326396",
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1902381619475783841"
+}

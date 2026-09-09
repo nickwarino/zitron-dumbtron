@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MAKCapitalism/status/1923453500148666603",
+    "id": "1923453500148666603",
+    "text": "NEW: The Obscurant Function of 'Artificial Intelligence' with Edward Ongweso Jr (@bigblackjacobin)\nhttps://millennialsarekillingcapitalism.libsyn.com/the-obscurant-function-of-artificial-intelligence-with-edward-ongweso-jr",
+    "raw_text": {
+      "text": "NEW: The Obscurant Function of 'Artificial Intelligence' with Edward Ongweso Jr (@bigblackjacobin)\nhttps://t.co/g9R9Mo1hAP https://t.co/nkPOquo6Z8",
+      "display_text_range": [
+        0,
+        122
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            81,
+            97
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "url",
+          "indices": [
+            99,
+            122
+          ],
+          "original": "https://t.co/g9R9Mo1hAP",
+          "replacement": "https://millennialsarekillingcapitalism.libsyn.com/the-obscurant-function-of-artificial-intelligence-with-edward-ongweso-jr",
+          "display": "…nnialsarekillingcapitalism.libsyn.com/the-obscurant-…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            123,
+            146
+          ],
+          "id": "1923453463804985344",
+          "display": "pic.x.com/nkPOquo6Z8",
+          "original": "https://t.co/nkPOquo6Z8",
+          "replacement": "https://x.com/MAKCapitalism/status/1923453500148666603/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "MAKCapitalism",
+      "url": "https://x.com/MAKCapitalism",
+      "id": "913576979919704064",
+      "followers": 28840,
+      "following": 1537,
+      "likes": 17787,
+      "media_count": 2211,
+      "name": "Millennials Are Killing Capitalism",
+      "description": "Millennials Are Killing Capitalism is an anti-imperialist podcast hosted by @queersocialism and @jaybeware. New logo by @cemicool. Music by @TELEVANGEL_",
+      "raw_description": {
+        "text": "Millennials Are Killing Capitalism is an anti-imperialist podcast hosted by @queersocialism and @jaybeware. New logo by @cemicool. Music by @TELEVANGEL_",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/913576979919704064/1506659171",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1855671067513151488/WsPvpasX_200x200.jpg",
+      "joined": "Fri Sep 29 01:31:40 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "http://patreon.com/millennialsarekillingcapitalism",
+        "display_url": "patreon.com/millennialsare…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 12,
+    "likes": 25,
+    "bookmarks": 7,
+    "quotes": 1,
+    "created_at": "Fri May 16 19:00:25 +0000 2025",
+    "created_timestamp": 1747422025,
+    "possibly_sensitive": false,
+    "views": 12279,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1923453463804985344",
+          "url": "https://pbs.twimg.com/media/GrF6vAQXQAAvYnM.jpg?name=orig",
+          "width": 1280,
+          "height": 720,
+          "altText": "Title: The Obscurant Function of \"Artificial Intelligence\" with Edward Ongweso Jr; backdrop is a bunch of visualizations of \"AI\" mainly trying to look like a digital brain; in the foreground a picture of a smiling Edward Ongweso Jr and, in the bottom left corner, the MAKC logo"
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1923453463804985344",
+          "url": "https://pbs.twimg.com/media/GrF6vAQXQAAvYnM.jpg?name=orig",
+          "width": 1280,
+          "height": 720,
+          "altText": "Title: The Obscurant Function of \"Artificial Intelligence\" with Edward Ongweso Jr; backdrop is a bunch of visualizations of \"AI\" mainly trying to look like a digital brain; in the foreground a picture of a smiling Edward Ongweso Jr and, in the bottom left corner, the MAKC logo"
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1923459293862388063"
+}

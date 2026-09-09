@@ -1,0 +1,70 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/David_Kasten/status/2028649586349228284",
+    "id": "2028649586349228284",
+    "text": "Key takeaways:\n\n1.  Until I see actual contract language, and get real experts to review it, I trust this exactly nil.  Always get the language in natsec contracting.  Always, always, always.\n\n2.  You really do think that the most classic dodge in intelligence oversight, sprinkling \"intentionally\" and \"deliberate\" all over the place, while doing tons of incidental collection, is gonna hold up here, huh? \n\n3.  What about data, including commercially acquired information, that a lawyer declares is not \"personal or identifiable\" information, such as metadata, hashed identifiers, etc.? If the US Person identifiers are initially redacted (as is common in natsec work), is that sufficient to get around this clause, even if it's possible to unmask them later?  \n\n4. What about the use of data for purposes characterizably other than \"tracking, surveillance, and monitoring\"?  This seems like about real-time surveillance, not generating results that can be used in other processes, such as \"how suspicious is this protesting grandma\" scoring?\n\n5.  You're now sticking to the line that all DoD intelligence _agencies_ are excluded.  If so, great.  \n\nDoes this include the individual uniformed services' intelligence _components_, like Air Force intelligence?  _Combatant commands_ and component commands' intelligence capabilities? (E.G., CYBERCOM which is co-located with NSA, or the SOCOM J-2 intelligence component? JSOC's intel shop?)  We've asked before and still haven't gotten an answer on this one.\n\n6. Let's say I bought your claim that all of these controls were sufficient.  I should conclude therefore that your main use incremental use case that Anthropic didn't offer is targeting non-permanent resident immigrants inside the US, right?",
+    "raw_text": {
+      "text": "Key takeaways:\n\n1.  Until I see actual contract language, and get real experts to review it, I trust this exactly nil.  Always get the language in natsec contracting.  Always, always, always.\n\n2.  You really do think that the most classic dodge in intelligence oversight, sprinkling \"intentionally\" and \"deliberate\" all over the place, while doing tons of incidental collection, is gonna hold up here, huh? \n\n3.  What about data, including commercially acquired information, that a lawyer declares is not \"personal or identifiable\" information, such as metadata, hashed identifiers, etc.? If the US Person identifiers are initially redacted (as is common in natsec work), is that sufficient to get around this clause, even if it's possible to unmask them later?  \n\n4. What about the use of data for purposes characterizably other than \"tracking, surveillance, and monitoring\"?  This seems like about real-time surveillance, not generating results that can be used in other processes, such as \"how suspicious is this protesting grandma\" scoring?\n\n5.  You're now sticking to the line that all DoD intelligence _agencies_ are excluded.  If so, great.  \n\nDoes this include the individual uniformed services' intelligence _components_, like Air Force intelligence?  _Combatant commands_ and component commands' intelligence capabilities? (E.G., CYBERCOM which is co-located with NSA, or the SOCOM J-2 intelligence component? JSOC's intel shop?)  We've asked before and still haven't gotten an answer on this one.\n\n6. Let's say I bought your claim that all of these controls were sufficient.  I should conclude therefore that your main use incremental use case that Anthropic didn't offer is targeting non-permanent resident immigrants inside the US, right?",
+      "display_text_range": [
+        0,
+        1751
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "David_Kasten",
+      "url": "https://x.com/David_Kasten",
+      "id": "266564506",
+      "followers": 2752,
+      "following": 2996,
+      "likes": 59205,
+      "media_count": 389,
+      "name": "dave kasten",
+      "description": "AI security hawk.\n\n\"Do what seems cool next.\" Formerly: McKinsey, VaccinateCA, Activision Blizzard.",
+      "raw_description": {
+        "text": "AI security hawk.\n\n\"Do what seems cool next.\" Formerly: McKinsey, VaccinateCA, Activision Blizzard.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1589811166670381057/Hckp4GJt_200x200.jpg",
+      "joined": "Tue Mar 15 12:49:11 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 17,
+    "likes": 257,
+    "bookmarks": 38,
+    "quotes": 8,
+    "created_at": "Tue Mar 03 01:52:06 +0000 2026",
+    "created_timestamp": 1772502726,
+    "views": 33710,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "sama",
+    "replying_to_status": "2028640354912923739",
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2028685321227977132"
+}

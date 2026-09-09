@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/emanuelmaiberg/status/1914726022320410782",
+    "id": "1914726022320410782",
+    "text": "One reason we started 404 Media is that we didn't want to work at a giant company that starts laying people off as soon as it's hit with \"economic headwinds.\" We continue to grow, slowly and carefully, thanks to our subscribers https://www.404media.co/how-404-media-is-navigating-economic-headwinds/",
+    "raw_text": {
+      "text": "One reason we started 404 Media is that we didn't want to work at a giant company that starts laying people off as soon as it's hit with \"economic headwinds.\" We continue to grow, slowly and carefully, thanks to our subscribers https://t.co/JvJbyET5Le",
+      "display_text_range": [
+        0,
+        251
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            228,
+            251
+          ],
+          "original": "https://t.co/JvJbyET5Le",
+          "replacement": "https://www.404media.co/how-404-media-is-navigating-economic-headwinds/",
+          "display": "404media.co/how-404-media-…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "emanuelmaiberg",
+      "url": "https://x.com/emanuelmaiberg",
+      "id": "25745133",
+      "followers": 6314,
+      "following": 394,
+      "likes": 19367,
+      "media_count": 2593,
+      "name": "Emanuel Maiberg",
+      "description": "Journalist @404mediaco. I read every email. emanuel@404media.co",
+      "raw_description": {
+        "text": "Journalist @404mediaco. I read every email. emanuel@404media.co",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/25745133/1419205850",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1471873339098648584/IUzmoR1o_200x200.jpg",
+      "joined": "Sat Mar 21 23:19:54 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://404media.co",
+        "display_url": "404media.co"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 8,
+    "likes": 31,
+    "bookmarks": 3,
+    "quotes": 0,
+    "created_at": "Tue Apr 22 17:00:32 +0000 2025",
+    "created_timestamp": 1745341232,
+    "possibly_sensitive": false,
+    "views": 2938,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.404media.co/how-404-media-is-navigating-economic-headwinds/",
+      "title": "How 404 Media Is Navigating 'Economic Headwinds'",
+      "description": "The economy is bad. Here's how we're doing, and how you can help us.",
+      "domain": "www.404media.co",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096327187355844608/jFqcusuG?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1914732212454314348"
+}

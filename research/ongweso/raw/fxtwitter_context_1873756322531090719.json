@@ -1,0 +1,64 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/niajanelle__/status/1873756322531090719",
+    "id": "1873756322531090719",
+    "text": "I keep seeing people say they’d never go to Dubai but won’t say why. Why???",
+    "raw_text": {
+      "text": "I keep seeing people say they’d never go to Dubai but won’t say why. Why???",
+      "display_text_range": [
+        0,
+        75
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "niajanelle__",
+      "url": "https://x.com/niajanelle__",
+      "id": "43619309",
+      "followers": 7625,
+      "following": 1249,
+      "likes": 69639,
+      "media_count": 3616,
+      "name": "Nia",
+      "description": "🇹🇹👩🏾‍💻 ☁️",
+      "raw_description": {
+        "text": "🇹🇹👩🏾‍💻 ☁️",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/43619309/1742225453",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2030098317305069568/yW2-UGMt_200x200.jpg",
+      "joined": "Sat May 30 23:57:33 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 311,
+    "retweets": 3,
+    "likes": 84,
+    "bookmarks": 81,
+    "quotes": 484,
+    "created_at": "Mon Dec 30 15:41:34 +0000 2024",
+    "created_timestamp": 1735573294,
+    "views": 4140196,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1873756322531090719"
+}

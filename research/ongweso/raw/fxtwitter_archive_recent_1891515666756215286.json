@@ -1,0 +1,157 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1891515666756215286",
+    "id": "1891515666756215286",
+    "text": "?",
+    "raw_text": {
+      "text": "?",
+      "display_text_range": [
+        0,
+        1
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 40,
+    "bookmarks": 3,
+    "quotes": 0,
+    "created_at": "Mon Feb 17 15:50:52 +0000 2025",
+    "created_timestamp": 1739807452,
+    "views": 3920,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/RobertSkvarla/status/1891317394628350389",
+      "id": "1891317394628350389",
+      "text": "Peter Thiel spoke at last year's Hereticon about the Antichrist. Busts of Elon are said to have littered the venue. The theme of the event was the apocalypse.",
+      "raw_text": {
+        "text": "Peter Thiel spoke at last year's Hereticon about the Antichrist. Busts of Elon are said to have littered the venue. The theme of the event was the apocalypse. https://t.co/TXtbgjj7SR",
+        "display_text_range": [
+          0,
+          158
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              159,
+              182
+            ],
+            "id": "1891303325737332736",
+            "display": "pic.x.com/TXtbgjj7SR",
+            "original": "https://t.co/TXtbgjj7SR",
+            "replacement": "https://x.com/RobertSkvarla/status/1891317394628350389/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "RobertSkvarla",
+        "url": "https://x.com/RobertSkvarla",
+        "id": "1184254872",
+        "followers": 37341,
+        "following": 1725,
+        "likes": 170972,
+        "media_count": 9173,
+        "name": "Robert Skvarla",
+        "description": "Amateur Art Bell Historian",
+        "raw_description": {
+          "text": "Amateur Art Bell Historian",
+          "facets": []
+        },
+        "location": "Zeta Reticuli",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1184254872/1713294218",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1337601579491463169/Byq1I0ab_200x200.jpg",
+        "joined": "Sat Feb 16 01:17:10 +0000 2013",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 45,
+      "retweets": 460,
+      "likes": 2838,
+      "bookmarks": 1412,
+      "quotes": 114,
+      "created_at": "Mon Feb 17 02:43:00 +0000 2025",
+      "created_timestamp": 1739760180,
+      "possibly_sensitive": false,
+      "views": 532919,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1891303325737332736",
+            "url": "https://pbs.twimg.com/media/Gj9CWq0WsAAlbqt.png?name=orig",
+            "width": 1674,
+            "height": 860
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1891303325737332736",
+            "url": "https://pbs.twimg.com/media/Gj9CWq0WsAAlbqt.png?name=orig",
+            "width": 1674,
+            "height": 860
+          }
+        ]
+      },
+      "source": "Twitter Web App",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1891515666756215286"
+}

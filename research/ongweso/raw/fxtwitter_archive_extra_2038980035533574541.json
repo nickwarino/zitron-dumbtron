@@ -1,0 +1,175 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/nikhil_palsingh/status/2038925122149498941",
+    "id": "2038925122149498941",
+    "text": "This is a key point.",
+    "raw_text": {
+      "text": "This is a key point. https://t.co/G6hzyFA4iN",
+      "display_text_range": [
+        0,
+        20
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            21,
+            44
+          ],
+          "id": "2038924983540289536",
+          "display": "pic.x.com/G6hzyFA4iN",
+          "original": "https://t.co/G6hzyFA4iN",
+          "replacement": "https://x.com/nikhil_palsingh/status/2038925122149498941/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "nikhil_palsingh",
+      "url": "https://x.com/nikhil_palsingh",
+      "id": "395283583",
+      "followers": 25247,
+      "following": 4628,
+      "likes": 99237,
+      "media_count": 1430,
+      "name": "Nikhil Pal Singh",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/395283583/1624640650",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1930686191952629760/RjjMP1Zn_200x200.jpg",
+      "joined": "Fri Oct 21 12:38:54 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 21,
+    "likes": 96,
+    "bookmarks": 33,
+    "quotes": 1,
+    "created_at": "Tue Mar 31 10:23:25 +0000 2026",
+    "created_timestamp": 1774952605,
+    "possibly_sensitive": false,
+    "views": 9593,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2038924983540289536",
+          "url": "https://pbs.twimg.com/media/HEu3eEeWkAAKvo8.png?name=orig",
+          "width": 1386,
+          "height": 852
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2038924983540289536",
+          "url": "https://pbs.twimg.com/media/HEu3eEeWkAAKvo8.png?name=orig",
+          "width": 1386,
+          "height": 852
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/Alex__1789/status/2038709427914600457",
+      "id": "2038709427914600457",
+      "text": "Slobodian & Tarnoff's book is enticing, sharp, and revealing. I'm just not sure the analogy with Fordism totally works. But that's not their fault – it's the world that has changed too much. \n\nMy take 👇",
+      "raw_text": {
+        "text": "Slobodian &amp; Tarnoff's book is enticing, sharp, and revealing. I'm just not sure the analogy with Fordism totally works. But that's not their fault – it's the world that has changed too much. \n\nMy take 👇",
+        "display_text_range": [
+          0,
+          206
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "Alex__1789",
+        "url": "https://x.com/Alex__1789",
+        "id": "14407123",
+        "followers": 10902,
+        "following": 1145,
+        "likes": 53356,
+        "media_count": 3552,
+        "name": "Alex Hochuli 🧉🎙️🤯📉",
+        "description": "Modernist | Host @BungaCast | Co-author, The End of the End of History: http://bungacast.com/book | Editorial group, @damagemag",
+        "raw_description": {
+          "text": "Modernist | Host @BungaCast | Co-author, The End of the End of History: https://t.co/7QwvzX90dY | Editorial group, @damagemag",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                72,
+                95
+              ],
+              "original": "https://t.co/7QwvzX90dY",
+              "replacement": "http://bungacast.com/book",
+              "display": "bungacast.com/book"
+            }
+          ]
+        },
+        "location": "Sao Paulo, Brazil",
+        "banner_url": "https://pbs.twimg.com/profile_banners/14407123/1687626118",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1258771561865248768/qDhJ0sFz_200x200.jpg",
+        "joined": "Wed Apr 16 11:47:05 +0000 2008",
+        "protected": false,
+        "website": {
+          "url": "http://alexhochuli.substack.com",
+          "display_url": "alexhochuli.substack.com"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 0,
+      "retweets": 4,
+      "likes": 26,
+      "bookmarks": 16,
+      "quotes": 2,
+      "created_at": "Mon Mar 30 20:06:19 +0000 2026",
+      "created_timestamp": 1774901179,
+      "views": 12910,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for Android",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2038980035533574541"
+}

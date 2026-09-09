@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/halsinger/status/1913595598567067794",
+    "id": "1913595598567067794",
+    "text": "This is an actual lead story (“leader”) in this week’s @TheEconomist. Query why they are so interested in mounting a defense for Facebook, and in pushing back on antitrust enforcement against Big Tech generally. Thoughts coming.",
+    "raw_text": {
+      "text": "This is an actual lead story (“leader”) in this week’s @TheEconomist. Query why they are so interested in mounting a defense for Facebook, and in pushing back on antitrust enforcement against Big Tech generally. Thoughts coming. https://t.co/H8n7kvZSr5",
+      "display_text_range": [
+        0,
+        228
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            55,
+            68
+          ],
+          "original": "TheEconomist",
+          "id": "5988062"
+        },
+        {
+          "type": "media",
+          "indices": [
+            229,
+            252
+          ],
+          "id": "1913595594175614976",
+          "display": "pic.x.com/H8n7kvZSr5",
+          "original": "https://t.co/H8n7kvZSr5",
+          "replacement": "https://x.com/HalSinger/status/1913595598567067794/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "halsinger",
+      "url": "https://x.com/halsinger",
+      "id": "431728429",
+      "followers": 17306,
+      "following": 2967,
+      "likes": 45010,
+      "media_count": 1734,
+      "name": "Hal Singer",
+      "description": "MD @ EconOne | Prof @EconUofU | ED @ UtahProject | NYTimes: \"one expert for the plaintiffs\" | Prospect:\"preeminent watchdog of The Economist's most wrong takes\"",
+      "raw_description": {
+        "text": "MD @ EconOne | Prof @EconUofU | ED @ UtahProject | NYTimes: \"one expert for the plaintiffs\" | Prospect:\"preeminent watchdog of The Economist's most wrong takes\"",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/431728429/1781513433",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2066275988405673985/dUQMK9GU_200x200.jpg",
+      "joined": "Thu Dec 08 16:33:37 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://www.thesling.org/author/hsinger/",
+        "display_url": "thesling.org/author/hsinger/"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 12,
+    "likes": 48,
+    "bookmarks": 6,
+    "quotes": 0,
+    "created_at": "Sat Apr 19 14:08:38 +0000 2025",
+    "created_timestamp": 1745071718,
+    "possibly_sensitive": false,
+    "views": 3738,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1913595594175614976",
+          "url": "https://pbs.twimg.com/media/Go51DeKXEAAWw88.jpg?name=orig",
+          "width": 1849,
+          "height": 1470
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1913595594175614976",
+          "url": "https://pbs.twimg.com/media/Go51DeKXEAAWw88.jpg?name=orig",
+          "width": 1849,
+          "height": 1470
+        }
+      ]
+    },
+    "source": "Twitter for iPad",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1913614462520549807"
+}

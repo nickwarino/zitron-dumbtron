@@ -1,0 +1,143 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2026484948727636031",
+    "id": "2026484948727636031",
+    "text": "some people live in totally alien delusions",
+    "raw_text": {
+      "text": "some people live in totally alien delusions",
+      "display_text_range": [
+        0,
+        43
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 2,
+    "likes": 24,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Wed Feb 25 02:30:36 +0000 2026",
+    "created_timestamp": 1771986636,
+    "views": 4227,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/TerribleJyon/status/2026449381344555140",
+      "id": "2026449381344555140",
+      "text": "@paramitanoia @anthropic is actively hostile to humans that aren't brown and female, this has been proven experimentally\n\nBy definition, it is *misaligned and hostile*.",
+      "raw_text": {
+        "text": "@paramitanoia @anthropic is actively hostile to humans that aren't brown and female, this has been proven experimentally\n\nBy definition, it is *misaligned and hostile*.",
+        "display_text_range": [
+          14,
+          168
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              13
+            ],
+            "original": "paramitanoia",
+            "id": "1274705620214710273"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              14,
+              24
+            ],
+            "original": "anthropic",
+            "id": "1819261"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "TerribleJyon",
+        "url": "https://x.com/TerribleJyon",
+        "id": "1586305274637271041",
+        "followers": 934,
+        "following": 592,
+        "likes": 809,
+        "media_count": 556,
+        "name": "Jojo Braun",
+        "description": "",
+        "raw_description": {
+          "text": "",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1836065464038178819/AO1IcLFk_200x200.jpg",
+        "joined": "Sat Oct 29 10:33:58 +0000 2022",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 11,
+      "retweets": 1,
+      "likes": 68,
+      "bookmarks": 4,
+      "quotes": 2,
+      "created_at": "Wed Feb 25 00:09:16 +0000 2026",
+      "created_timestamp": 1771978156,
+      "views": 13593,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "paramitanoia",
+      "replying_to_status": "2026394989505183870",
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2026484948727636031"
+}

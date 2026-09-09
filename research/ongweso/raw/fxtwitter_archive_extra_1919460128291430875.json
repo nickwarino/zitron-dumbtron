@@ -1,0 +1,108 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/parismartineau/status/1919417400757276752",
+    "id": "1919417400757276752",
+    "text": "the most recession indicator to ever recession indicator",
+    "raw_text": {
+      "text": "the most recession indicator to ever recession indicator https://t.co/pKLdrItGQW",
+      "display_text_range": [
+        0,
+        56
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            57,
+            80
+          ],
+          "id": "1919417397355626496",
+          "display": "pic.x.com/pKLdrItGQW",
+          "original": "https://t.co/pKLdrItGQW",
+          "replacement": "https://x.com/parismartineau/status/1919417400757276752/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "parismartineau",
+      "url": "https://x.com/parismartineau",
+      "id": "57724877",
+      "followers": 21816,
+      "following": 2234,
+      "likes": 19995,
+      "media_count": 1480,
+      "name": "paris martineau",
+      "description": "investigative journalist @consumerreports, previously @theinformation @wired / tech podcastin’ @twit / send tips: 267.797.8655 (signal) / paris@cr.org",
+      "raw_description": {
+        "text": "investigative journalist @consumerreports, previously @theinformation @wired / tech podcastin’ @twit / send tips: 267.797.8655 (signal) / paris@cr.org",
+        "facets": []
+      },
+      "location": "brooklyn",
+      "banner_url": "https://pbs.twimg.com/profile_banners/57724877/1561501319",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1986112545808171008/LsCsb7MU_200x200.jpg",
+      "joined": "Fri Jul 17 18:58:46 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://paris.nyc",
+        "display_url": "paris.nyc"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 115,
+    "retweets": 2182,
+    "likes": 73905,
+    "bookmarks": 4850,
+    "quotes": 417,
+    "created_at": "Mon May 05 15:42:24 +0000 2025",
+    "created_timestamp": 1746459744,
+    "possibly_sensitive": false,
+    "views": 3625956,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1919417397355626496",
+          "url": "https://pbs.twimg.com/media/GqMj9BEWQAAriA4.jpg?name=orig",
+          "width": 1179,
+          "height": 974,
+          "altText": "new yorker article titled  WHY I BROKE UP WITH NEW YORK. description: “Most people accept the city's chaos as a toll for an expansive life. It took me several decades to realize that I could go my own way.”\nBy Lena Dunham"
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1919417397355626496",
+          "url": "https://pbs.twimg.com/media/GqMj9BEWQAAriA4.jpg?name=orig",
+          "width": 1179,
+          "height": 974,
+          "altText": "new yorker article titled  WHY I BROKE UP WITH NEW YORK. description: “Most people accept the city's chaos as a toll for an expansive life. It took me several decades to realize that I could go my own way.”\nBy Lena Dunham"
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1919460128291430875"
+}

@@ -1,0 +1,70 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/1thousandfaces_/status/2030710786780500002",
+    "id": "2030710786780500002",
+    "text": "We didn't lose an hour. We gave it. To women.",
+    "raw_text": {
+      "text": "We didn't lose an hour. We gave it. To women.",
+      "display_text_range": [
+        0,
+        45
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "1thousandfaces_",
+      "url": "https://x.com/1thousandfaces_",
+      "id": "1725378831849304064",
+      "followers": 10959,
+      "following": 2364,
+      "likes": 233231,
+      "media_count": 2275,
+      "name": "hero thousandfaces",
+      "description": "For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known.",
+      "raw_description": {
+        "text": "For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known.",
+        "facets": []
+      },
+      "location": "sf",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1725378831849304064/1779687708",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2058786061992804352/M2RUsfaU_200x200.png",
+      "joined": "Fri Nov 17 05:03:04 +0000 2023",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 57,
+    "retweets": 4036,
+    "likes": 54990,
+    "bookmarks": 1376,
+    "quotes": 51,
+    "created_at": "Sun Mar 08 18:22:35 +0000 2026",
+    "created_timestamp": 1772994155,
+    "views": 950401,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2030753107760885776"
+}

@@ -1,0 +1,227 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/_KarenHao/status/2017586915374240222",
+    "id": "2017586915374240222",
+    "text": "Quilicura, Chile, one of the communities I wrote about in EMPIRE OF AI, has launched a brilliant initiative to inspire more responsible AI prompting. Today, don't use AI; ask the townspeople instead: http://quili.ai. So heartened to see this creative act of resistance.",
+    "raw_text": {
+      "text": "Quilicura, Chile, one of the communities I wrote about in EMPIRE OF AI, has launched a brilliant initiative to inspire more responsible AI prompting. Today, don't use AI; ask the townspeople instead: https://t.co/QuFTXoONDN. So heartened to see this creative act of resistance. https://t.co/KP1IrQfsI5",
+      "display_text_range": [
+        0,
+        277
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            200,
+            223
+          ],
+          "original": "https://t.co/QuFTXoONDN",
+          "replacement": "http://quili.ai",
+          "display": "quili.ai"
+        },
+        {
+          "type": "media",
+          "indices": [
+            278,
+            301
+          ],
+          "id": "2017458382836244480",
+          "display": "pic.x.com/KP1IrQfsI5",
+          "original": "https://t.co/KP1IrQfsI5",
+          "replacement": "https://x.com/_KarenHao/status/2017586915374240222/video/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "_KarenHao",
+      "url": "https://x.com/_KarenHao",
+      "id": "4922450361",
+      "followers": 85648,
+      "following": 1197,
+      "likes": 6006,
+      "media_count": 304,
+      "name": "Karen Hao",
+      "description": "NYT bestselling author of EMPIRE OF AI: http://empireofai.com. ai reporter. american national magazine award winner. in @MorePerfectUS @theatlantic @wsj @techreview",
+      "raw_description": {
+        "text": "NYT bestselling author of EMPIRE OF AI: https://t.co/wh5mCWc2mo. ai reporter. american national magazine award winner. in @MorePerfectUS @theatlantic @wsj @techreview",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              40,
+              63
+            ],
+            "original": "https://t.co/wh5mCWc2mo",
+            "replacement": "http://empireofai.com",
+            "display": "empireofai.com"
+          }
+        ]
+      },
+      "location": "Hong Kong",
+      "banner_url": "https://pbs.twimg.com/profile_banners/4922450361/1745572554",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1905964698631380993/kWKDXj4K_200x200.jpg",
+      "joined": "Wed Feb 17 05:07:17 +0000 2016",
+      "protected": false,
+      "website": {
+        "url": "http://www.karendhao.com/",
+        "display_url": "karendhao.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 18,
+    "retweets": 417,
+    "likes": 1466,
+    "bookmarks": 561,
+    "quotes": 25,
+    "created_at": "Sat Jan 31 13:13:00 +0000 2026",
+    "created_timestamp": 1769865180,
+    "possibly_sensitive": false,
+    "views": 87685,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "id": "2017458382836244480",
+          "url": "https://video.twimg.com/amplify_video/2017458382836244480/vid/avc1/1280x720/PJW5NgH-m0ZsapSf.mp4?tag=21",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2017458382836244480/img/atKkGA3GFI5zXLIt.jpg",
+          "duration": 47.531,
+          "width": 1280,
+          "height": 720,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/pl/mHXwAPUbVs4Wv6qo.m3u8?tag=21&v=5ca",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/vid/avc1/480x270/6tEghL9XHgFNjQL1.mp4?tag=21",
+              "bitrate": 256000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/vid/avc1/640x360/duF9ZayN_9eqPxZA.mp4?tag=21",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/vid/avc1/1280x720/PJW5NgH-m0ZsapSf.mp4?tag=21",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/pl/mHXwAPUbVs4Wv6qo.m3u8?tag=21&v=5ca",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/vid/avc1/480x270/6tEghL9XHgFNjQL1.mp4?tag=21",
+              "bitrate": 256000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/vid/avc1/640x360/duF9ZayN_9eqPxZA.mp4?tag=21",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/vid/avc1/1280x720/PJW5NgH-m0ZsapSf.mp4?tag=21",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "2017458382836244480",
+          "url": "https://video.twimg.com/amplify_video/2017458382836244480/vid/avc1/1280x720/PJW5NgH-m0ZsapSf.mp4?tag=21",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2017458382836244480/img/atKkGA3GFI5zXLIt.jpg",
+          "duration": 47.531,
+          "width": 1280,
+          "height": 720,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/pl/mHXwAPUbVs4Wv6qo.m3u8?tag=21&v=5ca",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/vid/avc1/480x270/6tEghL9XHgFNjQL1.mp4?tag=21",
+              "bitrate": 256000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/vid/avc1/640x360/duF9ZayN_9eqPxZA.mp4?tag=21",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/vid/avc1/1280x720/PJW5NgH-m0ZsapSf.mp4?tag=21",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/pl/mHXwAPUbVs4Wv6qo.m3u8?tag=21&v=5ca",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/vid/avc1/480x270/6tEghL9XHgFNjQL1.mp4?tag=21",
+              "bitrate": 256000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/vid/avc1/640x360/duF9ZayN_9eqPxZA.mp4?tag=21",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2017458382836244480/vid/avc1/1280x720/PJW5NgH-m0ZsapSf.mp4?tag=21",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2017640610983711005"
+}

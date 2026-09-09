@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/KassiaOset/status/1903514561501929790",
+    "id": "1903514561501929790",
+    "text": "This article title goes extremely hard",
+    "raw_text": {
+      "text": "This article title goes extremely hard https://t.co/4JfYHjbd41",
+      "display_text_range": [
+        0,
+        38
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            39,
+            62
+          ],
+          "id": "1903514081400606720",
+          "display": "pic.x.com/4JfYHjbd41",
+          "original": "https://t.co/4JfYHjbd41",
+          "replacement": "https://x.com/KassiaOset/status/1903514561501929790/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "KassiaOset",
+      "url": "https://x.com/KassiaOset",
+      "id": "1609761480672698368",
+      "followers": 1699,
+      "following": 205,
+      "likes": 4005,
+      "media_count": 235,
+      "name": "Kassia Oset",
+      "description": "A sub-sub-librarian, writer and co-host of @UnburiedBooks.",
+      "raw_description": {
+        "text": "A sub-sub-librarian, writer and co-host of @UnburiedBooks.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1609761480672698368/1743738627",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1609763298928623617/X7DaUnwb_200x200.jpg",
+      "joined": "Mon Jan 02 04:00:48 +0000 2023",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 54,
+    "retweets": 1324,
+    "likes": 12609,
+    "bookmarks": 7618,
+    "quotes": 100,
+    "created_at": "Sat Mar 22 18:30:11 +0000 2025",
+    "created_timestamp": 1742668211,
+    "possibly_sensitive": false,
+    "views": 563558,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1903514081400606720",
+          "url": "https://pbs.twimg.com/media/Gmqj-MbWUAAVkoZ.png?name=orig",
+          "width": 885,
+          "height": 943
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1903514081400606720",
+          "url": "https://pbs.twimg.com/media/Gmqj-MbWUAAVkoZ.png?name=orig",
+          "width": 885,
+          "height": 943
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1903564089189613861"
+}

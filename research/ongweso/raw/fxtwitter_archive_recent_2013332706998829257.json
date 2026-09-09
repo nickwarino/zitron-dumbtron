@@ -1,0 +1,102 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DavidKlion/status/2013287434050482206",
+    "id": "2013287434050482206",
+    "text": "The most thorough, detailed, and yes, *fair* Bari profile to date. Trust me, I've read them all. Also I'm in this one, briefly. Excellent work from @ClareMalone. https://www.newyorker.com/magazine/2026/01/26/inside-bari-weisss-hostile-takeover-of-cbs-news",
+    "raw_text": {
+      "text": "The most thorough, detailed, and yes, *fair* Bari profile to date. Trust me, I've read them all. Also I'm in this one, briefly. Excellent work from @ClareMalone. https://t.co/22XjaaDz1z",
+      "display_text_range": [
+        0,
+        185
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            148,
+            160
+          ],
+          "original": "ClareMalone",
+          "id": "43360950"
+        },
+        {
+          "type": "url",
+          "indices": [
+            162,
+            185
+          ],
+          "original": "https://t.co/22XjaaDz1z",
+          "replacement": "https://www.newyorker.com/magazine/2026/01/26/inside-bari-weisss-hostile-takeover-of-cbs-news",
+          "display": "newyorker.com/magazine/2026/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DavidKlion",
+      "url": "https://x.com/DavidKlion",
+      "id": "25466022",
+      "followers": 69106,
+      "following": 6316,
+      "likes": 120362,
+      "media_count": 1161,
+      "name": "David Klion",
+      "description": "Working on a book about the legacy of neoconservatism. Columnist @thenation, contributing editor @jewishcurrents, writer for many lefty mags. KLEE-on",
+      "raw_description": {
+        "text": "Working on a book about the legacy of neoconservatism. Columnist @thenation, contributing editor @jewishcurrents, writer for many lefty mags. KLEE-on",
+        "facets": []
+      },
+      "location": "Brooklyn",
+      "banner_url": "https://pbs.twimg.com/profile_banners/25466022/1446855776",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1705439788138971136/fEhj0ynm_200x200.jpg",
+      "joined": "Fri Mar 20 05:23:13 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 12,
+    "retweets": 36,
+    "likes": 490,
+    "bookmarks": 230,
+    "quotes": 8,
+    "created_at": "Mon Jan 19 16:28:24 +0000 2026",
+    "created_timestamp": 1768840104,
+    "possibly_sensitive": false,
+    "views": 149419,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.newyorker.com/magazine/2026/01/26/inside-bari-weisss-hostile-takeover-of-cbs-news",
+      "title": "Inside Bari Weiss’s Hostile Takeover of CBS News",
+      "description": "The network’s new editor-in-chief has championed a press free from élite bias, while aligning herself with a billionaire class more willing than ever to indulge Donald Trump.",
+      "domain": "www.newyorker.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095179401118060544/7m99VFWU?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2013332706998829257"
+}

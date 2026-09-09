@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/isabelunraveled/status/1881498549499945415",
+    "id": "1881498549499945415",
+    "text": "on how what i call ‘open-loop-creativity-drain’ syndrome keeps you stuck:",
+    "raw_text": {
+      "text": "on how what i call ‘open-loop-creativity-drain’ syndrome keeps you stuck: https://t.co/QKCmDxhURV",
+      "display_text_range": [
+        0,
+        73
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            74,
+            97
+          ],
+          "id": "1881498077971857408",
+          "display": "pic.x.com/QKCmDxhURV",
+          "original": "https://t.co/QKCmDxhURV",
+          "replacement": "https://x.com/isabelunraveled/status/1881498549499945415/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "isabelunraveled",
+      "url": "https://x.com/isabelunraveled",
+      "id": "1333196822446301185",
+      "followers": 43884,
+      "following": 1501,
+      "likes": 26188,
+      "media_count": 2035,
+      "name": "Isabel🌻",
+      "description": "Helping you remember yourself. http://isabelunraveled.com",
+      "raw_description": {
+        "text": "Helping you remember yourself. https://t.co/zd214f5RaZ",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              31,
+              54
+            ],
+            "original": "https://t.co/zd214f5RaZ",
+            "replacement": "http://isabelunraveled.com",
+            "display": "isabelunraveled.com"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1333196822446301185/1693407674",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2083359653237293056/wMhazU_p_200x200.jpg",
+      "joined": "Sun Nov 29 23:51:19 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "http://read.isabelunraveled.com",
+        "display_url": "read.isabelunraveled.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 70,
+    "retweets": 591,
+    "likes": 6193,
+    "bookmarks": 3479,
+    "quotes": 84,
+    "created_at": "Tue Jan 21 00:26:25 +0000 2025",
+    "created_timestamp": 1737419185,
+    "possibly_sensitive": false,
+    "views": 206629,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1881498077971857408",
+          "url": "https://pbs.twimg.com/media/GhxsiIcXwAAF1Ge.jpg?name=orig",
+          "width": 1170,
+          "height": 1654
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1881498077971857408",
+          "url": "https://pbs.twimg.com/media/GhxsiIcXwAAF1Ge.jpg?name=orig",
+          "width": 1170,
+          "height": 1654
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1881776384219238869"
+}

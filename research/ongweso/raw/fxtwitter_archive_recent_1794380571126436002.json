@@ -1,0 +1,85 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/kathrwn/status/1787822787647697179",
+    "id": "1787822787647697179",
+    "text": "good morning i wrote about \n🤖 generative AI\n💼 21st century advertising models\n💔 why we aren't having fun on the internet anymore\nhttps://readunderwire.com/2024/05/07/who-killed-the-internet",
+    "raw_text": {
+      "text": "good morning i wrote about \n🤖 generative AI\n💼 21st century advertising models\n💔 why we aren't having fun on the internet anymore\nhttps://t.co/3tklfXFmaV",
+      "display_text_range": [
+        0,
+        152
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            129,
+            152
+          ],
+          "original": "https://t.co/3tklfXFmaV",
+          "replacement": "https://readunderwire.com/2024/05/07/who-killed-the-internet",
+          "display": "readunderwire.com/2024/05/07/who…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "kathrwn",
+      "url": "https://x.com/kathrwn",
+      "id": "716738113616351232",
+      "followers": 4918,
+      "following": 486,
+      "likes": 42953,
+      "media_count": 4425,
+      "name": "unregistered hyperkate 2",
+      "description": "once and future jeopardy champion\n\nprofessional poaster @scientistsorg (and union! @FASUnited1945)",
+      "raw_description": {
+        "text": "once and future jeopardy champion\n\nprofessional poaster @scientistsorg (and union! @FASUnited1945)",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/716738113616351232/1520179806",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1907183899865751552/j-8cBmmi_200x200.jpg",
+      "joined": "Sun Apr 03 21:24:17 +0000 2016",
+      "protected": false,
+      "website": {
+        "url": "https://readunderwire.com/",
+        "display_url": "readunderwire.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 5,
+    "likes": 19,
+    "bookmarks": 11,
+    "quotes": 2,
+    "created_at": "Tue May 07 12:32:23 +0000 2024",
+    "created_timestamp": 1715085143,
+    "possibly_sensitive": false,
+    "views": 7810,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1794380571126436002"
+}

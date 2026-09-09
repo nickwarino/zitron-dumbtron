@@ -1,0 +1,97 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/gabydvj/status/1895867587399241935",
+    "id": "1895867587399241935",
+    "text": "perhaps you'd like to spend your saturday morning reading about CPAC, groypers, nazis, nuns, steve bannon, transhumanists and the people who fear them, and the (fragile?) tech-maga coalition. perhaps!\nhttps://www.theverge.com/policy/620892/cpac-elon-musk-chainsaw-trump-steve-bannon",
+    "raw_text": {
+      "text": "perhaps you'd like to spend your saturday morning reading about CPAC, groypers, nazis, nuns, steve bannon, transhumanists and the people who fear them, and the (fragile?) tech-maga coalition. perhaps!\nhttps://t.co/GYjTCzvBAx",
+      "display_text_range": [
+        0,
+        224
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            201,
+            224
+          ],
+          "original": "https://t.co/GYjTCzvBAx",
+          "replacement": "https://www.theverge.com/policy/620892/cpac-elon-musk-chainsaw-trump-steve-bannon",
+          "display": "theverge.com/policy/620892/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "gabydvj",
+      "url": "https://x.com/gabydvj",
+      "id": "585905313",
+      "followers": 13828,
+      "following": 2041,
+      "likes": 105833,
+      "media_count": 2928,
+      "name": "g a b y",
+      "description": "policy @verge ✨ other writing elsewhere ✨ working on a book",
+      "raw_description": {
+        "text": "policy @verge ✨ other writing elsewhere ✨ working on a book",
+        "facets": []
+      },
+      "location": "🇨🇴",
+      "banner_url": "https://pbs.twimg.com/profile_banners/585905313/1665075457",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2030834891513118720/nP6zVB-7_200x200.jpg",
+      "joined": "Sun May 20 17:11:50 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "http://gabydelvalle.substack.com",
+        "display_url": "gabydelvalle.substack.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 11,
+    "likes": 34,
+    "bookmarks": 11,
+    "quotes": 0,
+    "created_at": "Sat Mar 01 16:03:51 +0000 2025",
+    "created_timestamp": 1740845031,
+    "possibly_sensitive": false,
+    "views": 4289,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.theverge.com/policy/620892/cpac-elon-musk-chainsaw-trump-steve-bannon",
+      "title": "Elon enters the circus",
+      "description": "The tech-MAGA alliance was on full display.",
+      "domain": "www.theverge.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2097331656919064576/QyNs9wuk?format=jpg&name=800x419",
+        "alt": "Digital photo collage of Elon Musk with a chainsaw riding an elephant next to Steven Bannon and Donald Trump as circus clowns in a light bulb frame in front of circus tents."
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1895951185120805059"
+}

@@ -1,0 +1,125 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/econliberties/status/1798373006357778837",
+    "id": "1798373006357778837",
+    "text": "\"The 21st Century Antitrust Act would give workers and local businesses vital new protections against the anticompetitive tactics of dominant corporations.\"\n\nFull statement from @Pat_Garofalo on the New York Senate passing a key antitrust reform bill.👇\nhttps://www.economicliberties.us/press-release/new-york-senate-passes-vital-bill-to-reform-state-antitrust-law/#",
+    "raw_text": {
+      "text": "\"The 21st Century Antitrust Act would give workers and local businesses vital new protections against the anticompetitive tactics of dominant corporations.\"\n\nFull statement from @Pat_Garofalo on the New York Senate passing a key antitrust reform bill.👇\nhttps://t.co/QlYYRpaVVh https://t.co/FwLLXXQLNO",
+      "display_text_range": [
+        0,
+        276
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            178,
+            191
+          ],
+          "original": "Pat_Garofalo",
+          "id": "356564509"
+        },
+        {
+          "type": "url",
+          "indices": [
+            253,
+            276
+          ],
+          "original": "https://t.co/QlYYRpaVVh",
+          "replacement": "https://www.economicliberties.us/press-release/new-york-senate-passes-vital-bill-to-reform-state-antitrust-law/#",
+          "display": "economicliberties.us/press-release/…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            277,
+            300
+          ],
+          "id": "1798372618774401024",
+          "display": "pic.x.com/FwLLXXQLNO",
+          "original": "https://t.co/FwLLXXQLNO",
+          "replacement": "https://x.com/econliberties/status/1798373006357778837/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "econliberties",
+      "url": "https://x.com/econliberties",
+      "id": "1199359810413707264",
+      "followers": 22035,
+      "following": 907,
+      "likes": 8150,
+      "media_count": 5463,
+      "name": "American Economic Liberties Project",
+      "description": "The American Economic Liberties Project is fighting to realize economic liberty for all, in support of a secure, inclusive democratic society.",
+      "raw_description": {
+        "text": "The American Economic Liberties Project is fighting to realize economic liberty for all, in support of a secure, inclusive democratic society.",
+        "facets": []
+      },
+      "location": "Washington, D.C.",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1199359810413707264/1618426893",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1222724334843768839/hBxA_FjR_200x200.jpg",
+      "joined": "Tue Nov 26 16:11:15 +0000 2019",
+      "protected": false,
+      "website": {
+        "url": "https://linktr.ee/econliberties",
+        "display_url": "linktr.ee/econliberties"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 1,
+    "likes": 17,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Wed Jun 05 15:15:11 +0000 2024",
+    "created_timestamp": 1717600511,
+    "possibly_sensitive": false,
+    "views": 2838,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1798372618774401024",
+          "url": "https://pbs.twimg.com/media/GPUaXlvWUAAZ6QI.png?name=orig",
+          "width": 1268,
+          "height": 556
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1798372618774401024",
+          "url": "https://pbs.twimg.com/media/GPUaXlvWUAAZ6QI.png?name=orig",
+          "width": 1268,
+          "height": 556
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1798374804304879794"
+}

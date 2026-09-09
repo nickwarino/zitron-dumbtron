@@ -1,0 +1,90 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1901824484937507205",
+    "id": "1901824484937507205",
+    "text": "Such a great review from @LalehKhalili on the recent Masayoshi Son biography. \n\nhttps://www.lrb.co.uk/the-paper/v47/n05/laleh-khalili/i-am-genghis-khan",
+    "raw_text": {
+      "text": "Such a great review from @LalehKhalili on the recent Masayoshi Son biography. \n\nhttps://t.co/jx2ztEOobN",
+      "display_text_range": [
+        0,
+        103
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            80,
+            103
+          ],
+          "original": "https://t.co/jx2ztEOobN",
+          "replacement": "https://www.lrb.co.uk/the-paper/v47/n05/laleh-khalili/i-am-genghis-khan",
+          "display": "lrb.co.uk/the-paper/v47/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 5,
+    "likes": 24,
+    "bookmarks": 9,
+    "quotes": 0,
+    "created_at": "Tue Mar 18 02:34:26 +0000 2025",
+    "created_timestamp": 1742265266,
+    "possibly_sensitive": false,
+    "views": 5519,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.lrb.co.uk/the-paper/v47/n05/laleh-khalili/i-am-genghis-khan",
+      "title": "Laleh Khalili · I am Genghis Khan: Shoring Up SoftBank",
+      "description": "Masayoshi Son seems compulsively driven to invest larger and larger sums so he can call himself the biggest, most...",
+      "domain": "www.lrb.co.uk",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2097383431470493696/jsh711U7?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1901824484937507205"
+}

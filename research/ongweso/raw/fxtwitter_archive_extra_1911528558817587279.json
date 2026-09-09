@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/milenadraws/status/1911487008611987649",
+    "id": "1911487008611987649",
+    "text": "\"I stopped playing disco elysium after day one all you do is talk to people\"",
+    "raw_text": {
+      "text": "\"I stopped playing disco elysium after day one all you do is talk to people\" https://t.co/DD3G0qGPuX",
+      "display_text_range": [
+        0,
+        76
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            77,
+            100
+          ],
+          "id": "1911487006665850880",
+          "display": "pic.x.com/DD3G0qGPuX",
+          "original": "https://t.co/DD3G0qGPuX",
+          "replacement": "https://x.com/milenkadraws/status/1911487008611987649/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "milenadraws",
+      "url": "https://x.com/milenadraws",
+      "id": "1382039488256471046",
+      "followers": 11274,
+      "following": 3470,
+      "likes": 69631,
+      "media_count": 4268,
+      "name": "milena☆",
+      "description": "✩ tomorrow is nearly yesterday and everyday is stupid ·˚ ༘₊· ͟͟͞͞꒰➳ discoposter ✩ commissions doc on linktree✩ enquiries: milenadrawz@gmail.com",
+      "raw_description": {
+        "text": "✩ tomorrow is nearly yesterday and everyday is stupid ·˚ ༘₊· ͟͟͞͞꒰➳ discoposter ✩ commissions doc on linktree✩ enquiries: milenadrawz@gmail.com",
+        "facets": []
+      },
+      "location": "Wompty-Dompty Dom Centre ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1382039488256471046/1728934558",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2095983522947489792/Keq5Xd3T_200x200.jpg",
+      "joined": "Tue Apr 13 18:34:36 +0000 2021",
+      "protected": false,
+      "website": {
+        "url": "https://linktr.ee/milenkadraws",
+        "display_url": "linktr.ee/milenkadraws"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 27,
+    "retweets": 1053,
+    "likes": 16154,
+    "bookmarks": 536,
+    "quotes": 49,
+    "created_at": "Sun Apr 13 18:29:51 +0000 2025",
+    "created_timestamp": 1744568991,
+    "possibly_sensitive": false,
+    "views": 227258,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1911487006665850880",
+          "url": "https://pbs.twimg.com/media/Gob3ThkXwAAo85w.jpg?name=orig",
+          "width": 793,
+          "height": 524
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1911487006665850880",
+          "url": "https://pbs.twimg.com/media/Gob3ThkXwAAo85w.jpg?name=orig",
+          "width": 793,
+          "height": 524
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1911528558817587279"
+}

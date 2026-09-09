@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TheAlexSylvian/status/1797727881575252408",
+    "id": "1797727881575252408",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/NRNBTcB1IX",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1797727875937792000",
+          "display": "pic.x.com/NRNBTcB1IX",
+          "original": "https://t.co/NRNBTcB1IX",
+          "replacement": "https://x.com/TheAlexSylvian/status/1797727881575252408/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "TheAlexSylvian",
+      "url": "https://x.com/TheAlexSylvian",
+      "id": "1269660722973290497",
+      "followers": 13682,
+      "following": 1366,
+      "likes": 71787,
+      "media_count": 9456,
+      "name": "Sylvian (#1 Skinamarink Fan)",
+      "description": "i post about bob dylan a lot and movies too much, forever and always the #1 Skinamarink Fan",
+      "raw_description": {
+        "text": "i post about bob dylan a lot and movies too much, forever and always the #1 Skinamarink Fan",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1269660722973290497/1689636575",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1727034526738579456/5G0bB2Mg_200x200.jpg",
+      "joined": "Sun Jun 07 16:01:28 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "https://letterboxd.com/alexsylvian/",
+        "display_url": "letterboxd.com/alexsylvian/"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 43,
+    "retweets": 1145,
+    "likes": 17415,
+    "bookmarks": 664,
+    "quotes": 68,
+    "created_at": "Mon Jun 03 20:31:41 +0000 2024",
+    "created_timestamp": 1717446701,
+    "possibly_sensitive": false,
+    "views": 468927,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1797727875937792000",
+          "url": "https://pbs.twimg.com/media/GPLP-ngW8AAoVw-.jpg?name=orig",
+          "width": 500,
+          "height": 605
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1797727875937792000",
+          "url": "https://pbs.twimg.com/media/GPLP-ngW8AAoVw-.jpg?name=orig",
+          "width": 500,
+          "height": 605
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1797753795612676480"
+}

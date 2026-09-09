@@ -1,0 +1,88 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/QTHESTORMM/status/1986962150070300994",
+    "id": "1986962150070300994",
+    "text": "⚠️⚠️⚠️ WARNING: IF YOU HAVENT DONE SO ALREADY, BREAK THE SCREEN TO YOUR CELL PHONE NOW !!!  \n\nBREAK THE SCREEN TO YOUR CELL PHONE NOW.",
+    "raw_text": {
+      "text": "⚠️⚠️⚠️ WARNING: IF YOU HAVENT DONE SO ALREADY, BREAK THE SCREEN TO YOUR CELL PHONE NOW !!!  \n\nBREAK THE SCREEN TO YOUR CELL PHONE NOW.",
+      "display_text_range": [
+        0,
+        134
+      ],
+      "facets": [
+        {
+          "type": "bold",
+          "indices": [
+            7,
+            92
+          ]
+        },
+        {
+          "type": "bold",
+          "indices": [
+            94,
+            134
+          ]
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "QTHESTORMM",
+      "url": "https://x.com/QTHESTORMM",
+      "id": "1395859200006311939",
+      "followers": 290922,
+      "following": 204,
+      "likes": 138380,
+      "media_count": 9580,
+      "name": "Q ™️",
+      "description": "THE CREATOR",
+      "raw_description": {
+        "text": "THE CREATOR",
+        "facets": []
+      },
+      "location": "Chicago 510",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1395859200006311939/1783605025",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2023764438713856004/sOm8oUBS_200x200.jpg",
+      "joined": "Fri May 21 21:49:09 +0000 2021",
+      "protected": false,
+      "website": {
+        "url": "http://QOFFICIAL.NET",
+        "display_url": "QOFFICIAL.NET"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 263,
+    "retweets": 3746,
+    "likes": 20088,
+    "bookmarks": 1089,
+    "quotes": 286,
+    "created_at": "Sat Nov 08 01:01:07 +0000 2025",
+    "created_timestamp": 1762563667,
+    "views": 1461757,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2028272642701001031"
+}

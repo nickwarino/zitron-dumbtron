@@ -1,0 +1,67 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TheStalwart/status/2091565324826993004",
+    "id": "2091565324826993004",
+    "text": "You see in many respects, the AI brought the data center backlash on itself. Please RT.",
+    "raw_text": {
+      "text": "You see in many respects, the AI brought the data center backlash on itself. Please RT.",
+      "display_text_range": [
+        0,
+        87
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "TheStalwart",
+      "url": "https://x.com/TheStalwart",
+      "id": "14096763",
+      "followers": 448285,
+      "following": 7119,
+      "likes": 324794,
+      "media_count": 34712,
+      "name": "Joe Weisenthal",
+      "description": "One half of Bloomberg's Odd Lots Podcast. One quarter of Light Sweet Crude.",
+      "raw_description": {
+        "text": "One half of Bloomberg's Odd Lots Podcast. One quarter of Light Sweet Crude.",
+        "facets": []
+      },
+      "location": "New York City",
+      "banner_url": "https://pbs.twimg.com/profile_banners/14096763/1495849810",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2066048089908199424/0iHOXOcE_200x200.jpg",
+      "joined": "Fri Mar 07 19:37:09 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.bloomberg.com/account/newsletters/odd-lots",
+        "display_url": "bloomberg.com/account/newsle…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 24,
+    "retweets": 18,
+    "likes": 337,
+    "bookmarks": 11,
+    "quotes": 4,
+    "created_at": "Sun Aug 23 16:36:47 +0000 2026",
+    "created_timestamp": 1787503007,
+    "views": 40594,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2091565324826993004"
+}

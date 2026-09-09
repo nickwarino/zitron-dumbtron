@@ -1,0 +1,85 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Pat_Garofalo/status/1883891637241479444",
+    "id": "1883891637241479444",
+    "text": "It's time, New York.\n\nhttps://news.bloomberglaw.com/antitrust/new-york-legislators-push-for-antitrust-overhaul-echoing-biden",
+    "raw_text": {
+      "text": "It's time, New York.\n\nhttps://t.co/8YI670L45o",
+      "display_text_range": [
+        0,
+        45
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            22,
+            45
+          ],
+          "original": "https://t.co/8YI670L45o",
+          "replacement": "https://news.bloomberglaw.com/antitrust/new-york-legislators-push-for-antitrust-overhaul-echoing-biden",
+          "display": "news.bloomberglaw.com/antitrust/new-…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Pat_Garofalo",
+      "url": "https://x.com/Pat_Garofalo",
+      "id": "356564509",
+      "followers": 4902,
+      "following": 967,
+      "likes": 4534,
+      "media_count": 1091,
+      "name": "Pat_Garofalo",
+      "description": "Director of state/local policy at @econliberties & @fightmonopolies. Author: \"The Billionaire Boondoggle\" & Boondoggle newsletter. Opinions/endorsements my own.",
+      "raw_description": {
+        "text": "Director of state/local policy at @econliberties & @fightmonopolies. Author: \"The Billionaire Boondoggle\" & Boondoggle newsletter. Opinions/endorsements my own.",
+        "facets": []
+      },
+      "location": "Washington, D.C.",
+      "banner_url": "https://pbs.twimg.com/profile_banners/356564509/1631886179",
+      "avatar_url": "https://pbs.twimg.com/profile_images/996811023058423809/EE1Dd0SW_200x200.jpg",
+      "joined": "Wed Aug 17 01:35:49 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://boondoggle.substack.com",
+        "display_url": "boondoggle.substack.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 15,
+    "likes": 43,
+    "bookmarks": 5,
+    "quotes": 2,
+    "created_at": "Mon Jan 27 14:55:41 +0000 2025",
+    "created_timestamp": 1737989741,
+    "possibly_sensitive": false,
+    "views": 4812,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1883918197893783793"
+}

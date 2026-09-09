@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sourpatchlyds/status/1873865495667171661",
+    "id": "1873865495667171661",
+    "text": "@bigblackjacobin Silence, communist.",
+    "raw_text": {
+      "text": "@bigblackjacobin Silence, communist. https://t.co/TqscvWpViK",
+      "display_text_range": [
+        17,
+        36
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            16
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "media",
+          "indices": [
+            37,
+            60
+          ],
+          "id": "1873865493087457280",
+          "display": "pic.x.com/TqscvWpViK",
+          "original": "https://t.co/TqscvWpViK",
+          "replacement": "https://x.com/sourpatchlyds/status/1873865495667171661/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sourpatchlyds",
+      "url": "https://x.com/sourpatchlyds",
+      "id": "1139616075291774976",
+      "followers": 224334,
+      "following": 1347,
+      "likes": 1288581,
+      "media_count": 17128,
+      "name": "Sour Patch Mom ن",
+      "description": "Mother of sour patch children ⛵ @andyleitermann ⚓ 'Peace if possible, truth at all costs.' ن 'Rad' - Rogan 'Hard to push around' - Malice ✨ Typo in Every Twet™️",
+      "raw_description": {
+        "text": "Mother of sour patch children ⛵ @andyleitermann ⚓ 'Peace if possible, truth at all costs.' ن 'Rad' - Rogan 'Hard to push around' - Malice ✨ Typo in Every Twet™️",
+        "facets": []
+      },
+      "location": "Republic of Indian River",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1139616075291774976/1757957238",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2094226465197793280/XzS2CJV6_200x200.jpg",
+      "joined": "Fri Jun 14 19:30:20 +0000 2019",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 0,
+    "likes": 138,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Mon Dec 30 22:55:23 +0000 2024",
+    "created_timestamp": 1735599323,
+    "possibly_sensitive": false,
+    "views": 3969,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1873438207586746867",
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1873865493087457280",
+          "url": "https://pbs.twimg.com/media/GgFOvOBXEAAuelB.jpg?name=orig",
+          "width": 599,
+          "height": 350
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1873865493087457280",
+          "url": "https://pbs.twimg.com/media/GgFOvOBXEAAuelB.jpg?name=orig",
+          "width": 599,
+          "height": 350
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1873865495667171661"
+}

@@ -1,0 +1,137 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1902143242432606678",
+    "id": "1902143242432606678",
+    "text": "lol now we’re cooking with some gas",
+    "raw_text": {
+      "text": "lol now we’re cooking with some gas",
+      "display_text_range": [
+        0,
+        35
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 4,
+    "likes": 52,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Tue Mar 18 23:41:03 +0000 2025",
+    "created_timestamp": 1742341263,
+    "views": 4679,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/70sBachchan/status/1902116333342404936",
+      "id": "1902116333342404936",
+      "text": "\"you know who has a good abundance agenda ? \nThe CCP\" \n-- @bo_austin_ with the mic drop on this book",
+      "raw_text": {
+        "text": "\"you know who has a good abundance agenda ? \nThe CCP\" \n-- @bo_austin_ with the mic drop on this book",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              58,
+              69
+            ],
+            "original": "bo_austin_",
+            "id": "979003885678481414"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "70sBachchan",
+        "url": "https://x.com/70sBachchan",
+        "id": "2563372862",
+        "followers": 16742,
+        "following": 10016,
+        "likes": 57192,
+        "media_count": 10077,
+        "name": "Albert Pinto",
+        "description": "Defiant, Dispirited, Despondent. Without illusions but not disillusioned. Focus on Climate, Inequality, Development. Twitter threads turn into Polycrisis essays",
+        "raw_description": {
+          "text": "Defiant, Dispirited, Despondent. Without illusions but not disillusioned. Focus on Climate, Inequality, Development. Twitter threads turn into Polycrisis essays",
+          "facets": []
+        },
+        "location": "Barcelona, Spain",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2563372862/1402581810",
+        "avatar_url": "https://pbs.twimg.com/profile_images/477085020490698753/xuM2uHDM_200x200.jpeg",
+        "joined": "Thu Jun 12 13:03:05 +0000 2014",
+        "protected": false,
+        "website": {
+          "url": "https://www.phenomenalworld.org/series/the-polycrisis/",
+          "display_url": "phenomenalworld.org/series/the-pol…"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 7,
+      "retweets": 15,
+      "likes": 166,
+      "bookmarks": 46,
+      "quotes": 5,
+      "created_at": "Tue Mar 18 21:54:08 +0000 2025",
+      "created_timestamp": 1742334848,
+      "views": 56529,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1902143242432606678"
+}

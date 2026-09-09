@@ -1,0 +1,161 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1877093439805788366",
+    "id": "1877093439805788366",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/gpfWjYNh2J",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1877093435020107776",
+          "display": "pic.x.com/gpfWjYNh2J",
+          "original": "https://t.co/gpfWjYNh2J",
+          "replacement": "https://x.com/bigblackjacobin/status/1877093439805788366/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 2,
+    "likes": 128,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Wed Jan 08 20:42:05 +0000 2025",
+    "created_timestamp": 1736368925,
+    "possibly_sensitive": false,
+    "views": 6419,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1877093435020107776",
+          "url": "https://pbs.twimg.com/media/GgzGiKyXYAA--Yu.jpg?name=orig",
+          "width": 620,
+          "height": 580
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1877093435020107776",
+          "url": "https://pbs.twimg.com/media/GgzGiKyXYAA--Yu.jpg?name=orig",
+          "width": 620,
+          "height": 580
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/sighswoon/status/1877037696045945108",
+      "id": "1877037696045945108",
+      "text": "I miss when we’d call things natural disasters and mourn and unify under our shared innate powerlessness under nature and God,  knowing control was never ours to have",
+      "raw_text": {
+        "text": "I miss when we’d call things natural disasters and mourn and unify under our shared innate powerlessness under nature and God,  knowing control was never ours to have",
+        "display_text_range": [
+          0,
+          166
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "sighswoon",
+        "url": "https://x.com/sighswoon",
+        "id": "3180332558",
+        "followers": 43482,
+        "following": 2568,
+        "likes": 78008,
+        "media_count": 2036,
+        "name": "sigh ❀ swoon",
+        "description": "",
+        "raw_description": {
+          "text": "",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3180332558/1746502320",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2077658482296381440/5E9IDcw8_200x200.jpg",
+        "joined": "Thu Apr 30 07:33:16 +0000 2015",
+        "protected": false,
+        "website": {
+          "url": "https://www.patreon.com/sighswoon",
+          "display_url": "patreon.com/sighswoon"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 164,
+      "retweets": 84,
+      "likes": 1466,
+      "bookmarks": 182,
+      "quotes": 578,
+      "created_at": "Wed Jan 08 17:00:35 +0000 2025",
+      "created_timestamp": 1736355635,
+      "views": 1709801,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1877093439805788366"
+}

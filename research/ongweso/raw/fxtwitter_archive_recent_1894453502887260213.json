@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/AriCohn/status/1894383687145251225",
+    "id": "1894383687145251225",
+    "text": "Even if you only fuck goats ironically, you're still a goat-fucker.",
+    "raw_text": {
+      "text": "Even if you only fuck goats ironically, you're still a goat-fucker. https://t.co/5p2AzQDzC2",
+      "display_text_range": [
+        0,
+        67
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            68,
+            91
+          ],
+          "id": "1894383685593395200",
+          "display": "pic.x.com/5p2AzQDzC2",
+          "original": "https://t.co/5p2AzQDzC2",
+          "replacement": "https://x.com/AriCohn/status/1894383687145251225/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "AriCohn",
+      "url": "https://x.com/AriCohn",
+      "id": "368673071",
+      "followers": 32161,
+      "following": 4306,
+      "likes": 31484,
+      "media_count": 7408,
+      "name": "Ari Cohn",
+      "description": "First Amendment & defamation lawyer.\nFree Speech Counsel @TechFreedom (x2)\nPrev: @theFIREorg (x3), BigLaw \n\nIllini/music junkie/oofnik. \n\nTweets are my own.",
+      "raw_description": {
+        "text": "First Amendment & defamation lawyer.\nFree Speech Counsel @TechFreedom (x2)\nPrev: @theFIREorg (x3), BigLaw \n\nIllini/music junkie/oofnik. \n\nTweets are my own.",
+        "facets": []
+      },
+      "location": "Chicago, IL",
+      "banner_url": "https://pbs.twimg.com/profile_banners/368673071/1458406814",
+      "avatar_url": "https://pbs.twimg.com/profile_images/667785226114977792/N7UP8H_P_200x200.png",
+      "joined": "Tue Sep 06 01:26:03 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "http://aricohn.com",
+        "display_url": "aricohn.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 125,
+    "retweets": 1903,
+    "likes": 25129,
+    "bookmarks": 566,
+    "quotes": 38,
+    "created_at": "Tue Feb 25 13:47:21 +0000 2025",
+    "created_timestamp": 1740491241,
+    "possibly_sensitive": false,
+    "views": 417779,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1894383685593395200",
+          "url": "https://pbs.twimg.com/media/Gkoz7NgW8AAMMHj.jpg?name=orig",
+          "width": 973,
+          "height": 989
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1894383685593395200",
+          "url": "https://pbs.twimg.com/media/Gkoz7NgW8AAMMHj.jpg?name=orig",
+          "width": 973,
+          "height": 989
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1894453502887260213"
+}

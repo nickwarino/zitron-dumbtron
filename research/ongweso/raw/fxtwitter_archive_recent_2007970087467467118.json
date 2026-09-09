@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2007970087467467118",
+    "id": "2007970087467467118",
+    "text": "mamdani announcing landlord struggle sessions week 1",
+    "raw_text": {
+      "text": "mamdani announcing landlord struggle sessions week 1 https://t.co/IxoOjHRVWs",
+      "display_text_range": [
+        0,
+        52
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            53,
+            76
+          ],
+          "id": "2007970081805082625",
+          "display": "pic.x.com/IxoOjHRVWs",
+          "original": "https://t.co/IxoOjHRVWs",
+          "replacement": "https://x.com/bigblackjacobin/status/2007970087467467118/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 1,
+    "likes": 100,
+    "bookmarks": 2,
+    "quotes": 0,
+    "created_at": "Mon Jan 05 00:19:09 +0000 2026",
+    "created_timestamp": 1767572349,
+    "possibly_sensitive": false,
+    "views": 4275,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "id": "2007970081805082625",
+          "url": "https://video.twimg.com/tweet_video/G92-JpWaoAEQisX.mp4",
+          "thumbnail_url": "https://pbs.twimg.com/tweet_video_thumb/G92-JpWaoAEQisX.jpg",
+          "duration": 0,
+          "width": 480,
+          "height": 272,
+          "format": "video/mp4",
+          "type": "gif",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/tweet_video/G92-JpWaoAEQisX.mp4",
+              "bitrate": 0,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/tweet_video/G92-JpWaoAEQisX.mp4",
+              "bitrate": 0,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "2007970081805082625",
+          "url": "https://video.twimg.com/tweet_video/G92-JpWaoAEQisX.mp4",
+          "thumbnail_url": "https://pbs.twimg.com/tweet_video_thumb/G92-JpWaoAEQisX.jpg",
+          "duration": 0,
+          "width": 480,
+          "height": 272,
+          "format": "video/mp4",
+          "type": "gif",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/tweet_video/G92-JpWaoAEQisX.mp4",
+              "bitrate": 0,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/tweet_video/G92-JpWaoAEQisX.mp4",
+              "bitrate": 0,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2007970087467467118"
+}

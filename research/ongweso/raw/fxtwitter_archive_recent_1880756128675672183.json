@@ -1,0 +1,141 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1880756128675672183",
+    "id": "1880756128675672183",
+    "text": "@CassNoahWrites That is the point though, and like David Simon said “I would rather put a gun in my mouth” he leaves room for it as a tool but not for idea generation itself",
+    "raw_text": {
+      "text": "@CassNoahWrites That is the point though, and like David Simon said “I would rather put a gun in my mouth” he leaves room for it as a tool but not for idea generation itself https://t.co/mz2CEQ0hss",
+      "display_text_range": [
+        16,
+        173
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            15
+          ],
+          "original": "CassNoahWrites",
+          "id": "3252145626"
+        },
+        {
+          "type": "media",
+          "indices": [
+            174,
+            197
+          ],
+          "id": "1880756114465128448",
+          "display": "pic.x.com/mz2CEQ0hss",
+          "original": "https://t.co/mz2CEQ0hss",
+          "replacement": "https://x.com/bigblackjacobin/status/1880756128675672183/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            174,
+            197
+          ],
+          "id": "1880756114456723456",
+          "display": "pic.x.com/mz2CEQ0hss",
+          "original": "https://t.co/mz2CEQ0hss",
+          "replacement": "https://x.com/bigblackjacobin/status/1880756128675672183/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 9,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Sat Jan 18 23:16:18 +0000 2025",
+    "created_timestamp": 1737242178,
+    "possibly_sensitive": false,
+    "views": 257,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "CassNoahWrites",
+    "replying_to_status": "1880754925137002611",
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1880756114465128448",
+          "url": "https://pbs.twimg.com/media/GhnJuK_WgAAEUnl.jpg?name=orig",
+          "width": 1170,
+          "height": 907
+        },
+        {
+          "type": "photo",
+          "id": "1880756114456723456",
+          "url": "https://pbs.twimg.com/media/GhnJuK9WQAAxq0K.jpg?name=orig",
+          "width": 1170,
+          "height": 1614
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1880756114465128448",
+          "url": "https://pbs.twimg.com/media/GhnJuK_WgAAEUnl.jpg?name=orig",
+          "width": 1170,
+          "height": 907
+        },
+        {
+          "type": "photo",
+          "id": "1880756114456723456",
+          "url": "https://pbs.twimg.com/media/GhnJuK9WQAAxq0K.jpg?name=orig",
+          "width": 1170,
+          "height": 1614
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1880756128675672183/GhnJuK_WgAAEUnl/GhnJuK9WQAAxq0K",
+          "webp": "https://mosaic.fxtwitter.com/webp/1880756128675672183/GhnJuK_WgAAEUnl/GhnJuK9WQAAxq0K"
+        }
+      }
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1880756128675672183"
+}

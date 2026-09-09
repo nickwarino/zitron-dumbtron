@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Jacquiecharles/status/1792920272661602628",
+    "id": "1792920272661602628",
+    "text": "U.S. pipeline to Haiti’s gun problem starts in a parking lot | Miami Herald https://www.miamiherald.com/news/nation-world/world/americas/haiti/article288416015.html",
+    "raw_text": {
+      "text": "U.S. pipeline to Haiti’s gun problem starts in a parking lot | Miami Herald https://t.co/08F4IQ9khA",
+      "display_text_range": [
+        0,
+        99
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            76,
+            99
+          ],
+          "original": "https://t.co/08F4IQ9khA",
+          "replacement": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article288416015.html",
+          "display": "miamiherald.com/news/nation-wo…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Jacquiecharles",
+      "url": "https://x.com/Jacquiecharles",
+      "id": "15360434",
+      "followers": 143709,
+      "following": 2207,
+      "likes": 3124,
+      "media_count": 3964,
+      "name": "Jacqueline Charles",
+      "description": "Caribbean Correspondent Miami Herald. You can find my latest stories here: https://hrld.us/2YHrGff and to subscribe to @MiamiHerald  https://hrld.us/2KjCB9W",
+      "raw_description": {
+        "text": "Caribbean Correspondent Miami Herald. You can find my latest stories here: https://t.co/nK9WiVh6lB and to subscribe to @MiamiHerald  https://t.co/8nXEu6J8Eg",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              75,
+              98
+            ],
+            "original": "https://t.co/nK9WiVh6lB",
+            "replacement": "https://hrld.us/2YHrGff",
+            "display": "hrld.us/2YHrGff"
+          },
+          {
+            "type": "url",
+            "indices": [
+              133,
+              156
+            ],
+            "original": "https://t.co/8nXEu6J8Eg",
+            "replacement": "https://hrld.us/2KjCB9W",
+            "display": "hrld.us/2KjCB9W"
+          }
+        ]
+      },
+      "location": "Port-au-Prince/Miami ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/15360434/1408021518",
+      "avatar_url": "https://pbs.twimg.com/profile_images/441787240/jackie00_charles_mhd_pab_200x200.jpg",
+      "joined": "Wed Jul 09 01:05:15 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://www.miamiherald.com/haiti",
+        "display_url": "miamiherald.com/haiti"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 6,
+    "retweets": 80,
+    "likes": 103,
+    "bookmarks": 44,
+    "quotes": 3,
+    "created_at": "Tue May 21 14:07:58 +0000 2024",
+    "created_timestamp": 1716300478,
+    "possibly_sensitive": false,
+    "views": 16715,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1793052474065981936"
+}

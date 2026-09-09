@@ -1,0 +1,120 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/BMakuch/status/1919450530717270471",
+    "id": "1919450530717270471",
+    "text": "ICYMI my @guardian piece on how Curtis Yarvin, the Trump admin’s Dark Enlightenment sage (and JD Vance fave) is debating a Harvard professor on campus today and what that means. Comments from @bigblackjacobin + @WendyVia  https://www.theguardian.com/us-news/2025/may/02/curtis-yarvin-harvard",
+    "raw_text": {
+      "text": "ICYMI my @guardian piece on how Curtis Yarvin, the Trump admin’s Dark Enlightenment sage (and JD Vance fave) is debating a Harvard professor on campus today and what that means. Comments from @bigblackjacobin + @WendyVia  https://t.co/7OTf5hSvdD",
+      "display_text_range": [
+        0,
+        245
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            9,
+            18
+          ],
+          "original": "guardian",
+          "id": "87818409"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            192,
+            208
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            211,
+            220
+          ],
+          "original": "WendyVia",
+          "id": "608260247"
+        },
+        {
+          "type": "url",
+          "indices": [
+            222,
+            245
+          ],
+          "original": "https://t.co/7OTf5hSvdD",
+          "replacement": "https://www.theguardian.com/us-news/2025/may/02/curtis-yarvin-harvard",
+          "display": "theguardian.com/us-news/2025/m…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "BMakuch",
+      "url": "https://x.com/BMakuch",
+      "id": "438604270",
+      "followers": 16004,
+      "following": 992,
+      "likes": 14479,
+      "media_count": 123,
+      "name": "Ben Makuch",
+      "description": "Energy reporter @POLITICOEurope. Past: @CBCNews, @VICENews, @Cdnpressnews. benmakuch on Wire and BenMakuch.90 on Signal for tips.",
+      "raw_description": {
+        "text": "Energy reporter @POLITICOEurope. Past: @CBCNews, @VICENews, @Cdnpressnews. benmakuch on Wire and BenMakuch.90 on Signal for tips.",
+        "facets": []
+      },
+      "location": "Brussels ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/438604270/1403804157",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1765798897505468416/Jo_5UY7i_200x200.jpg",
+      "joined": "Fri Dec 16 19:57:56 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 9,
+    "likes": 29,
+    "bookmarks": 13,
+    "quotes": 0,
+    "created_at": "Mon May 05 17:54:02 +0000 2025",
+    "created_timestamp": 1746467642,
+    "possibly_sensitive": false,
+    "views": 8139,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.theguardian.com/us-news/2025/may/02/curtis-yarvin-harvard",
+      "title": "Extremist blogger to debate Harvard professor at unsanctioned campus event",
+      "description": "Event between Curtis Yarvin, a favorite of Vance, and Danielle Allen put on by far-right publishing house",
+      "domain": "www.theguardian.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096068326040510465/0FDFvNbt?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1919459757682786710"
+}

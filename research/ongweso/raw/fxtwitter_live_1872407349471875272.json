@@ -1,0 +1,125 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1872407349471875272",
+    "id": "1872407349471875272",
+    "text": "@newrepublic @athenasofides @thebafflermag wrote for @BostonReview how attempts to create \"public AI\" will need to euthanize the rentiers on Wall Street https://www.bostonreview.net/forum_response/the-plot-against-finance/",
+    "raw_text": {
+      "text": "@newrepublic @athenasofides @thebafflermag wrote for @BostonReview how attempts to create \"public AI\" will need to euthanize the rentiers on Wall Street https://t.co/g5RCyMyf0k",
+      "display_text_range": [
+        43,
+        176
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            12
+          ],
+          "original": "newrepublic",
+          "id": "82689705"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            13,
+            27
+          ],
+          "original": "athenasofides",
+          "id": "1710737818287304704"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            28,
+            42
+          ],
+          "original": "thebafflermag",
+          "id": "54619276"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            53,
+            66
+          ],
+          "original": "BostonReview",
+          "id": "36969470"
+        },
+        {
+          "type": "url",
+          "indices": [
+            153,
+            176
+          ],
+          "original": "https://t.co/g5RCyMyf0k",
+          "replacement": "https://www.bostonreview.net/forum_response/the-plot-against-finance/",
+          "display": "bostonreview.net/forum_response…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 5,
+    "likes": 15,
+    "bookmarks": 3,
+    "quotes": 0,
+    "created_at": "Thu Dec 26 22:21:14 +0000 2024",
+    "created_timestamp": 1735251674,
+    "possibly_sensitive": false,
+    "views": 1423,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1872406644388470827",
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.bostonreview.net/forum_response/the-plot-against-finance/",
+      "title": "The Plot Against Finance",
+      "description": "Any public agenda will have to take on Wall Street.",
+      "domain": "www.bostonreview.net",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096647149198934022/g9ZUViJA?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200
+}

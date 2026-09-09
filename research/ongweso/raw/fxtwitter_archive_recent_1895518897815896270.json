@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/responsiblerob/status/1895492672514879537",
+    "id": "1895492672514879537",
+    "text": "GOD MODE",
+    "raw_text": {
+      "text": "GOD MODE https://t.co/i3kcyPf4KM",
+      "display_text_range": [
+        0,
+        8
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            9,
+            32
+          ],
+          "id": "1895492667678621697",
+          "display": "pic.x.com/i3kcyPf4KM",
+          "original": "https://t.co/i3kcyPf4KM",
+          "replacement": "https://x.com/responsiblerob/status/1895492672514879537/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            9,
+            32
+          ],
+          "id": "1895492667515211776",
+          "display": "pic.x.com/i3kcyPf4KM",
+          "original": "https://t.co/i3kcyPf4KM",
+          "replacement": "https://x.com/responsiblerob/status/1895492672514879537/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "responsiblerob",
+      "url": "https://x.com/responsiblerob",
+      "id": "276554944",
+      "followers": 22045,
+      "following": 2237,
+      "likes": 167789,
+      "media_count": 3956,
+      "name": "robert franco",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "Los Angeles, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/276554944/1648799323",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1354995018507849732/gymln7BW_200x200.jpg",
+      "joined": "Sun Apr 03 16:07:33 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "http://letterboxd.com/robertfranco",
+        "display_url": "letterboxd.com/robertfranco"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 182,
+    "retweets": 3708,
+    "likes": 41777,
+    "bookmarks": 3589,
+    "quotes": 1077,
+    "created_at": "Fri Feb 28 15:14:04 +0000 2025",
+    "created_timestamp": 1740755644,
+    "possibly_sensitive": false,
+    "views": 3397217,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "da",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1895492667678621697",
+          "url": "https://pbs.twimg.com/media/Gk4kidtXgAEPj3P.jpg?name=orig",
+          "width": 946,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "1895492667515211776",
+          "url": "https://pbs.twimg.com/media/Gk4kidGaEAAhbAB.jpg?name=orig",
+          "width": 1170,
+          "height": 1468
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1895492667678621697",
+          "url": "https://pbs.twimg.com/media/Gk4kidtXgAEPj3P.jpg?name=orig",
+          "width": 946,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "1895492667515211776",
+          "url": "https://pbs.twimg.com/media/Gk4kidGaEAAhbAB.jpg?name=orig",
+          "width": 1170,
+          "height": 1468
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1895492672514879537/Gk4kidtXgAEPj3P/Gk4kidGaEAAhbAB",
+          "webp": "https://mosaic.fxtwitter.com/webp/1895492672514879537/Gk4kidtXgAEPj3P/Gk4kidGaEAAhbAB"
+        }
+      }
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1895518897815896270"
+}

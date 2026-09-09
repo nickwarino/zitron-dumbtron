@@ -1,0 +1,79 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1880737851140444465",
+    "id": "1880737851140444465",
+    "text": "“the threat the US faces is less a fascism of blood and soil than a nihilistic capitalism of the bottom line. It is too bad neither [Biden] nor his party did enough to fight it when they had their years in power.” \n\nhttps://www.theguardian.com/commentisfree/2025/jan/18/tech-bros-trump-inauguration-silicon-valley-nation-state",
+    "raw_text": {
+      "text": "“the threat the US faces is less a fascism of blood and soil than a nihilistic capitalism of the bottom line. It is too bad neither [Biden] nor his party did enough to fight it when they had their years in power.” \n\nhttps://t.co/VqNtZxISmM",
+      "display_text_range": [
+        0,
+        239
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            216,
+            239
+          ],
+          "original": "https://t.co/VqNtZxISmM",
+          "replacement": "https://www.theguardian.com/commentisfree/2025/jan/18/tech-bros-trump-inauguration-silicon-valley-nation-state",
+          "display": "theguardian.com/commentisfree/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 31,
+    "likes": 124,
+    "bookmarks": 21,
+    "quotes": 0,
+    "created_at": "Sat Jan 18 22:03:40 +0000 2025",
+    "created_timestamp": 1737237820,
+    "possibly_sensitive": false,
+    "views": 5563,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1880737851140444465"
+}

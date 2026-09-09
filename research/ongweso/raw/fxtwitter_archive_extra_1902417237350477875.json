@@ -1,0 +1,113 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/k80way/status/1902414482715865285",
+    "id": "1902414482715865285",
+    "text": "A fake jailbreak, $50,000 in real donations to Gaza aid organizations, showing up to comedy clubs in disguise, rug pulling a meme coin, Kaufman-esque comedy, the future of digital storytelling… Here’s 4,000 words on @williambanks_ \n\nhttps://hellgatenyc.com/what-was-the-william-banks-jail-saga/",
+    "raw_text": {
+      "text": "A fake jailbreak, $50,000 in real donations to Gaza aid organizations, showing up to comedy clubs in disguise, rug pulling a meme coin, Kaufman-esque comedy, the future of digital storytelling… Here’s 4,000 words on @williambanks_ \n\nhttps://t.co/bMs65nv5ce",
+      "display_text_range": [
+        0,
+        256
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            216,
+            230
+          ],
+          "original": "williambanks_",
+          "id": "956670516"
+        },
+        {
+          "type": "url",
+          "indices": [
+            233,
+            256
+          ],
+          "original": "https://t.co/bMs65nv5ce",
+          "replacement": "https://hellgatenyc.com/what-was-the-william-banks-jail-saga/",
+          "display": "hellgatenyc.com/what-was-the-w…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "k80way",
+      "url": "https://x.com/k80way",
+      "id": "388614779",
+      "followers": 9564,
+      "following": 2100,
+      "likes": 84081,
+      "media_count": 283,
+      "name": "Katie Way",
+      "description": "hard act to follow / consummate professional / writer-editor @hellgateny / http://acap.substack.com",
+      "raw_description": {
+        "text": "hard act to follow / consummate professional / writer-editor @hellgateny / https://t.co/ka8tmCqKa0",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              75,
+              98
+            ],
+            "original": "https://t.co/ka8tmCqKa0",
+            "replacement": "http://acap.substack.com",
+            "display": "acap.substack.com"
+          }
+        ]
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/388614779/1472605101",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1615447645090111517/1p-ludm7_200x200.jpg",
+      "joined": "Tue Oct 11 01:47:56 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 17,
+    "likes": 103,
+    "bookmarks": 56,
+    "quotes": 5,
+    "created_at": "Wed Mar 19 17:38:52 +0000 2025",
+    "created_timestamp": 1742405932,
+    "possibly_sensitive": false,
+    "views": 13146,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://hellgatenyc.com/what-was-the-william-banks-jail-saga/",
+      "title": "What Was the 'William Banks Jail Saga'?",
+      "description": "The \"truth\" behind the Brooklyn comedian's real arrest, bogus jailbreak, and eye-popping crypto gambit that raised tens of thousands of dollars in support of Palestine.",
+      "domain": "hellgatenyc.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095047510624698368/-onxezD9?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1902417237350477875"
+}

@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/AINowInstitute/status/1930248777916658131",
+    "id": "1930248777916658131",
+    "text": "Our 2025 report exposes how unaccountable AI power is reshaping the social, economic, and political fabric of our lives, and how workers, organizers, and policymakers can push back.\n\nCovered in @WIRED by @lmatsakis: http://wired.com/story/report-ai-now-institute-artificial-intelligence",
+    "raw_text": {
+      "text": "Our 2025 report exposes how unaccountable AI power is reshaping the social, economic, and political fabric of our lives, and how workers, organizers, and policymakers can push back.\n\nCovered in @WIRED by @lmatsakis: https://t.co/Z3Voqnl2lh",
+      "display_text_range": [
+        0,
+        239
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            194,
+            200
+          ],
+          "original": "WIRED",
+          "id": "1344951"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            204,
+            214
+          ],
+          "original": "lmatsakis",
+          "id": "1854373320"
+        },
+        {
+          "type": "url",
+          "indices": [
+            216,
+            239
+          ],
+          "original": "https://t.co/Z3Voqnl2lh",
+          "replacement": "http://wired.com/story/report-ai-now-institute-artificial-intelligence",
+          "display": "wired.com/story/report-a…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "AINowInstitute",
+      "url": "https://x.com/AINowInstitute",
+      "id": "840618056678293504",
+      "followers": 58576,
+      "following": 1004,
+      "likes": 2369,
+      "media_count": 347,
+      "name": "AI Now Institute",
+      "description": "The AI Now Institute produces diagnosis and actionable policy research on artificial intelligence.",
+      "raw_description": {
+        "text": "The AI Now Institute produces diagnosis and actionable policy research on artificial intelligence.",
+        "facets": []
+      },
+      "location": "New York City",
+      "banner_url": "https://pbs.twimg.com/profile_banners/840618056678293504/1682517593",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1645754376495984640/lnoCLpwF_200x200.jpg",
+      "joined": "Sat Mar 11 17:38:57 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://ainowinstitute.org/",
+        "display_url": "ainowinstitute.org"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 22,
+    "likes": 49,
+    "bookmarks": 27,
+    "quotes": 3,
+    "created_at": "Wed Jun 04 13:02:25 +0000 2025",
+    "created_timestamp": 1749042145,
+    "possibly_sensitive": false,
+    "views": 8572,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1930298308850823444"
+}

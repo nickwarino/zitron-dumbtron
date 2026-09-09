@@ -1,0 +1,73 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/CraigSJ/status/1888764199225975220",
+    "id": "1888764199225975220",
+    "text": "say drake",
+    "raw_text": {
+      "text": "say drake",
+      "display_text_range": [
+        0,
+        9
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "CraigSJ",
+      "url": "https://x.com/CraigSJ",
+      "id": "16364095",
+      "followers": 67049,
+      "following": 2730,
+      "likes": 157775,
+      "media_count": 18860,
+      "name": "Craig Bro Dude",
+      "description": "Music critic at @Vulture/@NYMag, 2021 finalist for the Pulitzer Prize in Criticism",
+      "raw_description": {
+        "text": "Music critic at @Vulture/@NYMag, 2021 finalist for the Pulitzer Prize in Criticism",
+        "facets": []
+      },
+      "location": "Google Docs",
+      "banner_url": "https://pbs.twimg.com/profile_banners/16364095/1525357929",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1573349605298900993/6ihvZ5KX_200x200.jpg",
+      "joined": "Fri Sep 19 14:44:31 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://bsky.app/profile/craigsj.bsky.social",
+        "display_url": "bsky.app/profile/craigs…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 43,
+    "likes": 579,
+    "bookmarks": 8,
+    "quotes": 2,
+    "created_at": "Mon Feb 10 01:37:31 +0000 2025",
+    "created_timestamp": 1739151451,
+    "views": 27468,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1888766884385865805"
+}

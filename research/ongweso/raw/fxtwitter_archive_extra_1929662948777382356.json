@@ -1,0 +1,126 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/JessicaValenti/status/1929592891715772683",
+    "id": "1929592891715772683",
+    "text": "💫 Big news! 💫\n\nAbortion, Every Day has hired its first-ever reporter: @kylietcheung. This is a huge step for the newsletter, and I couldn't be more thrilled to welcome and work with this brilliant reporter. \n\nFind out more about Kylie and what's next for AED at the link in my bio.",
+    "raw_text": {
+      "text": "💫 Big news! 💫\n\nAbortion, Every Day has hired its first-ever reporter: @kylietcheung. This is a huge step for the newsletter, and I couldn't be more thrilled to welcome and work with this brilliant reporter. \n\nFind out more about Kylie and what's next for AED at the link in my bio.",
+      "display_text_range": [
+        0,
+        283
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            70,
+            83
+          ],
+          "original": "kylietcheung",
+          "id": "1271691679"
+        },
+        {
+          "type": "media",
+          "indices": [
+            277,
+            300
+          ],
+          "id": "1929577794519875584",
+          "display": "pic.x.com/g0EJrUISk6",
+          "original": "https://t.co/g0EJrUISk6",
+          "replacement": "https://x.com/JessicaValenti/status/1929592891715772683/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "JessicaValenti",
+      "url": "https://x.com/JessicaValenti",
+      "id": "4099171",
+      "followers": 278850,
+      "following": 1287,
+      "likes": 27793,
+      "media_count": 1477,
+      "name": "Jessica Valenti",
+      "description": "I write about abortion every day. Read my newsletter & find me other places here: https://linktr.ee/jessicavalenti 📚 My new book 'Abortion' is out now!",
+      "raw_description": {
+        "text": "I write about abortion every day. Read my newsletter & find me other places here: https://t.co/nDdc3TtV7K 📚 My new book 'Abortion' is out now!",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              82,
+              105
+            ],
+            "original": "https://t.co/nDdc3TtV7K",
+            "replacement": "https://linktr.ee/jessicavalenti",
+            "display": "linktr.ee/jessicavalenti"
+          }
+        ]
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/4099171/1753371971",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1948409380891697152/1ulLbf1M_200x200.jpg",
+      "joined": "Wed Apr 11 00:45:08 +0000 2007",
+      "protected": false,
+      "website": {
+        "url": "http://abortioneveryday.com",
+        "display_url": "abortioneveryday.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 25,
+    "retweets": 46,
+    "likes": 922,
+    "bookmarks": 32,
+    "quotes": 6,
+    "created_at": "Mon Jun 02 17:36:10 +0000 2025",
+    "created_timestamp": 1748885770,
+    "possibly_sensitive": false,
+    "views": 52024,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1929577794519875584",
+          "url": "https://pbs.twimg.com/media/Gsc8x-DWwAA2Jjl.jpg?name=orig",
+          "width": 4000,
+          "height": 3912
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1929577794519875584",
+          "url": "https://pbs.twimg.com/media/Gsc8x-DWwAA2Jjl.jpg?name=orig",
+          "width": 4000,
+          "height": 3912
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1929662948777382356"
+}

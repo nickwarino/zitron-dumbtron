@@ -1,0 +1,85 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1873951682012602523",
+    "id": "1873951682012602523",
+    "text": "@tonelocxx @sourpatchlyds 😘",
+    "raw_text": {
+      "text": "@tonelocxx @sourpatchlyds 😘",
+      "display_text_range": [
+        26,
+        27
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            10
+          ],
+          "original": "tonelocxx",
+          "id": "20991011"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            11,
+            25
+          ],
+          "original": "sourpatchlyds",
+          "id": "1139616075291774976"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 17,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Tue Dec 31 04:37:51 +0000 2024",
+    "created_timestamp": 1735619871,
+    "views": 390,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": "tonelocxx",
+    "replying_to_status": "1873951539142025722",
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200
+}

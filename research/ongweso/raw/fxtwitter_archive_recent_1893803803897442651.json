@@ -1,0 +1,160 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1893803803897442651",
+    "id": "1893803803897442651",
+    "text": "Can’t be bothered to parse it but I will always look",
+    "raw_text": {
+      "text": "Can’t be bothered to parse it but I will always look",
+      "display_text_range": [
+        0,
+        52
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 0,
+    "likes": 115,
+    "bookmarks": 4,
+    "quotes": 0,
+    "created_at": "Sun Feb 23 23:23:06 +0000 2025",
+    "created_timestamp": 1740352986,
+    "views": 16456,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/williambanks_/status/1893787733002277034",
+      "id": "1893787733002277034",
+      "text": "William Banks is Robin Hood. \n\nThank you to the crypto community for buying my pretend memecoin and helping me to raise $50,000 for the crisis in Gaza. \n\nFree Palestine 🇵🇸",
+      "raw_text": {
+        "text": "William Banks is Robin Hood. \n\nThank you to the crypto community for buying my pretend memecoin and helping me to raise $50,000 for the crisis in Gaza. \n\nFree Palestine 🇵🇸 https://t.co/XQyQoSG8mT",
+        "display_text_range": [
+          0,
+          171
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              172,
+              195
+            ],
+            "id": "1893787726102552577",
+            "display": "pic.x.com/XQyQoSG8mT",
+            "original": "https://t.co/XQyQoSG8mT",
+            "replacement": "https://x.com/williambanks_/status/1893787733002277034/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "williambanks_",
+        "url": "https://x.com/williambanks_",
+        "id": "956670516",
+        "followers": 84509,
+        "following": 827,
+        "likes": 51757,
+        "media_count": 2883,
+        "name": "William Banks",
+        "description": "0-2🇦🇷",
+        "raw_description": {
+          "text": "0-2🇦🇷",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/956670516/1766447334",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1961031118326534144/4V6A9YV0_200x200.jpg",
+        "joined": "Mon Nov 19 03:34:49 +0000 2012",
+        "protected": false,
+        "website": {
+          "url": "http://williambanks.net",
+          "display_url": "williambanks.net"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 268,
+      "retweets": 2193,
+      "likes": 31717,
+      "bookmarks": 1500,
+      "quotes": 596,
+      "created_at": "Sun Feb 23 22:19:15 +0000 2025",
+      "created_timestamp": 1740349155,
+      "possibly_sensitive": false,
+      "views": 5524649,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1893787726102552577",
+            "url": "https://pbs.twimg.com/media/GkgV5zZWYAEonyI.jpg?name=orig",
+            "width": 2048,
+            "height": 2048
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1893787726102552577",
+            "url": "https://pbs.twimg.com/media/GkgV5zZWYAEonyI.jpg?name=orig",
+            "width": 2048,
+            "height": 2048
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1893803803897442651"
+}

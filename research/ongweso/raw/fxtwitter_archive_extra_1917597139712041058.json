@@ -1,0 +1,143 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1917597139712041058",
+    "id": "1917597139712041058",
+    "text": "In the same way that Shell is essential to a green transition",
+    "raw_text": {
+      "text": "In the same way that Shell is essential to a green transition",
+      "display_text_range": [
+        0,
+        61
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 10,
+    "likes": 254,
+    "bookmarks": 3,
+    "quotes": 0,
+    "created_at": "Wed Apr 30 15:09:19 +0000 2025",
+    "created_timestamp": 1746025759,
+    "views": 6894,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1917562817143521611",
+    "quote": {
+      "url": "https://x.com/ColoradosMark/status/1917585799090168212",
+      "id": "1917585799090168212",
+      "text": "@bigblackjacobin @MattLech Venture Capital is essential to rapid technological advancement",
+      "raw_text": {
+        "text": "@bigblackjacobin @MattLech Venture Capital is essential to rapid technological advancement",
+        "display_text_range": [
+          27,
+          90
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              16
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              17,
+              26
+            ],
+            "original": "MattLech",
+            "id": "14980220"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "ColoradosMark",
+        "url": "https://x.com/ColoradosMark",
+        "id": "381802993",
+        "followers": 2407,
+        "following": 3557,
+        "likes": 351252,
+        "media_count": 3389,
+        "name": "Oh Hi Mark",
+        "description": "America First Conservatarian. I enjoy knowing a lot about a lot, as well as pets, birding, cool stuff, and good humor. I like and repost too much.",
+        "raw_description": {
+          "text": "America First Conservatarian. I enjoy knowing a lot about a lot, as well as pets, birding, cool stuff, and good humor. I like and repost too much.",
+          "facets": []
+        },
+        "location": "Colorado, USA",
+        "banner_url": "https://pbs.twimg.com/profile_banners/381802993/1647631237",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1504900553377292292/VJU3egrw_200x200.jpg",
+        "joined": "Wed Sep 28 23:46:59 +0000 2011",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 3,
+      "retweets": 0,
+      "likes": 2,
+      "bookmarks": 0,
+      "quotes": 2,
+      "created_at": "Wed Apr 30 14:24:16 +0000 2025",
+      "created_timestamp": 1746023056,
+      "views": 7655,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "bigblackjacobin",
+      "replying_to_status": "1917562817143521611",
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1917597139712041058"
+}

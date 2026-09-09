@@ -1,0 +1,160 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1904951984458719660",
+    "id": "1904951984458719660",
+    "text": "slop is slop!",
+    "raw_text": {
+      "text": "slop is slop!",
+      "display_text_range": [
+        0,
+        13
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 99,
+    "retweets": 3532,
+    "likes": 82477,
+    "bookmarks": 641,
+    "quotes": 9,
+    "created_at": "Wed Mar 26 17:42:00 +0000 2025",
+    "created_timestamp": 1743010920,
+    "views": 1354602,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "nl",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/netcapgirl/status/1904899965316399338",
+      "id": "1904899965316399338",
+      "text": "outside of midjourney, when people would think of “ai generated images” they would mostly think “slop” but that all changed with a chatgpt update and one guy’s post about sending ghiblified images to his wife",
+      "raw_text": {
+        "text": "outside of midjourney, when people would think of “ai generated images” they would mostly think “slop” but that all changed with a chatgpt update and one guy’s post about sending ghiblified images to his wife https://t.co/UEYk7hD25G",
+        "display_text_range": [
+          0,
+          208
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              209,
+              232
+            ],
+            "id": "1904899961075945472",
+            "display": "pic.x.com/UEYk7hD25G",
+            "original": "https://t.co/UEYk7hD25G",
+            "replacement": "https://x.com/netcapgirl/status/1904899965316399338/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "netcapgirl",
+        "url": "https://x.com/netcapgirl",
+        "id": "1425124199128084480",
+        "followers": 194027,
+        "following": 2051,
+        "likes": 155136,
+        "media_count": 2232,
+        "name": "sophie",
+        "description": "i’m just all day running numbers @mtslive",
+        "raw_description": {
+          "text": "i’m just all day running numbers @mtslive",
+          "facets": []
+        },
+        "location": "SF",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1425124199128084480/1726758352",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1672047750794428421/68dfptfk_200x200.jpg",
+        "joined": "Tue Aug 10 15:57:53 +0000 2021",
+        "protected": false,
+        "website": {
+          "url": "http://inevitabilityresearch.com",
+          "display_url": "inevitabilityresearch.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 509,
+      "retweets": 195,
+      "likes": 8287,
+      "bookmarks": 1116,
+      "quotes": 511,
+      "created_at": "Wed Mar 26 14:15:17 +0000 2025",
+      "created_timestamp": 1742998517,
+      "possibly_sensitive": false,
+      "views": 2496720,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1904899961075945472",
+            "url": "https://pbs.twimg.com/media/Gm-QbAiWUAA5dsM.jpg?name=orig",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1904899961075945472",
+            "url": "https://pbs.twimg.com/media/Gm-QbAiWUAA5dsM.jpg?name=orig",
+            "width": 1536,
+            "height": 1024
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1904951984458719660"
+}

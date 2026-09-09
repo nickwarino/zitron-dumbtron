@@ -1,0 +1,134 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1903643454552305748",
+    "id": "1903643454552305748",
+    "text": "lol incoherent gibberish, this is why they aren’t winning any awards anymore!",
+    "raw_text": {
+      "text": "lol incoherent gibberish, this is why they aren’t winning any awards anymore!",
+      "display_text_range": [
+        0,
+        77
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 41,
+    "bookmarks": 2,
+    "quotes": 0,
+    "created_at": "Sun Mar 23 03:02:22 +0000 2025",
+    "created_timestamp": 1742698942,
+    "views": 4257,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/JLefebreve/status/1903640260757873049",
+      "id": "1903640260757873049",
+      "text": "@bigblackjacobin Its easy to be sarcastic, but your kind of thinking will keep the Senate out Dem hands - and therefore any substantive change - forever. Maybe from your perch of privilege that is ok. Some of us like to win.",
+      "raw_text": {
+        "text": "@bigblackjacobin Its easy to be sarcastic, but your kind of thinking will keep the Senate out Dem hands - and therefore any substantive change - forever. Maybe from your perch of privilege that is ok. Some of us like to win.",
+        "display_text_range": [
+          17,
+          224
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              16
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "JLefebreve",
+        "url": "https://x.com/JLefebreve",
+        "id": "1265475888000331778",
+        "followers": 586,
+        "following": 723,
+        "likes": 61316,
+        "media_count": 239,
+        "name": "Jeff Lefebreve",
+        "description": "",
+        "raw_description": {
+          "text": "",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "",
+        "avatar_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_200x200.png",
+        "joined": "Wed May 27 02:52:24 +0000 2020",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 3,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "quotes": 1,
+      "created_at": "Sun Mar 23 02:49:40 +0000 2025",
+      "created_timestamp": 1742698180,
+      "views": 4571,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1903643454552305748"
+}

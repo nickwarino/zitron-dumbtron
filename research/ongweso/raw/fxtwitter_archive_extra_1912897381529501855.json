@@ -1,0 +1,134 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1912897381529501855",
+    "id": "1912897381529501855",
+    "text": "working on it!",
+    "raw_text": {
+      "text": "working on it!",
+      "display_text_range": [
+        0,
+        14
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 1,
+    "likes": 33,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Thu Apr 17 15:54:10 +0000 2025",
+    "created_timestamp": 1744905250,
+    "views": 3583,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/KhiladiAflatoon/status/1912896985910358416",
+      "id": "1912896985910358416",
+      "text": "@bigblackjacobin I would like to read a book written by you. Your articles aren't enough.",
+      "raw_text": {
+        "text": "@bigblackjacobin I would like to read a book written by you. Your articles aren't enough.",
+        "display_text_range": [
+          17,
+          89
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              16
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "KhiladiAflatoon",
+        "url": "https://x.com/KhiladiAflatoon",
+        "id": "1347012612194635776",
+        "followers": 64,
+        "following": 49,
+        "likes": 88582,
+        "media_count": 142,
+        "name": "Aflatoon Khiladi",
+        "description": "Aflatooooooon",
+        "raw_description": {
+          "text": "Aflatooooooon",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "",
+        "avatar_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_200x200.png",
+        "joined": "Thu Jan 07 02:50:17 +0000 2021",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 0,
+      "retweets": 0,
+      "likes": 2,
+      "bookmarks": 0,
+      "quotes": 1,
+      "created_at": "Thu Apr 17 15:52:36 +0000 2025",
+      "created_timestamp": 1744905156,
+      "views": 3687,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1912897381529501855"
+}

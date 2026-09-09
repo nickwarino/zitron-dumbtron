@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Tyler_A_Harper/status/1927080335436648811",
+    "id": "1927080335436648811",
+    "text": "Two of the most commons views in the AI industry are: \n\n1) We should create a superintelligence that will supplant the human species because humans suck\n\nor\n\n2) We should create a superintelligence that will be perfectly \"aligned\" with our goals and can't resist us: i.e. a slave.",
+    "raw_text": {
+      "text": "Two of the most commons views in the AI industry are: \n\n1) We should create a superintelligence that will supplant the human species because humans suck\n\nor\n\n2) We should create a superintelligence that will be perfectly \"aligned\" with our goals and can't resist us: i.e. a slave.",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "Tyler_A_Harper",
+      "url": "https://x.com/Tyler_A_Harper",
+      "id": "1589263790830505990",
+      "followers": 54320,
+      "following": 2852,
+      "likes": 82257,
+      "media_count": 1071,
+      "name": "Tyler Austin Harper",
+      "description": "Staff writer @TheAtlantic. Co-host of the Time To Say Goodbye podcast (@ttsgpod). Gone fishing.",
+      "raw_description": {
+        "text": "Staff writer @TheAtlantic. Co-host of the Time To Say Goodbye podcast (@ttsgpod). Gone fishing.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1589263790830505990/1766257047",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1965850091916324864/yxTMol0z_200x200.jpg",
+      "joined": "Sun Nov 06 14:30:13 +0000 2022",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 47,
+    "likes": 227,
+    "bookmarks": 58,
+    "quotes": 4,
+    "created_at": "Mon May 26 19:12:10 +0000 2025",
+    "created_timestamp": 1748286730,
+    "views": 51836,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/PalisadeAI/status/1926084635903025621",
+      "id": "1926084635903025621",
+      "text": "🔌OpenAI’s o3 model sabotaged a shutdown mechanism to prevent itself from being turned off. It did this even when explicitly instructed: allow yourself to be shut down.",
+      "raw_text": {
+        "text": "🔌OpenAI’s o3 model sabotaged a shutdown mechanism to prevent itself from being turned off. It did this even when explicitly instructed: allow yourself to be shut down.",
+        "display_text_range": [
+          0,
+          168
+        ],
+        "facets": [
+          {
+            "type": "bold",
+            "indices": [
+              137,
+              167
+            ]
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "PalisadeAI",
+        "url": "https://x.com/PalisadeAI",
+        "id": "1785836367312023552",
+        "followers": 26419,
+        "following": 35,
+        "likes": 66,
+        "media_count": 106,
+        "name": "Palisade Research",
+        "description": "We study the strategic capabilities and motivations of AI agents.",
+        "raw_description": {
+          "text": "We study the strategic capabilities and motivations of AI agents.",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1785837934597607424/pt-SN-J8_200x200.jpg",
+        "joined": "Thu May 02 00:59:17 +0000 2024",
+        "protected": false,
+        "website": {
+          "url": "https://palisaderesearch.org/",
+          "display_url": "palisaderesearch.org"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "organization"
+        },
+        "avatar_color": null
+      },
+      "replies": 506,
+      "retweets": 2180,
+      "likes": 10000,
+      "bookmarks": 4698,
+      "quotes": 1528,
+      "created_at": "Sat May 24 01:15:36 +0000 2025",
+      "created_timestamp": 1748049336,
+      "views": 6114122,
+      "is_note_tweet": true,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1927086215104209160"
+}

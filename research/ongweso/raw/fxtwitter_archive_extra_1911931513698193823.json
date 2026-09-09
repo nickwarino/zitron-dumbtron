@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/its_mccarthy/status/1911823287400968276",
+    "id": "1911823287400968276",
+    "text": "Part 2 of my conversation with @zeithistoriker about democratizing finance to defeat the right!\n\nhttps://www.hpeproject.org/blog/democratizing-finance-2",
+    "raw_text": {
+      "text": "Part 2 of my conversation with @zeithistoriker about democratizing finance to defeat the right!\n\nhttps://t.co/xyNOE1zI0Z",
+      "display_text_range": [
+        0,
+        120
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            97,
+            120
+          ],
+          "original": "https://t.co/xyNOE1zI0Z",
+          "replacement": "https://www.hpeproject.org/blog/democratizing-finance-2",
+          "display": "hpeproject.org/blog/democrati…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "its_mccarthy",
+      "url": "https://x.com/its_mccarthy",
+      "id": "2346613154",
+      "followers": 8417,
+      "following": 2082,
+      "likes": 14088,
+      "media_count": 1517,
+      "name": "Mike McCarthy",
+      "description": "prof @ucsc. wrote Dismantling Solidarity + The Master's Tools. Like: 2x2s + falling into theory holes + civil disagreements.",
+      "raw_description": {
+        "text": "prof @ucsc. wrote Dismantling Solidarity + The Master's Tools. Like: 2x2s + falling into theory holes + civil disagreements.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2346613154/1738196529",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1739417901143064576/0OvouSvJ_200x200.jpg",
+      "joined": "Sun Feb 16 10:12:16 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "http://www.michaelamccarthy.net",
+        "display_url": "michaelamccarthy.net"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 12,
+    "likes": 41,
+    "bookmarks": 22,
+    "quotes": 0,
+    "created_at": "Mon Apr 14 16:46:06 +0000 2025",
+    "created_timestamp": 1744649166,
+    "possibly_sensitive": false,
+    "views": 5796,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.hpeproject.org/blog/democratizing-finance-2",
+      "title": "Democratizing Finance to Defeat the Far Right: Part Two — History & Political Economy Project",
+      "description": "Michael McCarthy and Quinn Slobodian in conversation",
+      "domain": "www.hpeproject.org",
+      "image": {
+        "width": 420,
+        "height": 420,
+        "url": "https://pbs.twimg.com/card_img/2096320504483262465/h-YL16K2?format=jpg&name=420x420_2"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1911931513698193823"
+}

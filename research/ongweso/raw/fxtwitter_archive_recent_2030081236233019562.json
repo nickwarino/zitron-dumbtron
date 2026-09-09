@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ShakeelHashim/status/2029960880410989041",
+    "id": "2029960880410989041",
+    "text": "🚨 Introducing the Transformer AI Campaign Finance Tracker 🚨\n\nTo help you keep track of where AI money is going in this year’s elections, Transformer has created a dashboard that collates all the data in one place.\n\nI think it's the ultimate tool for monitoring AI's influence on elections.",
+    "raw_text": {
+      "text": "🚨 Introducing the Transformer AI Campaign Finance Tracker 🚨\n\nTo help you keep track of where AI money is going in this year’s elections, Transformer has created a dashboard that collates all the data in one place.\n\nI think it's the ultimate tool for monitoring AI's influence on elections.",
+      "display_text_range": [
+        0,
+        291
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            279,
+            302
+          ],
+          "id": "2029940788445204481",
+          "display": "pic.x.com/oXgKYtvhb0",
+          "original": "https://t.co/oXgKYtvhb0",
+          "replacement": "https://x.com/ShakeelHashim/status/2029960880410989041/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ShakeelHashim",
+      "url": "https://x.com/ShakeelHashim",
+      "id": "79571866",
+      "followers": 8822,
+      "following": 2330,
+      "likes": 19932,
+      "media_count": 1901,
+      "name": "Shakeel",
+      "description": "Editor, @ReadTransformer. Prev: AI safety and EA comms, journalist @TheEconomist, @Protocol, @finimize",
+      "raw_description": {
+        "text": "Editor, @ReadTransformer. Prev: AI safety and EA comms, journalist @TheEconomist, @Protocol, @finimize",
+        "facets": []
+      },
+      "location": "London",
+      "banner_url": "https://pbs.twimg.com/profile_banners/79571866/1657713832",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2040085763069759488/6l87iR68_200x200.jpg",
+      "joined": "Sat Oct 03 21:41:14 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://transformernews.ai",
+        "display_url": "transformernews.ai"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 39,
+    "likes": 141,
+    "bookmarks": 61,
+    "quotes": 4,
+    "created_at": "Fri Mar 06 16:42:43 +0000 2026",
+    "created_timestamp": 1772815363,
+    "possibly_sensitive": false,
+    "views": 34337,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2029940788445204481",
+          "url": "https://pbs.twimg.com/media/HCvMZFpaUAESlEz.jpg?name=orig",
+          "width": 1746,
+          "height": 1564
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2029940788445204481",
+          "url": "https://pbs.twimg.com/media/HCvMZFpaUAESlEz.jpg?name=orig",
+          "width": 1746,
+          "height": 1564
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2030081236233019562"
+}

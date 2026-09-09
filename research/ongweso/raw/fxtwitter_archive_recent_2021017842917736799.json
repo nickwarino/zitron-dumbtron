@@ -1,0 +1,94 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/StefFeldman/status/2020860789960147059",
+    "id": "2020860789960147059",
+    "text": "Excellent piece on why to take the affordability crisis seriously despite wage gains, from @mtkonczal \n\n-prices of essentials have risen faster than overall inflation\n-volatile prices make planning hard\n-expensive to borrow money\n\nhttps://newsletter.mikekonczal.com/p/why-affordability-and-the-vibecession",
+    "raw_text": {
+      "text": "Excellent piece on why to take the affordability crisis seriously despite wage gains, from @mtkonczal \n\n-prices of essentials have risen faster than overall inflation\n-volatile prices make planning hard\n-expensive to borrow money\n\nhttps://t.co/A4yUgnPMqs",
+      "display_text_range": [
+        0,
+        254
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            91,
+            101
+          ],
+          "original": "mtkonczal",
+          "id": "48132847"
+        },
+        {
+          "type": "url",
+          "indices": [
+            231,
+            254
+          ],
+          "original": "https://t.co/A4yUgnPMqs",
+          "replacement": "https://newsletter.mikekonczal.com/p/why-affordability-and-the-vibecession",
+          "display": "newsletter.mikekonczal.com/p/why-affordab…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "StefFeldman",
+      "url": "https://x.com/StefFeldman",
+      "id": "363264504",
+      "followers": 18286,
+      "following": 2737,
+      "likes": 26608,
+      "media_count": 280,
+      "name": "Stefanie Feldman",
+      "description": "Democratic political and policy advisor. Joe Biden's national policy director for his winning 2020 campaign. Former Obama and Biden WH aide.",
+      "raw_description": {
+        "text": "Democratic political and policy advisor. Joe Biden's national policy director for his winning 2020 campaign. Former Obama and Biden WH aide.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/363264504/1735435905",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1909657930527342592/pEkpsDYZ_200x200.jpg",
+      "joined": "Sat Aug 27 20:15:37 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://permanentcampaign.substack.com",
+        "display_url": "permanentcampaign.substack.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 15,
+    "likes": 121,
+    "bookmarks": 53,
+    "quotes": 2,
+    "created_at": "Mon Feb 09 14:02:12 +0000 2026",
+    "created_timestamp": 1770645732,
+    "possibly_sensitive": false,
+    "views": 73496,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2021017842917736799"
+}

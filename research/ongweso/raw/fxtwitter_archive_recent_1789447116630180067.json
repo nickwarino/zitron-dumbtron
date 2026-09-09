@@ -1,0 +1,158 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1789447116630180067",
+    "id": "1789447116630180067",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/uYzt7YJm2Q",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1789447113484468225",
+          "display": "pic.x.com/uYzt7YJm2Q",
+          "original": "https://t.co/uYzt7YJm2Q",
+          "replacement": "https://x.com/bigblackjacobin/status/1789447116630180067/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 5,
+    "likes": 193,
+    "bookmarks": 2,
+    "quotes": 0,
+    "created_at": "Sun May 12 00:06:53 +0000 2024",
+    "created_timestamp": 1715472413,
+    "possibly_sensitive": false,
+    "views": 19232,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1789447113484468225",
+          "url": "https://pbs.twimg.com/media/GNVkqzeXAAEyvQ9.jpg?name=orig",
+          "width": 1102,
+          "height": 212
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1789447113484468225",
+          "url": "https://pbs.twimg.com/media/GNVkqzeXAAEyvQ9.jpg?name=orig",
+          "width": 1102,
+          "height": 212
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/DangMarquis/status/1789376356637192342",
+      "id": "1789376356637192342",
+      "text": "Ice Spice do all that ass shaking but prolly be like “ooouuu wait 😩” when you get up in that mf. Smh",
+      "raw_text": {
+        "text": "Ice Spice do all that ass shaking but prolly be like “ooouuu wait 😩” when you get up in that mf. Smh",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "DangMarquis",
+        "url": "https://x.com/DangMarquis",
+        "id": "732940108383551489",
+        "followers": 3092,
+        "following": 465,
+        "likes": 3,
+        "media_count": 907,
+        "name": "🐘🧀",
+        "description": "#RTR",
+        "raw_description": {
+          "text": "#RTR",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/732940108383551489/1714261566",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1961778595572957184/3Msktooe_200x200.jpg",
+        "joined": "Wed May 18 14:25:14 +0000 2016",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 109,
+      "retweets": 218,
+      "likes": 1876,
+      "bookmarks": 635,
+      "quotes": 703,
+      "created_at": "Sat May 11 19:25:43 +0000 2024",
+      "created_timestamp": 1715455543,
+      "views": 3495556,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1789447116630180067"
+}

@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/boopyape/status/1875618631142474014",
+    "id": "1875618631142474014",
+    "text": "We come to this place…for magic.",
+    "raw_text": {
+      "text": "We come to this place…for magic. https://t.co/ODxVcgVjF7",
+      "display_text_range": [
+        0,
+        32
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            33,
+            56
+          ],
+          "id": "1875618626989850624",
+          "display": "pic.x.com/ODxVcgVjF7",
+          "original": "https://t.co/ODxVcgVjF7",
+          "replacement": "https://x.com/boopyape/status/1875618631142474014/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "boopyape",
+      "url": "https://x.com/boopyape",
+      "id": "2341080174",
+      "followers": 134025,
+      "following": 654,
+      "likes": 54160,
+      "media_count": 325,
+      "name": "a",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2341080174/1711392550",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1856845405331623936/y-mKA2gp_200x200.jpg",
+      "joined": "Wed Feb 12 23:39:10 +0000 2014",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 175,
+    "likes": 2584,
+    "bookmarks": 111,
+    "quotes": 14,
+    "created_at": "Sat Jan 04 19:01:43 +0000 2025",
+    "created_timestamp": 1736017303,
+    "possibly_sensitive": false,
+    "views": 172287,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1875618626989850624",
+          "url": "https://pbs.twimg.com/media/GgeJNCvWAAA4eER.jpg?name=orig",
+          "width": 472,
+          "height": 312
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1875618626989850624",
+          "url": "https://pbs.twimg.com/media/GgeJNCvWAAA4eER.jpg?name=orig",
+          "width": 472,
+          "height": 312
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1875677676561953187"
+}

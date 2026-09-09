@@ -1,0 +1,136 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/matthewstoller/status/1915791316627148841",
+    "id": "1915791316627148841",
+    "text": "Is the big tech break-up really here? Really remarkable podcast wherein we catch up with the Meta and Google antitrust trials, talking to antitrust lawyers @BBenedict33 and @BalanceCrafting who have been in the courtrooms covering the trials. https://podcasts.apple.com/us/podcast/antitrust-woodstock-google-and-meta-go-to-court/id1773721991?i=1000704777155",
+    "raw_text": {
+      "text": "Is the big tech break-up really here? Really remarkable podcast wherein we catch up with the Meta and Google antitrust trials, talking to antitrust lawyers @BBenedict33 and @BalanceCrafting who have been in the courtrooms covering the trials. https://t.co/CNPOIoTdHL",
+      "display_text_range": [
+        0,
+        266
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            156,
+            168
+          ],
+          "original": "BBenedict33",
+          "id": "1586834960991883264"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            173,
+            189
+          ],
+          "original": "BalanceCrafting",
+          "id": "1715937259071909888"
+        },
+        {
+          "type": "url",
+          "indices": [
+            243,
+            266
+          ],
+          "original": "https://t.co/CNPOIoTdHL",
+          "replacement": "https://podcasts.apple.com/us/podcast/antitrust-woodstock-google-and-meta-go-to-court/id1773721991?i=1000704777155",
+          "display": "podcasts.apple.com/us/podcast/ant…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "matthewstoller",
+      "url": "https://x.com/matthewstoller",
+      "id": "2030711",
+      "followers": 163824,
+      "following": 2596,
+      "likes": 9777,
+      "media_count": 7432,
+      "name": "Matt Stoller",
+      "description": "Opinions my own\n\nWriter for BIG: https://www.thebignewsletter.com/\nCo-host, Organized Money: https://www.organizedmoney.fm/\nResearcher at AELP",
+      "raw_description": {
+        "text": "Opinions my own\n\nWriter for BIG: https://t.co/8QDW3bGtIv\nCo-host, Organized Money: https://t.co/nyRbG31qns\nResearcher at AELP",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              33,
+              56
+            ],
+            "original": "https://t.co/8QDW3bGtIv",
+            "replacement": "https://www.thebignewsletter.com/",
+            "display": "thebignewsletter.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              83,
+              106
+            ],
+            "original": "https://t.co/nyRbG31qns",
+            "replacement": "https://www.organizedmoney.fm/",
+            "display": "organizedmoney.fm"
+          }
+        ]
+      },
+      "location": "Washington, DC",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1274443690480631809/tphZ0U99_200x200.jpg",
+      "joined": "Fri Mar 23 17:05:29 +0000 2007",
+      "protected": false,
+      "website": {
+        "url": "https://mattstoller.com",
+        "display_url": "mattstoller.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 12,
+    "likes": 39,
+    "bookmarks": 6,
+    "quotes": 0,
+    "created_at": "Fri Apr 25 15:33:38 +0000 2025",
+    "created_timestamp": 1745595218,
+    "possibly_sensitive": false,
+    "views": 7324,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://podcasts.apple.com/us/podcast/antitrust-woodstock-google-and-meta-go-to-court/id1773721991?i=1000704777155",
+      "title": "Antitrust Woodstock: Google and Meta Go to Court",
+      "description": "Podcast Episode · Organized Money · April 24, 2025 · 56m",
+      "domain": "podcasts.apple.com",
+      "image": {
+        "width": 420,
+        "height": 420,
+        "url": "https://pbs.twimg.com/card_img/2090659150951075840/dEw5hOXX?format=jpg&name=420x420_2",
+        "alt": "Antitrust Woodstock: Google and Meta Go to Court"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1915862886787764469"
+}

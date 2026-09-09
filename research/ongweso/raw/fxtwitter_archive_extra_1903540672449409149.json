@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/troop_hater/status/1903114362975305902",
+    "id": "1903114362975305902",
+    "text": "nothing hits like pay day!",
+    "raw_text": {
+      "text": "nothing hits like pay day! https://t.co/mUvwyNSdm9",
+      "display_text_range": [
+        0,
+        26
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            27,
+            50
+          ],
+          "id": "1903114360374853632",
+          "display": "pic.x.com/mUvwyNSdm9",
+          "original": "https://t.co/mUvwyNSdm9",
+          "replacement": "https://x.com/troop_hater/status/1903114362975305902/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "troop_hater",
+      "url": "https://x.com/troop_hater",
+      "id": "1354575539323998215",
+      "followers": 3396,
+      "following": 332,
+      "likes": 9382,
+      "media_count": 1550,
+      "name": "ron mexico",
+      "description": "no reason to feel any way about it. go birds",
+      "raw_description": {
+        "text": "no reason to feel any way about it. go birds",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1354575539323998215/1727750232",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1402013471995215880/O7qV4pwV_200x200.jpg",
+      "joined": "Wed Jan 27 23:42:43 +0000 2021",
+      "protected": false,
+      "website": {
+        "url": "https://www.instagram.com/troop_hater",
+        "display_url": "instagram.com/troop_hater"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 137,
+    "retweets": 3141,
+    "likes": 66366,
+    "bookmarks": 1080,
+    "quotes": 91,
+    "created_at": "Fri Mar 21 15:59:56 +0000 2025",
+    "created_timestamp": 1742572796,
+    "possibly_sensitive": false,
+    "views": 1372990,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1903114360374853632",
+          "url": "https://pbs.twimg.com/media/Gmk4bXkWgAA6-xL.jpg?name=orig",
+          "width": 1284,
+          "height": 442
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1903114360374853632",
+          "url": "https://pbs.twimg.com/media/Gmk4bXkWgAA6-xL.jpg?name=orig",
+          "width": 1284,
+          "height": 442
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1903540672449409149"
+}

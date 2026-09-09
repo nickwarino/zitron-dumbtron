@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/matthewstoller/status/1800950812199506217",
+    "id": "1800950812199506217",
+    "text": "Elizabeth Warren just introduced a bill making private equity looting of health care systems a crime. It's called the \"Corporate Crimes Against Health Care Act.\" https://www.warren.senate.gov/newsroom/press-releases/senators-warren-markey-introduce-the-corporate-crimes-against-health-care-act-of-2024",
+    "raw_text": {
+      "text": "Elizabeth Warren just introduced a bill making private equity looting of health care systems a crime. It's called the \"Corporate Crimes Against Health Care Act.\" https://t.co/82Fi6v5xCh",
+      "display_text_range": [
+        0,
+        185
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            162,
+            185
+          ],
+          "original": "https://t.co/82Fi6v5xCh",
+          "replacement": "https://www.warren.senate.gov/newsroom/press-releases/senators-warren-markey-introduce-the-corporate-crimes-against-health-care-act-of-2024",
+          "display": "warren.senate.gov/newsroom/press…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "matthewstoller",
+      "url": "https://x.com/matthewstoller",
+      "id": "2030711",
+      "followers": 163824,
+      "following": 2596,
+      "likes": 9777,
+      "media_count": 7432,
+      "name": "Matt Stoller",
+      "description": "Opinions my own\n\nWriter for BIG: https://www.thebignewsletter.com/\nCo-host, Organized Money: https://www.organizedmoney.fm/\nResearcher at AELP",
+      "raw_description": {
+        "text": "Opinions my own\n\nWriter for BIG: https://t.co/8QDW3bGtIv\nCo-host, Organized Money: https://t.co/nyRbG31qns\nResearcher at AELP",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              33,
+              56
+            ],
+            "original": "https://t.co/8QDW3bGtIv",
+            "replacement": "https://www.thebignewsletter.com/",
+            "display": "thebignewsletter.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              83,
+              106
+            ],
+            "original": "https://t.co/nyRbG31qns",
+            "replacement": "https://www.organizedmoney.fm/",
+            "display": "organizedmoney.fm"
+          }
+        ]
+      },
+      "location": "Washington, DC",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1274443690480631809/tphZ0U99_200x200.jpg",
+      "joined": "Fri Mar 23 17:05:29 +0000 2007",
+      "protected": false,
+      "website": {
+        "url": "https://mattstoller.com",
+        "display_url": "mattstoller.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 13,
+    "retweets": 99,
+    "likes": 343,
+    "bookmarks": 25,
+    "quotes": 8,
+    "created_at": "Wed Jun 12 17:58:28 +0000 2024",
+    "created_timestamp": 1718215108,
+    "possibly_sensitive": false,
+    "views": 23948,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.warren.senate.gov/newsroom/press-releases/senators-warren-markey-introduce-the-corporate-crimes-against-health-care-act-of-2024",
+      "title": "Senators Warren, Markey Introduce the Corporate Crimes Against Health Care Act of 2024",
+      "description": "Senators Warren, Markey Introduce the Corporate Crimes Against Health Care Act of 2024 - Senator Elizabeth Warren",
+      "domain": "www.warren.senate.gov",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2092820424162004992/8NRhJ1Po?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1800954668027162781"
+}

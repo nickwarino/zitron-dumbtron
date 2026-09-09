@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/The_SummerMan/status/1875263084480360739",
+    "id": "1875263084480360739",
+    "text": "\"I don't have a drinking problem, I got a subtle addiction\"",
+    "raw_text": {
+      "text": "\"I don't have a drinking problem, I got a subtle addiction\" https://t.co/7R8s1acZ91",
+      "display_text_range": [
+        0,
+        59
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            60,
+            83
+          ],
+          "id": "1875263078201466880",
+          "display": "pic.x.com/7R8s1acZ91",
+          "original": "https://t.co/7R8s1acZ91",
+          "replacement": "https://x.com/The_SummerMan/status/1875263084480360739/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "The_SummerMan",
+      "url": "https://x.com/The_SummerMan",
+      "id": "112544315",
+      "followers": 25431,
+      "following": 2941,
+      "likes": 142900,
+      "media_count": 8988,
+      "name": "Frazier Tharpe II",
+      "description": "LA. @GQMagazine Senior Editor. @Complex alum. Screenwriter.",
+      "raw_description": {
+        "text": "LA. @GQMagazine Senior Editor. @Complex alum. Screenwriter.",
+        "facets": []
+      },
+      "location": "Nate’s Lizard Lounge",
+      "banner_url": "https://pbs.twimg.com/profile_banners/112544315/1361138884",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1619752475086430213/Y1iv50uK_200x200.jpg",
+      "joined": "Mon Feb 08 22:01:22 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://www.gq.com/contributor/frazier-tharpe",
+        "display_url": "gq.com/contributor/fr…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 55,
+    "retweets": 1143,
+    "likes": 12000,
+    "bookmarks": 580,
+    "quotes": 154,
+    "created_at": "Fri Jan 03 19:28:54 +0000 2025",
+    "created_timestamp": 1735932534,
+    "possibly_sensitive": false,
+    "views": 1051572,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1875263078201466880",
+          "url": "https://pbs.twimg.com/media/GgZF1YSaoAAhOaj.jpg?name=orig",
+          "width": 2808,
+          "height": 1396
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1875263078201466880",
+          "url": "https://pbs.twimg.com/media/GgZF1YSaoAAhOaj.jpg?name=orig",
+          "width": 2808,
+          "height": 1396
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1875334327334268988"
+}

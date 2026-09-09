@@ -1,0 +1,154 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jeremylovesyall/status/2058894940424516039",
+    "id": "2058894940424516039",
+    "text": "no one could have foreseen that the butlerian jihad will be catholic",
+    "raw_text": {
+      "text": "no one could have foreseen that the butlerian jihad will be catholic",
+      "display_text_range": [
+        0,
+        68
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "jeremylovesyall",
+      "url": "https://x.com/jeremylovesyall",
+      "id": "1099879785818292226",
+      "followers": 4433,
+      "following": 738,
+      "likes": 117722,
+      "media_count": 10659,
+      "name": "jeremy",
+      "description": "nah jk",
+      "raw_description": {
+        "text": "nah jk",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1099879785818292226/1773765551",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2033983947219341314/HX_3O-U6_200x200.jpg",
+      "joined": "Mon Feb 25 03:52:30 +0000 2019",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 255,
+    "retweets": 5887,
+    "likes": 63159,
+    "bookmarks": 3994,
+    "quotes": 317,
+    "created_at": "Mon May 25 12:56:20 +0000 2026",
+    "created_timestamp": 1779713780,
+    "views": 2048282,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/PopBase/status/2058874322727440610",
+      "id": "2058874322727440610",
+      "text": "Pope Leo XIV on AI:\n\n“Artificial intelligence needs to be disarmed. The word [disarmed] is strong I know, but deliberately chosen because this moment needs words capable of attracting attention, awakening consciences, and indicating paths forward for humanity.”",
+      "raw_text": {
+        "text": "Pope Leo XIV on AI:\n\n“Artificial intelligence needs to be disarmed. The word [disarmed] is strong I know, but deliberately chosen because this moment needs words capable of attracting attention, awakening consciences, and indicating paths forward for humanity.” https://t.co/h5zC2600Kl",
+        "display_text_range": [
+          0,
+          261
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              262,
+              285
+            ],
+            "id": "2058874318797336576",
+            "display": "pic.x.com/h5zC2600Kl",
+            "original": "https://t.co/h5zC2600Kl",
+            "replacement": "https://x.com/PopBase/status/2058874322727440610/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "PopBase",
+        "url": "https://x.com/PopBase",
+        "id": "1138458175663988738",
+        "followers": 7210444,
+        "following": 2684,
+        "likes": 3870,
+        "media_count": 77600,
+        "name": "Pop Base",
+        "description": "Pop Base is your best source for all pop culture related entertainment, news, award show coverage, chart updates, statistics and more. | email@popbase.tv",
+        "raw_description": {
+          "text": "Pop Base is your best source for all pop culture related entertainment, news, award show coverage, chart updates, statistics and more. | email@popbase.tv",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1138458175663988738/1585520513",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1268086791443230737/BRGz4AiW_200x200.jpg",
+        "joined": "Tue Jun 11 14:49:15 +0000 2019",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 943,
+      "retweets": 29452,
+      "likes": 231901,
+      "bookmarks": 9789,
+      "quotes": 2767,
+      "created_at": "Mon May 25 11:34:25 +0000 2026",
+      "created_timestamp": 1779708865,
+      "possibly_sensitive": false,
+      "views": 12017806,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2058874318797336576",
+            "url": "https://pbs.twimg.com/media/HJKXSNkW8AAAdUw.jpg?name=orig",
+            "width": 962,
+            "height": 721
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2058874318797336576",
+            "url": "https://pbs.twimg.com/media/HJKXSNkW8AAAdUw.jpg?name=orig",
+            "width": 962,
+            "height": 721
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for Android",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2058894940424516039"
+}

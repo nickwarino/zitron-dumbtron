@@ -1,0 +1,91 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sarahbmyers/status/2018771731297739072",
+    "id": "2018771731297739072",
+    "text": "I talked to @Marketplace yesterday about how AI offers companies an easy explanation to investors when they make layoffs - sounds great and innovative while covering up overspend: https://www.marketplace.org/story/2026/02/02/recent-layoffs-have-been-attributed-to-ai-is-that-reality",
+    "raw_text": {
+      "text": "I talked to @Marketplace yesterday about how AI offers companies an easy explanation to investors when they make layoffs - sounds great and innovative while covering up overspend: https://t.co/CpS22UG34Y",
+      "display_text_range": [
+        0,
+        203
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            12,
+            24
+          ],
+          "original": "Marketplace",
+          "id": "57741304"
+        },
+        {
+          "type": "url",
+          "indices": [
+            180,
+            203
+          ],
+          "original": "https://t.co/CpS22UG34Y",
+          "replacement": "https://www.marketplace.org/story/2026/02/02/recent-layoffs-have-been-attributed-to-ai-is-that-reality",
+          "display": "marketplace.org/story/2026/02/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sarahbmyers",
+      "url": "https://x.com/sarahbmyers",
+      "id": "19270171",
+      "followers": 5697,
+      "following": 1842,
+      "likes": 3775,
+      "media_count": 241,
+      "name": "Sarah Myers West",
+      "description": "Current: Co-Executive Director @AINowInstitute | Former: Senior Advisor on AI @FTC | She/her",
+      "raw_description": {
+        "text": "Current: Co-Executive Director @AINowInstitute | Former: Senior Advisor on AI @FTC | She/her",
+        "facets": []
+      },
+      "location": "New York, USA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/19270171/1633707579",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2030096709045346304/XOtk_7BH_200x200.jpg",
+      "joined": "Wed Jan 21 01:43:05 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 3,
+    "likes": 5,
+    "bookmarks": 4,
+    "quotes": 0,
+    "created_at": "Tue Feb 03 19:41:02 +0000 2026",
+    "created_timestamp": 1770147662,
+    "possibly_sensitive": false,
+    "views": 1697,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2018774054367633771"
+}

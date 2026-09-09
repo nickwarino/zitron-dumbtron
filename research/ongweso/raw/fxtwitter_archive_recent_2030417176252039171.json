@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DanielYergin/status/2030389580092846278",
+    "id": "2030389580092846278",
+    "text": "The war in Iran has caused the biggest disruption in oil production in history. Whether it becomes the long-feared “nightmare scenario” for energy markets (and the global economy) now depends on the duration of the conflict. My @FT column: https://www.ft.com/content/5a74c0f8-1cf2-4a6b-9339-a098fcbeb100",
+    "raw_text": {
+      "text": "The war in Iran has caused the biggest disruption in oil production in history. Whether it becomes the long-feared “nightmare scenario” for energy markets (and the global economy) now depends on the duration of the conflict. My @FT column: https://t.co/uKMsVXBCQY",
+      "display_text_range": [
+        0,
+        263
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            228,
+            231
+          ],
+          "original": "FT",
+          "id": "18949452"
+        },
+        {
+          "type": "url",
+          "indices": [
+            240,
+            263
+          ],
+          "original": "https://t.co/uKMsVXBCQY",
+          "replacement": "https://www.ft.com/content/5a74c0f8-1cf2-4a6b-9339-a098fcbeb100",
+          "display": "ft.com/content/5a74c0…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DanielYergin",
+      "url": "https://x.com/DanielYergin",
+      "id": "865732788",
+      "followers": 43748,
+      "following": 172,
+      "likes": 49,
+      "media_count": 191,
+      "name": "Daniel Yergin",
+      "description": "Author: The New Map: Energy, Climate & Clash of Nations - http://amzn.to/3hnySbC; The Quest; The Prize; Pulitzer Prize winner; Vice Chairman S&P Global",
+      "raw_description": {
+        "text": "Author: The New Map: Energy, Climate & Clash of Nations - https://t.co/tabM3AxibC; The Quest; The Prize; Pulitzer Prize winner; Vice Chairman S&P Global",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              58,
+              81
+            ],
+            "original": "https://t.co/tabM3AxibC",
+            "replacement": "http://amzn.to/3hnySbC",
+            "display": "amzn.to/3hnySbC"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/865732788/1631651939",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2689270291/bdc05aa000dec62fc12d7b6afdb269dd_200x200.jpeg",
+      "joined": "Sun Oct 07 04:10:39 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "http://danielyergin.com/",
+        "display_url": "danielyergin.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 25,
+    "retweets": 310,
+    "likes": 715,
+    "bookmarks": 216,
+    "quotes": 18,
+    "created_at": "Sat Mar 07 21:06:13 +0000 2026",
+    "created_timestamp": 1772917573,
+    "possibly_sensitive": false,
+    "views": 99898,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.ft.com/content/5a74c0f8-1cf2-4a6b-9339-a098fcbeb100",
+      "title": "Is the nightmare scenario for global energy here?",
+      "description": "The Iran crisis is unfolding in a world in which oil and gas supplies are more diversified than in previous decades",
+      "domain": "www.ft.com",
+      "image": {
+        "width": 700,
+        "height": 367,
+        "url": "https://pbs.twimg.com/card_img/2095157565076144129/lWzZt4Vh?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2030417176252039171"
+}

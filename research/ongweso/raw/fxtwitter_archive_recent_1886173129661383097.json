@@ -1,0 +1,114 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ettingermentum/status/1885831405818524044",
+    "id": "1885831405818524044",
+    "text": "State sanctioned #DarkWoke",
+    "raw_text": {
+      "text": "State sanctioned #DarkWoke https://t.co/myDx5hQYpt",
+      "display_text_range": [
+        0,
+        26
+      ],
+      "facets": [
+        {
+          "type": "hashtag",
+          "indices": [
+            17,
+            26
+          ],
+          "original": "DarkWoke"
+        },
+        {
+          "type": "media",
+          "indices": [
+            27,
+            50
+          ],
+          "id": "1885831399564873728",
+          "display": "pic.x.com/myDx5hQYpt",
+          "original": "https://t.co/myDx5hQYpt",
+          "replacement": "https://x.com/ettingermentum/status/1885831405818524044/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ettingermentum",
+      "url": "https://x.com/ettingermentum",
+      "id": "1597095177801318401",
+      "followers": 112003,
+      "following": 2319,
+      "likes": 196496,
+      "media_count": 11680,
+      "name": "ettingermentum",
+      "description": "Bush lied people died @roomcguire❤️",
+      "raw_description": {
+        "text": "Bush lied people died @roomcguire❤️",
+        "facets": []
+      },
+      "location": "Georgia",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1597095177801318401/1732689562",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1722708680737734656/kiRbw0K5_200x200.jpg",
+      "joined": "Mon Nov 28 05:09:22 +0000 2022",
+      "protected": false,
+      "website": {
+        "url": "http://www.ettingermentum.news",
+        "display_url": "ettingermentum.news"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 62,
+    "retweets": 746,
+    "likes": 16044,
+    "bookmarks": 693,
+    "quotes": 141,
+    "created_at": "Sat Feb 01 23:23:38 +0000 2025",
+    "created_timestamp": 1738452218,
+    "possibly_sensitive": false,
+    "views": 498946,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1885831399564873728",
+          "url": "https://pbs.twimg.com/media/GivRqpVXkAAhnTM.jpg?name=orig",
+          "width": 970,
+          "height": 370
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1885831399564873728",
+          "url": "https://pbs.twimg.com/media/GivRqpVXkAAhnTM.jpg?name=orig",
+          "width": 970,
+          "height": 370
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1886173129661383097"
+}

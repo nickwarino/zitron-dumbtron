@@ -1,0 +1,152 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/AINowInstitute/status/1882177937560199174",
+    "id": "1882177937560199174",
+    "text": "In partnership with @datasociety, we’re excited to host a fireside chat and mixer on the business model of generative AI and its impacts on workers.\n\nJoin AI Now's reporter in residence @bcmerchant, along with @cariatidaa @bigblackjacobin, in SF on 1/28: https://data-society.typeform.com/ds-ainow-mixer",
+    "raw_text": {
+      "text": "In partnership with @datasociety, we’re excited to host a fireside chat and mixer on the business model of generative AI and its impacts on workers.\n\nJoin AI Now's reporter in residence @bcmerchant, along with @cariatidaa @bigblackjacobin, in SF on 1/28: https://t.co/ISw1SpIB3H https://t.co/OhWgANQgif",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            20,
+            32
+          ],
+          "original": "datasociety",
+          "id": "1894231788"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            186,
+            197
+          ],
+          "original": "bcmerchant",
+          "id": "15934978"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            210,
+            221
+          ],
+          "original": "cariatidaa",
+          "id": "1869942978"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            222,
+            238
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "url",
+          "indices": [
+            255,
+            278
+          ],
+          "original": "https://t.co/ISw1SpIB3H",
+          "replacement": "https://data-society.typeform.com/ds-ainow-mixer",
+          "display": "data-society.typeform.com/ds-ainow-mixer"
+        },
+        {
+          "type": "media",
+          "indices": [
+            279,
+            302
+          ],
+          "id": "1882177912155090944",
+          "display": "pic.x.com/OhWgANQgif",
+          "original": "https://t.co/OhWgANQgif",
+          "replacement": "https://x.com/AINowInstitute/status/1882177937560199174/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "AINowInstitute",
+      "url": "https://x.com/AINowInstitute",
+      "id": "840618056678293504",
+      "followers": 58576,
+      "following": 1004,
+      "likes": 2369,
+      "media_count": 347,
+      "name": "AI Now Institute",
+      "description": "The AI Now Institute produces diagnosis and actionable policy research on artificial intelligence.",
+      "raw_description": {
+        "text": "The AI Now Institute produces diagnosis and actionable policy research on artificial intelligence.",
+        "facets": []
+      },
+      "location": "New York City",
+      "banner_url": "https://pbs.twimg.com/profile_banners/840618056678293504/1682517593",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1645754376495984640/lnoCLpwF_200x200.jpg",
+      "joined": "Sat Mar 11 17:38:57 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://ainowinstitute.org/",
+        "display_url": "ainowinstitute.org"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 16,
+    "likes": 38,
+    "bookmarks": 10,
+    "quotes": 2,
+    "created_at": "Wed Jan 22 21:26:04 +0000 2025",
+    "created_timestamp": 1737581164,
+    "possibly_sensitive": false,
+    "views": 10233,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1882177912155090944",
+          "url": "https://pbs.twimg.com/media/Gh7W1sIXMAAYy83.jpg?name=orig",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1882177912155090944",
+          "url": "https://pbs.twimg.com/media/Gh7W1sIXMAAYy83.jpg?name=orig",
+          "width": 1600,
+          "height": 900
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1884375168220266807"
+}

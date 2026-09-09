@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/maxwelltani/status/1894758974039461984",
+    "id": "1894758974039461984",
+    "text": "New: Jeff Bezos emails staff at the Washington Post announcing that the Post opinion pages going forward are largely going to focus on personal liberties and free markets. Current opinion section editor David Shipley is out.",
+    "raw_text": {
+      "text": "New: Jeff Bezos emails staff at the Washington Post announcing that the Post opinion pages going forward are largely going to focus on personal liberties and free markets. Current opinion section editor David Shipley is out. https://t.co/rO26j20anf",
+      "display_text_range": [
+        0,
+        224
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            225,
+            248
+          ],
+          "id": "1894758969245114368",
+          "display": "pic.x.com/rO26j20anf",
+          "original": "https://t.co/rO26j20anf",
+          "replacement": "https://x.com/maxwelltani/status/1894758974039461984/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            225,
+            248
+          ],
+          "id": "1894758969228267520",
+          "display": "pic.x.com/rO26j20anf",
+          "original": "https://t.co/rO26j20anf",
+          "replacement": "https://x.com/maxwelltani/status/1894758974039461984/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "maxwelltani",
+      "url": "https://x.com/maxwelltani",
+      "id": "2381386813",
+      "followers": 58849,
+      "following": 6036,
+      "likes": 106690,
+      "media_count": 4406,
+      "name": "Max Tani",
+      "description": "media editor max@semafor.com",
+      "raw_description": {
+        "text": "media editor max@semafor.com",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1582735975435931654/1f0359K7_200x200.jpg",
+      "joined": "Mon Mar 10 02:27:04 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "http://semafor.com/author/m-tani",
+        "display_url": "semafor.com/author/m-tani"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 78,
+    "retweets": 386,
+    "likes": 1313,
+    "bookmarks": 296,
+    "quotes": 244,
+    "created_at": "Wed Feb 26 14:38:36 +0000 2025",
+    "created_timestamp": 1740580716,
+    "possibly_sensitive": false,
+    "views": 473220,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1894758969245114368",
+          "url": "https://pbs.twimg.com/media/GkuJPmDXIAApklQ.jpg?name=orig",
+          "width": 1170,
+          "height": 1042
+        },
+        {
+          "type": "photo",
+          "id": "1894758969228267520",
+          "url": "https://pbs.twimg.com/media/GkuJPl_WEAAtnnp.jpg?name=orig",
+          "width": 1170,
+          "height": 1737
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1894758969245114368",
+          "url": "https://pbs.twimg.com/media/GkuJPmDXIAApklQ.jpg?name=orig",
+          "width": 1170,
+          "height": 1042
+        },
+        {
+          "type": "photo",
+          "id": "1894758969228267520",
+          "url": "https://pbs.twimg.com/media/GkuJPl_WEAAtnnp.jpg?name=orig",
+          "width": 1170,
+          "height": 1737
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1894758974039461984/GkuJPmDXIAApklQ/GkuJPl_WEAAtnnp",
+          "webp": "https://mosaic.fxtwitter.com/webp/1894758974039461984/GkuJPmDXIAApklQ/GkuJPl_WEAAtnnp"
+        }
+      }
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1894761791848112548"
+}

@@ -1,0 +1,94 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/matthewstoller/status/1800264665781670267",
+    "id": "1800264665781670267",
+    "text": "This guy Jonathan Jacobson was a partner at the Wilson Sonsini antitrust practice that enabled sexual predation and abuses of power by Google's key lobbyist and his response of the exposure is to blame the journalist who wrote about the conduct.\n\nThese people are monsters.",
+    "raw_text": {
+      "text": "This guy Jonathan Jacobson was a partner at the Wilson Sonsini antitrust practice that enabled sexual predation and abuses of power by Google's key lobbyist and his response of the exposure is to blame the journalist who wrote about the conduct.\n\nThese people are monsters.",
+      "display_text_range": [
+        0,
+        273
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "matthewstoller",
+      "url": "https://x.com/matthewstoller",
+      "id": "2030711",
+      "followers": 163824,
+      "following": 2596,
+      "likes": 9777,
+      "media_count": 7432,
+      "name": "Matt Stoller",
+      "description": "Opinions my own\n\nWriter for BIG: https://www.thebignewsletter.com/\nCo-host, Organized Money: https://www.organizedmoney.fm/\nResearcher at AELP",
+      "raw_description": {
+        "text": "Opinions my own\n\nWriter for BIG: https://t.co/8QDW3bGtIv\nCo-host, Organized Money: https://t.co/nyRbG31qns\nResearcher at AELP",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              33,
+              56
+            ],
+            "original": "https://t.co/8QDW3bGtIv",
+            "replacement": "https://www.thebignewsletter.com/",
+            "display": "thebignewsletter.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              83,
+              106
+            ],
+            "original": "https://t.co/nyRbG31qns",
+            "replacement": "https://www.organizedmoney.fm/",
+            "display": "organizedmoney.fm"
+          }
+        ]
+      },
+      "location": "Washington, DC",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1274443690480631809/tphZ0U99_200x200.jpg",
+      "joined": "Fri Mar 23 17:05:29 +0000 2007",
+      "protected": false,
+      "website": {
+        "url": "https://mattstoller.com",
+        "display_url": "mattstoller.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 15,
+    "likes": 85,
+    "bookmarks": 4,
+    "quotes": 0,
+    "created_at": "Mon Jun 10 20:31:58 +0000 2024",
+    "created_timestamp": 1718051518,
+    "views": 20254,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1800295525843177504"
+}

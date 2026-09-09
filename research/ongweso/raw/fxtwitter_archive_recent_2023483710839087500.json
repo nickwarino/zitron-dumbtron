@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jmailarchive/status/2023481324791898540",
+    "id": "2023481324791898540",
+    "text": "You can now mark documents for unredaction in Jmail's UI. The DOJ has redacted the names of many perpetrators in the Epstein case alongside the victims. Jmail believes we should call for the unredaction of documents containing incriminating evidence against those who conspired with Epstein or otherwise engaged in illegal activity.",
+    "raw_text": {
+      "text": "You can now mark documents for unredaction in Jmail's UI. The DOJ has redacted the names of many perpetrators in the Epstein case alongside the victims. Jmail believes we should call for the unredaction of documents containing incriminating evidence against those who conspired with Epstein or otherwise engaged in illegal activity.",
+      "display_text_range": [
+        0,
+        332
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            278,
+            301
+          ],
+          "id": "2023477008098078720",
+          "display": "pic.x.com/sbhDfJaFDh",
+          "original": "https://t.co/sbhDfJaFDh",
+          "replacement": "https://x.com/jmailarchive/status/2023481324791898540/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jmailarchive",
+      "url": "https://x.com/jmailarchive",
+      "id": "2018820828855754752",
+      "followers": 141248,
+      "following": 166,
+      "likes": 599,
+      "media_count": 63,
+      "name": "Jmail",
+      "description": "Official account for the Jmail suite, an interactive archive tracking the Jeffrey Epstein scandal",
+      "raw_description": {
+        "text": "Official account for the Jmail suite, an interactive archive tracking the Jeffrey Epstein scandal",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2018820828855754752/1770162717",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2018835320717111296/A0GkhPvE_200x200.jpg",
+      "joined": "Tue Feb 03 22:56:27 +0000 2026",
+      "protected": false,
+      "website": {
+        "url": "https://jmail.world",
+        "display_url": "jmail.world"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 29,
+    "retweets": 471,
+    "likes": 2496,
+    "bookmarks": 281,
+    "quotes": 19,
+    "created_at": "Mon Feb 16 19:35:16 +0000 2026",
+    "created_timestamp": 1771270516,
+    "possibly_sensitive": false,
+    "views": 143248,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2023477008098078720",
+          "url": "https://pbs.twimg.com/media/HBTVnjbbMAAXBBl.jpg?name=orig",
+          "width": 1616,
+          "height": 684
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2023477008098078720",
+          "url": "https://pbs.twimg.com/media/HBTVnjbbMAAXBBl.jpg?name=orig",
+          "width": 1616,
+          "height": 684
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2023483710839087500"
+}

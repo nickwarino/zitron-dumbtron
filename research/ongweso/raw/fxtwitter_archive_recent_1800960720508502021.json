@@ -1,0 +1,156 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1800960720508502021",
+    "id": "1800960720508502021",
+    "text": "This issue is absolutely phenomenal, every single piece a must-read and today we get yet another one",
+    "raw_text": {
+      "text": "This issue is absolutely phenomenal, every single piece a must-read and today we get yet another one",
+      "display_text_range": [
+        0,
+        100
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 17,
+    "likes": 69,
+    "bookmarks": 9,
+    "quotes": 0,
+    "created_at": "Wed Jun 12 18:37:50 +0000 2024",
+    "created_timestamp": 1718217470,
+    "views": 14582,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/dorajfacundo/status/1800885443325813171",
+      "id": "1800885443325813171",
+      "text": "My contribution to @TheProspect's special issue on pricing looks at how junk fees, price fixing, shrinkflation, tech-enabled surges, personalization and data collection strategies all come together inside the grocery store.\n\nhttps://prospect.org/economy/2024-06-12-war-in-the-aisles/",
+      "raw_text": {
+        "text": "My contribution to @TheProspect's special issue on pricing looks at how junk fees, price fixing, shrinkflation, tech-enabled surges, personalization and data collection strategies all come together inside the grocery store.\n\nhttps://t.co/gZ4TJBTwo8",
+        "display_text_range": [
+          0,
+          248
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              19,
+              31
+            ],
+            "original": "TheProspect",
+            "id": "15949696"
+          },
+          {
+            "type": "url",
+            "indices": [
+              225,
+              248
+            ],
+            "original": "https://t.co/gZ4TJBTwo8",
+            "replacement": "https://prospect.org/economy/2024-06-12-war-in-the-aisles/",
+            "display": "prospect.org/economy/2024-0…"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "dorajfacundo",
+        "url": "https://x.com/dorajfacundo",
+        "id": "634102696",
+        "followers": 3065,
+        "following": 2588,
+        "likes": 125439,
+        "media_count": 3277,
+        "name": "Jarod Facundo",
+        "description": "My feed. Nobody else’s.",
+        "raw_description": {
+          "text": "My feed. Nobody else’s.",
+          "facets": []
+        },
+        "location": "New York, NY",
+        "banner_url": "https://pbs.twimg.com/profile_banners/634102696/1768320263",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2055833879164964864/41q5AI9b_200x200.jpg",
+        "joined": "Thu Jul 12 22:30:59 +0000 2012",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 1,
+      "retweets": 65,
+      "likes": 146,
+      "bookmarks": 58,
+      "quotes": 5,
+      "created_at": "Wed Jun 12 13:38:43 +0000 2024",
+      "created_timestamp": 1718199523,
+      "possibly_sensitive": false,
+      "views": 42073,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "card": {
+        "url": "https://prospect.org/economy/2024-06-12-war-in-the-aisles/",
+        "title": "War in the Aisles - The American Prospect",
+        "description": "Monopolies across the grocery supply chain squeeze consumers and small-business owners alike. Big Data will only entrench those dynamics further.",
+        "domain": "prospect.org",
+        "image": {
+          "width": 800,
+          "height": 419,
+          "url": "https://pbs.twimg.com/card_img/2097482018011435009/sDLROQfa?format=jpg&name=800x419"
+        }
+      },
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1800960720508502021"
+}

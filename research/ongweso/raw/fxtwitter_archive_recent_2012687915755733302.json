@@ -1,0 +1,300 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/tomwarren/status/2012295849678602610",
+    "id": "2012295849678602610",
+    "text": "\"I kind of think of ads as like a last resort for us as a business model,\" - Sam Altman, October 2024",
+    "raw_text": {
+      "text": "\"I kind of think of ads as like a last resort for us as a business model,\" - Sam Altman, October 2024 https://t.co/dw2ywE1pYi",
+      "display_text_range": [
+        0,
+        101
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            102,
+            125
+          ],
+          "id": "2012295283577704448",
+          "display": "pic.x.com/dw2ywE1pYi",
+          "original": "https://t.co/dw2ywE1pYi",
+          "replacement": "https://x.com/tomwarren/status/2012295849678602610/video/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "tomwarren",
+      "url": "https://x.com/tomwarren",
+      "id": "12273252",
+      "followers": 592098,
+      "following": 1939,
+      "likes": 7185,
+      "media_count": 14476,
+      "name": "Tom Warren",
+      "description": "Senior Correspondent @verge ║ Sign up to Notepad, my newsletter on Microsoft's big bets at http://theverge.com/notepad ║ Tips? Msg on Signal app: tomwarren.01",
+      "raw_description": {
+        "text": "Senior Correspondent @verge ║ Sign up to Notepad, my newsletter on Microsoft's big bets at https://t.co/KqkAib2CKP ║ Tips? Msg on Signal app: tomwarren.01",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              91,
+              114
+            ],
+            "original": "https://t.co/KqkAib2CKP",
+            "replacement": "http://theverge.com/notepad",
+            "display": "theverge.com/notepad"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/12273252/1715810650",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1601147760673267712/pGbRSFcP_200x200.jpg",
+      "joined": "Tue Jan 15 14:42:09 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://tomwarren.co.uk",
+        "display_url": "tomwarren.co.uk"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 755,
+    "retweets": 6318,
+    "likes": 75609,
+    "bookmarks": 5094,
+    "quotes": 515,
+    "created_at": "Fri Jan 16 22:48:11 +0000 2026",
+    "created_timestamp": 1768603691,
+    "possibly_sensitive": false,
+    "views": 5363427,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "id": "2012295283577704448",
+          "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/1920x1080/qT-6YLn_Xf4ce2xo.mp4?tag=16",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2012295283577704448/img/kNY_EVrVqF3Ai24j.jpg",
+          "duration": 14.333,
+          "width": 1920,
+          "height": 1080,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/pl/vaflkhe6OXG1F81l.m3u8?tag=16&v=6b2",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/480x270/xWn_Ujv7eTqOw4CR.mp4?tag=16",
+              "bitrate": 288000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/640x360/-6TOYjNkXyZFckXm.mp4?tag=16",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/1280x720/iV2e2qr1E0QIHYmC.mp4?tag=16",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/1920x1080/qT-6YLn_Xf4ce2xo.mp4?tag=16",
+              "bitrate": 10368000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/pl/vaflkhe6OXG1F81l.m3u8?tag=16&v=6b2",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/480x270/xWn_Ujv7eTqOw4CR.mp4?tag=16",
+              "bitrate": 288000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/640x360/-6TOYjNkXyZFckXm.mp4?tag=16",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/1280x720/iV2e2qr1E0QIHYmC.mp4?tag=16",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/1920x1080/qT-6YLn_Xf4ce2xo.mp4?tag=16",
+              "bitrate": 10368000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "2012295283577704448",
+          "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/1920x1080/qT-6YLn_Xf4ce2xo.mp4?tag=16",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2012295283577704448/img/kNY_EVrVqF3Ai24j.jpg",
+          "duration": 14.333,
+          "width": 1920,
+          "height": 1080,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/pl/vaflkhe6OXG1F81l.m3u8?tag=16&v=6b2",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/480x270/xWn_Ujv7eTqOw4CR.mp4?tag=16",
+              "bitrate": 288000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/640x360/-6TOYjNkXyZFckXm.mp4?tag=16",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/1280x720/iV2e2qr1E0QIHYmC.mp4?tag=16",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/1920x1080/qT-6YLn_Xf4ce2xo.mp4?tag=16",
+              "bitrate": 10368000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/pl/vaflkhe6OXG1F81l.m3u8?tag=16&v=6b2",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/480x270/xWn_Ujv7eTqOw4CR.mp4?tag=16",
+              "bitrate": 288000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/640x360/-6TOYjNkXyZFckXm.mp4?tag=16",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/1280x720/iV2e2qr1E0QIHYmC.mp4?tag=16",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2012295283577704448/vid/avc1/1920x1080/qT-6YLn_Xf4ce2xo.mp4?tag=16",
+              "bitrate": 10368000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/sama/status/2012253252771824074",
+      "id": "2012253252771824074",
+      "text": "We are starting to test ads in ChatGPT free and Go (new $8/month option) tiers.\n\nHere are our principles. Most importantly, we will not accept money to influence the answer ChatGPT gives you, and we keep your conversations private from advertisers.\n\nIt is clear to us that a lot of people want to use a lot of AI and don't want to pay, so we are are hopeful a business model like this can work.\n\n(An example of ads I like are on Instagram, where I've found stuff I like that I otherwise never would have. We will try to make ads ever more useful to users.)",
+      "raw_text": {
+        "text": "We are starting to test ads in ChatGPT free and Go (new $8/month option) tiers.\n\nHere are our principles. Most importantly, we will not accept money to influence the answer ChatGPT gives you, and we keep your conversations private from advertisers.\n\nIt is clear to us that a lot of people want to use a lot of AI and don't want to pay, so we are are hopeful a business model like this can work.\n\n(An example of ads I like are on Instagram, where I've found stuff I like that I otherwise never would have. We will try to make ads ever more useful to users.)",
+        "display_text_range": [
+          0,
+          556
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "sama",
+        "url": "https://x.com/sama",
+        "id": "1605",
+        "followers": 6157695,
+        "following": 1030,
+        "likes": 1019,
+        "media_count": 394,
+        "name": "Sam Altman",
+        "description": "The mission of OpenAI to ensure that AGI benefits all of humanity",
+        "raw_description": {
+          "text": "The mission of OpenAI to ensure that AGI benefits all of humanity",
+          "facets": []
+        },
+        "location": "SF",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+        "joined": "Sun Jul 16 22:01:55 +0000 2006",
+        "protected": false,
+        "website": {
+          "url": "http://blog.samaltman.com",
+          "display_url": "blog.samaltman.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 4647,
+      "retweets": 870,
+      "likes": 9806,
+      "bookmarks": 3152,
+      "quotes": 2132,
+      "created_at": "Fri Jan 16 19:58:55 +0000 2026",
+      "created_timestamp": 1768593535,
+      "views": 13166618,
+      "is_note_tweet": true,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "TweetDeck Web App",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2012687915755733302"
+}

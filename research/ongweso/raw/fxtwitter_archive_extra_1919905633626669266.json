@@ -1,0 +1,114 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/AssalRad/status/1919840226706653568",
+    "id": "1919840226706653568",
+    "text": "Financial Times Editorial Board 👏🏽\n\nEvery Western outlet should be saying the same.",
+    "raw_text": {
+      "text": "Financial Times Editorial Board 👏🏽\n\nEvery Western outlet should be saying the same. https://t.co/nvzXzAcGux",
+      "display_text_range": [
+        0,
+        83
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            84,
+            107
+          ],
+          "id": "1919840223636361216",
+          "display": "pic.x.com/nvzXzAcGux",
+          "original": "https://t.co/nvzXzAcGux",
+          "replacement": "https://x.com/AssalRad/status/1919840226706653568/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "AssalRad",
+      "url": "https://x.com/AssalRad",
+      "id": "1094276372044800000",
+      "followers": 187737,
+      "following": 1831,
+      "likes": 65164,
+      "media_count": 7894,
+      "name": "Assal Rad",
+      "description": "PhD MidEast History • Fellow @ArabCenterWDC •✍🏽Don’t Say Palestine: How the Media Manufactured Consent for Genocide (Vintage: https://tinyurl.com/assalradbook)",
+      "raw_description": {
+        "text": "PhD MidEast History • Fellow @ArabCenterWDC •✍🏽Don’t Say Palestine: How the Media Manufactured Consent for Genocide (Vintage: https://t.co/ZTGXGYEfmq)",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              126,
+              149
+            ],
+            "original": "https://t.co/ZTGXGYEfmq",
+            "replacement": "https://tinyurl.com/assalradbook",
+            "display": "tinyurl.com/assalradbook"
+          }
+        ]
+      },
+      "location": "California, USA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1094276372044800000/1784567581",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2048853574848032768/fguFbvTU_200x200.jpg",
+      "joined": "Sat Feb 09 16:46:32 +0000 2019",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 288,
+    "retweets": 4736,
+    "likes": 15196,
+    "bookmarks": 700,
+    "quotes": 188,
+    "created_at": "Tue May 06 19:42:33 +0000 2025",
+    "created_timestamp": 1746560553,
+    "possibly_sensitive": false,
+    "views": 684081,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1919840223636361216",
+          "url": "https://pbs.twimg.com/media/GqSkgvtaEAAQPcz.jpg?name=orig",
+          "width": 1263,
+          "height": 930
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1919840223636361216",
+          "url": "https://pbs.twimg.com/media/GqSkgvtaEAAQPcz.jpg?name=orig",
+          "width": 1263,
+          "height": 930
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1919905633626669266"
+}

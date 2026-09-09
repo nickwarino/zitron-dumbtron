@@ -1,0 +1,101 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/owenslindsay1/status/1801282610183758195",
+    "id": "1801282610183758195",
+    "text": "Since @mattyglesias devoted his full column to attacking our new issue of @TheProspect, me, and my org @Groundwork, a few responses. 1) a lot of his column is a straw man. The issue is called “how pricing works” bc it is indeed about how * pricing * works, a micro phenomenon. 1/6",
+    "raw_text": {
+      "text": "Since @mattyglesias devoted his full column to attacking our new issue of @TheProspect, me, and my org @Groundwork, a few responses. 1) a lot of his column is a straw man. The issue is called “how pricing works” bc it is indeed about how * pricing * works, a micro phenomenon. 1/6",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            6,
+            19
+          ],
+          "original": "mattyglesias",
+          "id": "15446531"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            74,
+            86
+          ],
+          "original": "TheProspect",
+          "id": "15949696"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            103,
+            114
+          ],
+          "original": "Groundwork",
+          "id": "1112830424844255236"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "owenslindsay1",
+      "url": "https://x.com/owenslindsay1",
+      "id": "2815373552",
+      "followers": 21233,
+      "following": 2322,
+      "likes": 10595,
+      "media_count": 139,
+      "name": "Lindsay Owens",
+      "description": "Executive Director @Groundwork. We are the economy. Formerly @SenWarren/@Keithellison/@RepJayapal/ @FlyingWithSara. Nashville's home.",
+      "raw_description": {
+        "text": "Executive Director @Groundwork. We are the economy. Formerly @SenWarren/@Keithellison/@RepJayapal/ @FlyingWithSara. Nashville's home.",
+        "facets": []
+      },
+      "location": "Washington, D.C. ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2815373552/1649116463",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2054509485805252608/TsSgUIRI_200x200.jpg",
+      "joined": "Wed Sep 17 18:07:29 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "http://groundworkcollaborative.org",
+        "display_url": "groundworkcollaborative.org"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 6,
+    "retweets": 71,
+    "likes": 455,
+    "bookmarks": 74,
+    "quotes": 4,
+    "created_at": "Thu Jun 13 15:56:55 +0000 2024",
+    "created_timestamp": 1718294215,
+    "views": 111595,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1801330269552566701"
+}

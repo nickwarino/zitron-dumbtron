@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/rozina_ali/status/2037169223294665037",
+    "id": "2037169223294665037",
+    "text": "Thrilled to announce my book, SEASONS OF FURY, will be out on August 25. Based on years of reporting and archival research, this book is a narrative history that follows four families to trace the rise of Islamophobia in the US\n\nYou can pre-order here: https://www.penguinrandomhouse.com/books/672414/seasons-of-fury-by-rozina-ali/",
+    "raw_text": {
+      "text": "Thrilled to announce my book, SEASONS OF FURY, will be out on August 25. Based on years of reporting and archival research, this book is a narrative history that follows four families to trace the rise of Islamophobia in the US\n\nYou can pre-order here: https://t.co/5JHCozCOsa https://t.co/QAWI9s1uBM",
+      "display_text_range": [
+        0,
+        276
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            253,
+            276
+          ],
+          "original": "https://t.co/5JHCozCOsa",
+          "replacement": "https://www.penguinrandomhouse.com/books/672414/seasons-of-fury-by-rozina-ali/",
+          "display": "penguinrandomhouse.com/books/672414/s…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            277,
+            300
+          ],
+          "id": "2037169047893139456",
+          "display": "pic.x.com/QAWI9s1uBM",
+          "original": "https://t.co/QAWI9s1uBM",
+          "replacement": "https://x.com/rozina_ali/status/2037169223294665037/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "rozina_ali",
+      "url": "https://x.com/rozina_ali",
+      "id": "111474163",
+      "followers": 12149,
+      "following": 2742,
+      "likes": 11405,
+      "media_count": 226,
+      "name": "Rozina Ali",
+      "description": "@NYTmag Contributing writer. Author of SEASONS OF FURY, forthcoming from @crownpublishing on August 25, 2026.\nSignal: rozina.30",
+      "raw_description": {
+        "text": "@NYTmag Contributing writer. Author of SEASONS OF FURY, forthcoming from @crownpublishing on August 25, 2026.\nSignal: rozina.30",
+        "facets": []
+      },
+      "location": "New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/111474163/1774534060",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1855998750310707200/CTk664jq_200x200.jpg",
+      "joined": "Fri Feb 05 01:56:31 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://www.penguinrandomhouse.com/books/672414/seasons-of-fury-by-rozina-ali/",
+        "display_url": "penguinrandomhouse.com/books/672414/s…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 55,
+    "likes": 228,
+    "bookmarks": 50,
+    "quotes": 9,
+    "created_at": "Thu Mar 26 14:06:06 +0000 2026",
+    "created_timestamp": 1774533966,
+    "possibly_sensitive": false,
+    "views": 27306,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2037169047893139456",
+          "url": "https://pbs.twimg.com/media/HEV6dKcXYAAEZEm.jpg?name=orig",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2037169047893139456",
+          "url": "https://pbs.twimg.com/media/HEV6dKcXYAAEZEm.jpg?name=orig",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2037216901537919362"
+}

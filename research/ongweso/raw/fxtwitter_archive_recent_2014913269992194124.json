@@ -1,0 +1,137 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2014913269992194124",
+    "id": "2014913269992194124",
+    "text": "the real scandal is he’s going to get one cat, not two?",
+    "raw_text": {
+      "text": "the real scandal is he’s going to get one cat, not two?",
+      "display_text_range": [
+        0,
+        55
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 0,
+    "likes": 168,
+    "bookmarks": 3,
+    "quotes": 1,
+    "created_at": "Sat Jan 24 04:08:53 +0000 2026",
+    "created_timestamp": 1769227733,
+    "views": 14144,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/joeanuta/status/2014680192854176088",
+      "id": "2014680192854176088",
+      "text": ".@NYCMayor is undergoing seven months worth of allergy shots with the aim of getting a cat at the end of the cycle",
+      "raw_text": {
+        "text": ".@NYCMayor is undergoing seven months worth of allergy shots with the aim of getting a cat at the end of the cycle",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              1,
+              10
+            ],
+            "original": "NYCMayor",
+            "id": "19834403"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "joeanuta",
+        "url": "https://x.com/joeanuta",
+        "id": "31664542",
+        "followers": 7984,
+        "following": 2701,
+        "likes": 1456,
+        "media_count": 706,
+        "name": "Joe Anuta",
+        "description": "Covering City Hall for @politicony. Send tips to januta@politico.com",
+        "raw_description": {
+          "text": "Covering City Hall for @politicony. Send tips to januta@politico.com",
+          "facets": []
+        },
+        "location": "NYC",
+        "banner_url": "https://pbs.twimg.com/profile_banners/31664542/1673564690",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1460642919828889615/lrdPnOmn_200x200.jpg",
+        "joined": "Thu Apr 16 05:52:38 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "http://www.politico.com/states",
+          "display_url": "politico.com/states"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 85,
+      "retweets": 72,
+      "likes": 3191,
+      "bookmarks": 164,
+      "quotes": 109,
+      "created_at": "Fri Jan 23 12:42:43 +0000 2026",
+      "created_timestamp": 1769172163,
+      "views": 812941,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2014913269992194124"
+}

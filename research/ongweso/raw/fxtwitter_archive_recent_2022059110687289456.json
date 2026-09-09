@@ -1,0 +1,161 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2022059110687289456",
+    "id": "2022059110687289456",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/Pv6lFVK2l7",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2022059107071475713",
+          "display": "pic.x.com/Pv6lFVK2l7",
+          "original": "https://t.co/Pv6lFVK2l7",
+          "replacement": "https://x.com/bigblackjacobin/status/2022059110687289456/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 33,
+    "likes": 663,
+    "bookmarks": 8,
+    "quotes": 2,
+    "created_at": "Thu Feb 12 21:23:54 +0000 2026",
+    "created_timestamp": 1770931434,
+    "possibly_sensitive": false,
+    "views": 13049,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2022059107071475713",
+          "url": "https://pbs.twimg.com/media/HA_MC2fWwAEFgse.jpg?name=orig",
+          "width": 959,
+          "height": 789
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2022059107071475713",
+          "url": "https://pbs.twimg.com/media/HA_MC2fWwAEFgse.jpg?name=orig",
+          "width": 959,
+          "height": 789
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/zerohedge/status/2022011820173918549",
+      "id": "2022011820173918549",
+      "text": "*COINBASE: CUSTOMERS UNABLE TO BUY, SELL, TRANSFER AT THIS TIME\n\nof course",
+      "raw_text": {
+        "text": "*COINBASE: CUSTOMERS UNABLE TO BUY, SELL, TRANSFER AT THIS TIME\n\nof course",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "zerohedge",
+        "url": "https://x.com/zerohedge",
+        "id": "18856867",
+        "followers": 3380514,
+        "following": 968,
+        "likes": 61,
+        "media_count": 28538,
+        "name": "zerohedge",
+        "description": "",
+        "raw_description": {
+          "text": "",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/72647502/tyler_200x200.jpg",
+        "joined": "Sun Jan 11 04:08:58 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "https://zerohedge.com",
+          "display_url": "zerohedge.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 503,
+      "retweets": 754,
+      "likes": 8136,
+      "bookmarks": 236,
+      "quotes": 297,
+      "created_at": "Thu Feb 12 18:15:59 +0000 2026",
+      "created_timestamp": 1770920159,
+      "views": 895878,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2022059110687289456"
+}

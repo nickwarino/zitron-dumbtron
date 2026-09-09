@@ -1,0 +1,97 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/NathanLeamerDC/status/2012305812790669713",
+    "id": "2012305812790669713",
+    "text": "Also of note is former resident Ed Ongweso Jr. He makes clear that it is unacceptable to question AI skeptics.",
+    "raw_text": {
+      "text": "Also of note is former resident Ed Ongweso Jr. He makes clear that it is unacceptable to question AI skeptics. https://t.co/HD6T7cvo5h",
+      "display_text_range": [
+        0,
+        110
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            111,
+            134
+          ],
+          "id": "2012305629604442112",
+          "display": "pic.x.com/HD6T7cvo5h",
+          "original": "https://t.co/HD6T7cvo5h",
+          "replacement": "https://x.com/NathanLeamerDC/status/2012305812790669713/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "NathanLeamerDC",
+      "url": "https://x.com/NathanLeamerDC",
+      "id": "839072163894280193",
+      "followers": 5699,
+      "following": 1349,
+      "likes": 28906,
+      "media_count": 2116,
+      "name": "Nathan Leamer",
+      "description": "Suburban dad. Work at intersection of tech and public policy.",
+      "raw_description": {
+        "text": "Suburban dad. Work at intersection of tech and public policy.",
+        "facets": []
+      },
+      "location": "Alexandria, VA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/839072163894280193/1788204472",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2059721852985966594/LSrdsiXu_200x200.jpg",
+      "joined": "Tue Mar 07 11:16:07 +0000 2017",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 8,
+    "retweets": 2,
+    "likes": 7,
+    "bookmarks": 0,
+    "quotes": 2,
+    "created_at": "Fri Jan 16 23:27:47 +0000 2026",
+    "created_timestamp": 1768606067,
+    "possibly_sensitive": false,
+    "views": 14745,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "NathanLeamerDC",
+    "replying_to_status": "2012305809116454957",
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2012305629604442112",
+          "url": "https://pbs.twimg.com/media/G-0lTvgXcAAuxY5.png?name=orig",
+          "width": 591,
+          "height": 146
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2012305629604442112",
+          "url": "https://pbs.twimg.com/media/G-0lTvgXcAAuxY5.png?name=orig",
+          "width": 591,
+          "height": 146
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2012305812790669713"
+}

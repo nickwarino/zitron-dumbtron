@@ -1,0 +1,121 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TeresaWatanabe/status/1791132070015836627",
+    "id": "1791132070015836627",
+    "text": "Academic workers across @UofCalifornia authorize strike, alleging rights violated during protests. \n\nTheir aim: \"maximize chaos.\" Less than half vote (19,780 of 48k represented by @uaw_4811) but 79% of them authorized strike. via @jaweedkaleem @suhaunah https://bit.ly/3V3t6RO",
+    "raw_text": {
+      "text": "Academic workers across @UofCalifornia authorize strike, alleging rights violated during protests. \n\nTheir aim: \"maximize chaos.\" Less than half vote (19,780 of 48k represented by @uaw_4811) but 79% of them authorized strike. via @jaweedkaleem @suhaunah https://t.co/PdEfdH4UGr",
+      "display_text_range": [
+        0,
+        277
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            24,
+            38
+          ],
+          "original": "UofCalifornia",
+          "id": "89793645"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            180,
+            189
+          ],
+          "original": "uaw_4811",
+          "id": "77308676"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            230,
+            243
+          ],
+          "original": "jaweedkaleem",
+          "id": "14819030"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            244,
+            253
+          ],
+          "original": "suhaunah",
+          "id": "338890044"
+        },
+        {
+          "type": "url",
+          "indices": [
+            254,
+            277
+          ],
+          "original": "https://t.co/PdEfdH4UGr",
+          "replacement": "https://bit.ly/3V3t6RO",
+          "display": "bit.ly/3V3t6RO"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "TeresaWatanabe",
+      "url": "https://x.com/TeresaWatanabe",
+      "id": "612021842",
+      "followers": 9241,
+      "following": 1089,
+      "likes": 2501,
+      "media_count": 92,
+      "name": "Teresa Watanabe",
+      "description": "Journalist. @calfund storyteller. Formerly @latimes covering education/immigration/religion/ethnic communities/Japan/Asia biz. teresa.watanabe1@gmail.com",
+      "raw_description": {
+        "text": "Journalist. @calfund storyteller. Formerly @latimes covering education/immigration/religion/ethnic communities/Japan/Asia biz. teresa.watanabe1@gmail.com",
+        "facets": []
+      },
+      "location": "Los Angeles, CA",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1075673196697776128/xZB7CR5n_200x200.jpg",
+      "joined": "Mon Jun 18 21:40:44 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://www.latimes.com/la-bio-teresa-watanabe-staff.html",
+        "display_url": "latimes.com/la-bio-teresa-…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 28,
+    "likes": 65,
+    "bookmarks": 8,
+    "quotes": 0,
+    "created_at": "Thu May 16 15:42:17 +0000 2024",
+    "created_timestamp": 1715874137,
+    "possibly_sensitive": false,
+    "views": 8412,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1791136835013369926"
+}

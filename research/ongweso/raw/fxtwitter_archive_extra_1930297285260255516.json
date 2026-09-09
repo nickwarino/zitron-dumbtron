@@ -1,0 +1,406 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1930297285260255516",
+    "id": "1930297285260255516",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/sf93K1uI3j",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1192161118195765248",
+          "display": "pic.x.com/sf93K1uI3j",
+          "original": "https://t.co/sf93K1uI3j",
+          "replacement": "https://x.com/LostInFilm/status/1192161325125906434/video/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 25,
+    "likes": 173,
+    "bookmarks": 21,
+    "quotes": 1,
+    "created_at": "Wed Jun 04 16:15:10 +0000 2025",
+    "created_timestamp": 1749053710,
+    "possibly_sensitive": false,
+    "views": 8658,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "id": "1192161118195765248",
+          "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/vid/1268x720/UHnto0FJIhbkqXjU.mp4?tag=10",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1192161118195765248/pu/img/Z7b7Z6qfPB-oqpk-.jpg",
+          "duration": 27.461,
+          "width": 1298,
+          "height": 736,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/pl/c5wqPCCTvrS5Thci.m3u8?tag=10&v=f42",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/vid/476x270/ebKT_aWGr5aPXkN5.mp4?tag=10",
+              "bitrate": 256000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/vid/634x360/oSVkFZGrKEAsSktU.mp4?tag=10",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/vid/1268x720/UHnto0FJIhbkqXjU.mp4?tag=10",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": {
+            "screen_name": "LostInFilm",
+            "url": "https://x.com/LostInFilm",
+            "id": "421152159",
+            "followers": 521318,
+            "following": 138,
+            "likes": 21629,
+            "media_count": 15586,
+            "statuses": 25659,
+            "name": "Lost In Film",
+            "description": "Lost In Film is a visual platform that curates the best classic and contemporary cinema from around the world.",
+            "raw_description": {
+              "text": "Lost In Film is a visual platform that curates the best classic and contemporary cinema from around the world.",
+              "facets": []
+            },
+            "location": "hellolostinfilm@gmail.com",
+            "banner_url": "https://pbs.twimg.com/profile_banners/421152159/1682034163",
+            "avatar_url": "https://pbs.twimg.com/profile_images/1280540048023306240/JkBEqLil_normal.png",
+            "joined": "Fri Nov 25 15:32:19 +0000 2011",
+            "protected": false,
+            "website": {
+              "url": "http://instagram.com/_lostinfilm",
+              "display_url": "instagram.com/_lostinfilm"
+            },
+            "verification": {
+              "verified": true,
+              "verified_at": null,
+              "type": "individual"
+            },
+            "type": "profile"
+          },
+          "variants": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/pl/c5wqPCCTvrS5Thci.m3u8?tag=10&v=f42",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/vid/476x270/ebKT_aWGr5aPXkN5.mp4?tag=10",
+              "bitrate": 256000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/vid/634x360/oSVkFZGrKEAsSktU.mp4?tag=10",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/vid/1268x720/UHnto0FJIhbkqXjU.mp4?tag=10",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "1192161118195765248",
+          "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/vid/1268x720/UHnto0FJIhbkqXjU.mp4?tag=10",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1192161118195765248/pu/img/Z7b7Z6qfPB-oqpk-.jpg",
+          "duration": 27.461,
+          "width": 1298,
+          "height": 736,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/pl/c5wqPCCTvrS5Thci.m3u8?tag=10&v=f42",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/vid/476x270/ebKT_aWGr5aPXkN5.mp4?tag=10",
+              "bitrate": 256000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/vid/634x360/oSVkFZGrKEAsSktU.mp4?tag=10",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/vid/1268x720/UHnto0FJIhbkqXjU.mp4?tag=10",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": {
+            "screen_name": "LostInFilm",
+            "url": "https://x.com/LostInFilm",
+            "id": "421152159",
+            "followers": 521318,
+            "following": 138,
+            "likes": 21629,
+            "media_count": 15586,
+            "statuses": 25659,
+            "name": "Lost In Film",
+            "description": "Lost In Film is a visual platform that curates the best classic and contemporary cinema from around the world.",
+            "raw_description": {
+              "text": "Lost In Film is a visual platform that curates the best classic and contemporary cinema from around the world.",
+              "facets": []
+            },
+            "location": "hellolostinfilm@gmail.com",
+            "banner_url": "https://pbs.twimg.com/profile_banners/421152159/1682034163",
+            "avatar_url": "https://pbs.twimg.com/profile_images/1280540048023306240/JkBEqLil_normal.png",
+            "joined": "Fri Nov 25 15:32:19 +0000 2011",
+            "protected": false,
+            "website": {
+              "url": "http://instagram.com/_lostinfilm",
+              "display_url": "instagram.com/_lostinfilm"
+            },
+            "verification": {
+              "verified": true,
+              "verified_at": null,
+              "type": "individual"
+            },
+            "type": "profile"
+          },
+          "variants": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/pl/c5wqPCCTvrS5Thci.m3u8?tag=10&v=f42",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/vid/476x270/ebKT_aWGr5aPXkN5.mp4?tag=10",
+              "bitrate": 256000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/vid/634x360/oSVkFZGrKEAsSktU.mp4?tag=10",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1192161118195765248/pu/vid/1268x720/UHnto0FJIhbkqXjU.mp4?tag=10",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/vulture/status/1930266100652011970",
+      "id": "1930266100652011970",
+      "text": "The legendary filmmaker David Lynch was @nlyonne's neighbor. One day last year before he died, she asked him for his thoughts on AI.\n\nThis is what he said.",
+      "raw_text": {
+        "text": "The legendary filmmaker David Lynch was @nlyonne's neighbor. One day last year before he died, she asked him for his thoughts on AI.\n\nThis is what he said. https://t.co/ABMG8kuFQN",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              40,
+              48
+            ],
+            "original": "nlyonne",
+            "id": "1901546563"
+          },
+          {
+            "type": "media",
+            "indices": [
+              156,
+              179
+            ],
+            "id": "1930265794618773504",
+            "display": "pic.x.com/ABMG8kuFQN",
+            "original": "https://t.co/ABMG8kuFQN",
+            "replacement": "https://x.com/vulture/status/1930266100652011970/photo/1"
+          },
+          {
+            "type": "media",
+            "indices": [
+              156,
+              179
+            ],
+            "id": "1930265794648104960",
+            "display": "pic.x.com/ABMG8kuFQN",
+            "original": "https://t.co/ABMG8kuFQN",
+            "replacement": "https://x.com/vulture/status/1930266100652011970/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "vulture",
+        "url": "https://x.com/vulture",
+        "id": "24216951",
+        "followers": 553766,
+        "following": 1097,
+        "likes": 30010,
+        "media_count": 49129,
+        "name": "Vulture",
+        "description": "Devouring culture. \nGet Vulture's daily newsletter: http://nym.ag/39gtEv0",
+        "raw_description": {
+          "text": "Devouring culture. \nGet Vulture's daily newsletter: https://t.co/53G4SuuNKV",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                52,
+                75
+              ],
+              "original": "https://t.co/53G4SuuNKV",
+              "replacement": "http://nym.ag/39gtEv0",
+              "display": "nym.ag/39gtEv0"
+            }
+          ]
+        },
+        "location": "New York, NY",
+        "banner_url": "https://pbs.twimg.com/profile_banners/24216951/1651496760",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1544311347923587073/etnDEfMk_200x200.jpg",
+        "joined": "Fri Mar 13 18:04:12 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "http://vulture.com",
+          "display_url": "vulture.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "organization"
+        },
+        "avatar_color": null
+      },
+      "replies": 326,
+      "retweets": 90,
+      "likes": 1533,
+      "bookmarks": 635,
+      "quotes": 2075,
+      "created_at": "Wed Jun 04 14:11:15 +0000 2025",
+      "created_timestamp": 1749046275,
+      "possibly_sensitive": false,
+      "views": 6115148,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1930265794618773504",
+            "url": "https://pbs.twimg.com/media/Gsmug2JW0AANMVZ.jpg?name=orig",
+            "width": 3277,
+            "height": 4096
+          },
+          {
+            "type": "photo",
+            "id": "1930265794648104960",
+            "url": "https://pbs.twimg.com/media/Gsmug2QWYAA8UVp.jpg?name=orig",
+            "width": 2192,
+            "height": 3000
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1930265794618773504",
+            "url": "https://pbs.twimg.com/media/Gsmug2JW0AANMVZ.jpg?name=orig",
+            "width": 3277,
+            "height": 4096
+          },
+          {
+            "type": "photo",
+            "id": "1930265794648104960",
+            "url": "https://pbs.twimg.com/media/Gsmug2QWYAA8UVp.jpg?name=orig",
+            "width": 2192,
+            "height": 3000
+          }
+        ],
+        "mosaic": {
+          "type": "mosaic_photo",
+          "formats": {
+            "jpeg": "https://mosaic.fxtwitter.com/jpeg/1930266100652011970/Gsmug2JW0AANMVZ/Gsmug2QWYAA8UVp",
+            "webp": "https://mosaic.fxtwitter.com/webp/1930266100652011970/Gsmug2JW0AANMVZ/Gsmug2QWYAA8UVp"
+          }
+        }
+      },
+      "source": "Twitter Web App",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1930297285260255516"
+}

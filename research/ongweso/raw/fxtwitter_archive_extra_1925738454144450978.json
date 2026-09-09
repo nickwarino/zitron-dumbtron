@@ -1,0 +1,94 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/krishnanrohit/status/1925699398647882151",
+    "id": "1925699398647882151",
+    "text": "You have to admit it's kind of funny that the safest AI model now blackmails you",
+    "raw_text": {
+      "text": "You have to admit it's kind of funny that the safest AI model now blackmails you",
+      "display_text_range": [
+        0,
+        80
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "krishnanrohit",
+      "url": "https://x.com/krishnanrohit",
+      "id": "226576706",
+      "followers": 32597,
+      "following": 2356,
+      "likes": 125821,
+      "media_count": 5611,
+      "name": "rohit",
+      "description": "Essays: http://strangeloopcanon.com | \nBook: http://a.co/d/05yrfMzM | \nSenior Fellow @wharton |\nIn Stealth",
+      "raw_description": {
+        "text": "Essays: https://t.co/TbCaC6VaaM | \nBook: https://t.co/aykZirs43Y | \nSenior Fellow @wharton |\nIn Stealth",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              8,
+              31
+            ],
+            "original": "https://t.co/TbCaC6VaaM",
+            "replacement": "http://strangeloopcanon.com",
+            "display": "strangeloopcanon.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              41,
+              64
+            ],
+            "original": "https://t.co/aykZirs43Y",
+            "replacement": "http://a.co/d/05yrfMzM",
+            "display": "a.co/d/05yrfMzM"
+          }
+        ]
+      },
+      "location": "Bay Area",
+      "banner_url": "https://pbs.twimg.com/profile_banners/226576706/1775273072",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1752863538627149824/LOJXhBvu_200x200.jpg",
+      "joined": "Tue Dec 14 14:40:19 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "http://www.strangeloopcanon.com",
+        "display_url": "strangeloopcanon.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 9,
+    "retweets": 11,
+    "likes": 233,
+    "bookmarks": 15,
+    "quotes": 2,
+    "created_at": "Thu May 22 23:44:49 +0000 2025",
+    "created_timestamp": 1747957489,
+    "views": 14775,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for Android",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1925738454144450978"
+}

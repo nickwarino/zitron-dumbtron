@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jason_koebler/status/1919150501746126940",
+    "id": "1919150501746126940",
+    "text": "SCOOP: The Signal clone used by Trump admin that Mike Waltz was seen using in a cabinet meeting in has been hacked https://www.404media.co/the-signal-clone-the-trump-admin-uses-was-hacked/",
+    "raw_text": {
+      "text": "SCOOP: The Signal clone used by Trump admin that Mike Waltz was seen using in a cabinet meeting in has been hacked https://t.co/Hkx96IOugD",
+      "display_text_range": [
+        0,
+        138
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            115,
+            138
+          ],
+          "original": "https://t.co/Hkx96IOugD",
+          "replacement": "https://www.404media.co/the-signal-clone-the-trump-admin-uses-was-hacked/",
+          "display": "404media.co/the-signal-clo…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jason_koebler",
+      "url": "https://x.com/jason_koebler",
+      "id": "16714347",
+      "followers": 39201,
+      "following": 2419,
+      "likes": 9954,
+      "media_count": 1838,
+      "name": "Jason Koebler",
+      "description": "Journalist @404mediaco, former EIC @motherboard \n\nSignal: jason.404 // email: jason@404media.co",
+      "raw_description": {
+        "text": "Journalist @404mediaco, former EIC @motherboard \n\nSignal: jason.404 // email: jason@404media.co",
+        "facets": []
+      },
+      "location": "ESR",
+      "banner_url": "https://pbs.twimg.com/profile_banners/16714347/1426769115",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1279164101453910018/ucEvBBuW_200x200.jpg",
+      "joined": "Mon Oct 13 01:03:28 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.404media.co/",
+        "display_url": "404media.co"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 27,
+    "retweets": 556,
+    "likes": 1364,
+    "bookmarks": 135,
+    "quotes": 54,
+    "created_at": "Sun May 04 22:01:50 +0000 2025",
+    "created_timestamp": 1746396110,
+    "possibly_sensitive": false,
+    "views": 149965,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.404media.co/the-signal-clone-the-trump-admin-uses-was-hacked/",
+      "title": "The Signal Clone the Trump Admin Uses Was Hacked",
+      "description": "TeleMessage, a company that makes a modified version of Signal that archives messages for government agencies, was hacked.",
+      "domain": "www.404media.co",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095718019351597062/jKJXZbgq?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1919164314016952393"
+}

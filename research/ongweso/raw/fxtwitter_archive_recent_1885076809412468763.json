@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/KrystalWolfyAlt/status/1884596108648665438",
+    "id": "1884596108648665438",
+    "text": "The USA for some reason",
+    "raw_text": {
+      "text": "The USA for some reason https://t.co/JKQGOzvKmk",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            24,
+            47
+          ],
+          "id": "1884596106765410304",
+          "display": "pic.x.com/JKQGOzvKmk",
+          "original": "https://t.co/JKQGOzvKmk",
+          "replacement": "https://x.com/KrystalWolfyAlt/status/1884596108648665438/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "KrystalWolfyAlt",
+      "url": "https://x.com/KrystalWolfyAlt",
+      "id": "1546498453370552321",
+      "followers": 16467,
+      "following": 4845,
+      "likes": 90548,
+      "media_count": 7301,
+      "name": "Queen Liza🩷🤍💙",
+      "description": "shitposter, Queen of Woke 🏳️‍⚧️♀️ she/her\n\nworld's silliest puppygirl :3\n\nlibertarian socialist | feminist | pan | poly\n25",
+      "raw_description": {
+        "text": "shitposter, Queen of Woke 🏳️‍⚧️♀️ she/her\n\nworld's silliest puppygirl :3\n\nlibertarian socialist | feminist | pan | poly\n25",
+        "facets": []
+      },
+      "location": "Netherlands",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1546498453370552321/1716408926",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2005068353908445184/FwOMCwMu_200x200.jpg",
+      "joined": "Mon Jul 11 14:15:46 +0000 2022",
+      "protected": false,
+      "website": {
+        "url": "https://bsky.app/profile/krystalwolf.bsky.social",
+        "display_url": "bsky.app/profile/krysta…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 56,
+    "retweets": 2004,
+    "likes": 37949,
+    "bookmarks": 1488,
+    "quotes": 50,
+    "created_at": "Wed Jan 29 13:35:01 +0000 2025",
+    "created_timestamp": 1738157701,
+    "possibly_sensitive": false,
+    "views": 484517,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1884596106765410304",
+          "url": "https://pbs.twimg.com/media/GiduLJDWIAA58gE.jpg?name=orig",
+          "width": 1200,
+          "height": 1046
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1884596106765410304",
+          "url": "https://pbs.twimg.com/media/GiduLJDWIAA58gE.jpg?name=orig",
+          "width": 1200,
+          "height": 1046
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1885076809412468763"
+}

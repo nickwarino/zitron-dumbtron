@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/metaplexmovies/status/1929346899737452863",
+    "id": "1929346899737452863",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/i323e7ILtm",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1929346890841071616",
+          "display": "pic.x.com/i323e7ILtm",
+          "original": "https://t.co/i323e7ILtm",
+          "replacement": "https://x.com/metaplexmovies/status/1929346899737452863/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "metaplexmovies",
+      "url": "https://x.com/metaplexmovies",
+      "id": "1885595580",
+      "followers": 24766,
+      "following": 1655,
+      "likes": 111013,
+      "media_count": 5434,
+      "name": "Brendan Hodges",
+      "description": "staff @NextBestPicture, @LAReviewofBooks @BWDR @Ebertvoices @InRo @Letterboxd @inversedotcom @Polygon. prone to ramble about aspect ratios at parties.",
+      "raw_description": {
+        "text": "staff @NextBestPicture, @LAReviewofBooks @BWDR @Ebertvoices @InRo @Letterboxd @inversedotcom @Polygon. prone to ramble about aspect ratios at parties.",
+        "facets": []
+      },
+      "location": "Chicago",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1885595580/1737920572",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1883599757416734720/3BtjWhzD_200x200.jpg",
+      "joined": "Fri Sep 20 06:52:46 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://brendanhodges.contently.com",
+        "display_url": "brendanhodges.contently.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 17,
+    "retweets": 264,
+    "likes": 3802,
+    "bookmarks": 210,
+    "quotes": 13,
+    "created_at": "Mon Jun 02 01:18:41 +0000 2025",
+    "created_timestamp": 1748827121,
+    "possibly_sensitive": false,
+    "views": 122658,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1929346890841071616",
+          "url": "https://pbs.twimg.com/media/GsZqxm0WIAA7KXk.jpg?name=orig",
+          "width": 780,
+          "height": 438
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1929346890841071616",
+          "url": "https://pbs.twimg.com/media/GsZqxm0WIAA7KXk.jpg?name=orig",
+          "width": 780,
+          "height": 438
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1929690764142846416"
+}

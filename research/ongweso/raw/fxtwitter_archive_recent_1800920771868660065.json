@@ -1,0 +1,85 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jason_koebler/status/1800883914879418487",
+    "id": "1800883914879418487",
+    "text": "A hacker broke into Tile, which sells AirTags-like location tracking devices. Had the ability to ping all Tile users, had access to a tool used by law enforcement to make requests: \"Basically I had access to everything\"\n\nhttps://www.404media.co/hacker-accesses-internal-tile-tool-that-provides-location-data-to-cops/",
+    "raw_text": {
+      "text": "A hacker broke into Tile, which sells AirTags-like location tracking devices. Had the ability to ping all Tile users, had access to a tool used by law enforcement to make requests: \"Basically I had access to everything\"\n\nhttps://t.co/XduaF7rN7l",
+      "display_text_range": [
+        0,
+        244
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            221,
+            244
+          ],
+          "original": "https://t.co/XduaF7rN7l",
+          "replacement": "https://www.404media.co/hacker-accesses-internal-tile-tool-that-provides-location-data-to-cops/",
+          "display": "404media.co/hacker-accesse…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jason_koebler",
+      "url": "https://x.com/jason_koebler",
+      "id": "16714347",
+      "followers": 39201,
+      "following": 2419,
+      "likes": 9954,
+      "media_count": 1838,
+      "name": "Jason Koebler",
+      "description": "Journalist @404mediaco, former EIC @motherboard \n\nSignal: jason.404 // email: jason@404media.co",
+      "raw_description": {
+        "text": "Journalist @404mediaco, former EIC @motherboard \n\nSignal: jason.404 // email: jason@404media.co",
+        "facets": []
+      },
+      "location": "ESR",
+      "banner_url": "https://pbs.twimg.com/profile_banners/16714347/1426769115",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1279164101453910018/ucEvBBuW_200x200.jpg",
+      "joined": "Mon Oct 13 01:03:28 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.404media.co/",
+        "display_url": "404media.co"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 108,
+    "likes": 272,
+    "bookmarks": 49,
+    "quotes": 2,
+    "created_at": "Wed Jun 12 13:32:38 +0000 2024",
+    "created_timestamp": 1718199158,
+    "possibly_sensitive": false,
+    "views": 25973,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1800920771868660065"
+}

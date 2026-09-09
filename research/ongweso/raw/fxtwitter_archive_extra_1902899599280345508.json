@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sandeepvaheesan/status/1902862303961244064",
+    "id": "1902862303961244064",
+    "text": "FDR outlined what came to be New Deal power policy at a campaign stop in Portland, Oregon in Sep 1932. He called for universal electrification through stronger public regulation of private utilities and public-private competition--very different from \"Abundance\" program.",
+    "raw_text": {
+      "text": "FDR outlined what came to be New Deal power policy at a campaign stop in Portland, Oregon in Sep 1932. He called for universal electrification through stronger public regulation of private utilities and public-private competition--very different from \"Abundance\" program. https://t.co/WfvsHcYGfS",
+      "display_text_range": [
+        0,
+        271
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            272,
+            295
+          ],
+          "id": "1902862107747762176",
+          "display": "pic.x.com/WfvsHcYGfS",
+          "original": "https://t.co/WfvsHcYGfS",
+          "replacement": "https://x.com/sandeepvaheesan/status/1902862303961244064/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            272,
+            295
+          ],
+          "id": "1902862107718438912",
+          "display": "pic.x.com/WfvsHcYGfS",
+          "original": "https://t.co/WfvsHcYGfS",
+          "replacement": "https://x.com/sandeepvaheesan/status/1902862303961244064/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sandeepvaheesan",
+      "url": "https://x.com/sandeepvaheesan",
+      "id": "2348971722",
+      "followers": 11503,
+      "following": 2492,
+      "likes": 122479,
+      "media_count": 779,
+      "name": "Sandeep Vaheesan",
+      "description": "Legal director @openmarkets. Fellow @cplusci. Advisory council @PeoplesParity. Former @CFPB. All opinions are my own.",
+      "raw_description": {
+        "text": "Legal director @openmarkets. Fellow @cplusci. Advisory council @PeoplesParity. Former @CFPB. All opinions are my own.",
+        "facets": []
+      },
+      "location": "Washington, DC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2348971722/1733167358",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1866932337201618944/cMLcIotA_200x200.jpg",
+      "joined": "Mon Feb 17 19:38:05 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://www.sandeepvaheesan.com/",
+        "display_url": "sandeepvaheesan.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 74,
+    "likes": 340,
+    "bookmarks": 66,
+    "quotes": 3,
+    "created_at": "Thu Mar 20 23:18:21 +0000 2025",
+    "created_timestamp": 1742512701,
+    "possibly_sensitive": false,
+    "views": 14111,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1902862107747762176",
+          "url": "https://pbs.twimg.com/media/GmhTAVTbQAAj7vy.jpg?name=orig",
+          "width": 1080,
+          "height": 2400
+        },
+        {
+          "type": "photo",
+          "id": "1902862107718438912",
+          "url": "https://pbs.twimg.com/media/GmhTAVMb0AAzqND.jpg?name=orig",
+          "width": 1080,
+          "height": 716
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1902862107747762176",
+          "url": "https://pbs.twimg.com/media/GmhTAVTbQAAj7vy.jpg?name=orig",
+          "width": 1080,
+          "height": 2400
+        },
+        {
+          "type": "photo",
+          "id": "1902862107718438912",
+          "url": "https://pbs.twimg.com/media/GmhTAVMb0AAzqND.jpg?name=orig",
+          "width": 1080,
+          "height": 716
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1902862303961244064/GmhTAVTbQAAj7vy/GmhTAVMb0AAzqND",
+          "webp": "https://mosaic.fxtwitter.com/webp/1902862303961244064/GmhTAVTbQAAj7vy/GmhTAVMb0AAzqND"
+        }
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1902899599280345508"
+}

@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/edzitron/status/1802744435203326207",
+    "id": "1802744435203326207",
+    "text": "Newsletter: Apple's AI announcement suggests that they're distancing themselves from the AI bubble, framing AI as a product feature rather than the next big thing- and how OpenAI agreed to one of the worst deals in tech history to barely integrate ChatGPT.\nhttps://www.wheresyoured.at/untitled/",
+    "raw_text": {
+      "text": "Newsletter: Apple's AI announcement suggests that they're distancing themselves from the AI bubble, framing AI as a product feature rather than the next big thing- and how OpenAI agreed to one of the worst deals in tech history to barely integrate ChatGPT.\nhttps://t.co/PD6ajNMSML",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            257,
+            280
+          ],
+          "original": "https://t.co/PD6ajNMSML",
+          "replacement": "https://www.wheresyoured.at/untitled/",
+          "display": "wheresyoured.at/untitled/"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "edzitron",
+      "url": "https://x.com/edzitron",
+      "id": "18359716",
+      "followers": 149314,
+      "following": 5579,
+      "likes": 238588,
+      "media_count": 9255,
+      "name": "Ed Zitron",
+      "description": "Newsletter http://wheresyoured.at - Better Offline Podcast - http://betteroffline.com - CEO at http://EZPR.com",
+      "raw_description": {
+        "text": "Newsletter https://t.co/D5qDgUKaNR - Better Offline Podcast - https://t.co/pUoGsuaQTw - CEO at https://t.co/5idt8AyPqr",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              11,
+              34
+            ],
+            "original": "https://t.co/D5qDgUKaNR",
+            "replacement": "http://wheresyoured.at",
+            "display": "wheresyoured.at"
+          },
+          {
+            "type": "url",
+            "indices": [
+              62,
+              85
+            ],
+            "original": "https://t.co/pUoGsuaQTw",
+            "replacement": "http://betteroffline.com",
+            "display": "betteroffline.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              95,
+              118
+            ],
+            "original": "https://t.co/5idt8AyPqr",
+            "replacement": "http://EZPR.com",
+            "display": "EZPR.com"
+          }
+        ]
+      },
+      "location": "Beautful Las Vegas Nevada",
+      "banner_url": "https://pbs.twimg.com/profile_banners/18359716/1664415649",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2070326703281553408/ILxQjQF7_200x200.jpg",
+      "joined": "Wed Dec 24 16:04:52 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://www.ezpr.com",
+        "display_url": "ezpr.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 13,
+    "retweets": 92,
+    "likes": 673,
+    "bookmarks": 132,
+    "quotes": 2,
+    "created_at": "Mon Jun 17 16:45:41 +0000 2024",
+    "created_timestamp": 1718642741,
+    "possibly_sensitive": false,
+    "views": 97648,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.wheresyoured.at/untitled/",
+      "title": "Let Tim Cook",
+      "description": "Last week, Apple announced “Apple Intelligence,” a suite of features coming to iOS 18 (the next version of the iPhone’s software) in a presentation that FastCompany called “uninspired,” Futurism...",
+      "domain": "www.wheresyoured.at",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2093333399427567617/vq6NkGQq?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1802746125771825561"
+}

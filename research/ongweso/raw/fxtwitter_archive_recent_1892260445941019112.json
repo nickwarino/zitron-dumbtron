@@ -1,0 +1,109 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1892260445941019112",
+    "id": "1892260445941019112",
+    "text": "@sorenmau https://newleftreview.org/issues/ii116/articles/evgeny-morozov-digital-socialism and https://bristoluniversitypress.co.uk/creative-construction",
+    "raw_text": {
+      "text": "@sorenmau https://t.co/774TuAi7iw and https://t.co/eMlOg1nNjy",
+      "display_text_range": [
+        10,
+        61
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            9
+          ],
+          "original": "sorenmau",
+          "id": "1366318952515850240"
+        },
+        {
+          "type": "url",
+          "indices": [
+            10,
+            33
+          ],
+          "original": "https://t.co/774TuAi7iw",
+          "replacement": "https://newleftreview.org/issues/ii116/articles/evgeny-morozov-digital-socialism",
+          "display": "newleftreview.org/issues/ii116/a…"
+        },
+        {
+          "type": "url",
+          "indices": [
+            38,
+            61
+          ],
+          "original": "https://t.co/eMlOg1nNjy",
+          "replacement": "https://bristoluniversitypress.co.uk/creative-construction",
+          "display": "bristoluniversitypress.co.uk/creative-const…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 2,
+    "likes": 52,
+    "bookmarks": 53,
+    "quotes": 0,
+    "created_at": "Wed Feb 19 17:10:21 +0000 2025",
+    "created_timestamp": 1739985021,
+    "possibly_sensitive": false,
+    "views": 2264,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": "sorenmau",
+    "replying_to_status": "1892256156338319801",
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://newleftreview.org/issues/ii116/articles/evgeny-morozov-digital-socialism",
+      "title": "Evgeny Morozov, Digital Socialism?, NLR 116/117, March–June 2019",
+      "description": "What opportunities does the new feedback infrastructure of data capitalism offer for non-market forms of social coordination? Hayek and the Calculation Debate revisited in the age of big data.",
+      "domain": "newleftreview.org",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2097228539007254528/3JvOVPed?format=png&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1892260445941019112"
+}

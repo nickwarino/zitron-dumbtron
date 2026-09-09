@@ -1,0 +1,77 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1932447743047356453",
+    "id": "1932447743047356453",
+    "text": "@isaiah_bb yeah there’s a few! one thing I really love is its a melange of real revolutions, civil wars, political moments that makes it feel grounded & also offers some interesting insights/counterfactuals on how things did/didnt turn out",
+    "raw_text": {
+      "text": "@isaiah_bb yeah there’s a few! one thing I really love is its a melange of real revolutions, civil wars, political moments that makes it feel grounded &amp; also offers some interesting insights/counterfactuals on how things did/didnt turn out",
+      "display_text_range": [
+        11,
+        243
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            10
+          ],
+          "original": "isaiah_bb",
+          "id": "126432073"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 12,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Tue Jun 10 14:40:19 +0000 2025",
+    "created_timestamp": 1749566419,
+    "views": 566,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "isaiah_bb",
+    "replying_to_status": "1932445828980834639",
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1932447743047356453"
+}

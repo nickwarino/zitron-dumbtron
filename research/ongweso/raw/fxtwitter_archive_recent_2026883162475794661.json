@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TheLincoln/status/2026795226770128918",
+    "id": "2026795226770128918",
+    "text": "The AI critics have, once again, been right about everything https://www.cnn.com/2026/02/25/tech/anthropic-safety-policy-change",
+    "raw_text": {
+      "text": "The AI critics have, once again, been right about everything https://t.co/vddtzYpY9i",
+      "display_text_range": [
+        0,
+        84
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            61,
+            84
+          ],
+          "original": "https://t.co/vddtzYpY9i",
+          "replacement": "https://www.cnn.com/2026/02/25/tech/anthropic-safety-policy-change",
+          "display": "cnn.com/2026/02/25/tec…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "TheLincoln",
+      "url": "https://x.com/TheLincoln",
+      "id": "17781739",
+      "followers": 28706,
+      "following": 1998,
+      "likes": 88439,
+      "media_count": 1021,
+      "name": "Lincoln Michel",
+      "description": "Unreal recognize unreal. \n\nSF noir novel! 🤖🕵️‍♂️🧬 http://tinyurl.com/5f6nxu24\n\nNewsletter: http://countercraft.substack.com",
+      "raw_description": {
+        "text": "Unreal recognize unreal. \n\nSF noir novel! 🤖🕵️‍♂️🧬 https://t.co/oyYFEwZLhW\n\nNewsletter: https://t.co/pq4n08sJOR",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              50,
+              73
+            ],
+            "original": "https://t.co/oyYFEwZLhW",
+            "replacement": "http://tinyurl.com/5f6nxu24",
+            "display": "tinyurl.com/5f6nxu24"
+          },
+          {
+            "type": "url",
+            "indices": [
+              87,
+              110
+            ],
+            "original": "https://t.co/pq4n08sJOR",
+            "replacement": "http://countercraft.substack.com",
+            "display": "countercraft.substack.com"
+          }
+        ]
+      },
+      "location": "NYC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/17781739/1738521161",
+      "avatar_url": "https://pbs.twimg.com/profile_images/925517007528718336/VuNNZfRR_200x200.jpg",
+      "joined": "Mon Dec 01 16:04:19 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://lincolnmichel.com/",
+        "display_url": "lincolnmichel.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 9,
+    "retweets": 277,
+    "likes": 1290,
+    "bookmarks": 280,
+    "quotes": 11,
+    "created_at": "Wed Feb 25 23:03:32 +0000 2026",
+    "created_timestamp": 1772060612,
+    "possibly_sensitive": false,
+    "views": 77160,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.cnn.com/2026/02/25/tech/anthropic-safety-policy-change",
+      "title": "Anthropic ditches its core safety promise in the middle of an AI red line fight with the Pentagon |...",
+      "description": "Anthropic, a company founded by OpenAI exiles worried about the dangers of AI, is loosening its core safety principle in response to competition.",
+      "domain": "www.cnn.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096020948969549824/v3mdWnKV?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2026883162475794661"
+}

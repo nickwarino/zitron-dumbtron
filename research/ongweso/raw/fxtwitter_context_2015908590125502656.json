@@ -1,0 +1,100 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MattZeitlin/status/2015908590125502656",
+    "id": "2015908590125502656",
+    "text": "it's really remarkable to see how the goalposts shift for AI skeptics. this is literally describing a productivity speedup.",
+    "raw_text": {
+      "text": "it's really remarkable to see how the goalposts shift for AI skeptics. this is literally describing a productivity speedup. https://t.co/IhHhIdfmMY",
+      "display_text_range": [
+        0,
+        123
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            124,
+            147
+          ],
+          "id": "2015908368217501697",
+          "display": "pic.x.com/IhHhIdfmMY",
+          "original": "https://t.co/IhHhIdfmMY",
+          "replacement": "https://x.com/MattZeitlin/status/2015908590125502656/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "MattZeitlin",
+      "url": "https://x.com/MattZeitlin",
+      "id": "12263542",
+      "followers": 77606,
+      "following": 3846,
+      "likes": 42274,
+      "media_count": 16010,
+      "name": "Matthew Zeitlin",
+      "description": "correspondent @heatmap_news matthew at heatmap dot news",
+      "raw_description": {
+        "text": "correspondent @heatmap_news matthew at heatmap dot news",
+        "facets": []
+      },
+      "location": "New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/12263542/1586530402",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1710414226064314368/5AhSWZHk_200x200.jpg",
+      "joined": "Tue Jan 15 09:57:55 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://matthewzeitlin.com",
+        "display_url": "matthewzeitlin.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 165,
+    "retweets": 72,
+    "likes": 1532,
+    "bookmarks": 217,
+    "quotes": 85,
+    "created_at": "Mon Jan 26 22:03:56 +0000 2026",
+    "created_timestamp": 1769465036,
+    "possibly_sensitive": false,
+    "views": 622269,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2015908368217501697",
+          "url": "https://pbs.twimg.com/media/G_nx-utXcAE9TnA.png?name=orig",
+          "width": 814,
+          "height": 492
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2015908368217501697",
+          "url": "https://pbs.twimg.com/media/G_nx-utXcAE9TnA.png?name=orig",
+          "width": 814,
+          "height": 492
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2015908590125502656"
+}

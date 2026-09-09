@@ -1,0 +1,102 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/KindaHagi/status/2036214986490396742",
+    "id": "2036214986490396742",
+    "text": "have you ever called someone a glamorous philosopher? have you ever asked if we should invite bella hadid? well that means you should support  @freshhel during as she recovers from BREAKING HER BACK! in fact, you owe her https://www.gofundme.com/f/broken-back-bxqwa/",
+    "raw_text": {
+      "text": "have you ever called someone a glamorous philosopher? have you ever asked if we should invite bella hadid? well that means you should support  @freshhel during as she recovers from BREAKING HER BACK! in fact, you owe her https://t.co/YFxeYrlKRo",
+      "display_text_range": [
+        0,
+        244
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            143,
+            152
+          ],
+          "original": "freshhel",
+          "id": "592318606"
+        },
+        {
+          "type": "url",
+          "indices": [
+            221,
+            244
+          ],
+          "original": "https://t.co/YFxeYrlKRo",
+          "replacement": "https://www.gofundme.com/f/broken-back-bxqwa/",
+          "display": "gofundme.com/f/broken-back-…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "KindaHagi",
+      "url": "https://x.com/KindaHagi",
+      "id": "1335766234328129539",
+      "followers": 52278,
+      "following": 900,
+      "likes": 32527,
+      "media_count": 1454,
+      "name": "sarah hagi",
+      "description": "i write and talk and write and talk",
+      "raw_description": {
+        "text": "i write and talk and write and talk",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1335766234328129539/1720287353",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2077817447319490560/B7sPLf-M_200x200.jpg",
+      "joined": "Mon Dec 07 02:01:11 +0000 2020",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 169,
+    "likes": 1049,
+    "bookmarks": 71,
+    "quotes": 4,
+    "created_at": "Mon Mar 23 22:54:18 +0000 2026",
+    "created_timestamp": 1774306458,
+    "possibly_sensitive": false,
+    "views": 130439,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.gofundme.com/f/broken-back-bxqwa/",
+      "title": "Donate to broken back :(, organized by helena riley",
+      "description": "Hiiiiii <3 i broke my back. It’s not an exciting story, i just fainted at home because of an unrelated … helena riley needs your support for broken back :(",
+      "domain": "www.gofundme.com",
+      "image": {
+        "width": 720,
+        "height": 377,
+        "url": "https://pbs.twimg.com/card_img/2097162046882107392/z1kF0cvq?format=png&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2036246605913825662"
+}

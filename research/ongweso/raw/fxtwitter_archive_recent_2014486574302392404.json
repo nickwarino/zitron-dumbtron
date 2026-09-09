@@ -1,0 +1,154 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jayvanbavel/status/2014453111608209908",
+    "id": "2014453111608209908",
+    "text": "AI now allows propaganda campaigns to reach unprecedented scale and precision.\n\nOur new paper in @sciencemagazine Magazine explains how a disruptive threat is emerging: swarms of collaborative, malicious AI agents. \n\nWe describe the potential risks and some interventions for this growing threat to organizations, institutions, and nations.\n\nThis paper was led by @daniel_thilo & @JonasKunst22246 : \n\nhttps://www.science.org/doi/10.1126/science.adz1697",
+    "raw_text": {
+      "text": "AI now allows propaganda campaigns to reach unprecedented scale and precision.\n\nOur new paper in @sciencemagazine Magazine explains how a disruptive threat is emerging: swarms of collaborative, malicious AI agents. \n\nWe describe the potential risks and some interventions for this growing threat to organizations, institutions, and nations.\n\nThis paper was led by @daniel_thilo & @JonasKunst22246 : \n\nhttps://t.co/n7Ot8OvALn",
+      "display_text_range": [
+        0,
+        424
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            97,
+            113
+          ],
+          "original": "sciencemagazine",
+          "id": "32372834"
+        },
+        {
+          "type": "media",
+          "indices": [
+            281,
+            304
+          ],
+          "id": "2014452872184729602",
+          "display": "pic.x.com/A1Pck3T6EN",
+          "original": "https://t.co/A1Pck3T6EN",
+          "replacement": "https://x.com/jayvanbavel/status/2014453111608209908/photo/1"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            364,
+            377
+          ],
+          "original": "daniel_thilo",
+          "id": "930936678621032448"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            380,
+            396
+          ],
+          "original": "JonasKunst22246",
+          "id": "1772733047001010176"
+        },
+        {
+          "type": "url",
+          "indices": [
+            401,
+            424
+          ],
+          "original": "https://t.co/n7Ot8OvALn",
+          "replacement": "https://www.science.org/doi/10.1126/science.adz1697",
+          "display": "science.org/doi/10.1126/sc…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jayvanbavel",
+      "url": "https://x.com/jayvanbavel",
+      "id": "285698560",
+      "followers": 68560,
+      "following": 1793,
+      "likes": 62779,
+      "media_count": 2949,
+      "name": "Jay Van Bavel, PhD",
+      "description": "Psychology Prof @NYUPsych | Author of @PowerOfUsBook (http://powerofus.substack.com) | Director of NYU Center for Conflict & Cooper | Keynote Speaker @TheLavinAgency",
+      "raw_description": {
+        "text": "Psychology Prof @NYUPsych | Author of @PowerOfUsBook (https://t.co/bG3QVlNURs) | Director of NYU Center for Conflict & Cooper | Keynote Speaker @TheLavinAgency",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              54,
+              77
+            ],
+            "original": "https://t.co/bG3QVlNURs",
+            "replacement": "http://powerofus.substack.com",
+            "display": "powerofus.substack.com"
+          }
+        ]
+      },
+      "location": "New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/285698560/1786118667",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1146103954880831490/2xN49j3q_200x200.jpg",
+      "joined": "Thu Apr 21 16:34:01 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "http://www.jayvanbavel.com",
+        "display_url": "jayvanbavel.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 47,
+    "retweets": 947,
+    "likes": 1888,
+    "bookmarks": 1119,
+    "quotes": 84,
+    "created_at": "Thu Jan 22 21:40:23 +0000 2026",
+    "created_timestamp": 1769118023,
+    "possibly_sensitive": false,
+    "views": 158598,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2014452872184729602",
+          "url": "https://pbs.twimg.com/media/G_TGNtdWEAIGR4L.jpg?name=orig",
+          "width": 1530,
+          "height": 1938
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2014452872184729602",
+          "url": "https://pbs.twimg.com/media/G_TGNtdWEAIGR4L.jpg?name=orig",
+          "width": 1530,
+          "height": 1938
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2014486574302392404"
+}

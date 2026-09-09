@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/FoolOfD/status/2014243938761322908",
+    "id": "2014243938761322908",
+    "text": "Building data centers by exploiting temporary leases typically used for carnivals is the ultimate actualization of the United States. It has all led to this moment.",
+    "raw_text": {
+      "text": "Building data centers by exploiting temporary leases typically used for carnivals is the ultimate actualization of the United States. It has all led to this moment. https://t.co/FKwbxbFg50",
+      "display_text_range": [
+        0,
+        164
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            165,
+            188
+          ],
+          "id": "2014242995110072321",
+          "display": "pic.x.com/FKwbxbFg50",
+          "original": "https://t.co/FKwbxbFg50",
+          "replacement": "https://x.com/NEETWorldOrder/status/2014243938761322908/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "FoolOfD",
+      "url": "https://x.com/FoolOfD",
+      "id": "3855272473",
+      "followers": 41784,
+      "following": 62,
+      "likes": 47520,
+      "media_count": 6550,
+      "name": "\"D.\" Fool",
+      "description": "☘️",
+      "raw_description": {
+        "text": "☘️",
+        "facets": []
+      },
+      "location": "New World",
+      "banner_url": "https://pbs.twimg.com/profile_banners/3855272473/1662023661",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1435030304486481925/VzIBejp6_200x200.jpg",
+      "joined": "Sun Oct 11 05:31:24 +0000 2015",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 25,
+    "retweets": 682,
+    "likes": 4125,
+    "bookmarks": 615,
+    "quotes": 18,
+    "created_at": "Thu Jan 22 07:49:12 +0000 2026",
+    "created_timestamp": 1769068152,
+    "possibly_sensitive": false,
+    "views": 77760,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2014242995110072321",
+          "url": "https://pbs.twimg.com/media/G_QHVQba0AEj5Fy.png?name=orig",
+          "width": 1468,
+          "height": 1332
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2014242995110072321",
+          "url": "https://pbs.twimg.com/media/G_QHVQba0AEj5Fy.png?name=orig",
+          "width": 1468,
+          "height": 1332
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2014367038190305775"
+}

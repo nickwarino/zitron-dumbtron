@@ -1,0 +1,84 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/chaykak/status/1795876363871604970",
+    "id": "1795876363871604970",
+    "text": "Klarna is using AI to replace / automate its marketing images, cutting its budgets for stock photos, photographers, designers, etc. This is the immediate commercial effect of generative AI with no copyright protection: job destruction",
+    "raw_text": {
+      "text": "Klarna is using AI to replace / automate its marketing images, cutting its budgets for stock photos, photographers, designers, etc. This is the immediate commercial effect of generative AI with no copyright protection: job destruction",
+      "display_text_range": [
+        0,
+        234
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "chaykak",
+      "url": "https://x.com/chaykak",
+      "id": "14534135",
+      "followers": 31903,
+      "following": 2871,
+      "likes": 43298,
+      "media_count": 3705,
+      "name": "Kyle Chayka",
+      "description": "internet columnist at The New Yorker, author. Personal work newsletter http://kylechayka.substack.com fun culture newsletter https://onethingnewsletter.substack",
+      "raw_description": {
+        "text": "internet columnist at The New Yorker, author. Personal work newsletter https://t.co/iELTxgVFJV fun culture newsletter https://onethingnewsletter.substack",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              71,
+              94
+            ],
+            "original": "https://t.co/iELTxgVFJV",
+            "replacement": "http://kylechayka.substack.com",
+            "display": "kylechayka.substack.com"
+          }
+        ]
+      },
+      "location": "Washington, DC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/14534135/1696866122",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1412410617542156300/F5nudtYL_200x200.jpg",
+      "joined": "Fri Apr 25 20:53:26 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://kylechayka.com",
+        "display_url": "kylechayka.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 26,
+    "retweets": 345,
+    "likes": 1354,
+    "bookmarks": 158,
+    "quotes": 20,
+    "created_at": "Wed May 29 17:54:25 +0000 2024",
+    "created_timestamp": 1717005265,
+    "views": 158110,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1795878921063510400"
+}

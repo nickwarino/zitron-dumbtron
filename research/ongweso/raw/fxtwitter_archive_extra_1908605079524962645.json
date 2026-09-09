@@ -1,0 +1,164 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bloodanya/status/1908405721466536120",
+    "id": "1908405721466536120",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/pvi9l6dkE7",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1908405719096852480",
+          "display": "pic.x.com/pvi9l6dkE7",
+          "original": "https://t.co/pvi9l6dkE7",
+          "replacement": "https://x.com/bloodanya/status/1908405721466536120/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bloodanya",
+      "url": "https://x.com/bloodanya",
+      "id": "988611434287370240",
+      "followers": 8924,
+      "following": 507,
+      "likes": 66448,
+      "media_count": 15944,
+      "name": "ً",
+      "description": "lo que pinte",
+      "raw_description": {
+        "text": "lo que pinte",
+        "facets": []
+      },
+      "location": "club atlético colon",
+      "banner_url": "https://pbs.twimg.com/profile_banners/988611434287370240/1737507421",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2080795407957762048/ILzNDgdp_200x200.jpg",
+      "joined": "Tue Apr 24 02:51:48 +0000 2018",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 975,
+    "likes": 25955,
+    "bookmarks": 398,
+    "quotes": 5,
+    "created_at": "Sat Apr 05 06:25:55 +0000 2025",
+    "created_timestamp": 1743834355,
+    "possibly_sensitive": false,
+    "views": 659289,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1908405719096852480",
+          "url": "https://pbs.twimg.com/media/GnwE4-4XgAAyY-s.jpg?name=orig",
+          "width": 1261,
+          "height": 960
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1908405719096852480",
+          "url": "https://pbs.twimg.com/media/GnwE4-4XgAAyY-s.jpg?name=orig",
+          "width": 1261,
+          "height": 960
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/er0b/status/1908178406757237169",
+      "id": "1908178406757237169",
+      "text": "watched a guy doing wordle and his first guess was GRIEF, bless him",
+      "raw_text": {
+        "text": "watched a guy doing wordle and his first guess was GRIEF, bless him",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "er0b",
+        "url": "https://x.com/er0b",
+        "id": "30558979",
+        "followers": 1035,
+        "following": 1145,
+        "likes": 497770,
+        "media_count": 1664,
+        "name": "er0b",
+        "description": "it’s er0b like email",
+        "raw_description": {
+          "text": "it’s er0b like email",
+          "facets": []
+        },
+        "location": "NY",
+        "banner_url": "https://pbs.twimg.com/profile_banners/30558979/1554088316",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1940807373704056836/IAARSxi2_200x200.jpg",
+        "joined": "Sun Apr 12 00:17:26 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "https://er0b.substack.com/",
+          "display_url": "er0b.substack.com"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 60,
+      "retweets": 969,
+      "likes": 36235,
+      "bookmarks": 572,
+      "quotes": 229,
+      "created_at": "Fri Apr 04 15:22:39 +0000 2025",
+      "created_timestamp": 1743780159,
+      "views": 1741338,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1908605079524962645"
+}

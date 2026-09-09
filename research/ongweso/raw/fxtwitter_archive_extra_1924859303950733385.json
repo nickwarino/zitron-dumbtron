@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/RemarqueNYU/status/1924842422221062599",
+    "id": "1924842422221062599",
+    "text": "Watch Quinn Slobodian speak on Hayek's Bastards, in conversation with @hannahgais and @bigblackjacobin at the Remarque Institute on May 2nd.\nhttps://www.youtube.com/watch?v=WwicQtR6rlM",
+    "raw_text": {
+      "text": "Watch Quinn Slobodian speak on Hayek's Bastards, in conversation with @hannahgais and @bigblackjacobin at the Remarque Institute on May 2nd.\nhttps://t.co/DhzNGa0UND",
+      "display_text_range": [
+        0,
+        164
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            70,
+            81
+          ],
+          "original": "hannahgais",
+          "id": "369848802"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            86,
+            102
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "url",
+          "indices": [
+            141,
+            164
+          ],
+          "original": "https://t.co/DhzNGa0UND",
+          "replacement": "https://www.youtube.com/watch?v=WwicQtR6rlM",
+          "display": "youtube.com/watch?v=WwicQt…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "RemarqueNYU",
+      "url": "https://x.com/RemarqueNYU",
+      "id": "838769300307607553",
+      "followers": 989,
+      "following": 611,
+      "likes": 1121,
+      "media_count": 222,
+      "name": "Remarque Institute at NYU",
+      "description": "Established in 1995, NYU's Remarque Institute supports the multi-disciplinary and comparative study of Europe and its near neighbors.",
+      "raw_description": {
+        "text": "Established in 1995, NYU's Remarque Institute supports the multi-disciplinary and comparative study of Europe and its near neighbors.",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1879935615094980608/PhStdtFW_200x200.jpg",
+      "joined": "Mon Mar 06 15:12:39 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://as.nyu.edu/remarque",
+        "display_url": "as.nyu.edu/remarque"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 2,
+    "likes": 10,
+    "bookmarks": 6,
+    "quotes": 1,
+    "created_at": "Tue May 20 14:59:29 +0000 2025",
+    "created_timestamp": 1747753169,
+    "possibly_sensitive": false,
+    "views": 7151,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1924859303950733385"
+}

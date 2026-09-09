@@ -1,0 +1,167 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/buccocapital/status/1925612129857503582",
+    "id": "1925612129857503582",
+    "text": "lmao",
+    "raw_text": {
+      "text": "lmao https://t.co/8QC3jRhZ7o",
+      "display_text_range": [
+        0,
+        4
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            5,
+            28
+          ],
+          "id": "1925612113457774592",
+          "display": "pic.x.com/8QC3jRhZ7o",
+          "original": "https://t.co/8QC3jRhZ7o",
+          "replacement": "https://x.com/buccocapital/status/1925612129857503582/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "buccocapital",
+      "url": "https://x.com/buccocapital",
+      "id": "1398828682828038146",
+      "followers": 185897,
+      "following": 1214,
+      "likes": 48328,
+      "media_count": 4593,
+      "name": "BuccoCapital Bloke",
+      "description": "Tweeting about tech and gabagool",
+      "raw_description": {
+        "text": "Tweeting about tech and gabagool",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1398828682828038146/1758716202",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2050523387152187392/dR__MJ21_200x200.jpg",
+      "joined": "Sun May 30 02:29:50 +0000 2021",
+      "protected": false,
+      "website": {
+        "url": "https://educatedguesser.substack.com/",
+        "display_url": "educatedguesser.substack.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 43,
+    "retweets": 165,
+    "likes": 3221,
+    "bookmarks": 132,
+    "quotes": 6,
+    "created_at": "Thu May 22 17:58:02 +0000 2025",
+    "created_timestamp": 1747936682,
+    "possibly_sensitive": false,
+    "views": 257869,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "ht",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1925612113457774592",
+          "url": "https://pbs.twimg.com/media/GrkmA83XAAAS6YX.png?name=orig",
+          "width": 742,
+          "height": 248
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1925612113457774592",
+          "url": "https://pbs.twimg.com/media/GrkmA83XAAAS6YX.png?name=orig",
+          "width": 742,
+          "height": 248
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/buccocapital/status/1916220402872840646",
+      "id": "1916220402872840646",
+      "text": "Remember when Trump told the All In guys that he was going to staple a green card to every college diploma lol",
+      "raw_text": {
+        "text": "Remember when Trump told the All In guys that he was going to staple a green card to every college diploma lol",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "buccocapital",
+        "url": "https://x.com/buccocapital",
+        "id": "1398828682828038146",
+        "followers": 185897,
+        "following": 1214,
+        "likes": 48328,
+        "media_count": 4593,
+        "name": "BuccoCapital Bloke",
+        "description": "Tweeting about tech and gabagool",
+        "raw_description": {
+          "text": "Tweeting about tech and gabagool",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1398828682828038146/1758716202",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2050523387152187392/dR__MJ21_200x200.jpg",
+        "joined": "Sun May 30 02:29:50 +0000 2021",
+        "protected": false,
+        "website": {
+          "url": "https://educatedguesser.substack.com/",
+          "display_url": "educatedguesser.substack.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 24,
+      "retweets": 56,
+      "likes": 1169,
+      "bookmarks": 32,
+      "quotes": 10,
+      "created_at": "Sat Apr 26 19:58:40 +0000 2025",
+      "created_timestamp": 1745697520,
+      "views": 304038,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1925774141350682694"
+}

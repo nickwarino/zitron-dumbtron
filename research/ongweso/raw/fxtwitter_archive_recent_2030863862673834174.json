@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bespokeinvest/status/2030804946845565302",
+    "id": "2030804946845565302",
+    "text": "Crude oil is 5 Standard deviations above its 50-DMA.\nStatistically speaking, that occurs once every 9,500 years, so the last time would have been about 6,000 years before Moses parted the Red Sea.  Imagine what that did to shipping in the area.",
+    "raw_text": {
+      "text": "Crude oil is 5 Standard deviations above its 50-DMA.\nStatistically speaking, that occurs once every 9,500 years, so the last time would have been about 6,000 years before Moses parted the Red Sea.  Imagine what that did to shipping in the area. https://t.co/59AbOAsLgK",
+      "display_text_range": [
+        0,
+        244
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            245,
+            268
+          ],
+          "id": "2030804554552373248",
+          "display": "pic.x.com/59AbOAsLgK",
+          "original": "https://t.co/59AbOAsLgK",
+          "replacement": "https://x.com/bespokeinvest/status/2030804946845565302/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bespokeinvest",
+      "url": "https://x.com/bespokeinvest",
+      "id": "28571999",
+      "followers": 266619,
+      "following": 1043,
+      "likes": 2125,
+      "media_count": 18928,
+      "name": "Bespoke",
+      "description": "Bespoke Investment Group - Financial Markets Research.  Learn more here: http://bespokepremium.com",
+      "raw_description": {
+        "text": "Bespoke Investment Group - Financial Markets Research.  Learn more here: https://t.co/cQM6mJs66O",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              73,
+              96
+            ],
+            "original": "https://t.co/cQM6mJs66O",
+            "replacement": "http://bespokepremium.com",
+            "display": "bespokepremium.com"
+          }
+        ]
+      },
+      "location": "Harrison, New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/28571999/1499703067",
+      "avatar_url": "https://pbs.twimg.com/profile_images/884449279212789760/UdhHUuKe_200x200.jpg",
+      "joined": "Fri Apr 03 14:22:40 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://www.bespokepremium.com/interactive/legal/",
+        "display_url": "bespokepremium.com/interactive/le…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 49,
+    "retweets": 214,
+    "likes": 1619,
+    "bookmarks": 173,
+    "quotes": 39,
+    "created_at": "Mon Mar 09 00:36:44 +0000 2026",
+    "created_timestamp": 1773016604,
+    "possibly_sensitive": false,
+    "views": 179840,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2030804554552373248",
+          "url": "https://pbs.twimg.com/media/HC7d-5JW8AASvFM.png?name=orig",
+          "width": 299,
+          "height": 169
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2030804554552373248",
+          "url": "https://pbs.twimg.com/media/HC7d-5JW8AASvFM.png?name=orig",
+          "width": 299,
+          "height": 169
+        }
+      ]
+    },
+    "source": "TweetDeck Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2030863862673834174"
+}

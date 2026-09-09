@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/edzitron/status/1884645296719773882",
+    "id": "1884645296719773882",
+    "text": "Newsletter: The DeepSeek situation is a moment that should fill Silicon Valley with shame, a monument to the lack of vision and herd mentality of the American tech industry. OpenAI and Anthropic have no moat, no innovation, and I believe no future.\n\nhttp://www.wheresyoured.at/deep-impact/",
+    "raw_text": {
+      "text": "Newsletter: The DeepSeek situation is a moment that should fill Silicon Valley with shame, a monument to the lack of vision and herd mentality of the American tech industry. OpenAI and Anthropic have no moat, no innovation, and I believe no future.\n\nhttps://t.co/HEp85nkBi1",
+      "display_text_range": [
+        0,
+        273
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            250,
+            273
+          ],
+          "original": "https://t.co/HEp85nkBi1",
+          "replacement": "http://www.wheresyoured.at/deep-impact/",
+          "display": "wheresyoured.at/deep-impact/"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "edzitron",
+      "url": "https://x.com/edzitron",
+      "id": "18359716",
+      "followers": 149314,
+      "following": 5579,
+      "likes": 238588,
+      "media_count": 9255,
+      "name": "Ed Zitron",
+      "description": "Newsletter http://wheresyoured.at - Better Offline Podcast - http://betteroffline.com - CEO at http://EZPR.com",
+      "raw_description": {
+        "text": "Newsletter https://t.co/D5qDgUKaNR - Better Offline Podcast - https://t.co/pUoGsuaQTw - CEO at https://t.co/5idt8AyPqr",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              11,
+              34
+            ],
+            "original": "https://t.co/D5qDgUKaNR",
+            "replacement": "http://wheresyoured.at",
+            "display": "wheresyoured.at"
+          },
+          {
+            "type": "url",
+            "indices": [
+              62,
+              85
+            ],
+            "original": "https://t.co/pUoGsuaQTw",
+            "replacement": "http://betteroffline.com",
+            "display": "betteroffline.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              95,
+              118
+            ],
+            "original": "https://t.co/5idt8AyPqr",
+            "replacement": "http://EZPR.com",
+            "display": "EZPR.com"
+          }
+        ]
+      },
+      "location": "Beautful Las Vegas Nevada",
+      "banner_url": "https://pbs.twimg.com/profile_banners/18359716/1664415649",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2070326703281553408/ILxQjQF7_200x200.jpg",
+      "joined": "Wed Dec 24 16:04:52 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://www.ezpr.com",
+        "display_url": "ezpr.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 32,
+    "retweets": 225,
+    "likes": 1159,
+    "bookmarks": 209,
+    "quotes": 32,
+    "created_at": "Wed Jan 29 16:50:28 +0000 2025",
+    "created_timestamp": 1738169428,
+    "possibly_sensitive": false,
+    "views": 93105,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "http://www.wheresyoured.at/deep-impact/",
+      "title": "Deep Impact",
+      "description": "Soundtrack: The Hives — Hate To Say I Told You So In the last week or so, but especially over the weekend, the entire generative AI industry has been thrown into chaos. This won’t be a lengthy,...",
+      "domain": "www.wheresyoured.at",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095871283909009409/Yi4gL3Li?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1884657409488195845"
+}

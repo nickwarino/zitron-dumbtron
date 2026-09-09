@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/kylietcheung/status/1790086484885729286",
+    "id": "1790086484885729286",
+    "text": "Preterm babies have previously been killed by Israel last year when they forced medical staff at al-Nasr Children’s Hospital to flee, promised to care for the incubated babies, but left them to die & decompose. @Glia_Intl doctors are pleading for this to not happen again:",
+    "raw_text": {
+      "text": "Preterm babies have previously been killed by Israel last year when they forced medical staff at al-Nasr Children’s Hospital to flee, promised to care for the incubated babies, but left them to die &amp; decompose. @Glia_Intl doctors are pleading for this to not happen again: https://t.co/e5qlfQTm0A",
+      "display_text_range": [
+        0,
+        276
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            215,
+            225
+          ],
+          "original": "glia_intl",
+          "id": "2029734149695885312"
+        },
+        {
+          "type": "media",
+          "indices": [
+            277,
+            300
+          ],
+          "id": "1790085634305953792",
+          "display": "pic.x.com/e5qlfQTm0A",
+          "original": "https://t.co/e5qlfQTm0A",
+          "replacement": "https://x.com/kylietcheung/status/1790086484885729286/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "kylietcheung",
+      "url": "https://x.com/kylietcheung",
+      "id": "1271691679",
+      "followers": 51758,
+      "following": 1880,
+      "likes": 377951,
+      "media_count": 5762,
+      "name": "Kylie Cheung",
+      "description": "Playing the Victim (Oct 2026) / My Boyfriend, the Superhero (Nov 2026) / Genesis (2027)",
+      "raw_description": {
+        "text": "Playing the Victim (Oct 2026) / My Boyfriend, the Superhero (Nov 2026) / Genesis (2027)",
+        "facets": []
+      },
+      "location": "Bushwick",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1271691679/1735622040",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2084861265470447617/9DhBvc5P_200x200.jpg",
+      "joined": "Sat Mar 16 07:32:04 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "http://kyliewrites.net",
+        "display_url": "kyliewrites.net"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 230,
+    "likes": 505,
+    "bookmarks": 65,
+    "quotes": 16,
+    "created_at": "Mon May 13 18:27:30 +0000 2024",
+    "created_timestamp": 1715624850,
+    "possibly_sensitive": false,
+    "views": 392778,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "kylietcheung",
+    "replying_to_status": "1790086480913629501",
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1790085634305953792",
+          "url": "https://pbs.twimg.com/media/GNepZm5WEAAWvKg.jpg?name=orig",
+          "width": 1232,
+          "height": 494
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1790085634305953792",
+          "url": "https://pbs.twimg.com/media/GNepZm5WEAAWvKg.jpg?name=orig",
+          "width": 1232,
+          "height": 494
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1790704144715493696"
+}

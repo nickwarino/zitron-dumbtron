@@ -1,0 +1,89 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ZephyrTeachout/status/2007939696861589635",
+    "id": "2007939696861589635",
+    "text": "I've been off twitter today, but I see that a lot of people are mad about laws against price discrimination again. \n\nGlad to have the opportunity to share this great piece by @stacyfmitchell and this great piece by @BedoyaUSA about why laws prohibiting unfair supplier-big box contracts are critical for stopping food deserts and keeping groceries in every neighborhood, as well as keeping prices low.",
+    "raw_text": {
+      "text": "I've been off twitter today, but I see that a lot of people are mad about laws against price discrimination again. \n\nGlad to have the opportunity to share this great piece by @stacyfmitchell and this great piece by @BedoyaUSA about why laws prohibiting unfair supplier-big box contracts are critical for stopping food deserts and keeping groceries in every neighborhood, as well as keeping prices low.",
+      "display_text_range": [
+        0,
+        401
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            175,
+            190
+          ],
+          "original": "stacyfmitchell",
+          "id": "407042319"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            215,
+            225
+          ],
+          "original": "BedoyaUSA",
+          "id": "1527667673668239364"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ZephyrTeachout",
+      "url": "https://x.com/ZephyrTeachout",
+      "id": "15467700",
+      "followers": 118499,
+      "following": 22237,
+      "likes": 44724,
+      "media_count": 225,
+      "name": "Zephyr Teachout",
+      "description": "Law Professor, writer, organizer, seeking an America where people can govern themselves collectively, speak freely, be healthy, be creative, flourish in peace.",
+      "raw_description": {
+        "text": "Law Professor, writer, organizer, seeking an America where people can govern themselves collectively, speak freely, be healthy, be creative, flourish in peace.",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/15467700/1786703148",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2069088363487932416/TVneidgH_200x200.jpg",
+      "joined": "Thu Jul 17 13:38:46 +0000 2008",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 22,
+    "likes": 94,
+    "bookmarks": 11,
+    "quotes": 2,
+    "created_at": "Sun Jan 04 22:18:24 +0000 2026",
+    "created_timestamp": 1767565104,
+    "views": 9309,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2007972021322613033"
+}

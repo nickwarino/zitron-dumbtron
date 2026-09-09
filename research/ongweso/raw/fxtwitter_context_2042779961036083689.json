@@ -1,0 +1,150 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2042779961036083689",
+    "id": "2042779961036083689",
+    "text": "One of the most dishonest things Sam Altman could’ve implied is that a critical piece of journalism by Ronan Farrow (which made clear he is a dishonest actor) caused the attack on him. Ironically enough, that’s exactly what he did!",
+    "raw_text": {
+      "text": "One of the most dishonest things Sam Altman could’ve implied is that a critical piece of journalism by Ronan Farrow (which made clear he is a dishonest actor) caused the attack on him. Ironically enough, that’s exactly what he did!",
+      "display_text_range": [
+        0,
+        231
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220242,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 15,
+    "retweets": 279,
+    "likes": 3260,
+    "bookmarks": 238,
+    "quotes": 5,
+    "created_at": "Sat Apr 11 01:41:10 +0000 2026",
+    "created_timestamp": 1775871670,
+    "views": 137303,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/sama/status/2042738954550603884",
+      "id": "2042738954550603884",
+      "text": "I wrote this early this morning and I wasn't sure if I would actually publish it, but here it is:\n\nhttps://blog.samaltman.com/2279512",
+      "raw_text": {
+        "text": "I wrote this early this morning and I wasn't sure if I would actually publish it, but here it is:\n\nhttps://t.co/7Dw9UFpeep",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              99,
+              122
+            ],
+            "original": "https://t.co/7Dw9UFpeep",
+            "replacement": "https://blog.samaltman.com/2279512",
+            "display": "blog.samaltman.com/2279512"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "sama",
+        "url": "https://x.com/sama",
+        "id": "1605",
+        "followers": 6157448,
+        "following": 1030,
+        "likes": 1019,
+        "media_count": 394,
+        "name": "Sam Altman",
+        "description": "The mission of OpenAI to ensure that AGI benefits all of humanity",
+        "raw_description": {
+          "text": "The mission of OpenAI to ensure that AGI benefits all of humanity",
+          "facets": []
+        },
+        "location": "SF",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+        "joined": "Sun Jul 16 22:01:55 +0000 2006",
+        "protected": false,
+        "website": {
+          "url": "http://blog.samaltman.com",
+          "display_url": "blog.samaltman.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 2755,
+      "retweets": 1202,
+      "likes": 15701,
+      "bookmarks": 5729,
+      "quotes": 882,
+      "created_at": "Fri Apr 10 22:58:13 +0000 2026",
+      "created_timestamp": 1775861893,
+      "possibly_sensitive": false,
+      "views": 7102702,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "card": {
+        "url": "https://blog.samaltman.com/2279512",
+        "title": "blog.samaltman.com",
+        "description": "Here is a photo of my family. I love them more than anything. Images have power, I hope. Normally we try to be pretty private, but in this case I am sharing a photo in the...",
+        "domain": "blog.samaltman.com",
+        "image": {
+          "width": 800,
+          "height": 419,
+          "url": "https://pbs.twimg.com/card_img/2096141280304832512/A8aWRBMd?format=jpg&name=800x419"
+        }
+      },
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2042779961036083689"
+}

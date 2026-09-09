@@ -1,0 +1,73 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/brian_callaci/status/1905250082015895802",
+    "id": "1905250082015895802",
+    "text": "Make the implicit value of a statistical life calculations explicit. Show your work. What are the tradeoffs, really? How are you evaluating them?",
+    "raw_text": {
+      "text": "Make the implicit value of a statistical life calculations explicit. Show your work. What are the tradeoffs, really? How are you evaluating them?",
+      "display_text_range": [
+        0,
+        145
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "brian_callaci",
+      "url": "https://x.com/brian_callaci",
+      "id": "3396094085",
+      "followers": 6140,
+      "following": 989,
+      "likes": 45822,
+      "media_count": 1061,
+      "name": "Brian Callaci",
+      "description": "Economist | Union guy | Personal account | he/him",
+      "raw_description": {
+        "text": "Economist | Union guy | Personal account | he/him",
+        "facets": []
+      },
+      "location": "Peekskill, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/3396094085/1763845183",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1721916478104956928/TIHuyRDL_200x200.jpg",
+      "joined": "Thu Jul 30 20:45:34 +0000 2015",
+      "protected": false,
+      "website": {
+        "url": "http://www.briancallaci.com",
+        "display_url": "briancallaci.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 12,
+    "likes": 276,
+    "bookmarks": 5,
+    "quotes": 0,
+    "created_at": "Thu Mar 27 13:26:32 +0000 2025",
+    "created_timestamp": 1743081992,
+    "views": 4871,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "brian_callaci",
+    "replying_to_status": "1905249670382698855",
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1905343637351026910"
+}

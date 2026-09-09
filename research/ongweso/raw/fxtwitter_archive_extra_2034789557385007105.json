@@ -1,0 +1,134 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2034789557385007105",
+    "id": "2034789557385007105",
+    "text": "Why not?",
+    "raw_text": {
+      "text": "Why not?",
+      "display_text_range": [
+        0,
+        8
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 0,
+    "likes": 156,
+    "bookmarks": 2,
+    "quotes": 0,
+    "created_at": "Fri Mar 20 00:30:09 +0000 2026",
+    "created_timestamp": 1773966609,
+    "views": 11038,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "2034729585791967415",
+    "quote": {
+      "url": "https://x.com/marcoviggiano/status/2034789098301391226",
+      "id": "2034789098301391226",
+      "text": "@bigblackjacobin he👏\ncannot👏\nplay👏\nall👏\nemperors!!!👏",
+      "raw_text": {
+        "text": "@bigblackjacobin he👏\ncannot👏\nplay👏\nall👏\nemperors!!!👏",
+        "display_text_range": [
+          17,
+          52
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              16
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "marcoviggiano",
+        "url": "https://x.com/marcoviggiano",
+        "id": "261866057",
+        "followers": 205,
+        "following": 554,
+        "likes": 8103,
+        "media_count": 1977,
+        "name": "Marco Viggiano Pastorczyk",
+        "description": "",
+        "raw_description": {
+          "text": "",
+          "facets": []
+        },
+        "location": "Montevideo, Uruguay\n",
+        "banner_url": "https://pbs.twimg.com/profile_banners/261866057/1452980892",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1436935888320307203/iowLwdB9_200x200.jpg",
+        "joined": "Sun Mar 06 21:34:30 +0000 2011",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 0,
+      "retweets": 0,
+      "likes": 8,
+      "bookmarks": 0,
+      "quotes": 1,
+      "created_at": "Fri Mar 20 00:28:20 +0000 2026",
+      "created_timestamp": 1773966500,
+      "views": 12531,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "bigblackjacobin",
+      "replying_to_status": "2034729585791967415",
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2034789557385007105"
+}

@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MattZeitlin/status/1883929173489848678",
+    "id": "1883929173489848678",
+    "text": "All the focus is on NVIDIA right now, but we're also seeing a wipeout in energy stocks. \n\nSome of the biggest gainers of 2024, like GE Vernova (which makes gas turbines) and Constellation (which owns power plants), are down big today \n\n https://heatmap.news/sparks/deepseek-ge-vernova-oklo-constellation",
+    "raw_text": {
+      "text": "All the focus is on NVIDIA right now, but we're also seeing a wipeout in energy stocks. \n\nSome of the biggest gainers of 2024, like GE Vernova (which makes gas turbines) and Constellation (which owns power plants), are down big today \n\n https://t.co/ZyhZDOQYIF",
+      "display_text_range": [
+        0,
+        260
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            237,
+            260
+          ],
+          "original": "https://t.co/ZyhZDOQYIF",
+          "replacement": "https://heatmap.news/sparks/deepseek-ge-vernova-oklo-constellation",
+          "display": "heatmap.news/sparks/deepsee…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "MattZeitlin",
+      "url": "https://x.com/MattZeitlin",
+      "id": "12263542",
+      "followers": 77605,
+      "following": 3846,
+      "likes": 42274,
+      "media_count": 16010,
+      "name": "Matthew Zeitlin",
+      "description": "correspondent @heatmap_news matthew at heatmap dot news",
+      "raw_description": {
+        "text": "correspondent @heatmap_news matthew at heatmap dot news",
+        "facets": []
+      },
+      "location": "New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/12263542/1586530402",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1710414226064314368/5AhSWZHk_200x200.jpg",
+      "joined": "Tue Jan 15 09:57:55 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://matthewzeitlin.com",
+        "display_url": "matthewzeitlin.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 36,
+    "likes": 103,
+    "bookmarks": 14,
+    "quotes": 9,
+    "created_at": "Mon Jan 27 17:24:51 +0000 2025",
+    "created_timestamp": 1737998691,
+    "possibly_sensitive": false,
+    "views": 13737,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://heatmap.news/sparks/deepseek-ge-vernova-oklo-constellation",
+      "title": "China’s DeepSeek Ends the Party for U.S. Energy Stocks",
+      "description": "It’s not just AI companies taking a beating today.",
+      "domain": "heatmap.news",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095604330518982656/Zd6LugKP?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1883943253546000548"
+}

@@ -1,0 +1,94 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/lindsayballant/status/1894435439542480973",
+    "id": "1894435439542480973",
+    "text": "This @machinekillspod ep that goes into depth about the impact of DOGE's attempts to overhaul the federal government, and puts it in context of Republican and Democratic administrations slowly chipping away the remnants of the New Deal, is really good: https://podcasts.apple.com/us/podcast/this-machine-kills/id1526914048?i=1000693846354",
+    "raw_text": {
+      "text": "This @machinekillspod ep that goes into depth about the impact of DOGE's attempts to overhaul the federal government, and puts it in context of Republican and Democratic administrations slowly chipping away the remnants of the New Deal, is really good: https://t.co/1qyIVEHQ5p",
+      "display_text_range": [
+        0,
+        276
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            5,
+            21
+          ],
+          "original": "machinekillspod",
+          "id": "1287887700566011904"
+        },
+        {
+          "type": "url",
+          "indices": [
+            253,
+            276
+          ],
+          "original": "https://t.co/1qyIVEHQ5p",
+          "replacement": "https://podcasts.apple.com/us/podcast/this-machine-kills/id1526914048?i=1000693846354",
+          "display": "podcasts.apple.com/us/podcast/thi…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "lindsayballant",
+      "url": "https://x.com/lindsayballant",
+      "id": "134652978",
+      "followers": 11977,
+      "following": 7379,
+      "likes": 421672,
+      "media_count": 7340,
+      "name": "Lindsay Ballant",
+      "description": "⬛️⬜️🟥Art director & designer. Former: Baffler, TNR, Foreign Policy, etc. Rooting for a proletariat revolution or an O's world series win, whichever comes first",
+      "raw_description": {
+        "text": "⬛️⬜️🟥Art director & designer. Former: Baffler, TNR, Foreign Policy, etc. Rooting for a proletariat revolution or an O's world series win, whichever comes first",
+        "facets": []
+      },
+      "location": "Baltimore",
+      "banner_url": "https://pbs.twimg.com/profile_banners/134652978/1454704005",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1082684892251635713/_xclAUPu_200x200.jpg",
+      "joined": "Mon Apr 19 02:29:25 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "http://lindsayballant.com",
+        "display_url": "lindsayballant.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 10,
+    "likes": 15,
+    "bookmarks": 5,
+    "quotes": 1,
+    "created_at": "Tue Feb 25 17:13:00 +0000 2025",
+    "created_timestamp": 1740503580,
+    "possibly_sensitive": false,
+    "views": 3053,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1894436846953812069"
+}

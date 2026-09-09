@@ -1,0 +1,77 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/souljagoyteller/status/1873833677903585733",
+    "id": "1873833677903585733",
+    "text": "@bigblackjacobin This still has more socially redeeming value than men reading self-help books or other LinkedIn-ass hustle culture books",
+    "raw_text": {
+      "text": "@bigblackjacobin This still has more socially redeeming value than men reading self-help books or other LinkedIn-ass hustle culture books",
+      "display_text_range": [
+        17,
+        137
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            16
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "souljagoyteller",
+      "url": "https://x.com/souljagoyteller",
+      "id": "862855129908862976",
+      "followers": 32951,
+      "following": 5447,
+      "likes": 237550,
+      "media_count": 14906,
+      "name": "Sami Gold",
+      "description": "Essayist/writer | bylines @liberalcurrents | Jewish, apparently to the surprise of many | Luddite | 🍉🇺🇦🇵🇸 | DMs Open!",
+      "raw_description": {
+        "text": "Essayist/writer | bylines @liberalcurrents | Jewish, apparently to the surprise of many | Luddite | 🍉🇺🇦🇵🇸 | DMs Open!",
+        "facets": []
+      },
+      "location": "NYC/DC (he/him)",
+      "banner_url": "https://pbs.twimg.com/profile_banners/862855129908862976/1703015057",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1739391977060237313/Dm5b32Nx_200x200.jpg",
+      "joined": "Fri May 12 02:21:08 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://shmulikstakes.substack.com/",
+        "display_url": "shmulikstakes.substack.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 6,
+    "likes": 420,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Mon Dec 30 20:48:57 +0000 2024",
+    "created_timestamp": 1735591737,
+    "views": 5540,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1873833677903585733"
+}

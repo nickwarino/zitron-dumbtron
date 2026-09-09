@@ -1,0 +1,342 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1803120812716597307",
+    "id": "1803120812716597307",
+    "text": "lmao this is perfect, no notes",
+    "raw_text": {
+      "text": "lmao this is perfect, no notes",
+      "display_text_range": [
+        0,
+        30
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 2,
+    "likes": 77,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Tue Jun 18 17:41:16 +0000 2024",
+    "created_timestamp": 1718732476,
+    "views": 9277,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/hey_madni/status/1802696687426982363",
+      "id": "1802696687426982363",
+      "text": "3. Sad pablo escobar\n\n",
+      "raw_text": {
+        "text": "3. Sad pablo escobar\n\nhttps://t.co/E24Q89LsQJ",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              22,
+              45
+            ],
+            "id": "1801357342027436032",
+            "display": "pic.x.com/E24Q89LsQJ",
+            "original": "https://t.co/E24Q89LsQJ",
+            "replacement": "https://x.com/juanstoppa/status/1801357515265032199/video/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "hey_madni",
+        "url": "https://x.com/hey_madni",
+        "id": "1581163661057748992",
+        "followers": 103647,
+        "following": 529,
+        "likes": 36625,
+        "media_count": 4109,
+        "name": "Madni Aghadi",
+        "description": "dev turned vibe coder • sharing cool AI stuff i find\n\nshipping faster with @theclaudekit",
+        "raw_description": {
+          "text": "dev turned vibe coder • sharing cool AI stuff i find\n\nshipping faster with @theclaudekit",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1581163661057748992/1785240325",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1919380355246968832/Z3lgcXy1_200x200.jpg",
+        "joined": "Sat Oct 15 06:03:02 +0000 2022",
+        "protected": false,
+        "website": {
+          "url": "https://gridd.agency",
+          "display_url": "gridd.agency"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 88,
+      "retweets": 56,
+      "likes": 1473,
+      "bookmarks": 284,
+      "quotes": 202,
+      "created_at": "Mon Jun 17 13:35:57 +0000 2024",
+      "created_timestamp": 1718631357,
+      "possibly_sensitive": false,
+      "views": 2087980,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "es",
+      "replying_to": "hey_madni",
+      "replying_to_status": "1802696664752558501",
+      "media": {
+        "all": [
+          {
+            "id": "1801357342027436032",
+            "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/vid/avc1/1302x720/LClTS4DQ9rUcpeyE.mp4?tag=12",
+            "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1801357342027436032/pu/img/6rtSAmC4g7TeokF_.jpg",
+            "duration": 5.042,
+            "width": 1360,
+            "height": 752,
+            "format": "video/mp4",
+            "type": "video",
+            "formats": [
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/pl/OI00IF4Xba2SiVkm.m3u8?tag=12",
+                "container": "m3u8"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/vid/avc1/488x270/K94V8TbyjrXN1aAZ.mp4?tag=12",
+                "bitrate": 256000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/vid/avc1/650x360/8wfMCm6jUQWAUZZa.mp4?tag=12",
+                "bitrate": 832000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/vid/avc1/1302x720/LClTS4DQ9rUcpeyE.mp4?tag=12",
+                "bitrate": 2176000,
+                "container": "mp4",
+                "codec": "h264"
+              }
+            ],
+            "publisher": {
+              "screen_name": "juanstoppa",
+              "url": "https://x.com/juanstoppa",
+              "id": "5609142",
+              "followers": 1199,
+              "following": 349,
+              "likes": 10725,
+              "media_count": 724,
+              "statuses": 6528,
+              "name": "Juan Stoppa",
+              "description": "software + fintech + AI \n\nalways building (https://github.com/jstoppa)",
+              "raw_description": {
+                "text": "software + fintech + AI \n\nalways building (https://t.co/KYLGaIGBor)",
+                "facets": [
+                  {
+                    "type": "url",
+                    "indices": [
+                      43,
+                      66
+                    ],
+                    "original": "https://t.co/KYLGaIGBor",
+                    "replacement": "https://github.com/jstoppa",
+                    "display": "github.com/jstoppa"
+                  }
+                ]
+              },
+              "location": "London, United Kingdom",
+              "banner_url": "https://pbs.twimg.com/profile_banners/5609142/1763301389",
+              "avatar_url": "https://pbs.twimg.com/profile_images/1746182327934255105/N9TZc2EV_normal.jpg",
+              "joined": "Sat Apr 28 18:39:35 +0000 2007",
+              "protected": false,
+              "website": {
+                "url": "https://jstoppa.com",
+                "display_url": "jstoppa.com"
+              },
+              "verification": {
+                "verified": true,
+                "verified_at": null,
+                "type": "individual"
+              },
+              "type": "profile"
+            },
+            "variants": [
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/pl/OI00IF4Xba2SiVkm.m3u8?tag=12",
+                "bitrate": 0,
+                "content_type": "application/x-mpegURL"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/vid/avc1/488x270/K94V8TbyjrXN1aAZ.mp4?tag=12",
+                "bitrate": 256000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/vid/avc1/650x360/8wfMCm6jUQWAUZZa.mp4?tag=12",
+                "bitrate": 832000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/vid/avc1/1302x720/LClTS4DQ9rUcpeyE.mp4?tag=12",
+                "bitrate": 2176000,
+                "content_type": "video/mp4"
+              }
+            ]
+          }
+        ],
+        "videos": [
+          {
+            "id": "1801357342027436032",
+            "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/vid/avc1/1302x720/LClTS4DQ9rUcpeyE.mp4?tag=12",
+            "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1801357342027436032/pu/img/6rtSAmC4g7TeokF_.jpg",
+            "duration": 5.042,
+            "width": 1360,
+            "height": 752,
+            "format": "video/mp4",
+            "type": "video",
+            "formats": [
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/pl/OI00IF4Xba2SiVkm.m3u8?tag=12",
+                "container": "m3u8"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/vid/avc1/488x270/K94V8TbyjrXN1aAZ.mp4?tag=12",
+                "bitrate": 256000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/vid/avc1/650x360/8wfMCm6jUQWAUZZa.mp4?tag=12",
+                "bitrate": 832000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/vid/avc1/1302x720/LClTS4DQ9rUcpeyE.mp4?tag=12",
+                "bitrate": 2176000,
+                "container": "mp4",
+                "codec": "h264"
+              }
+            ],
+            "publisher": {
+              "screen_name": "juanstoppa",
+              "url": "https://x.com/juanstoppa",
+              "id": "5609142",
+              "followers": 1199,
+              "following": 349,
+              "likes": 10725,
+              "media_count": 724,
+              "statuses": 6528,
+              "name": "Juan Stoppa",
+              "description": "software + fintech + AI \n\nalways building (https://github.com/jstoppa)",
+              "raw_description": {
+                "text": "software + fintech + AI \n\nalways building (https://t.co/KYLGaIGBor)",
+                "facets": [
+                  {
+                    "type": "url",
+                    "indices": [
+                      43,
+                      66
+                    ],
+                    "original": "https://t.co/KYLGaIGBor",
+                    "replacement": "https://github.com/jstoppa",
+                    "display": "github.com/jstoppa"
+                  }
+                ]
+              },
+              "location": "London, United Kingdom",
+              "banner_url": "https://pbs.twimg.com/profile_banners/5609142/1763301389",
+              "avatar_url": "https://pbs.twimg.com/profile_images/1746182327934255105/N9TZc2EV_normal.jpg",
+              "joined": "Sat Apr 28 18:39:35 +0000 2007",
+              "protected": false,
+              "website": {
+                "url": "https://jstoppa.com",
+                "display_url": "jstoppa.com"
+              },
+              "verification": {
+                "verified": true,
+                "verified_at": null,
+                "type": "individual"
+              },
+              "type": "profile"
+            },
+            "variants": [
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/pl/OI00IF4Xba2SiVkm.m3u8?tag=12",
+                "bitrate": 0,
+                "content_type": "application/x-mpegURL"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/vid/avc1/488x270/K94V8TbyjrXN1aAZ.mp4?tag=12",
+                "bitrate": 256000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/vid/avc1/650x360/8wfMCm6jUQWAUZZa.mp4?tag=12",
+                "bitrate": 832000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1801357342027436032/pu/vid/avc1/1302x720/LClTS4DQ9rUcpeyE.mp4?tag=12",
+                "bitrate": 2176000,
+                "content_type": "video/mp4"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "Typefully",
+      "twitter_card": "player",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1803120812716597307"
+}

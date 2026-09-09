@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/andrejgee/status/2036806525667205517",
+    "id": "2036806525667205517",
+    "text": "It’s time to examine Jay-Z’s legacy with a sharper lens.\n\nlatest for my newsletter ⛓️‍💥 \n\nare you subscribed?",
+    "raw_text": {
+      "text": "It’s time to examine Jay-Z’s legacy with a sharper lens.\n\nlatest for my newsletter ⛓️‍💥 \n\nare you subscribed? https://t.co/o6qcKZMwK3",
+      "display_text_range": [
+        0,
+        109
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            110,
+            133
+          ],
+          "id": "2036806521414119424",
+          "display": "pic.x.com/o6qcKZMwK3",
+          "original": "https://t.co/o6qcKZMwK3",
+          "replacement": "https://x.com/andrejgee/status/2036806525667205517/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "andrejgee",
+      "url": "https://x.com/andrejgee",
+      "id": "1379993282",
+      "followers": 15465,
+      "following": 4765,
+      "likes": 69865,
+      "media_count": 2715,
+      "name": "𝐭𝐡𝐞 𝐚𝐧𝐝𝐫𝐞 𝐠𝐞𝐞 𝐧𝐞𝐰𝐬𝐥𝐞𝐭𝐭𝐞𝐫",
+      "description": "award-winning writer | beatmaker | no DM pitches thanks #nochains ⛓️‍💥 @neweyescoll",
+      "raw_description": {
+        "text": "award-winning writer | beatmaker | no DM pitches thanks #nochains ⛓️‍💥 @neweyescoll",
+        "facets": []
+      },
+      "location": "from DC in BK",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1379993282/1708452763",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1969962446484840448/PTJUflNd_200x200.jpg",
+      "joined": "Thu Apr 25 17:34:17 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://allmylinks.com/andrejgee",
+        "display_url": "allmylinks.com/andrejgee"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 13,
+    "retweets": 82,
+    "likes": 390,
+    "bookmarks": 218,
+    "quotes": 9,
+    "created_at": "Wed Mar 25 14:04:52 +0000 2026",
+    "created_timestamp": 1774447492,
+    "possibly_sensitive": false,
+    "views": 37314,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2036806521414119424",
+          "url": "https://pbs.twimg.com/media/HEQwvWEWcAAYMfb.jpg?name=orig",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2036806521414119424",
+          "url": "https://pbs.twimg.com/media/HEQwvWEWcAAYMfb.jpg?name=orig",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2036821819345211677"
+}

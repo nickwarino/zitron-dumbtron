@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/PostThroughIt/status/1929519553391759756",
+    "id": "1929519553391759756",
+    "text": "S2E20: The AI Industry Wants Power feat. @bigblackjacobin \n\nLinks in reply",
+    "raw_text": {
+      "text": "S2E20: The AI Industry Wants Power feat. @bigblackjacobin \n\nLinks in reply https://t.co/r0xXTelSmp",
+      "display_text_range": [
+        0,
+        74
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            41,
+            57
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "media",
+          "indices": [
+            75,
+            98
+          ],
+          "id": "1929519501101477888",
+          "display": "pic.x.com/r0xXTelSmp",
+          "original": "https://t.co/r0xXTelSmp",
+          "replacement": "https://x.com/PostThroughIt/status/1929519553391759756/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "PostThroughIt",
+      "url": "https://x.com/PostThroughIt",
+      "id": "962885691918123008",
+      "followers": 3452,
+      "following": 2,
+      "likes": 76,
+      "media_count": 63,
+      "name": "Posting Through It",
+      "description": "\"Posting Through It\" is a weekly podcast hosted by @jaredlholt and @michaelehayden  — Weekly bonus episodes starting in September on Patreon!",
+      "raw_description": {
+        "text": "\"Posting Through It\" is a weekly podcast hosted by @jaredlholt and @michaelehayden  — Weekly bonus episodes starting in September on Patreon!",
+        "facets": []
+      },
+      "location": "The Internet",
+      "banner_url": "https://pbs.twimg.com/profile_banners/962885691918123008/1661869490",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1894183621558222848/K27lQfJq_200x200.jpg",
+      "joined": "Mon Feb 12 03:06:53 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "http://patreon.com/PostingThroughIt",
+        "display_url": "patreon.com/PostingThrough…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 5,
+    "likes": 12,
+    "bookmarks": 3,
+    "quotes": 0,
+    "created_at": "Mon Jun 02 12:44:44 +0000 2025",
+    "created_timestamp": 1748868284,
+    "possibly_sensitive": false,
+    "views": 4275,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1929519501101477888",
+          "url": "https://pbs.twimg.com/media/GscHw2JXsAAxnj8.png?name=orig",
+          "width": 800,
+          "height": 800
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1929519501101477888",
+          "url": "https://pbs.twimg.com/media/GscHw2JXsAAxnj8.png?name=orig",
+          "width": 800,
+          "height": 800
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1929604660828295352"
+}

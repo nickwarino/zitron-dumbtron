@@ -1,0 +1,93 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ZephyrTeachout/status/2007459708995608777",
+    "id": "2007459708995608777",
+    "text": "I wrote an essay on how awful dystopian surveillance wages are determined to destroy democracy \n\nhttps://www.nybooks.com/articles/2022/08/18/the-boss-will-see-you-now-zephyr-teachout/",
+    "raw_text": {
+      "text": "I wrote an essay on how awful dystopian surveillance wages are determined to destroy democracy \n\nhttps://t.co/CFkEMY20Pn",
+      "display_text_range": [
+        0,
+        120
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            97,
+            120
+          ],
+          "original": "https://t.co/CFkEMY20Pn",
+          "replacement": "https://www.nybooks.com/articles/2022/08/18/the-boss-will-see-you-now-zephyr-teachout/",
+          "display": "nybooks.com/articles/2022/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ZephyrTeachout",
+      "url": "https://x.com/ZephyrTeachout",
+      "id": "15467700",
+      "followers": 118499,
+      "following": 22237,
+      "likes": 44724,
+      "media_count": 225,
+      "name": "Zephyr Teachout",
+      "description": "Law Professor, writer, organizer, seeking an America where people can govern themselves collectively, speak freely, be healthy, be creative, flourish in peace.",
+      "raw_description": {
+        "text": "Law Professor, writer, organizer, seeking an America where people can govern themselves collectively, speak freely, be healthy, be creative, flourish in peace.",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/15467700/1786703148",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2069088363487932416/TVneidgH_200x200.jpg",
+      "joined": "Thu Jul 17 13:38:46 +0000 2008",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 86,
+    "likes": 376,
+    "bookmarks": 101,
+    "quotes": 0,
+    "created_at": "Sat Jan 03 14:31:06 +0000 2026",
+    "created_timestamp": 1767450666,
+    "possibly_sensitive": false,
+    "views": 13218,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.nybooks.com/articles/2022/08/18/the-boss-will-see-you-now-zephyr-teachout/",
+      "title": "The Boss Will See You Now | Zephyr Teachout",
+      "description": "Several decades ago, when I first moved to New York City, I answered an ad to be a personal assistant to a writer. I imagined myself as amanuensis,",
+      "domain": "www.nybooks.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095213539233296388/Swa4KSdc?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2007526547607953623"
+}

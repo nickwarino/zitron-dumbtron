@@ -1,0 +1,114 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/70sBachchan/status/2037669686356181237",
+    "id": "2037669686356181237",
+    "text": "NEW: @kmac & I @phenomenalworld  \nIran is the seventh country to undergo US military intervention in the first 15 months of Trump’s presidency; 5 of 7 are rich in oil\n\nOil War or not...the disruption will accelerate end of US hegemony \nhttps://www.phenomenalworld.org/analysis/war-on-iran/",
+    "raw_text": {
+      "text": "NEW: @kmac &amp; I @phenomenalworld  \nIran is the seventh country to undergo US military intervention in the first 15 months of Trump’s presidency; 5 of 7 are rich in oil\n\nOil War or not...the disruption will accelerate end of US hegemony \nhttps://t.co/wU1n4uIb18",
+      "display_text_range": [
+        0,
+        263
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            5,
+            10
+          ],
+          "original": "kmac",
+          "id": "2032411"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            19,
+            35
+          ],
+          "original": "phenomenalworld",
+          "id": "1105873070450008067"
+        },
+        {
+          "type": "url",
+          "indices": [
+            240,
+            263
+          ],
+          "original": "https://t.co/wU1n4uIb18",
+          "replacement": "https://www.phenomenalworld.org/analysis/war-on-iran/",
+          "display": "phenomenalworld.org/analysis/war-o…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "70sBachchan",
+      "url": "https://x.com/70sBachchan",
+      "id": "2563372862",
+      "followers": 16742,
+      "following": 10016,
+      "likes": 57193,
+      "media_count": 10077,
+      "name": "Albert Pinto",
+      "description": "Defiant, Dispirited, Despondent. Without illusions but not disillusioned. Focus on Climate, Inequality, Development. Twitter threads turn into Polycrisis essays",
+      "raw_description": {
+        "text": "Defiant, Dispirited, Despondent. Without illusions but not disillusioned. Focus on Climate, Inequality, Development. Twitter threads turn into Polycrisis essays",
+        "facets": []
+      },
+      "location": "Barcelona, Spain",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2563372862/1402581810",
+      "avatar_url": "https://pbs.twimg.com/profile_images/477085020490698753/xuM2uHDM_200x200.jpeg",
+      "joined": "Thu Jun 12 13:03:05 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://www.phenomenalworld.org/series/the-polycrisis/",
+        "display_url": "phenomenalworld.org/series/the-pol…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 61,
+    "likes": 180,
+    "bookmarks": 69,
+    "quotes": 4,
+    "created_at": "Fri Mar 27 23:14:45 +0000 2026",
+    "created_timestamp": 1774653285,
+    "possibly_sensitive": false,
+    "views": 15534,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.phenomenalworld.org/analysis/war-on-iran/",
+      "title": "War on Iran | The Polycrisis",
+      "description": "The bombardment of Iran has caused an enormous commodity-supply shock, prompting an accelerated global rush to greener energy sources.",
+      "domain": "phenomenalworld.org",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096195770240405504/SlmoWlY8?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2038024518178922998"
+}

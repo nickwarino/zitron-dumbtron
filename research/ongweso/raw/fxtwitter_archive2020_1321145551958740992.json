@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/gatamchun/status/1321135091490430981",
+    "id": "1321135091490430981",
+    "text": "Make no mistake this Cyberpunk shit is a management failure",
+    "raw_text": {
+      "text": "Make no mistake this Cyberpunk shit is a management failure https://t.co/OMLjIL7AXF",
+      "display_text_range": [
+        0,
+        59
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            60,
+            83
+          ],
+          "id": "1321135087795187715",
+          "display": "pic.x.com/OMLjIL7AXF",
+          "original": "https://t.co/OMLjIL7AXF",
+          "replacement": "https://x.com/gatamchun/status/1321135091490430981/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "gatamchun",
+      "url": "https://x.com/gatamchun",
+      "id": "155505849",
+      "followers": 9888,
+      "following": 644,
+      "likes": 155957,
+      "media_count": 6039,
+      "name": "아나탈",
+      "description": "Overwatch esports fan, tweets in Korean/English, feminist. 오버워치 이스포츠, 트윗은 한/영, 페미, 사담/타장르多. Profile by @meeshell_t Podcast @owhotpot #girlscandoanything she/her",
+      "raw_description": {
+        "text": "Overwatch esports fan, tweets in Korean/English, feminist. 오버워치 이스포츠, 트윗은 한/영, 페미, 사담/타장르多. Profile by @meeshell_t Podcast @owhotpot #girlscandoanything she/her",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/155505849/1616687318",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1268982212055175169/SeAXRah8_200x200.jpg",
+      "joined": "Mon Jun 14 09:34:08 +0000 2010",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 95,
+    "likes": 348,
+    "bookmarks": 4,
+    "quotes": 5,
+    "created_at": "Tue Oct 27 17:02:05 +0000 2020",
+    "created_timestamp": 1603818125,
+    "possibly_sensitive": false,
+    "views": null,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1321135087795187715",
+          "url": "https://pbs.twimg.com/media/ElWdXNhWMAMCn2c.jpg?name=orig",
+          "width": 913,
+          "height": 535
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1321135087795187715",
+          "url": "https://pbs.twimg.com/media/ElWdXNhWMAMCn2c.jpg?name=orig",
+          "width": 913,
+          "height": 535
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1321145551958740992"
+}

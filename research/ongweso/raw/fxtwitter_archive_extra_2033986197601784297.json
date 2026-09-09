@@ -1,0 +1,89 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/rithika_ram/status/2033892467964067909",
+    "id": "2033892467964067909",
+    "text": "@bigblackjacobin @jerryiannelli can’t spell antichrist without ai",
+    "raw_text": {
+      "text": "@bigblackjacobin @jerryiannelli can’t spell antichrist without ai",
+      "display_text_range": [
+        32,
+        65
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            16
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            17,
+            31
+          ],
+          "original": "jerryiannelli",
+          "id": "243805690"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "rithika_ram",
+      "url": "https://x.com/rithika_ram",
+      "id": "855421142760382465",
+      "followers": 4521,
+      "following": 2423,
+      "likes": 38553,
+      "media_count": 121,
+      "name": "Rithika Ramamurthy",
+      "description": "comms director @cplusci | contributing editor @parapraxis_mag | @GradLaborOrg forever | cofounder @ReclaimRI | close reader/marx tweeter/man eater",
+      "raw_description": {
+        "text": "comms director @cplusci | contributing editor @parapraxis_mag | @GradLaborOrg forever | cofounder @ReclaimRI | close reader/marx tweeter/man eater",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/855421142760382465/1773636101",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2033403867745193984/fH-ayR0-_200x200.jpg",
+      "joined": "Fri Apr 21 14:01:08 +0000 2017",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 6,
+    "likes": 24,
+    "bookmarks": 0,
+    "quotes": 1,
+    "created_at": "Tue Mar 17 13:05:26 +0000 2026",
+    "created_timestamp": 1773752726,
+    "views": 2284,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "2033657456900116718",
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2033986197601784297"
+}

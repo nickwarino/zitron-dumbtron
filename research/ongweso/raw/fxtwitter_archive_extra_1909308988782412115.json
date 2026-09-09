@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/girlcloudnine/status/1909307923085615296",
+    "id": "1909307923085615296",
+    "text": "Do you like me? Do you hate me? Either way, pls come out on 4/17 and tell me how you feel. We'll dance the night away and auction off some cool shit. All funds go to a new movement center we're opening in central Brooklyn! \n\ncan't make it? Donate here: \nhttps://gofund.me/c55d3e91",
+    "raw_text": {
+      "text": "Do you like me? Do you hate me? Either way, pls come out on 4/17 and tell me how you feel. We'll dance the night away and auction off some cool shit. All funds go to a new movement center we're opening in central Brooklyn! \n\ncan't make it? Donate here: \nhttps://t.co/IHlMO2AiJz https://t.co/0Q6NSnVMwn",
+      "display_text_range": [
+        0,
+        277
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            254,
+            277
+          ],
+          "original": "https://t.co/IHlMO2AiJz",
+          "replacement": "https://gofund.me/c55d3e91",
+          "display": "gofund.me/c55d3e91"
+        },
+        {
+          "type": "media",
+          "indices": [
+            278,
+            301
+          ],
+          "id": "1909307920585510912",
+          "display": "pic.x.com/0Q6NSnVMwn",
+          "original": "https://t.co/0Q6NSnVMwn",
+          "replacement": "https://x.com/girlcloudnine/status/1909307923085615296/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "girlcloudnine",
+      "url": "https://x.com/girlcloudnine",
+      "id": "830875467599245313",
+      "followers": 8499,
+      "following": 1067,
+      "likes": 83696,
+      "media_count": 681,
+      "name": "average lady",
+      "description": "“God be giving a nigga hella motion”",
+      "raw_description": {
+        "text": "“God be giving a nigga hella motion”",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/830875467599245313/1653659501",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1421113003987148802/36ZUt16b_200x200.jpg",
+      "joined": "Sun Feb 12 20:25:23 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://youtu.be/QeHcBJ4NNls",
+        "display_url": "youtu.be/QeHcBJ4NNls"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 12,
+    "likes": 31,
+    "bookmarks": 2,
+    "quotes": 0,
+    "created_at": "Mon Apr 07 18:10:56 +0000 2025",
+    "created_timestamp": 1744049456,
+    "possibly_sensitive": false,
+    "views": 4084,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1909307920585510912",
+          "url": "https://pbs.twimg.com/media/Gn85cBVW0AAF2V0.jpg?name=orig",
+          "width": 1638,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1909307920585510912",
+          "url": "https://pbs.twimg.com/media/Gn85cBVW0AAF2V0.jpg?name=orig",
+          "width": 1638,
+          "height": 2048
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1909308988782412115"
+}

@@ -1,0 +1,95 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/josephzeballos/status/1843712767951548603",
+    "id": "1843712767951548603",
+    "text": "🟡News: Harris surrogate @mcuban doesn't believe Harris should keep Lina Khan as FTC chair.\n\n\"If it were me, I wouldn't,\" Cuban said to @semafor at a @KFF lunch.\n\n\"By trying to break up the biggest tech companies, you risk our ability to be the best in artificial intelligence\"",
+    "raw_text": {
+      "text": "🟡News: Harris surrogate @mcuban doesn't believe Harris should keep Lina Khan as FTC chair.\n\n\"If it were me, I wouldn't,\" Cuban said to @semafor at a @KFF lunch.\n\n\"By trying to break up the biggest tech companies, you risk our ability to be the best in artificial intelligence\"",
+      "display_text_range": [
+        0,
+        276
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            24,
+            31
+          ],
+          "original": "mcuban",
+          "id": "16228398"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            135,
+            143
+          ],
+          "original": "semafor",
+          "id": "14932439"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            149,
+            153
+          ],
+          "original": "KFF",
+          "id": "84614572"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "josephzeballos",
+      "url": "https://x.com/josephzeballos",
+      "id": "1030829425",
+      "followers": 10183,
+      "following": 3989,
+      "likes": 60209,
+      "media_count": 1403,
+      "name": "Joseph Zeballos-Roig",
+      "description": "Economics reporter | Reporting in MS NOW, Vox, QZ | Past: @semafor @businessinsider | RTs mean 👀 | Hablo español 🇵🇪 | jzeballos-roig@qz.com",
+      "raw_description": {
+        "text": "Economics reporter | Reporting in MS NOW, Vox, QZ | Past: @semafor @businessinsider | RTs mean 👀 | Hablo español 🇵🇪 | jzeballos-roig@qz.com",
+        "facets": []
+      },
+      "location": "Washington DC via FL",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1030829425/1747867855",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2055115910856220672/FzKpoTHk_200x200.jpg",
+      "joined": "Sun Dec 23 15:51:10 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://www.josephazeballos.com/",
+        "display_url": "josephazeballos.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 240,
+    "retweets": 101,
+    "likes": 682,
+    "bookmarks": 139,
+    "quotes": 400,
+    "created_at": "Tue Oct 08 17:59:13 +0000 2024",
+    "created_timestamp": 1728410353,
+    "views": 3554339,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1843712767951548603"
+}

@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/tysonbrody/status/2028232936386937072",
+    "id": "2028232936386937072",
+    "text": "In 2021 the Pentagon's Defense Intelligence Agency told Senator Wyden it was purchasing geolocation data from commercial brokers harvested from cell phones and that it did not believe it needed a warrant to analyze American's data. This has to be part of what freaked Dario out.",
+    "raw_text": {
+      "text": "In 2021 the Pentagon's Defense Intelligence Agency told Senator Wyden it was purchasing geolocation data from commercial brokers harvested from cell phones and that it did not believe it needed a warrant to analyze American's data. This has to be part of what freaked Dario out. https://t.co/e9mZHAitF1",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            279,
+            302
+          ],
+          "id": "2028231995327660032",
+          "display": "pic.x.com/e9mZHAitF1",
+          "original": "https://t.co/e9mZHAitF1",
+          "replacement": "https://x.com/tysonbrody/status/2028232936386937072/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            279,
+            302
+          ],
+          "id": "2028232622552338435",
+          "display": "pic.x.com/e9mZHAitF1",
+          "original": "https://t.co/e9mZHAitF1",
+          "replacement": "https://x.com/tysonbrody/status/2028232936386937072/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "tysonbrody",
+      "url": "https://x.com/tysonbrody",
+      "id": "18701421",
+      "followers": 16619,
+      "following": 3030,
+      "likes": 190314,
+      "media_count": 172,
+      "name": "tyson brody",
+      "description": "Back home working on Hamilton for Kansas",
+      "raw_description": {
+        "text": "Back home working on Hamilton for Kansas",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/18701421/1788718584",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1564733467799216132/B3BwzzuO_200x200.jpg",
+      "joined": "Tue Jan 06 23:36:08 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://www.hamiltonforkansas.com",
+        "display_url": "hamiltonforkansas.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 17,
+    "retweets": 194,
+    "likes": 918,
+    "bookmarks": 290,
+    "quotes": 22,
+    "created_at": "Sun Mar 01 22:16:29 +0000 2026",
+    "created_timestamp": 1772403389,
+    "possibly_sensitive": false,
+    "views": 166433,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2028231995327660032",
+          "url": "https://pbs.twimg.com/media/HCW6QPOWQAA1gn5.png?name=orig",
+          "width": 1464,
+          "height": 1148
+        },
+        {
+          "type": "photo",
+          "id": "2028232622552338435",
+          "url": "https://pbs.twimg.com/media/HCW60v0XUAMJ2UH.png?name=orig",
+          "width": 1558,
+          "height": 1976
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2028231995327660032",
+          "url": "https://pbs.twimg.com/media/HCW6QPOWQAA1gn5.png?name=orig",
+          "width": 1464,
+          "height": 1148
+        },
+        {
+          "type": "photo",
+          "id": "2028232622552338435",
+          "url": "https://pbs.twimg.com/media/HCW60v0XUAMJ2UH.png?name=orig",
+          "width": 1558,
+          "height": 1976
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2028232936386937072/HCW6QPOWQAA1gn5/HCW60v0XUAMJ2UH",
+          "webp": "https://mosaic.fxtwitter.com/webp/2028232936386937072/HCW6QPOWQAA1gn5/HCW60v0XUAMJ2UH"
+        }
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2028234205713285430"
+}

@@ -1,0 +1,148 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1884274589448167808",
+    "id": "1884274589448167808",
+    "text": "Praise be to Allah, the more the merrier.",
+    "raw_text": {
+      "text": "Praise be to Allah, the more the merrier.",
+      "display_text_range": [
+        0,
+        41
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 19,
+    "likes": 404,
+    "bookmarks": 5,
+    "quotes": 0,
+    "created_at": "Tue Jan 28 16:17:24 +0000 2025",
+    "created_timestamp": 1738081044,
+    "views": 13403,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/unusual_whales/status/1883951380534288662",
+      "id": "1883951380534288662",
+      "text": "\"Deepseek could be an extinction-level event for some venture capital firms,\" per Axios",
+      "raw_text": {
+        "text": "\"Deepseek could be an extinction-level event for some venture capital firms,\" per Axios",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "unusual_whales",
+        "url": "https://x.com/unusual_whales",
+        "id": "1200616796295847936",
+        "followers": 5327641,
+        "following": 2374,
+        "likes": 66850,
+        "media_count": 31141,
+        "name": "unusual_whales",
+        "description": "API Free trial: https://bit.ly/4vOqzKA\nDiscord: http://bit.ly/3Bf2pNJ\n\nMarket news, trading tools\nReal-time option flow, screeners, GEX\nCustom alerts & more\nNFA",
+        "raw_description": {
+          "text": "API Free trial: https://t.co/FMKNJWJquj\nDiscord: https://t.co/0xJ9e0ZYYG\n\nMarket news, trading tools\nReal-time option flow, screeners, GEX\nCustom alerts & more\nNFA",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                16,
+                39
+              ],
+              "original": "https://t.co/FMKNJWJquj",
+              "replacement": "https://bit.ly/4vOqzKA",
+              "display": "bit.ly/4vOqzKA"
+            },
+            {
+              "type": "url",
+              "indices": [
+                49,
+                72
+              ],
+              "original": "https://t.co/0xJ9e0ZYYG",
+              "replacement": "http://bit.ly/3Bf2pNJ",
+              "display": "bit.ly/3Bf2pNJ"
+            }
+          ]
+        },
+        "location": "United States",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1200616796295847936/1788381481",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1714107328134516736/dLZGJPm7_200x200.png",
+        "joined": "Sat Nov 30 03:25:32 +0000 2019",
+        "protected": false,
+        "website": {
+          "url": "https://unusualwhales.com",
+          "display_url": "unusualwhales.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 888,
+      "retweets": 1492,
+      "likes": 17294,
+      "bookmarks": 1179,
+      "quotes": 1777,
+      "created_at": "Mon Jan 27 18:53:05 +0000 2025",
+      "created_timestamp": 1738003985,
+      "views": 5658261,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1884274589448167808"
+}

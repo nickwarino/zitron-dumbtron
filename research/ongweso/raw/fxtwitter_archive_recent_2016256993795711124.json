@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/tianyuf/status/2016227079851839670",
+    "id": "2016227079851839670",
+    "text": "My essay today in @NoemaMag explores the resurgence of U.S. militarism in the tech industry and Silicon Valley’s newfound nostalgia for its role in the military-industrial complex.  The largest employer in Santa Clara County was, in the 1960s, Lockheed Missiles and Space.",
+    "raw_text": {
+      "text": "My essay today in @NoemaMag explores the resurgence of U.S. militarism in the tech industry and Silicon Valley’s newfound nostalgia for its role in the military-industrial complex.  The largest employer in Santa Clara County was, in the 1960s, Lockheed Missiles and Space. https://t.co/WLLc1GSXOu",
+      "display_text_range": [
+        0,
+        272
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            18,
+            27
+          ],
+          "original": "NoemaMag",
+          "id": "26566469"
+        },
+        {
+          "type": "media",
+          "indices": [
+            273,
+            296
+          ],
+          "id": "2016227075636539392",
+          "display": "pic.x.com/WLLc1GSXOu",
+          "original": "https://t.co/WLLc1GSXOu",
+          "replacement": "https://x.com/tianyuf/status/2016227079851839670/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "tianyuf",
+      "url": "https://x.com/tianyuf",
+      "id": "1328241824",
+      "followers": 22621,
+      "following": 4526,
+      "likes": 47199,
+      "media_count": 722,
+      "name": "Tianyu M. Fang",
+      "description": "Technology writer. PhD student @Harvard. Founding intern @ChaoyangTrap",
+      "raw_description": {
+        "text": "Technology writer. PhD student @Harvard. Founding intern @ChaoyangTrap",
+        "facets": []
+      },
+      "location": "Cambridge, MA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1328241824/1648390720",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1656688792693030913/a_0_ZnF6_200x200.jpg",
+      "joined": "Fri Apr 05 02:39:15 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.tianyufang.net/",
+        "display_url": "tianyufang.net"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 12,
+    "retweets": 87,
+    "likes": 403,
+    "bookmarks": 243,
+    "quotes": 6,
+    "created_at": "Tue Jan 27 19:09:30 +0000 2026",
+    "created_timestamp": 1769540970,
+    "possibly_sensitive": false,
+    "views": 29390,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2016227075636539392",
+          "url": "https://pbs.twimg.com/media/G_sT18XXMAACuVp.jpg?name=orig",
+          "width": 1640,
+          "height": 1708
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2016227075636539392",
+          "url": "https://pbs.twimg.com/media/G_sT18XXMAACuVp.jpg?name=orig",
+          "width": 1640,
+          "height": 1708
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2016256993795711124"
+}

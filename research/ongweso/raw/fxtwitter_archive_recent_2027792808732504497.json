@@ -1,0 +1,286 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Yomix1337/status/2027671574179201039",
+    "id": "2027671574179201039",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/ljKD1wX1ET",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2027671545381064707",
+          "display": "pic.x.com/ljKD1wX1ET",
+          "original": "https://t.co/ljKD1wX1ET",
+          "replacement": "https://x.com/Yomix1337/status/2027671574179201039/video/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Yomix1337",
+      "url": "https://x.com/Yomix1337",
+      "id": "1873040429802995712",
+      "followers": 1469,
+      "following": 636,
+      "likes": 27797,
+      "media_count": 4875,
+      "name": "Gene edited Yostuba",
+      "description": "certified Anime Lover qwqda member",
+      "raw_description": {
+        "text": "certified Anime Lover qwqda member",
+        "facets": []
+      },
+      "location": "Akiha-ku, Niigata",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1873040429802995712/1736849625",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2016129049530339328/gix3kKvZ_200x200.jpg",
+      "joined": "Sat Dec 28 16:17:01 +0000 2024",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 94,
+    "retweets": 4492,
+    "likes": 55323,
+    "bookmarks": 4936,
+    "quotes": 102,
+    "created_at": "Sat Feb 28 09:05:50 +0000 2026",
+    "created_timestamp": 1772269550,
+    "possibly_sensitive": false,
+    "views": 1261952,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "id": "2027671545381064707",
+          "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/1080x1080/ukdm438OXHDQtO-b.mp4?tag=19",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2027671545381064707/pu/img/sDbX4GlKOo15L9Kj.jpg",
+          "duration": 12.399,
+          "width": 1080,
+          "height": 1080,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/pl/H3dk9M26Ybh1tgwz.m3u8?tag=19&v=ab7",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/320x320/iS7mOha19dT3xZZ8.mp4?tag=19",
+              "bitrate": 432000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/540x540/U-IRMMH-JV0Peb8N.mp4?tag=19",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/720x720/Kti12X-IHl4bvl2k.mp4?tag=19",
+              "bitrate": 1280000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/1080x1080/ukdm438OXHDQtO-b.mp4?tag=19",
+              "bitrate": 8768000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/pl/H3dk9M26Ybh1tgwz.m3u8?tag=19&v=ab7",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/320x320/iS7mOha19dT3xZZ8.mp4?tag=19",
+              "bitrate": 432000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/540x540/U-IRMMH-JV0Peb8N.mp4?tag=19",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/720x720/Kti12X-IHl4bvl2k.mp4?tag=19",
+              "bitrate": 1280000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/1080x1080/ukdm438OXHDQtO-b.mp4?tag=19",
+              "bitrate": 8768000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "2027671545381064707",
+          "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/1080x1080/ukdm438OXHDQtO-b.mp4?tag=19",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2027671545381064707/pu/img/sDbX4GlKOo15L9Kj.jpg",
+          "duration": 12.399,
+          "width": 1080,
+          "height": 1080,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/pl/H3dk9M26Ybh1tgwz.m3u8?tag=19&v=ab7",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/320x320/iS7mOha19dT3xZZ8.mp4?tag=19",
+              "bitrate": 432000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/540x540/U-IRMMH-JV0Peb8N.mp4?tag=19",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/720x720/Kti12X-IHl4bvl2k.mp4?tag=19",
+              "bitrate": 1280000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/1080x1080/ukdm438OXHDQtO-b.mp4?tag=19",
+              "bitrate": 8768000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/pl/H3dk9M26Ybh1tgwz.m3u8?tag=19&v=ab7",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/320x320/iS7mOha19dT3xZZ8.mp4?tag=19",
+              "bitrate": 432000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/540x540/U-IRMMH-JV0Peb8N.mp4?tag=19",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/720x720/Kti12X-IHl4bvl2k.mp4?tag=19",
+              "bitrate": 1280000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/2027671545381064707/pu/vid/avc1/1080x1080/ukdm438OXHDQtO-b.mp4?tag=19",
+              "bitrate": 8768000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/realDonaldTrump/status/399731975432728576",
+      "id": "399731975432728576",
+      "text": "Remember that I predicted a long time ago that President Obama will attack Iran because of his inability to negotiate properly-not skilled!",
+      "raw_text": {
+        "text": "Remember that I predicted a long time ago that President Obama will attack Iran because of his inability to negotiate properly-not skilled!",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "realDonaldTrump",
+        "url": "https://x.com/realDonaldTrump",
+        "id": "25073877",
+        "followers": 111784459,
+        "following": 53,
+        "likes": 0,
+        "media_count": 5387,
+        "name": "Donald J. Trump",
+        "description": "45th & 47th President of the United States of America🇺🇸",
+        "raw_description": {
+          "text": "45th & 47th President of the United States of America🇺🇸",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/25073877/1604214583",
+        "avatar_url": "https://pbs.twimg.com/profile_images/874276197357596672/kUuht00m_200x200.jpg",
+        "joined": "Wed Mar 18 13:46:38 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "http://DonaldJTrump.com",
+          "display_url": "DonaldJTrump.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "government"
+        },
+        "avatar_color": null
+      },
+      "replies": 7318,
+      "retweets": 73382,
+      "likes": 154231,
+      "bookmarks": 19168,
+      "quotes": 18506,
+      "created_at": "Mon Nov 11 02:55:04 +0000 2013",
+      "created_timestamp": 1384138504,
+      "views": null,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for Android",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2027792808732504497"
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/rryssf/status/2022728826401563036",
+    "id": "2022728826401563036",
+    "text": "Stanford and Caltech researchers just published the first comprehensive taxonomy of how llms fail at reasoning\n\nnot a list of cherry-picked gotchas. a 2-axis framework that finally lets you compare failure modes across tasks instead of treating each one as a random anecdote\n\nthe findings are uncomfortable",
+    "raw_text": {
+      "text": "Stanford and Caltech researchers just published the first comprehensive taxonomy of how llms fail at reasoning\n\nnot a list of cherry-picked gotchas. a 2-axis framework that finally lets you compare failure modes across tasks instead of treating each one as a random anecdote\n\nthe findings are uncomfortable",
+      "display_text_range": [
+        0,
+        306
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "2022728823738109954",
+          "display": "pic.x.com/YsF4UTjBci",
+          "original": "https://t.co/YsF4UTjBci",
+          "replacement": "https://x.com/rryssf_/status/2022728826401563036/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "rryssf",
+      "url": "https://x.com/rryssf",
+      "id": "1666103476945031168",
+      "followers": 40701,
+      "following": 44,
+      "likes": 22664,
+      "media_count": 1221,
+      "name": "Robert Youssef",
+      "description": "Building @godofprompt  & @prompt_copilot\nAgentic Memory and Context Engineering",
+      "raw_description": {
+        "text": "Building @godofprompt  & @prompt_copilot\nAgentic Memory and Context Engineering",
+        "facets": []
+      },
+      "location": "Global",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1666103476945031168/1777667499",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1949976517913513985/98Qk6qo5_200x200.jpg",
+      "joined": "Tue Jun 06 15:23:37 +0000 2023",
+      "protected": false,
+      "website": {
+        "url": "https://godofprompt.ai/",
+        "display_url": "godofprompt.ai"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 39,
+    "retweets": 334,
+    "likes": 1687,
+    "bookmarks": 1744,
+    "quotes": 24,
+    "created_at": "Sat Feb 14 17:45:07 +0000 2026",
+    "created_timestamp": 1771091107,
+    "possibly_sensitive": false,
+    "views": 124297,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2022728823738109954",
+          "url": "https://pbs.twimg.com/media/HBItJffakAIC-CX.jpg?name=orig",
+          "width": 1289,
+          "height": 1592
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2022728823738109954",
+          "url": "https://pbs.twimg.com/media/HBItJffakAIC-CX.jpg?name=orig",
+          "width": 1289,
+          "height": 1592
+        }
+      ]
+    },
+    "source": "Typefully",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2023092444770804037"
+}

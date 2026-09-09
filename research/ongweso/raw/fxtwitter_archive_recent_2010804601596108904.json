@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Andr3jH/status/2010710027275768114",
+    "id": "2010710027275768114",
+    "text": "\"I have only to stamp my foot and investment bankers will spring from the soil of lower Manhattan\"",
+    "raw_text": {
+      "text": "\"I have only to stamp my foot and investment bankers will spring from the soil of lower Manhattan\" https://t.co/Q1yDdOaGBE",
+      "display_text_range": [
+        0,
+        98
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            99,
+            122
+          ],
+          "id": "2010710023987453952",
+          "display": "pic.x.com/Q1yDdOaGBE",
+          "original": "https://t.co/Q1yDdOaGBE",
+          "replacement": "https://x.com/Andr3jH/status/2010710027275768114/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Andr3jH",
+      "url": "https://x.com/Andr3jH",
+      "id": "1099455512016572417",
+      "followers": 28384,
+      "following": 1952,
+      "likes": 183227,
+      "media_count": 9669,
+      "name": "ᐱ ᑎ ᑐ ᒋ ᕮ ᒍ",
+      "description": "programmer (1.01x engineer). humble footsoldier on the periphery of the empire. friend of the people. 🇪🇺 🇸🇰",
+      "raw_description": {
+        "text": "programmer (1.01x engineer). humble footsoldier on the periphery of the empire. friend of the people. 🇪🇺 🇸🇰",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1099455512016572417/1610496460",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1741211820260483072/EzTOTZnN_200x200.jpg",
+      "joined": "Sat Feb 23 23:46:35 +0000 2019",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 19,
+    "retweets": 238,
+    "likes": 6000,
+    "bookmarks": 352,
+    "quotes": 5,
+    "created_at": "Mon Jan 12 13:46:42 +0000 2026",
+    "created_timestamp": 1768225602,
+    "possibly_sensitive": false,
+    "views": 98082,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2010710023987453952",
+          "url": "https://pbs.twimg.com/media/G-d6HRYW4AAWIE8.jpg?name=orig",
+          "width": 1248,
+          "height": 832
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2010710023987453952",
+          "url": "https://pbs.twimg.com/media/G-d6HRYW4AAWIE8.jpg?name=orig",
+          "width": 1248,
+          "height": 832
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2010804601596108904"
+}

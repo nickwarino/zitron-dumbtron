@@ -1,0 +1,370 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2010916830966091833",
+    "id": "2010916830966091833",
+    "text": "type shit",
+    "raw_text": {
+      "text": "type shit https://t.co/TeB3l7k8E8",
+      "display_text_range": [
+        0,
+        9
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            10,
+            33
+          ],
+          "id": "2010916828621463552",
+          "display": "pic.x.com/TeB3l7k8E8",
+          "original": "https://t.co/TeB3l7k8E8",
+          "replacement": "https://x.com/bigblackjacobin/status/2010916830966091833/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 1,
+    "likes": 30,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Tue Jan 13 03:28:28 +0000 2026",
+    "created_timestamp": 1768274908,
+    "possibly_sensitive": false,
+    "views": 4137,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2010916828621463552",
+          "url": "https://pbs.twimg.com/media/G-g2M4rWYAAEYGF.jpg?name=orig",
+          "width": 640,
+          "height": 312
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2010916828621463552",
+          "url": "https://pbs.twimg.com/media/G-g2M4rWYAAEYGF.jpg?name=orig",
+          "width": 640,
+          "height": 312
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/ericadamsfornyc/status/2010849167258566727",
+      "id": "2010849167258566727",
+      "text": "Proud to launch @buynyctoken, a new token built to fight the rapid spread of antisemitism and anti-Americanism across this country and now in New York City.\n\nNow live at http://www.BuyNYCtoken.com",
+      "raw_text": {
+        "text": "Proud to launch @buynyctoken, a new token built to fight the rapid spread of antisemitism and anti-Americanism across this country and now in New York City.\n\nNow live at https://t.co/zowY9Ri3aK https://t.co/qBMzV88Tmj",
+        "display_text_range": [
+          0,
+          193
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              28
+            ],
+            "original": "buynyctoken",
+            "id": "1997840319615008769"
+          },
+          {
+            "type": "url",
+            "indices": [
+              170,
+              193
+            ],
+            "original": "https://t.co/zowY9Ri3aK",
+            "replacement": "http://www.BuyNYCtoken.com",
+            "display": "BuyNYCtoken.com"
+          },
+          {
+            "type": "media",
+            "indices": [
+              194,
+              217
+            ],
+            "id": "2010848887867617280",
+            "display": "pic.x.com/qBMzV88Tmj",
+            "original": "https://t.co/qBMzV88Tmj",
+            "replacement": "https://x.com/ericadamsfornyc/status/2010849167258566727/video/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "ericadamsfornyc",
+        "url": "https://x.com/ericadamsfornyc",
+        "id": "1059147716851310595",
+        "followers": 137022,
+        "following": 525,
+        "likes": 768,
+        "media_count": 1532,
+        "name": "Eric Adams",
+        "description": "Proud son of Brownsville. Retired NYPD Captain. 110th Mayor of New York City.",
+        "raw_description": {
+          "text": "Proud son of Brownsville. Retired NYPD Captain. 110th Mayor of New York City.",
+          "facets": []
+        },
+        "location": "New York, NY",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1059147716851310595/1771170835",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2046786322744877056/J3Mhr-Rl_200x200.jpg",
+        "joined": "Sun Nov 04 18:17:48 +0000 2018",
+        "protected": false,
+        "website": {
+          "url": "https://linktr.ee/ericadamsfornyc",
+          "display_url": "linktr.ee/ericadamsfornyc"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 1953,
+      "retweets": 179,
+      "likes": 2562,
+      "bookmarks": 934,
+      "quotes": 917,
+      "created_at": "Mon Jan 12 22:59:35 +0000 2026",
+      "created_timestamp": 1768258775,
+      "possibly_sensitive": false,
+      "views": 2764645,
+      "is_note_tweet": false,
+      "community_note": {
+        "text": "Former Mayor Eric Adams immediately withdrew his liquidity from the coin, in what is typically called a \"rug pull\":\n\nx.com/RuneCrypto_/st…",
+        "entities": [
+          {
+            "fromIndex": 117,
+            "ref": {
+              "type": "TimelineUrl",
+              "url": "https://t.co/sPDSzajFGR",
+              "urlType": "ExternalUrl"
+            },
+            "toIndex": 138
+          }
+        ]
+      },
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "id": "2010848887867617280",
+            "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/3840x2160/gQ19Y9u8C2DE3Xas.mp4?tag=21",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2010848887867617280/img/g40fijjLxDT5f5Qw.jpg",
+            "duration": 63.466,
+            "width": 3840,
+            "height": 2160,
+            "format": "video/mp4",
+            "type": "video",
+            "formats": [
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/pl/SpkgCfZvfQ4n3-kE.m3u8?tag=21&v=5ac",
+                "container": "m3u8"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/480x270/lSIiZ5TTCtPG6eQh.mp4?tag=21",
+                "bitrate": 256000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/640x360/nMo3VcV5G_AWunZr.mp4?tag=21",
+                "bitrate": 832000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/1280x720/C57LWPAbEpkw_yQa.mp4?tag=21",
+                "bitrate": 2176000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/1920x1080/OVS9RiMw5VBxgVoE.mp4?tag=21",
+                "bitrate": 10368000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/3840x2160/gQ19Y9u8C2DE3Xas.mp4?tag=21",
+                "bitrate": 25128000,
+                "container": "mp4",
+                "codec": "h264"
+              }
+            ],
+            "publisher": null,
+            "variants": [
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/pl/SpkgCfZvfQ4n3-kE.m3u8?tag=21&v=5ac",
+                "bitrate": 0,
+                "content_type": "application/x-mpegURL"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/480x270/lSIiZ5TTCtPG6eQh.mp4?tag=21",
+                "bitrate": 256000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/640x360/nMo3VcV5G_AWunZr.mp4?tag=21",
+                "bitrate": 832000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/1280x720/C57LWPAbEpkw_yQa.mp4?tag=21",
+                "bitrate": 2176000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/1920x1080/OVS9RiMw5VBxgVoE.mp4?tag=21",
+                "bitrate": 10368000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/3840x2160/gQ19Y9u8C2DE3Xas.mp4?tag=21",
+                "bitrate": 25128000,
+                "content_type": "video/mp4"
+              }
+            ]
+          }
+        ],
+        "videos": [
+          {
+            "id": "2010848887867617280",
+            "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/3840x2160/gQ19Y9u8C2DE3Xas.mp4?tag=21",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2010848887867617280/img/g40fijjLxDT5f5Qw.jpg",
+            "duration": 63.466,
+            "width": 3840,
+            "height": 2160,
+            "format": "video/mp4",
+            "type": "video",
+            "formats": [
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/pl/SpkgCfZvfQ4n3-kE.m3u8?tag=21&v=5ac",
+                "container": "m3u8"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/480x270/lSIiZ5TTCtPG6eQh.mp4?tag=21",
+                "bitrate": 256000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/640x360/nMo3VcV5G_AWunZr.mp4?tag=21",
+                "bitrate": 832000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/1280x720/C57LWPAbEpkw_yQa.mp4?tag=21",
+                "bitrate": 2176000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/1920x1080/OVS9RiMw5VBxgVoE.mp4?tag=21",
+                "bitrate": 10368000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/3840x2160/gQ19Y9u8C2DE3Xas.mp4?tag=21",
+                "bitrate": 25128000,
+                "container": "mp4",
+                "codec": "h264"
+              }
+            ],
+            "publisher": null,
+            "variants": [
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/pl/SpkgCfZvfQ4n3-kE.m3u8?tag=21&v=5ac",
+                "bitrate": 0,
+                "content_type": "application/x-mpegURL"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/480x270/lSIiZ5TTCtPG6eQh.mp4?tag=21",
+                "bitrate": 256000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/640x360/nMo3VcV5G_AWunZr.mp4?tag=21",
+                "bitrate": 832000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/1280x720/C57LWPAbEpkw_yQa.mp4?tag=21",
+                "bitrate": 2176000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/1920x1080/OVS9RiMw5VBxgVoE.mp4?tag=21",
+                "bitrate": 10368000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2010848887867617280/vid/avc1/3840x2160/gQ19Y9u8C2DE3Xas.mp4?tag=21",
+                "bitrate": 25128000,
+                "content_type": "video/mp4"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "player",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2010916830966091833"
+}

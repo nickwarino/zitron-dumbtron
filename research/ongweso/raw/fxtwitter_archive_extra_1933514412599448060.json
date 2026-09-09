@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MemeIndustrial/status/1933408929377296766",
+    "id": "1933408929377296766",
+    "text": "*history rhyming*",
+    "raw_text": {
+      "text": "*history rhyming* https://t.co/5K06lSaZui",
+      "display_text_range": [
+        0,
+        17
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            18,
+            41
+          ],
+          "id": "1933408925782831104",
+          "display": "pic.x.com/5K06lSaZui",
+          "original": "https://t.co/5K06lSaZui",
+          "replacement": "https://x.com/MemeIndustrial/status/1933408929377296766/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "MemeIndustrial",
+      "url": "https://x.com/MemeIndustrial",
+      "id": "1091787096635920384",
+      "followers": 32614,
+      "following": 969,
+      "likes": 29147,
+      "media_count": 15582,
+      "name": "The Meme-Industrial Complex",
+      "description": "Fresh OC to hold power accountable ✨🎨",
+      "raw_description": {
+        "text": "Fresh OC to hold power accountable ✨🎨",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1091787096635920384/1556832425",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1642584637187964928/UFY7lYoV_200x200.jpg",
+      "joined": "Sat Feb 02 19:55:03 +0000 2019",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 74,
+    "retweets": 4139,
+    "likes": 22119,
+    "bookmarks": 1622,
+    "quotes": 135,
+    "created_at": "Fri Jun 13 06:19:44 +0000 2025",
+    "created_timestamp": 1749795584,
+    "possibly_sensitive": false,
+    "views": 496794,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1933408925782831104",
+          "url": "https://pbs.twimg.com/media/GtTZLKLa8AA0Heo.jpg?name=orig",
+          "width": 1242,
+          "height": 817
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1933408925782831104",
+          "url": "https://pbs.twimg.com/media/GtTZLKLa8AA0Heo.jpg?name=orig",
+          "width": 1242,
+          "height": 817
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1933514412599448060"
+}

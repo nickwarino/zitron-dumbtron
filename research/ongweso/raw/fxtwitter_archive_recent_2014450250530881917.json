@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/KelleyBVlahos/status/2014322162098684015",
+    "id": "2014322162098684015",
+    "text": "Surprise! A Palantir funded company banned for private sector use for scraping w/out consent billions of facial images from the internet for a massive database gets police/federal contracts and one of its advisors is now top Pentagon staff @stavroulapabst \nhttps://responsiblestatecraft.org/clearviewai-ukraine/",
+    "raw_text": {
+      "text": "Surprise! A Palantir funded company banned for private sector use for scraping w/out consent billions of facial images from the internet for a massive database gets police/federal contracts and one of its advisors is now top Pentagon staff @stavroulapabst \nhttps://t.co/fYpj4rziuV",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            240,
+            255
+          ],
+          "original": "stavroulapabst",
+          "id": "1125954252017369088"
+        },
+        {
+          "type": "url",
+          "indices": [
+            257,
+            280
+          ],
+          "original": "https://t.co/fYpj4rziuV",
+          "replacement": "https://responsiblestatecraft.org/clearviewai-ukraine/",
+          "display": "responsiblestatecraft.org/clearviewai-uk…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "KelleyBVlahos",
+      "url": "https://x.com/KelleyBVlahos",
+      "id": "246815887",
+      "followers": 11740,
+      "following": 1299,
+      "likes": 3879,
+      "media_count": 3742,
+      "name": "Kelley B. Vlahos",
+      "description": "DC-based writer. Editor-in-Chief @rstatecraft, Sr.advisor @quincyinst, co-host #TriptheBeltwayFantastic podcast. http://kelleyvlahos.com Views own.",
+      "raw_description": {
+        "text": "DC-based writer. Editor-in-Chief @rstatecraft, Sr.advisor @quincyinst, co-host #TriptheBeltwayFantastic podcast. https://t.co/kNGcwl9yz8 Views own.",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              113,
+              136
+            ],
+            "original": "https://t.co/kNGcwl9yz8",
+            "replacement": "http://kelleyvlahos.com",
+            "display": "kelleyvlahos.com"
+          }
+        ]
+      },
+      "location": "Washington, DC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/246815887/1642262687",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2000656216259710981/6hTqM841_200x200.jpg",
+      "joined": "Thu Feb 03 14:43:12 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://responsiblestatecraft.org/author/kvlahos/",
+        "display_url": "responsiblestatecraft.org/author/kvlahos/"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 14,
+    "retweets": 383,
+    "likes": 698,
+    "bookmarks": 168,
+    "quotes": 9,
+    "created_at": "Thu Jan 22 13:00:02 +0000 2026",
+    "created_timestamp": 1769086802,
+    "possibly_sensitive": false,
+    "views": 17344,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "TweetDeck Web App",
+    "card": {
+      "url": "https://responsiblestatecraft.org/clearviewai-ukraine/",
+      "title": "Controversial AI facial recognition biz gets a Pentagon champion",
+      "description": "Clearview AI's tech was banned for private sector use, now former advisor Owen West is heading the flush Defense Innovation Unit.",
+      "domain": "responsiblestatecraft.org",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095465714920431617/yolX0U4L?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2014450250530881917"
+}

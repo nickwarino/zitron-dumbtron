@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/BigMeanInternet/status/1915644579795394865",
+    "id": "1915644579795394865",
+    "text": "If utilitarians want to understand why so many people respond to their reasonable logic with personal revulsion, I recommend reading this short piece https://123philosophy.wordpress.com/wp-content/uploads/2018/12/bernard-williams-a-critique-of-utilitarianism.pdf",
+    "raw_text": {
+      "text": "If utilitarians want to understand why so many people respond to their reasonable logic with personal revulsion, I recommend reading this short piece https://t.co/sjKo98xZkP https://t.co/qWo3rLHLbu",
+      "display_text_range": [
+        0,
+        173
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            150,
+            173
+          ],
+          "original": "https://t.co/sjKo98xZkP",
+          "replacement": "https://123philosophy.wordpress.com/wp-content/uploads/2018/12/bernard-williams-a-critique-of-utilitarianism.pdf",
+          "display": "123philosophy.wordpress.com/wp-content/upl…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            174,
+            197
+          ],
+          "id": "1915644578046369795",
+          "display": "pic.x.com/qWo3rLHLbu",
+          "original": "https://t.co/qWo3rLHLbu",
+          "replacement": "https://x.com/BigMeanInternet/status/1915644579795394865/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "BigMeanInternet",
+      "url": "https://x.com/BigMeanInternet",
+      "id": "205360130",
+      "followers": 55580,
+      "following": 2792,
+      "likes": 70130,
+      "media_count": 5218,
+      "name": "Malcolm Harris",
+      "description": "writer CONVENIENCED (2027), PALO ALTO, WHAT'S LEFT, KIDS THESE DAYS, SHIT IS FUCKED UP AND BULLSHIT malcolmpharris@gmail California communist (him)",
+      "raw_description": {
+        "text": "writer CONVENIENCED (2027), PALO ALTO, WHAT'S LEFT, KIDS THESE DAYS, SHIT IS FUCKED UP AND BULLSHIT malcolmpharris@gmail California communist (him)",
+        "facets": []
+      },
+      "location": "Philadelphia, PA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/205360130/1782695886",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1959997783252869121/dzMGWnLe_200x200.jpg",
+      "joined": "Wed Oct 20 18:08:07 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://bookshop.org/a/135/9780316577410",
+        "display_url": "bookshop.org/a/135/97803165…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 34,
+    "likes": 411,
+    "bookmarks": 416,
+    "quotes": 1,
+    "created_at": "Fri Apr 25 05:50:33 +0000 2025",
+    "created_timestamp": 1745560233,
+    "possibly_sensitive": false,
+    "views": 27389,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1915644578046369795",
+          "url": "https://pbs.twimg.com/media/GpW8mB5bYAM9UNZ.jpg?name=orig",
+          "width": 1080,
+          "height": 1499
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1915644578046369795",
+          "url": "https://pbs.twimg.com/media/GpW8mB5bYAM9UNZ.jpg?name=orig",
+          "width": 1080,
+          "height": 1499
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1915798720110612837"
+}

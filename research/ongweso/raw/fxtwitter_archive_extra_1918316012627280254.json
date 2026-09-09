@@ -1,0 +1,114 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ddayen/status/1918304014518895062",
+    "id": "1918304014518895062",
+    "text": "From me: The ruling that ended Apple's monopoly tax on the App Store was amazing. But more amazing was how quickly new tools for app developers rushed in.\n\"Cutting red tape\" isn't the only thing that can supercharge markets; preventing monopoly domination works too. (link below)",
+    "raw_text": {
+      "text": "From me: The ruling that ended Apple's monopoly tax on the App Store was amazing. But more amazing was how quickly new tools for app developers rushed in.\n\"Cutting red tape\" isn't the only thing that can supercharge markets; preventing monopoly domination works too. (link below) https://t.co/mDuMtEK2YA",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "1918303965533597696",
+          "display": "pic.x.com/mDuMtEK2YA",
+          "original": "https://t.co/mDuMtEK2YA",
+          "replacement": "https://x.com/ddayen/status/1918304014518895062/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ddayen",
+      "url": "https://x.com/ddayen",
+      "id": "7864222",
+      "followers": 94392,
+      "following": 1141,
+      "likes": 6326,
+      "media_count": 7647,
+      "name": "David Dayen",
+      "description": "Executive editor, @TheProspect. Author, Chain of Title and Monopolized. Organized Money podcast, http://organizedmoney.fm. Tips/pitches: ddayen at prospect dot org.",
+      "raw_description": {
+        "text": "Executive editor, @TheProspect. Author, Chain of Title and Monopolized. Organized Money podcast, https://t.co/7n78H1Tykt. Tips/pitches: ddayen at prospect dot org.",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              97,
+              120
+            ],
+            "original": "https://t.co/7n78H1Tykt",
+            "replacement": "http://organizedmoney.fm",
+            "display": "organizedmoney.fm"
+          }
+        ]
+      },
+      "location": "Los Angeles",
+      "banner_url": "https://pbs.twimg.com/profile_banners/7864222/1673189319",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1846035257297883136/Jeguuhy0_200x200.jpg",
+      "joined": "Wed Aug 01 01:02:40 +0000 2007",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 49,
+    "likes": 225,
+    "bookmarks": 22,
+    "quotes": 1,
+    "created_at": "Fri May 02 13:58:12 +0000 2025",
+    "created_timestamp": 1746194292,
+    "possibly_sensitive": false,
+    "views": 34943,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1918303965533597696",
+          "url": "https://pbs.twimg.com/media/Gp8vSwTacAAcOdD.jpg?name=orig",
+          "width": 1444,
+          "height": 500
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1918303965533597696",
+          "url": "https://pbs.twimg.com/media/Gp8vSwTacAAcOdD.jpg?name=orig",
+          "width": 1444,
+          "height": 500
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1918316012627280254"
+}

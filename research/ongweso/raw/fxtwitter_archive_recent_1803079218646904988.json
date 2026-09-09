@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/elgindy_/status/1802881581763178567",
+    "id": "1802881581763178567",
+    "text": "Absolutely devastating report on the elaborate ways the ⁦@StateDept⁩ uses to sidestep the Leahy Law to ensure Israeli impunity.  https://www.justsecurity.org/96522/israel-leahy-law/",
+    "raw_text": {
+      "text": "Absolutely devastating report on the elaborate ways the ⁦@StateDept⁩ uses to sidestep the Leahy Law to ensure Israeli impunity.  https://t.co/3EGdZpkpsP",
+      "display_text_range": [
+        0,
+        152
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            57,
+            67
+          ],
+          "original": "StateDept",
+          "id": "9624742"
+        },
+        {
+          "type": "url",
+          "indices": [
+            129,
+            152
+          ],
+          "original": "https://t.co/3EGdZpkpsP",
+          "replacement": "https://www.justsecurity.org/96522/israel-leahy-law/",
+          "display": "justsecurity.org/96522/israel-l…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "elgindy_",
+      "url": "https://x.com/elgindy_",
+      "id": "249011520",
+      "followers": 31279,
+      "following": 1153,
+      "likes": 12672,
+      "media_count": 388,
+      "name": "Khaled Elgindy",
+      "description": "@QuincyInst | @ccasGU | ‘Blind Spot: America and the Palestinians, from Balfour to Trump’ http://tinyurl.com/y5qpl6bb | I block racist trolls",
+      "raw_description": {
+        "text": "@QuincyInst | @ccasGU | ‘Blind Spot: America and the Palestinians, from Balfour to Trump’ https://t.co/JxWJWfrt9C | I block racist trolls",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              90,
+              113
+            ],
+            "original": "https://t.co/JxWJWfrt9C",
+            "replacement": "http://tinyurl.com/y5qpl6bb",
+            "display": "tinyurl.com/y5qpl6bb"
+          }
+        ]
+      },
+      "location": "Washington, DC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/249011520/1554262368",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1082350546604969984/3I2-fFR1_200x200.jpg",
+      "joined": "Tue Feb 08 05:01:25 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://quincyinst.org/author/khaled-elgindy/",
+        "display_url": "quincyinst.org/author/khaled-…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 21,
+    "retweets": 600,
+    "likes": 927,
+    "bookmarks": 270,
+    "quotes": 40,
+    "created_at": "Tue Jun 18 01:50:39 +0000 2024",
+    "created_timestamp": 1718675439,
+    "possibly_sensitive": false,
+    "views": 69879,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.justsecurity.org/96522/israel-leahy-law/",
+      "title": "Israel and the Leahy Law",
+      "description": "Former State Department official discusses how the Department assesses Israel's compliance with the Leahy law, which imposes human rights conditions on US assistance.",
+      "domain": "www.justsecurity.org",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096665706997669889/w3NtHJZD?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1803079218646904988"
+}

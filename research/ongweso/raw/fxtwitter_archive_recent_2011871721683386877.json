@@ -1,0 +1,147 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/edzitron/status/2011309289089220965",
+    "id": "2011309289089220965",
+    "text": "Here’s this week’s Better Offline. I’m joined by Steve Burke of @GamersNexus to talk about AMD, Lenovo, NVIDIA and Intel’s CES keynotes - and how the tech industry has turned its back on consumers in favor of growth.\n\nhttps://podcasts.apple.com/us/podcast/better-offline/id1730587238?i=1000745087913\nhttp://Linktr.ee/betteroffline",
+    "raw_text": {
+      "text": "Here’s this week’s Better Offline. I’m joined by Steve Burke of @GamersNexus to talk about AMD, Lenovo, NVIDIA and Intel’s CES keynotes - and how the tech industry has turned its back on consumers in favor of growth.\n\nhttps://t.co/mye2QF42fG\nhttps://t.co/GYMUrIFll1",
+      "display_text_range": [
+        0,
+        265
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            64,
+            76
+          ],
+          "original": "GamersNexus",
+          "id": "81290806"
+        },
+        {
+          "type": "url",
+          "indices": [
+            218,
+            241
+          ],
+          "original": "https://t.co/mye2QF42fG",
+          "replacement": "https://podcasts.apple.com/us/podcast/better-offline/id1730587238?i=1000745087913",
+          "display": "podcasts.apple.com/us/podcast/bet…"
+        },
+        {
+          "type": "url",
+          "indices": [
+            242,
+            265
+          ],
+          "original": "https://t.co/GYMUrIFll1",
+          "replacement": "http://Linktr.ee/betteroffline",
+          "display": "Linktr.ee/betteroffline"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "edzitron",
+      "url": "https://x.com/edzitron",
+      "id": "18359716",
+      "followers": 149313,
+      "following": 5579,
+      "likes": 238588,
+      "media_count": 9255,
+      "name": "Ed Zitron",
+      "description": "Newsletter http://wheresyoured.at - Better Offline Podcast - http://betteroffline.com - CEO at http://EZPR.com",
+      "raw_description": {
+        "text": "Newsletter https://t.co/D5qDgUKaNR - Better Offline Podcast - https://t.co/pUoGsuaQTw - CEO at https://t.co/5idt8AyPqr",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              11,
+              34
+            ],
+            "original": "https://t.co/D5qDgUKaNR",
+            "replacement": "http://wheresyoured.at",
+            "display": "wheresyoured.at"
+          },
+          {
+            "type": "url",
+            "indices": [
+              62,
+              85
+            ],
+            "original": "https://t.co/pUoGsuaQTw",
+            "replacement": "http://betteroffline.com",
+            "display": "betteroffline.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              95,
+              118
+            ],
+            "original": "https://t.co/5idt8AyPqr",
+            "replacement": "http://EZPR.com",
+            "display": "EZPR.com"
+          }
+        ]
+      },
+      "location": "Beautful Las Vegas Nevada",
+      "banner_url": "https://pbs.twimg.com/profile_banners/18359716/1664415649",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2070326703281553408/ILxQjQF7_200x200.jpg",
+      "joined": "Wed Dec 24 16:04:52 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://www.ezpr.com",
+        "display_url": "ezpr.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 6,
+    "retweets": 23,
+    "likes": 254,
+    "bookmarks": 36,
+    "quotes": 0,
+    "created_at": "Wed Jan 14 05:27:57 +0000 2026",
+    "created_timestamp": 1768368477,
+    "possibly_sensitive": false,
+    "views": 34953,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://podcasts.apple.com/us/podcast/better-offline/id1730587238?i=1000745087913",
+      "title": "The Anti-Consumer Electronics Show with Steve Burke",
+      "description": "Podcast Episode · Better Offline · January 14 · 1h",
+      "domain": "podcasts.apple.com",
+      "image": {
+        "width": 420,
+        "height": 420,
+        "url": "https://pbs.twimg.com/card_img/2095210221161361412/svOKzGIo?format=jpg&name=420x420_2",
+        "alt": "The Anti-Consumer Electronics Show with Steve Burke"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2011871721683386877"
+}

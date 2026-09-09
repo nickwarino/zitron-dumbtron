@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TheStalwart/status/2056492779094655230",
+    "id": "2056492779094655230",
+    "text": "REAL? https://www.youtube.com/watch?v=Hm9ADZ28Wgo",
+    "raw_text": {
+      "text": "REAL? https://t.co/GmODdOkM9W https://t.co/q6iwNpHKbk",
+      "display_text_range": [
+        0,
+        29
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            6,
+            29
+          ],
+          "original": "https://t.co/GmODdOkM9W",
+          "replacement": "https://www.youtube.com/watch?v=Hm9ADZ28Wgo",
+          "display": "youtube.com/watch?v=Hm9ADZ…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            30,
+            53
+          ],
+          "id": "2056492363862642688",
+          "display": "pic.x.com/q6iwNpHKbk",
+          "original": "https://t.co/q6iwNpHKbk",
+          "replacement": "https://x.com/TheStalwart/status/2056492779094655230/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "TheStalwart",
+      "url": "https://x.com/TheStalwart",
+      "id": "14096763",
+      "followers": 448285,
+      "following": 7119,
+      "likes": 324794,
+      "media_count": 34712,
+      "name": "Joe Weisenthal",
+      "description": "One half of Bloomberg's Odd Lots Podcast. One quarter of Light Sweet Crude.",
+      "raw_description": {
+        "text": "One half of Bloomberg's Odd Lots Podcast. One quarter of Light Sweet Crude.",
+        "facets": []
+      },
+      "location": "New York City",
+      "banner_url": "https://pbs.twimg.com/profile_banners/14096763/1495849810",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2066048089908199424/0iHOXOcE_200x200.jpg",
+      "joined": "Fri Mar 07 19:37:09 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.bloomberg.com/account/newsletters/odd-lots",
+        "display_url": "bloomberg.com/account/newsle…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 20,
+    "retweets": 5,
+    "likes": 155,
+    "bookmarks": 91,
+    "quotes": 7,
+    "created_at": "Mon May 18 21:51:00 +0000 2026",
+    "created_timestamp": 1779141060,
+    "possibly_sensitive": false,
+    "views": 41758,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2056492363862642688",
+          "url": "https://pbs.twimg.com/media/HIog6L9WEAArYOd.jpg?name=orig",
+          "width": 979,
+          "height": 729
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2056492363862642688",
+          "url": "https://pbs.twimg.com/media/HIog6L9WEAArYOd.jpg?name=orig",
+          "width": 979,
+          "height": 729
+        }
+      ],
+      "external": {
+        "type": "video",
+        "url": "https://www.youtube.com/embed/Hm9ADZ28Wgo",
+        "thumbnail_url": "https://img.youtube.com/vi/Hm9ADZ28Wgo/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2056492779094655230"
+}

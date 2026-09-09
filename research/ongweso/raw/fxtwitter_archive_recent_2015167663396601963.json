@@ -1,0 +1,166 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/GregGrandin/status/2015150064470040771",
+    "id": "2015150064470040771",
+    "text": "From the first time around",
+    "raw_text": {
+      "text": "From the first time around",
+      "display_text_range": [
+        0,
+        26
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "GregGrandin",
+      "url": "https://x.com/GregGrandin",
+      "id": "245107888",
+      "followers": 25077,
+      "following": 1230,
+      "likes": 23771,
+      "media_count": 522,
+      "name": "Greg",
+      "description": "“An extraordinarily ambitious book . . . America, América reads at times as the historical equivalent of the great epic novels of Gabriel García Márquez.”",
+      "raw_description": {
+        "text": "“An extraordinarily ambitious book . . . America, América reads at times as the historical equivalent of the great epic novels of Gabriel García Márquez.”",
+        "facets": []
+      },
+      "location": "Brooklyn",
+      "banner_url": "https://pbs.twimg.com/profile_banners/245107888/1757285490",
+      "avatar_url": "https://pbs.twimg.com/profile_images/426688482933624832/P36y8emw_200x200.jpeg",
+      "joined": "Sun Jan 30 22:18:40 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "http://www.greggrandin.com",
+        "display_url": "greggrandin.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 53,
+    "likes": 244,
+    "bookmarks": 18,
+    "quotes": 0,
+    "created_at": "Sat Jan 24 19:49:49 +0000 2026",
+    "created_timestamp": 1769284189,
+    "views": 9644,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/Alexander_Avina/status/2015120052941635903",
+      "id": "2015120052941635903",
+      "text": "more “training” will never fix this",
+      "raw_text": {
+        "text": "more “training” will never fix this https://t.co/pPKnFt03aE",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              36,
+              59
+            ],
+            "id": "2015120049812787200",
+            "display": "pic.x.com/pPKnFt03aE",
+            "original": "https://t.co/pPKnFt03aE",
+            "replacement": "https://x.com/Alexander_Avina/status/2015120052941635903/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "Alexander_Avina",
+        "url": "https://x.com/Alexander_Avina",
+        "id": "615229079",
+        "followers": 23212,
+        "following": 3927,
+        "likes": 182287,
+        "media_count": 6520,
+        "name": "Alexander Aviña",
+        "description": "Historian of Mexico and Latin America | @OUPHistory author | writings in @fx_newsletter @NACLA @thedialmag | views my own",
+        "raw_description": {
+          "text": "Historian of Mexico and Latin America | @OUPHistory author | writings in @fx_newsletter @NACLA @thedialmag | views my own",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/615229079/1715283374",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2039829832583049216/Jv1yCJfb_200x200.jpg",
+        "joined": "Fri Jun 22 14:48:40 +0000 2012",
+        "protected": false,
+        "website": {
+          "url": "http://alexanderavina.com",
+          "display_url": "alexanderavina.com"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 5,
+      "retweets": 172,
+      "likes": 591,
+      "bookmarks": 44,
+      "quotes": 3,
+      "created_at": "Sat Jan 24 17:50:34 +0000 2026",
+      "created_timestamp": 1769277034,
+      "possibly_sensitive": false,
+      "views": 20890,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2015120049812787200",
+            "url": "https://pbs.twimg.com/media/G_clAjzb0AAO0uT.jpg?name=orig",
+            "width": 1179,
+            "height": 1100
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2015120049812787200",
+            "url": "https://pbs.twimg.com/media/G_clAjzb0AAO0uT.jpg?name=orig",
+            "width": 1179,
+            "height": 1100
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2015167663396601963"
+}

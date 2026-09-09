@@ -1,0 +1,88 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1917942841109590524",
+    "id": "1917942841109590524",
+    "text": "@TheStalwart Here is a story from their second/third attempt (iirc) to get this project off the ground. People talking about trust in the “age of AGI” via a company that cannot be trusted to monopolize human authentication \n\nhttps://www.buzzfeednews.com/article/richardnieva/worldcoin-crypto-eyeball-scanning-orb-problems",
+    "raw_text": {
+      "text": "@TheStalwart Here is a story from their second/third attempt (iirc) to get this project off the ground. People talking about trust in the “age of AGI” via a company that cannot be trusted to monopolize human authentication \n\nhttps://t.co/lzc5uTZuDm",
+      "display_text_range": [
+        13,
+        248
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            12
+          ],
+          "original": "TheStalwart",
+          "id": "14096763"
+        },
+        {
+          "type": "url",
+          "indices": [
+            225,
+            248
+          ],
+          "original": "https://t.co/lzc5uTZuDm",
+          "replacement": "https://www.buzzfeednews.com/article/richardnieva/worldcoin-crypto-eyeball-scanning-orb-problems",
+          "display": "buzzfeednews.com/article/richar…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 8,
+    "likes": 74,
+    "bookmarks": 7,
+    "quotes": 0,
+    "created_at": "Thu May 01 14:03:01 +0000 2025",
+    "created_timestamp": 1746108181,
+    "possibly_sensitive": false,
+    "views": 21833,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "TheStalwart",
+    "replying_to_status": "1917932873346384313",
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1917942841109590524"
+}

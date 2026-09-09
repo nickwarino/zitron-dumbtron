@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/wengelll/status/1910724748390039935",
+    "id": "1910724748390039935",
+    "text": "me explaining why we have to reconfigure our entire weekend plans to make the imax screening to the amc entourage groupchat",
+    "raw_text": {
+      "text": "me explaining why we have to reconfigure our entire weekend plans to make the imax screening to the amc entourage groupchat https://t.co/nUIgbbwyN5",
+      "display_text_range": [
+        0,
+        123
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            124,
+            147
+          ],
+          "id": "1910724745349230592",
+          "display": "pic.x.com/nUIgbbwyN5",
+          "original": "https://t.co/nUIgbbwyN5",
+          "replacement": "https://x.com/wengelll/status/1910724748390039935/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "wengelll",
+      "url": "https://x.com/wengelll",
+      "id": "4231695915",
+      "followers": 6906,
+      "following": 429,
+      "likes": 125766,
+      "media_count": 576,
+      "name": "wengel",
+      "description": "social @vanityfair",
+      "raw_description": {
+        "text": "social @vanityfair",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/4231695915/1642886682",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1867565039013527552/gF1nLXtT_200x200.jpg",
+      "joined": "Fri Nov 20 04:24:06 +0000 2015",
+      "protected": false,
+      "website": {
+        "url": "https://www.instagram.com/wengellg/",
+        "display_url": "instagram.com/wengellg/"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 15,
+    "retweets": 1176,
+    "likes": 11058,
+    "bookmarks": 795,
+    "quotes": 55,
+    "created_at": "Fri Apr 11 16:00:54 +0000 2025",
+    "created_timestamp": 1744387254,
+    "possibly_sensitive": false,
+    "views": 234570,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1910724745349230592",
+          "url": "https://pbs.twimg.com/media/GoRCCE4W8AAa4n4.jpg?name=orig",
+          "width": 1253,
+          "height": 704
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1910724745349230592",
+          "url": "https://pbs.twimg.com/media/GoRCCE4W8AAa4n4.jpg?name=orig",
+          "width": 1253,
+          "height": 704
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1911205908564128187"
+}

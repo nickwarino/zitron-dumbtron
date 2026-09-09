@@ -1,0 +1,104 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/edzitron/status/1905596421174083691",
+    "id": "1905596421174083691",
+    "text": "...you mean the Terra Luna people? Are you fucking kidding me? Their Helios data center is also for BTC mining - you can't just put GPUs in there, it is not that easy",
+    "raw_text": {
+      "text": "...you mean the Terra Luna people? Are you fucking kidding me? Their Helios data center is also for BTC mining - you can't just put GPUs in there, it is not that easy",
+      "display_text_range": [
+        0,
+        166
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "edzitron",
+      "url": "https://x.com/edzitron",
+      "id": "18359716",
+      "followers": 149314,
+      "following": 5579,
+      "likes": 238588,
+      "media_count": 9255,
+      "name": "Ed Zitron",
+      "description": "Newsletter http://wheresyoured.at - Better Offline Podcast - http://betteroffline.com - CEO at http://EZPR.com",
+      "raw_description": {
+        "text": "Newsletter https://t.co/D5qDgUKaNR - Better Offline Podcast - https://t.co/pUoGsuaQTw - CEO at https://t.co/5idt8AyPqr",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              11,
+              34
+            ],
+            "original": "https://t.co/D5qDgUKaNR",
+            "replacement": "http://wheresyoured.at",
+            "display": "wheresyoured.at"
+          },
+          {
+            "type": "url",
+            "indices": [
+              62,
+              85
+            ],
+            "original": "https://t.co/pUoGsuaQTw",
+            "replacement": "http://betteroffline.com",
+            "display": "betteroffline.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              95,
+              118
+            ],
+            "original": "https://t.co/5idt8AyPqr",
+            "replacement": "http://EZPR.com",
+            "display": "EZPR.com"
+          }
+        ]
+      },
+      "location": "Beautful Las Vegas Nevada",
+      "banner_url": "https://pbs.twimg.com/profile_banners/18359716/1664415649",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2070326703281553408/ILxQjQF7_200x200.jpg",
+      "joined": "Wed Dec 24 16:04:52 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://www.ezpr.com",
+        "display_url": "ezpr.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 7,
+    "likes": 54,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Fri Mar 28 12:22:45 +0000 2025",
+    "created_timestamp": 1743164565,
+    "views": 10995,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1905605015244251141"
+}

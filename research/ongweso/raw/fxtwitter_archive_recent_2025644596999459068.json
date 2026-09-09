@@ -1,0 +1,108 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2025644596999459068",
+    "id": "2025644596999459068",
+    "text": "@akinialli Here’s some:\n\nhttps://americanaffairsjournal.org/2025/08/technofeudalism-versus-total-capitalism/\n\nhttps://newleftreview.org/issues/ii133/articles/evgeny-morozov-critique-of-techno-feudal-reason\n\nhttps://journals.sagepub.com/doi/10.1177/1468795X241269293",
+    "raw_text": {
+      "text": "@akinialli Here’s some:\n\nhttps://t.co/EHLmScj2Ot\n\nhttps://t.co/YLP0KsD3PE\n\nhttps://t.co/jCzl5z3l1S",
+      "display_text_range": [
+        11,
+        98
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            10
+          ],
+          "original": "akinialli",
+          "id": "3247019172"
+        },
+        {
+          "type": "url",
+          "indices": [
+            25,
+            48
+          ],
+          "original": "https://t.co/EHLmScj2Ot",
+          "replacement": "https://americanaffairsjournal.org/2025/08/technofeudalism-versus-total-capitalism/",
+          "display": "americanaffairsjournal.org/2025/08/techno…"
+        },
+        {
+          "type": "url",
+          "indices": [
+            50,
+            73
+          ],
+          "original": "https://t.co/YLP0KsD3PE",
+          "replacement": "https://newleftreview.org/issues/ii133/articles/evgeny-morozov-critique-of-techno-feudal-reason",
+          "display": "newleftreview.org/issues/ii133/a…"
+        },
+        {
+          "type": "url",
+          "indices": [
+            75,
+            98
+          ],
+          "original": "https://t.co/jCzl5z3l1S",
+          "replacement": "https://journals.sagepub.com/doi/10.1177/1468795X241269293",
+          "display": "journals.sagepub.com/doi/10.1177/14…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "bookmarks": 2,
+    "quotes": 0,
+    "created_at": "Sun Feb 22 18:51:21 +0000 2026",
+    "created_timestamp": 1771786281,
+    "possibly_sensitive": false,
+    "views": 70,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2025644596999459068"
+}

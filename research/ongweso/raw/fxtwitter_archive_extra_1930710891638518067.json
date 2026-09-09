@@ -1,0 +1,149 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/BadFilmTakes1/status/1930399456194601430",
+    "id": "1930399456194601430",
+    "text": "I spoke with David Lynch shortly before he died, and he expressed admiration for David Cronenberg’s Crimes of the Future. He told me, “It’s a real science fiction masterpiece. I tried watching it again last night, but Natasha Lyonne came over and wouldn’t stop babbling about AI.”",
+    "raw_text": {
+      "text": "I spoke with David Lynch shortly before he died, and he expressed admiration for David Cronenberg’s Crimes of the Future. He told me, “It’s a real science fiction masterpiece. I tried watching it again last night, but Natasha Lyonne came over and wouldn’t stop babbling about AI.” https://t.co/fEQMgvaDF3",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            281,
+            304
+          ],
+          "id": "1930399398573268993",
+          "display": "pic.x.com/fEQMgvaDF3",
+          "original": "https://t.co/fEQMgvaDF3",
+          "replacement": "https://x.com/BadFilmTakes1/status/1930399456194601430/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            281,
+            304
+          ],
+          "id": "1930399398577545216",
+          "display": "pic.x.com/fEQMgvaDF3",
+          "original": "https://t.co/fEQMgvaDF3",
+          "replacement": "https://x.com/BadFilmTakes1/status/1930399456194601430/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "BadFilmTakes1",
+      "url": "https://x.com/BadFilmTakes1",
+      "id": "1323395583697068033",
+      "followers": 6375,
+      "following": 1213,
+      "likes": 74327,
+      "media_count": 4653,
+      "name": "Nuanced Film Takes",
+      "description": "My reviews: http://boxd.it/cayH\n\nhe/him\n\nI have a YT channel that looks at the relationship between cinema and video games below.",
+      "raw_description": {
+        "text": "My reviews: https://t.co/uNkdB3DalJ\n\nhe/him\n\nI have a YT channel that looks at the relationship between cinema and video games below.",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              12,
+              35
+            ],
+            "original": "https://t.co/uNkdB3DalJ",
+            "replacement": "http://boxd.it/cayH",
+            "display": "boxd.it/cayH"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1323395583697068033/1652804528",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1374646752557428739/MdvBU0vl_200x200.jpg",
+      "joined": "Mon Nov 02 22:44:35 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "http://www.youtube.com/c/OrrinLucItsNotJustAVideogame",
+        "display_url": "youtube.com/c/OrrinLucItsN…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 24,
+    "retweets": 307,
+    "likes": 6039,
+    "bookmarks": 467,
+    "quotes": 22,
+    "created_at": "Wed Jun 04 23:01:10 +0000 2025",
+    "created_timestamp": 1749078070,
+    "possibly_sensitive": false,
+    "views": 135501,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1930399398573268993",
+          "url": "https://pbs.twimg.com/media/GsooBnqWYAEFSII.jpg?name=orig",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "1930399398577545216",
+          "url": "https://pbs.twimg.com/media/GsooBnrXoAAln8H.jpg?name=orig",
+          "width": 1800,
+          "height": 1200
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1930399398573268993",
+          "url": "https://pbs.twimg.com/media/GsooBnqWYAEFSII.jpg?name=orig",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "1930399398577545216",
+          "url": "https://pbs.twimg.com/media/GsooBnrXoAAln8H.jpg?name=orig",
+          "width": 1800,
+          "height": 1200
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1930399456194601430/GsooBnqWYAEFSII/GsooBnrXoAAln8H",
+          "webp": "https://mosaic.fxtwitter.com/webp/1930399456194601430/GsooBnqWYAEFSII/GsooBnrXoAAln8H"
+        }
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1930710891638518067"
+}

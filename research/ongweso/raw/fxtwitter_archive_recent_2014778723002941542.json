@@ -1,0 +1,147 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ShakeelHashim/status/2014706012230476286",
+    "id": "2014706012230476286",
+    "text": "One of Leading the Future's PACs is running an attack ad against @AlexBores that criticizes him for working for Palantir (fair, tbh), saying that he enabled ICE and its deportations.\n\nWhat the ad doesn't mention? That Leading the Future is funded by Joe Lonsdale ... the founder of Palantir, and a big Trump donor.",
+    "raw_text": {
+      "text": "One of Leading the Future's PACs is running an attack ad against @AlexBores that criticizes him for working for Palantir (fair, tbh), saying that he enabled ICE and its deportations.\n\nWhat the ad doesn't mention? That Leading the Future is funded by Joe Lonsdale ... the founder of Palantir, and a big Trump donor.",
+      "display_text_range": [
+        0,
+        314
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            65,
+            75
+          ],
+          "original": "AlexBores",
+          "id": "37843151"
+        },
+        {
+          "type": "media",
+          "indices": [
+            279,
+            302
+          ],
+          "id": "2014705660265476097",
+          "display": "pic.x.com/zineQyHFpY",
+          "original": "https://t.co/zineQyHFpY",
+          "replacement": "https://x.com/ShakeelHashim/status/2014706012230476286/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            279,
+            302
+          ],
+          "id": "2014705784001556481",
+          "display": "pic.x.com/zineQyHFpY",
+          "original": "https://t.co/zineQyHFpY",
+          "replacement": "https://x.com/ShakeelHashim/status/2014706012230476286/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ShakeelHashim",
+      "url": "https://x.com/ShakeelHashim",
+      "id": "79571866",
+      "followers": 8822,
+      "following": 2330,
+      "likes": 19932,
+      "media_count": 1901,
+      "name": "Shakeel",
+      "description": "Editor, @ReadTransformer. Prev: AI safety and EA comms, journalist @TheEconomist, @Protocol, @finimize",
+      "raw_description": {
+        "text": "Editor, @ReadTransformer. Prev: AI safety and EA comms, journalist @TheEconomist, @Protocol, @finimize",
+        "facets": []
+      },
+      "location": "London",
+      "banner_url": "https://pbs.twimg.com/profile_banners/79571866/1657713832",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2040085763069759488/6l87iR68_200x200.jpg",
+      "joined": "Sat Oct 03 21:41:14 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://transformernews.ai",
+        "display_url": "transformernews.ai"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 6,
+    "retweets": 51,
+    "likes": 319,
+    "bookmarks": 35,
+    "quotes": 11,
+    "created_at": "Fri Jan 23 14:25:19 +0000 2026",
+    "created_timestamp": 1769178319,
+    "possibly_sensitive": false,
+    "views": 144034,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2014705660265476097",
+          "url": "https://pbs.twimg.com/media/G_WsH6cXsAExZY1.jpg?name=orig",
+          "width": 1626,
+          "height": 1382
+        },
+        {
+          "type": "photo",
+          "id": "2014705784001556481",
+          "url": "https://pbs.twimg.com/media/G_WsPHZWcAEA25K.jpg?name=orig",
+          "width": 1314,
+          "height": 398
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2014705660265476097",
+          "url": "https://pbs.twimg.com/media/G_WsH6cXsAExZY1.jpg?name=orig",
+          "width": 1626,
+          "height": 1382
+        },
+        {
+          "type": "photo",
+          "id": "2014705784001556481",
+          "url": "https://pbs.twimg.com/media/G_WsPHZWcAEA25K.jpg?name=orig",
+          "width": 1314,
+          "height": 398
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2014706012230476286/G_WsH6cXsAExZY1/G_WsPHZWcAEA25K",
+          "webp": "https://mosaic.fxtwitter.com/webp/2014706012230476286/G_WsH6cXsAExZY1/G_WsPHZWcAEA25K"
+        }
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2014778723002941542"
+}

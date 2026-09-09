@@ -1,0 +1,77 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/PerryALPHA/status/1874252386245718120",
+    "id": "1874252386245718120",
+    "text": "@bigblackjacobin You are an African who was sent to America for the sole purpose of dispossessing Foundational Black Americans",
+    "raw_text": {
+      "text": "@bigblackjacobin You are an African who was sent to America for the sole purpose of dispossessing Foundational Black Americans",
+      "display_text_range": [
+        17,
+        126
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            16
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "PerryALPHA",
+      "url": "https://x.com/PerryALPHA",
+      "id": "2359971372",
+      "followers": 88871,
+      "following": 5873,
+      "likes": 1436400,
+      "media_count": 20942,
+      "name": "Pericles",
+      "description": "Married (to a woman). MAGA Lana Del Rey stan.\nWinner of Nick Adams' Alpha Male of the week.\nPolitical analysis & diet discussed on Red Scare.\nFollow @Pericles1k",
+      "raw_description": {
+        "text": "Married (to a woman). MAGA Lana Del Rey stan.\nWinner of Nick Adams' Alpha Male of the week.\nPolitical analysis & diet discussed on Red Scare.\nFollow @Pericles1k",
+        "facets": []
+      },
+      "location": "Podcast: spotify/Buy my merch:",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2359971372/1748751178",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1973844897871388672/wWi5rVRv_200x200.jpg",
+      "joined": "Mon Feb 24 20:06:40 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://perry-podcast-shop.fourthwall.com/",
+        "display_url": "perry-podcast-shop.fourthwall.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 22,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Wed Jan 01 00:32:45 +0000 2025",
+    "created_timestamp": 1735691565,
+    "views": 478,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1873438207586746867",
+    "source": "Twitter for Android",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1874252386245718120"
+}

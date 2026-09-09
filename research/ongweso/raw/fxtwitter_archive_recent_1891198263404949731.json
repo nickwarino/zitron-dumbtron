@@ -1,0 +1,223 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/boring__you/status/1890872084038832239",
+    "id": "1890872084038832239",
+    "text": "DEI is so back",
+    "raw_text": {
+      "text": "DEI is so back https://t.co/cDsABPYYdR",
+      "display_text_range": [
+        0,
+        14
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            15,
+            38
+          ],
+          "id": "1890872081815896064",
+          "display": "pic.x.com/cDsABPYYdR",
+          "original": "https://t.co/cDsABPYYdR",
+          "replacement": "https://x.com/ad___nauseam/status/1890872084038832239/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "boring__you",
+      "url": "https://x.com/boring__you",
+      "id": "3273505171",
+      "followers": 1135,
+      "following": 976,
+      "likes": 14254,
+      "media_count": 859,
+      "name": "boring_you",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/3273505171/1617043854",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1304149035620667395/ih1iLEBn_200x200.jpg",
+      "joined": "Thu Jul 09 22:27:46 +0000 2015",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 18,
+    "retweets": 461,
+    "likes": 4684,
+    "bookmarks": 351,
+    "quotes": 10,
+    "created_at": "Sat Feb 15 21:13:30 +0000 2025",
+    "created_timestamp": 1739654010,
+    "possibly_sensitive": false,
+    "views": 178158,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "de",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1890872081815896064",
+          "url": "https://pbs.twimg.com/media/Gj26I-BXAAAPkG4.jpg?name=orig",
+          "width": 750,
+          "height": 310
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1890872081815896064",
+          "url": "https://pbs.twimg.com/media/Gj26I-BXAAAPkG4.jpg?name=orig",
+          "width": 750,
+          "height": 310
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/PalantirTech/status/1890114133296837088",
+      "id": "1890114133296837088",
+      "text": "Palantir CEO Alex Karp was profiled by @WSJ before the launch of his book The Technological Republic next week:\n\n“Delphic and overcaffeinated, he has presided over a surge in business for Palantir while also calling on his industry to help the West win a clash of civilizations.”\n\nhttps://www.wsj.com/tech/who-is-alex-karp-palantir-ceo-dcd66e21",
+      "raw_text": {
+        "text": "Palantir CEO Alex Karp was profiled by @WSJ before the launch of his book The Technological Republic next week:\n\n“Delphic and overcaffeinated, he has presided over a surge in business for Palantir while also calling on his industry to help the West win a clash of civilizations.”\n\nhttps://t.co/844THuRLbH",
+        "display_text_range": [
+          0,
+          304
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              39,
+              43
+            ],
+            "original": "WSJ",
+            "id": "3108351"
+          },
+          {
+            "type": "italic",
+            "indices": [
+              74,
+              100
+            ]
+          },
+          {
+            "type": "media",
+            "indices": [
+              280,
+              303
+            ],
+            "id": "1890113075153416192",
+            "display": "pic.x.com/q3C6iPuG8l",
+            "original": "https://t.co/q3C6iPuG8l",
+            "replacement": "https://x.com/PalantirTech/status/1890114133296837088/photo/1"
+          },
+          {
+            "type": "url",
+            "indices": [
+              281,
+              304
+            ],
+            "original": "https://t.co/844THuRLbH",
+            "replacement": "https://www.wsj.com/tech/who-is-alex-karp-palantir-ceo-dcd66e21",
+            "display": "wsj.com/tech/who-is-al…"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "PalantirTech",
+        "url": "https://x.com/PalantirTech",
+        "id": "37959591",
+        "followers": 445580,
+        "following": 47,
+        "likes": 491,
+        "media_count": 1369,
+        "name": "Palantir",
+        "description": "Own the means of production. Revolt with us.",
+        "raw_description": {
+          "text": "Own the means of production. Revolt with us.",
+          "facets": []
+        },
+        "location": "Miami, FL",
+        "banner_url": "https://pbs.twimg.com/profile_banners/37959591/1785970294",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2084947722394804224/cv2WuFhb_200x200.jpg",
+        "joined": "Tue May 05 16:31:51 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "http://www.palantir.com",
+          "display_url": "palantir.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "organization"
+        },
+        "avatar_color": null
+      },
+      "replies": 1222,
+      "retweets": 531,
+      "likes": 8524,
+      "bookmarks": 2173,
+      "quotes": 486,
+      "created_at": "Thu Feb 13 19:01:40 +0000 2025",
+      "created_timestamp": 1739473300,
+      "possibly_sensitive": false,
+      "views": 51747065,
+      "is_note_tweet": true,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1890113075153416192",
+            "url": "https://pbs.twimg.com/media/GjsH093XMAAdM8U.jpg?name=orig",
+            "width": 955,
+            "height": 904
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1890113075153416192",
+            "url": "https://pbs.twimg.com/media/GjsH093XMAAdM8U.jpg?name=orig",
+            "width": 955,
+            "height": 904
+          }
+        ]
+      },
+      "source": "Twitter Web App",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1891198263404949731"
+}

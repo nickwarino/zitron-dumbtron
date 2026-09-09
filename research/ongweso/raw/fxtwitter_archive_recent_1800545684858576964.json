@@ -1,0 +1,73 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/nkulw/status/1800532093631598845",
+    "id": "1800532093631598845",
+    "text": "[guy who’s in a bad mood until lunchtime every day] yeah im kinda weird I guess, i don’t need breakfast",
+    "raw_text": {
+      "text": "[guy who’s in a bad mood until lunchtime every day] yeah im kinda weird I guess, i don’t need breakfast",
+      "display_text_range": [
+        0,
+        103
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "nkulw",
+      "url": "https://x.com/nkulw",
+      "id": "253586885",
+      "followers": 138911,
+      "following": 3901,
+      "likes": 154074,
+      "media_count": 4719,
+      "name": "noah kulwin",
+      "description": "like any other, only more so. co-host of @blowbackpod. LGM. knicks.",
+      "raw_description": {
+        "text": "like any other, only more so. co-host of @blowbackpod. LGM. knicks.",
+        "facets": []
+      },
+      "location": "nyc",
+      "banner_url": "https://pbs.twimg.com/profile_banners/253586885/1780434267",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2057109412167192576/2OHBb8Yb_200x200.jpg",
+      "joined": "Thu Feb 17 15:09:56 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "http://noahkulwin.com",
+        "display_url": "noahkulwin.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 102,
+    "retweets": 4917,
+    "likes": 85986,
+    "bookmarks": 2639,
+    "quotes": 734,
+    "created_at": "Tue Jun 11 14:14:38 +0000 2024",
+    "created_timestamp": 1718115278,
+    "views": 3144499,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1800545684858576964"
+}

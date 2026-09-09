@@ -1,0 +1,160 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1893791152836432044",
+    "id": "1893791152836432044",
+    "text": "what happened to culture journalism, where is my 10,000 word piece on this guy?",
+    "raw_text": {
+      "text": "what happened to culture journalism, where is my 10,000 word piece on this guy?",
+      "display_text_range": [
+        0,
+        79
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 29,
+    "retweets": 67,
+    "likes": 2960,
+    "bookmarks": 120,
+    "quotes": 4,
+    "created_at": "Sun Feb 23 22:32:50 +0000 2025",
+    "created_timestamp": 1740349970,
+    "views": 173990,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/williambanks_/status/1893696050344464516",
+      "id": "1893696050344464516",
+      "text": "a man is never truly free",
+      "raw_text": {
+        "text": "a man is never truly free https://t.co/uoEKvK5gFa",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              26,
+              49
+            ],
+            "id": "1893696045277736960",
+            "display": "pic.x.com/uoEKvK5gFa",
+            "original": "https://t.co/uoEKvK5gFa",
+            "replacement": "https://x.com/williambanks_/status/1893696050344464516/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "williambanks_",
+        "url": "https://x.com/williambanks_",
+        "id": "956670516",
+        "followers": 84509,
+        "following": 827,
+        "likes": 51757,
+        "media_count": 2883,
+        "name": "William Banks",
+        "description": "0-2🇦🇷",
+        "raw_description": {
+          "text": "0-2🇦🇷",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/956670516/1766447334",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1961031118326534144/4V6A9YV0_200x200.jpg",
+        "joined": "Mon Nov 19 03:34:49 +0000 2012",
+        "protected": false,
+        "website": {
+          "url": "http://williambanks.net",
+          "display_url": "williambanks.net"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 663,
+      "retweets": 3039,
+      "likes": 54150,
+      "bookmarks": 2902,
+      "quotes": 629,
+      "created_at": "Sun Feb 23 16:14:56 +0000 2025",
+      "created_timestamp": 1740327296,
+      "possibly_sensitive": false,
+      "views": 2609502,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1893696045277736960",
+            "url": "https://pbs.twimg.com/media/GkfChRtXcAAtGyQ.jpg?name=orig",
+            "width": 1536,
+            "height": 2048
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1893696045277736960",
+            "url": "https://pbs.twimg.com/media/GkfChRtXcAAtGyQ.jpg?name=orig",
+            "width": 1536,
+            "height": 2048
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1893791152836432044"
+}

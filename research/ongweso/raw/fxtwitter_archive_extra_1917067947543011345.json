@@ -1,0 +1,105 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/stokel/status/1916803030869029024",
+    "id": "1916803030869029024",
+    "text": "🚨 SCOOP: Thousands of civil servants have chatted nearly 45,000 times with a proprietary generative AI system, Redbox. The government won't say what advice they're getting, and how or if those outputs filter into policy. My latest for @newscientist https://www.newscientist.com/article/2478180-is-keir-starmer-being-advised-by-ai-the-uk-government-wont-tell-us/",
+    "raw_text": {
+      "text": "🚨 SCOOP: Thousands of civil servants have chatted nearly 45,000 times with a proprietary generative AI system, Redbox. The government won't say what advice they're getting, and how or if those outputs filter into policy. My latest for @newscientist https://t.co/2wda9R0JPK",
+      "display_text_range": [
+        0,
+        272
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            235,
+            248
+          ],
+          "original": "newscientist",
+          "id": "19658826"
+        },
+        {
+          "type": "url",
+          "indices": [
+            249,
+            272
+          ],
+          "original": "https://t.co/2wda9R0JPK",
+          "replacement": "https://www.newscientist.com/article/2478180-is-keir-starmer-being-advised-by-ai-the-uk-government-wont-tell-us/",
+          "display": "newscientist.com/article/247818…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "stokel",
+      "url": "https://x.com/stokel",
+      "id": "19760322",
+      "followers": 19501,
+      "following": 8835,
+      "likes": 28135,
+      "media_count": 4700,
+      "name": "Chris Stokel-Walker",
+      "description": "Tech journalist and lecturer. I write books (How AI Ate The World, out May 2024), do radio and TV, and present podcasts too",
+      "raw_description": {
+        "text": "Tech journalist and lecturer. I write books (How AI Ate The World, out May 2024), do radio and TV, and present podcasts too",
+        "facets": []
+      },
+      "location": "Newcastle, UK",
+      "banner_url": "https://pbs.twimg.com/profile_banners/19760322/1717081939",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1389998643776827393/OOKVAZcc_200x200.jpg",
+      "joined": "Fri Jan 30 09:14:10 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://stokel-walker.com",
+        "display_url": "stokel-walker.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 34,
+    "likes": 80,
+    "bookmarks": 22,
+    "quotes": 4,
+    "created_at": "Mon Apr 28 10:33:49 +0000 2025",
+    "created_timestamp": 1745836429,
+    "possibly_sensitive": false,
+    "views": 8850,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.newscientist.com/article/2478180-is-keir-starmer-being-advised-by-ai-the-uk-government-wont-tell-us/",
+      "title": "Is Keir Starmer being advised by AI? The UK government won’t tell us | New Scientist",
+      "description": "The UK government's Redbox AI chatbot is being used by thousands of civil servants, but a lack of transparency about exactly how they are using it has experts concerned",
+      "domain": "www.newscientist.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2097410061882761216/uk4jo5PN?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1917067947543011345"
+}

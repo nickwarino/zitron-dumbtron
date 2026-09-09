@@ -1,0 +1,161 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/wideofthepost/status/2028506458745417794",
+    "id": "2028506458745417794",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/N4I5nbNDoT",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2028506455230369796",
+          "display": "pic.x.com/N4I5nbNDoT",
+          "original": "https://t.co/N4I5nbNDoT",
+          "replacement": "https://x.com/wideofthepost/status/2028506458745417794/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "wideofthepost",
+      "url": "https://x.com/wideofthepost",
+      "id": "3152555541",
+      "followers": 30869,
+      "following": 1316,
+      "likes": 111816,
+      "media_count": 8650,
+      "name": "austerity is theft",
+      "description": "politics | policy | soccer | & journalism",
+      "raw_description": {
+        "text": "politics | policy | soccer | & journalism",
+        "facets": []
+      },
+      "location": "Buffalo-ish",
+      "banner_url": "https://pbs.twimg.com/profile_banners/3152555541/1532721683",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1739007562400317440/brbUXSJ1_200x200.jpg",
+      "joined": "Thu Apr 09 19:42:41 +0000 2015",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 14,
+    "retweets": 124,
+    "likes": 1789,
+    "bookmarks": 36,
+    "quotes": 3,
+    "created_at": "Mon Mar 02 16:23:22 +0000 2026",
+    "created_timestamp": 1772468602,
+    "possibly_sensitive": false,
+    "views": 39542,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2028506455230369796",
+          "url": "https://pbs.twimg.com/media/HCaz36CX0AQ_KS5.jpg?name=orig",
+          "width": 1320,
+          "height": 931
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2028506455230369796",
+          "url": "https://pbs.twimg.com/media/HCaz36CX0AQ_KS5.jpg?name=orig",
+          "width": 1320,
+          "height": 931
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/neeratanden/status/2028456900807823628",
+      "id": "2028456900807823628",
+      "text": "I am shocked that Ryan Grim is defending anti-semitic conspiracy podcasters with euphamisms like \"right-coded.\"  Again, truly shocking.",
+      "raw_text": {
+        "text": "I am shocked that Ryan Grim is defending anti-semitic conspiracy podcasters with euphamisms like \"right-coded.\"  Again, truly shocking.",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "neeratanden",
+        "url": "https://x.com/neeratanden",
+        "id": "125453969",
+        "followers": 333463,
+        "following": 1450,
+        "likes": 31970,
+        "media_count": 509,
+        "name": "Neera Tanden🌻",
+        "description": "Personal account. Liberal, Indian American, feminist, mom, wife. Not in that order. Banned by Russia. Views expressed are my own. Retweets aren’t endorsements",
+        "raw_description": {
+          "text": "Personal account. Liberal, Indian American, feminist, mom, wife. Not in that order. Banned by Russia. Views expressed are my own. Retweets aren’t endorsements",
+          "facets": []
+        },
+        "location": "DC",
+        "banner_url": "https://pbs.twimg.com/profile_banners/125453969/1610250273",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1591811328368414721/tQJtAP1g_200x200.jpg",
+        "joined": "Mon Mar 22 21:47:49 +0000 2010",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 618,
+      "retweets": 103,
+      "likes": 949,
+      "bookmarks": 63,
+      "quotes": 109,
+      "created_at": "Mon Mar 02 13:06:26 +0000 2026",
+      "created_timestamp": 1772456786,
+      "views": 1012596,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2028548231043457163"
+}

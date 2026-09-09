@@ -1,0 +1,83 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ScottNover/status/2020890979192967404",
+    "id": "2020890979192967404",
+    "text": "Inbox: The @NewYorker is hiring Washington Post book critic Becca Rothfeld.",
+    "raw_text": {
+      "text": "Inbox: The @NewYorker is hiring Washington Post book critic Becca Rothfeld.",
+      "display_text_range": [
+        0,
+        75
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            11,
+            21
+          ],
+          "original": "NewYorker",
+          "id": "14677919"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ScottNover",
+      "url": "https://x.com/ScottNover",
+      "id": "1611627979",
+      "followers": 25564,
+      "following": 5427,
+      "likes": 218826,
+      "media_count": 2232,
+      "name": "Scott Nover",
+      "description": "I write about media for the @washingtonpost and teach journalism at @smpagwu • Send tips securely via Signal: scottnover.99",
+      "raw_description": {
+        "text": "I write about media for the @washingtonpost and teach journalism at @smpagwu • Send tips securely via Signal: scottnover.99",
+        "facets": []
+      },
+      "location": "Washington, DC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1611627979/1762655117",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1987340670495772672/Cql0p6WF_200x200.jpg",
+      "joined": "Sun Jul 21 23:59:14 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.washingtonpost.com/people/scott-nover/",
+        "display_url": "washingtonpost.com/people/scott-n…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 21,
+    "retweets": 113,
+    "likes": 1365,
+    "bookmarks": 60,
+    "quotes": 19,
+    "created_at": "Mon Feb 09 16:02:10 +0000 2026",
+    "created_timestamp": 1770652930,
+    "views": 104721,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2020926743817916562"
+}

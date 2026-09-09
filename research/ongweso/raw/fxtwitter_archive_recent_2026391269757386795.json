@@ -1,0 +1,94 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Jasper_Craven/status/2026388095726133511",
+    "id": "2026388095726133511",
+    "text": "Stoked to join the talented stable of reporting fellows at\n@typemediacenter https://typemediacenter.org/2026/02/24/type-media-center-welcomes-six-journalists-as-fellows/",
+    "raw_text": {
+      "text": "Stoked to join the talented stable of reporting fellows at\n@typemediacenter https://t.co/xDWFtvknVt",
+      "display_text_range": [
+        0,
+        99
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            59,
+            75
+          ],
+          "original": "typemediacenter",
+          "id": "23601242"
+        },
+        {
+          "type": "url",
+          "indices": [
+            76,
+            99
+          ],
+          "original": "https://t.co/xDWFtvknVt",
+          "replacement": "https://typemediacenter.org/2026/02/24/type-media-center-welcomes-six-journalists-as-fellows/",
+          "display": "typemediacenter.org/2026/02/24/typ…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Jasper_Craven",
+      "url": "https://x.com/Jasper_Craven",
+      "id": "817916796",
+      "followers": 5528,
+      "following": 2061,
+      "likes": 13030,
+      "media_count": 692,
+      "name": "Jasper Craven",
+      "description": "Reporter covering men + the military for @NYTimes, @Harpers, @theBafflerMag, etc. @typemediacenter fellow\n\nBuy my book ☆ GOD FORGIVES, BROTHERS DON'T ☆",
+      "raw_description": {
+        "text": "Reporter covering men + the military for @NYTimes, @Harpers, @theBafflerMag, etc. @typemediacenter fellow\n\nBuy my book ☆ GOD FORGIVES, BROTHERS DON'T ☆",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/817916796/1598720412",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1045040566805790720/9CtTtyoC_200x200.jpg",
+      "joined": "Tue Sep 11 18:20:29 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://www.simonandschuster.com/books/God-Forgives-Brothers-Dont/Jasper-Craven/9781668087190?fbclid",
+        "display_url": "simonandschuster.com/books/God-Forg…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 4,
+    "likes": 46,
+    "bookmarks": 6,
+    "quotes": 0,
+    "created_at": "Tue Feb 24 20:05:45 +0000 2026",
+    "created_timestamp": 1771963545,
+    "possibly_sensitive": false,
+    "views": 3784,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2026391269757386795"
+}

@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/nkulw/status/2023040092894544092",
+    "id": "2023040092894544092",
+    "text": "If I had to guess: this is mostly happening because Nellie Bowles’s approach to journalism (staggering unctuousness last seen in medieval courts) was caught out by the Files and ergo even actual creeps like Attia have to be protected https://www.theguardian.com/media/2026/feb/14/cbs-peter-attia-jeffrey-epstein",
+    "raw_text": {
+      "text": "If I had to guess: this is mostly happening because Nellie Bowles’s approach to journalism (staggering unctuousness last seen in medieval courts) was caught out by the Files and ergo even actual creeps like Attia have to be protected https://t.co/ho0M10jfzs",
+      "display_text_range": [
+        0,
+        257
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            234,
+            257
+          ],
+          "original": "https://t.co/ho0M10jfzs",
+          "replacement": "https://www.theguardian.com/media/2026/feb/14/cbs-peter-attia-jeffrey-epstein",
+          "display": "theguardian.com/media/2026/feb…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "nkulw",
+      "url": "https://x.com/nkulw",
+      "id": "253586885",
+      "followers": 138909,
+      "following": 3901,
+      "likes": 154074,
+      "media_count": 4719,
+      "name": "noah kulwin",
+      "description": "like any other, only more so. co-host of @blowbackpod. LGM. knicks.",
+      "raw_description": {
+        "text": "like any other, only more so. co-host of @blowbackpod. LGM. knicks.",
+        "facets": []
+      },
+      "location": "nyc",
+      "banner_url": "https://pbs.twimg.com/profile_banners/253586885/1780434267",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2057109412167192576/2OHBb8Yb_200x200.jpg",
+      "joined": "Thu Feb 17 15:09:56 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "http://noahkulwin.com",
+        "display_url": "noahkulwin.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 34,
+    "likes": 326,
+    "bookmarks": 25,
+    "quotes": 1,
+    "created_at": "Sun Feb 15 14:21:59 +0000 2026",
+    "created_timestamp": 1771165319,
+    "possibly_sensitive": false,
+    "views": 31617,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.theguardian.com/media/2026/feb/14/cbs-peter-attia-jeffrey-epstein",
+      "title": "Peter Attia appears to be staying at CBS News despite Epstein communications",
+      "description": "Staffers believe network has decided to retain Attia, who issued apology after inappropriate Epstein emails, as on-air analyst",
+      "domain": "www.theguardian.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096965184371712002/k1rs8W7u?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2023075286951035268"
+}

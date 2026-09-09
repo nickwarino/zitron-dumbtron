@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/evgenymorozov/status/1899040912543449447",
+    "id": "1899040912543449447",
+    "text": "This new paper goes a long way towards explaining the purge happening in US universities: their boards have become magnets to private financiers. In fact, these boards serve the same elite consolidation role that interlocked corporate boards once played. https://academic.oup.com/ser/advance-article/doi/10.1093/ser/mwaf001/8002550",
+    "raw_text": {
+      "text": "This new paper goes a long way towards explaining the purge happening in US universities: their boards have become magnets to private financiers. In fact, these boards serve the same elite consolidation role that interlocked corporate boards once played. https://t.co/wDWPkghYDh https://t.co/7MeHkxTSOv",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            255,
+            278
+          ],
+          "original": "https://t.co/wDWPkghYDh",
+          "replacement": "https://academic.oup.com/ser/advance-article/doi/10.1093/ser/mwaf001/8002550",
+          "display": "academic.oup.com/ser/advance-ar…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            279,
+            302
+          ],
+          "id": "1899040560976961537",
+          "display": "pic.x.com/7MeHkxTSOv",
+          "original": "https://t.co/7MeHkxTSOv",
+          "replacement": "https://x.com/evgenymorozov/status/1899040912543449447/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "evgenymorozov",
+      "url": "https://x.com/evgenymorozov",
+      "id": "30331417",
+      "followers": 86090,
+      "following": 8051,
+      "likes": 598,
+      "media_count": 2247,
+      "name": "Evgeny Morozov",
+      "description": "Founder and publisher @syllabus_tweets; author; A SENSE OF REBELLION podcast coming out in June 2024",
+      "raw_description": {
+        "text": "Founder and publisher @syllabus_tweets; author; A SENSE OF REBELLION podcast coming out in June 2024",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/30331417/1706191034",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1339141856345600000/R2J48kha_200x200.jpg",
+      "joined": "Fri Apr 10 22:39:27 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://sense-of-rebellion.com/",
+        "display_url": "sense-of-rebellion.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 25,
+    "likes": 70,
+    "bookmarks": 30,
+    "quotes": 4,
+    "created_at": "Mon Mar 10 10:13:30 +0000 2025",
+    "created_timestamp": 1741601610,
+    "possibly_sensitive": false,
+    "views": 6725,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1899040560976961537",
+          "url": "https://pbs.twimg.com/media/Glq_VCMXIAEQn1E.jpg?name=orig",
+          "width": 1194,
+          "height": 597
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1899040560976961537",
+          "url": "https://pbs.twimg.com/media/Glq_VCMXIAEQn1E.jpg?name=orig",
+          "width": 1194,
+          "height": 597
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1900926418189422864"
+}

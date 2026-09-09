@@ -1,0 +1,164 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sunbeez/status/1791408745966145643",
+    "id": "1791408745966145643",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/UTSI3BcOsV",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1791408738558955521",
+          "display": "pic.x.com/UTSI3BcOsV",
+          "original": "https://t.co/UTSI3BcOsV",
+          "replacement": "https://x.com/sunbeez/status/1791408745966145643/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sunbeez",
+      "url": "https://x.com/sunbeez",
+      "id": "1459230360731013130",
+      "followers": 2751,
+      "following": 410,
+      "likes": 137337,
+      "media_count": 561,
+      "name": "danya",
+      "description": "they/she  22",
+      "raw_description": {
+        "text": "they/she  22",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1459230360731013130/1773929070",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2091646003124297729/Pwr_AMe3_200x200.jpg",
+      "joined": "Fri Nov 12 18:43:34 +0000 2021",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 1077,
+    "likes": 7808,
+    "bookmarks": 362,
+    "quotes": 10,
+    "created_at": "Fri May 17 10:01:42 +0000 2024",
+    "created_timestamp": 1715940102,
+    "possibly_sensitive": false,
+    "views": 199997,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1791408738558955521",
+          "url": "https://pbs.twimg.com/media/GNxcwaVWUAE-Vvw.jpg?name=orig",
+          "width": 720,
+          "height": 1000
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1791408738558955521",
+          "url": "https://pbs.twimg.com/media/GNxcwaVWUAE-Vvw.jpg?name=orig",
+          "width": 720,
+          "height": 1000
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/abIondedlife/status/1790873723538690483",
+      "id": "1790873723538690483",
+      "text": "nobody matches ur freak. nobody fw you. everyone’s tryna kill you. ur gonna die",
+      "raw_text": {
+        "text": "nobody matches ur freak. nobody fw you. everyone’s tryna kill you. ur gonna die",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "abIondedlife",
+        "url": "https://x.com/abIondedlife",
+        "id": "1213701858096631809",
+        "followers": 7129,
+        "following": 440,
+        "likes": 87171,
+        "media_count": 8601,
+        "name": "prash",
+        "description": "me on twitter after i just ripped my hair out and was banging my head on a wall",
+        "raw_description": {
+          "text": "me on twitter after i just ripped my hair out and was banging my head on a wall",
+          "facets": []
+        },
+        "location": "sydney (he/him)",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1213701858096631809/1729203855",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1518812794506072064/BnzAaz0c_200x200.jpg",
+        "joined": "Sun Jan 05 06:00:57 +0000 2020",
+        "protected": false,
+        "website": {
+          "url": "https://boxd.it/14V51",
+          "display_url": "boxd.it/14V51"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 59,
+      "retweets": 4853,
+      "likes": 20390,
+      "bookmarks": 1505,
+      "quotes": 1011,
+      "created_at": "Wed May 15 22:35:43 +0000 2024",
+      "created_timestamp": 1715812543,
+      "views": 1954593,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1791537946681606611"
+}

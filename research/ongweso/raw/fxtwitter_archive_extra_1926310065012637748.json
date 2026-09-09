@@ -1,0 +1,243 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1926310065012637748",
+    "id": "1926310065012637748",
+    "text": "?",
+    "raw_text": {
+      "text": "?",
+      "display_text_range": [
+        0,
+        1
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 5,
+    "likes": 293,
+    "bookmarks": 18,
+    "quotes": 0,
+    "created_at": "Sat May 24 16:11:23 +0000 2025",
+    "created_timestamp": 1748103083,
+    "views": 34072,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/AnthropicAI/status/1925926102725202163",
+      "id": "1925926102725202163",
+      "text": "THE WAY OF CODE, a project by @rickrubin in collaboration with Anthropic:",
+      "raw_text": {
+        "text": "THE WAY OF CODE, a project by @rickrubin in collaboration with Anthropic: https://t.co/Frh5szQf5y",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              30,
+              40
+            ],
+            "original": "rickrubin",
+            "id": "452507479"
+          },
+          {
+            "type": "media",
+            "indices": [
+              74,
+              97
+            ],
+            "id": "1925922965645832192",
+            "display": "pic.x.com/Frh5szQf5y",
+            "original": "https://t.co/Frh5szQf5y",
+            "replacement": "https://x.com/AnthropicAI/status/1925926102725202163/photo/1"
+          },
+          {
+            "type": "media",
+            "indices": [
+              74,
+              97
+            ],
+            "id": "1925923036181504000",
+            "display": "pic.x.com/Frh5szQf5y",
+            "original": "https://t.co/Frh5szQf5y",
+            "replacement": "https://x.com/AnthropicAI/status/1925926102725202163/photo/1"
+          },
+          {
+            "type": "media",
+            "indices": [
+              74,
+              97
+            ],
+            "id": "1925923035367817216",
+            "display": "pic.x.com/Frh5szQf5y",
+            "original": "https://t.co/Frh5szQf5y",
+            "replacement": "https://x.com/AnthropicAI/status/1925926102725202163/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "AnthropicAI",
+        "url": "https://x.com/AnthropicAI",
+        "id": "1353836358901501952",
+        "followers": 1639279,
+        "following": 2,
+        "likes": 1598,
+        "media_count": 655,
+        "name": "Anthropic",
+        "description": "We're an AI safety and research company that builds reliable, interpretable, and steerable AI systems. Talk to our AI assistant @claudeai on https://claude.ai.",
+        "raw_description": {
+          "text": "We're an AI safety and research company that builds reliable, interpretable, and steerable AI systems. Talk to our AI assistant @claudeai on https://t.co/FhDI3KQh0n.",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                141,
+                164
+              ],
+              "original": "https://t.co/FhDI3KQh0n",
+              "replacement": "https://claude.ai",
+              "display": "claude.ai"
+            }
+          ]
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1353836358901501952/1719228429",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+        "joined": "Mon Jan 25 22:45:28 +0000 2021",
+        "protected": false,
+        "website": {
+          "url": "https://anthropic.com",
+          "display_url": "anthropic.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "organization"
+        },
+        "avatar_color": null
+      },
+      "replies": 452,
+      "retweets": 1220,
+      "likes": 10337,
+      "bookmarks": 6218,
+      "quotes": 1031,
+      "created_at": "Fri May 23 14:45:39 +0000 2025",
+      "created_timestamp": 1748011539,
+      "possibly_sensitive": false,
+      "views": 2642285,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1925922965645832192",
+            "url": "https://pbs.twimg.com/media/GrpAu7gWMAA3WkM.png?name=orig",
+            "width": 2800,
+            "height": 3200,
+            "altText": "Title cover for \"The Way of Code: The Timeless Art of Vibe Coding\" showing the title, subtitle, two interlocking circles, and credits \"Based on Lao Tzu, Adapted by Rick Rubin\"\n"
+          },
+          {
+            "type": "photo",
+            "id": "1925923036181504000",
+            "url": "https://pbs.twimg.com/media/GrpAzCRXIAA-Mwj.jpg?name=orig",
+            "width": 4096,
+            "height": 2341,
+            "altText": "The first chapter's text with a flowing wireframe illustration by Claude on the left side.\n"
+          },
+          {
+            "type": "photo",
+            "id": "1925923035367817216",
+            "url": "https://pbs.twimg.com/media/GrpAy_PXQAAaQOX.jpg?name=orig",
+            "width": 2800,
+            "height": 1600,
+            "altText": "ASCII art rendering of Rick Rubin vibe coding with Claude.\n"
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1925922965645832192",
+            "url": "https://pbs.twimg.com/media/GrpAu7gWMAA3WkM.png?name=orig",
+            "width": 2800,
+            "height": 3200,
+            "altText": "Title cover for \"The Way of Code: The Timeless Art of Vibe Coding\" showing the title, subtitle, two interlocking circles, and credits \"Based on Lao Tzu, Adapted by Rick Rubin\"\n"
+          },
+          {
+            "type": "photo",
+            "id": "1925923036181504000",
+            "url": "https://pbs.twimg.com/media/GrpAzCRXIAA-Mwj.jpg?name=orig",
+            "width": 4096,
+            "height": 2341,
+            "altText": "The first chapter's text with a flowing wireframe illustration by Claude on the left side.\n"
+          },
+          {
+            "type": "photo",
+            "id": "1925923035367817216",
+            "url": "https://pbs.twimg.com/media/GrpAy_PXQAAaQOX.jpg?name=orig",
+            "width": 2800,
+            "height": 1600,
+            "altText": "ASCII art rendering of Rick Rubin vibe coding with Claude.\n"
+          }
+        ],
+        "mosaic": {
+          "type": "mosaic_photo",
+          "formats": {
+            "jpeg": "https://mosaic.fxtwitter.com/jpeg/1925926102725202163/GrpAu7gWMAA3WkM/GrpAzCRXIAA-Mwj/GrpAy_PXQAAaQOX",
+            "webp": "https://mosaic.fxtwitter.com/webp/1925926102725202163/GrpAu7gWMAA3WkM/GrpAzCRXIAA-Mwj/GrpAy_PXQAAaQOX"
+          }
+        }
+      },
+      "source": "Twitter Web App",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1926310065012637748"
+}

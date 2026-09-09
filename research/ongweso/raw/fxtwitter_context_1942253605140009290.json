@@ -1,0 +1,204 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Waymo/status/1942253605140009290",
+    "id": "1942253605140009290",
+    "text": "This city is a National Treasure. It’s a city of love, where eagles fly with a gritty spirit and cheese that spreads and cheese that steaks. Our road trip continues to Philly next. https://waymo.com/blog/2023/11/road-trip-how-our-cross-country-testing-helps-advance-the-waymo-driver",
+    "raw_text": {
+      "text": "This city is a National Treasure. It’s a city of love, where eagles fly with a gritty spirit and cheese that spreads and cheese that steaks. Our road trip continues to Philly next. https://t.co/96XzLSFV8O https://t.co/G58dFGlSaa",
+      "display_text_range": [
+        0,
+        204
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            181,
+            204
+          ],
+          "original": "https://t.co/96XzLSFV8O",
+          "replacement": "https://waymo.com/blog/2023/11/road-trip-how-our-cross-country-testing-helps-advance-the-waymo-driver",
+          "display": "waymo.com/blog/2023/11/r…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            205,
+            228
+          ],
+          "id": "1942253601184747520",
+          "display": "pic.x.com/G58dFGlSaa",
+          "original": "https://t.co/G58dFGlSaa",
+          "replacement": "https://x.com/Waymo/status/1942253605140009290/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Waymo",
+      "url": "https://x.com/Waymo",
+      "id": "796092645193846784",
+      "followers": 141012,
+      "following": 226,
+      "likes": 4821,
+      "media_count": 847,
+      "name": "Waymo",
+      "description": "The world's first fully autonomous ride-hailing service. Over 20M trips served and counting. 🚙 Need assistance? Send us a DM.",
+      "raw_description": {
+        "text": "The world's first fully autonomous ride-hailing service. Over 20M trips served and counting. 🚙 Need assistance? Send us a DM.",
+        "facets": []
+      },
+      "location": "Mountain View, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/796092645193846784/1755822335",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1958686951692984320/93TDUCiO_200x200.jpg",
+      "joined": "Tue Nov 08 20:50:52 +0000 2016",
+      "protected": false,
+      "website": {
+        "url": "http://www.waymo.com",
+        "display_url": "waymo.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "organization"
+      },
+      "avatar_color": null
+    },
+    "replies": 156,
+    "retweets": 80,
+    "likes": 901,
+    "bookmarks": 67,
+    "quotes": 511,
+    "created_at": "Mon Jul 07 16:05:19 +0000 2025",
+    "created_timestamp": 1751904319,
+    "possibly_sensitive": false,
+    "views": 1846603,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1942253601184747520",
+          "url": "https://pbs.twimg.com/media/GvRFXBpXEAAkQ54.jpg?name=orig",
+          "width": 2250,
+          "height": 2250
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1942253601184747520",
+          "url": "https://pbs.twimg.com/media/GvRFXBpXEAAkQ54.jpg?name=orig",
+          "width": 2250,
+          "height": 2250
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/Waymo/status/1942222068268892359",
+      "id": "1942222068268892359",
+      "text": "Break out your hair dryers and lemons:",
+      "raw_text": {
+        "text": "Break out your hair dryers and lemons: https://t.co/F6wInmNTcM",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              39,
+              62
+            ],
+            "id": "1941985051626860544",
+            "display": "pic.x.com/F6wInmNTcM",
+            "original": "https://t.co/F6wInmNTcM",
+            "replacement": "https://x.com/Waymo/status/1942222068268892359/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "Waymo",
+        "url": "https://x.com/Waymo",
+        "id": "796092645193846784",
+        "followers": 141012,
+        "following": 226,
+        "likes": 4821,
+        "media_count": 847,
+        "name": "Waymo",
+        "description": "The world's first fully autonomous ride-hailing service. Over 20M trips served and counting. 🚙 Need assistance? Send us a DM.",
+        "raw_description": {
+          "text": "The world's first fully autonomous ride-hailing service. Over 20M trips served and counting. 🚙 Need assistance? Send us a DM.",
+          "facets": []
+        },
+        "location": "Mountain View, CA",
+        "banner_url": "https://pbs.twimg.com/profile_banners/796092645193846784/1755822335",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1958686951692984320/93TDUCiO_200x200.jpg",
+        "joined": "Tue Nov 08 20:50:52 +0000 2016",
+        "protected": false,
+        "website": {
+          "url": "http://www.waymo.com",
+          "display_url": "waymo.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "organization"
+        },
+        "avatar_color": null
+      },
+      "replies": 41,
+      "retweets": 14,
+      "likes": 292,
+      "bookmarks": 29,
+      "quotes": 17,
+      "created_at": "Mon Jul 07 14:00:00 +0000 2025",
+      "created_timestamp": 1751896800,
+      "possibly_sensitive": false,
+      "views": 248106,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1941985051626860544",
+            "url": "https://pbs.twimg.com/media/GvNRHYlWcAA26Cx.jpg?name=orig",
+            "width": 1174,
+            "height": 1172
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1941985051626860544",
+            "url": "https://pbs.twimg.com/media/GvNRHYlWcAA26Cx.jpg?name=orig",
+            "width": 1174,
+            "height": 1172
+          }
+        ]
+      },
+      "source": "Sprinklr Care",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Sprinklr Care",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1942253605140009290"
+}

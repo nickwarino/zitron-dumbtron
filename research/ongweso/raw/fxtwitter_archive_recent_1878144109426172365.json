@@ -1,0 +1,93 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/kunktation/status/1877716986479702396",
+    "id": "1877716986479702396",
+    "text": "When the Paris Accord was signed, climate scientists expected that under a business-as-usual scenario the planet might see 1.5C warming over pre-industrial times in 2045 or so—not 2024 https://www.ft.com/content/fd914266-71bf-4317-9fdc-44b55acb52f6",
+    "raw_text": {
+      "text": "When the Paris Accord was signed, climate scientists expected that under a business-as-usual scenario the planet might see 1.5C warming over pre-industrial times in 2045 or so—not 2024 https://t.co/J2SHVhwdZ0",
+      "display_text_range": [
+        0,
+        208
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            185,
+            208
+          ],
+          "original": "https://t.co/J2SHVhwdZ0",
+          "replacement": "https://www.ft.com/content/fd914266-71bf-4317-9fdc-44b55acb52f6",
+          "display": "ft.com/content/fd9142…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "kunktation",
+      "url": "https://x.com/kunktation",
+      "id": "350908093",
+      "followers": 13017,
+      "following": 1856,
+      "likes": 36374,
+      "media_count": 1004,
+      "name": "Benjamin Kunkel",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "The Great Satan",
+      "banner_url": "https://pbs.twimg.com/profile_banners/350908093/1594848382",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1815101130134716417/b2viz-xc_200x200.jpg",
+      "joined": "Mon Aug 08 14:05:59 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 36,
+    "likes": 111,
+    "bookmarks": 15,
+    "quotes": 4,
+    "created_at": "Fri Jan 10 13:59:50 +0000 2025",
+    "created_timestamp": 1736517590,
+    "possibly_sensitive": false,
+    "views": 12384,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.ft.com/content/fd914266-71bf-4317-9fdc-44b55acb52f6",
+      "title": "World breaches 1.5C global warming target for first time in 2024",
+      "description": "Data for warmest year sparks fears climate change is accelerating faster than expected",
+      "domain": "www.ft.com",
+      "image": {
+        "width": 700,
+        "height": 367,
+        "url": "https://pbs.twimg.com/card_img/2095699916714561540/TqN844HY?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1878144109426172365"
+}

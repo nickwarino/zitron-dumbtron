@@ -1,0 +1,125 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/syllabus_tweets/status/1876617286020137439",
+    "id": "1876617286020137439",
+    "text": "From its origins in late nineteenth-century success literature to the gig economy of today, our book of the week sheds light on how an entrepreneurial work ethic took hold in America and how it normalizes job instability.\n\nBy @erikmbaker on @Harvard_Press\n\nhttps://buff.ly/4iYDsMV",
+    "raw_text": {
+      "text": "From its origins in late nineteenth-century success literature to the gig economy of today, our book of the week sheds light on how an entrepreneurial work ethic took hold in America and how it normalizes job instability.\n\nBy @erikmbaker on @Harvard_Press\n\nhttps://t.co/lzHSbsLuIK https://t.co/s74Kqu859i",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            241,
+            255
+          ],
+          "original": "Harvard_Press",
+          "id": "14792079"
+        },
+        {
+          "type": "url",
+          "indices": [
+            257,
+            280
+          ],
+          "original": "https://t.co/lzHSbsLuIK",
+          "replacement": "https://buff.ly/4iYDsMV",
+          "display": "buff.ly/4iYDsMV"
+        },
+        {
+          "type": "media",
+          "indices": [
+            281,
+            304
+          ],
+          "id": "1876617282903769088",
+          "display": "pic.x.com/s74Kqu859i",
+          "original": "https://t.co/s74Kqu859i",
+          "replacement": "https://x.com/syllabus_tweets/status/1876617286020137439/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "syllabus_tweets",
+      "url": "https://x.com/syllabus_tweets",
+      "id": "1124740950809612288",
+      "followers": 22255,
+      "following": 1827,
+      "likes": 730,
+      "media_count": 3472,
+      "name": "The Syllabus",
+      "description": "Knowledge Curation Done Well. Non-Profit. Podcasts, videos, books, academic articles, and more. Subscribe ⬇️",
+      "raw_description": {
+        "text": "Knowledge Curation Done Well. Non-Profit. Podcasts, videos, books, academic articles, and more. Subscribe ⬇️",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1124740950809612288/1679784510",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1640086637689315331/A8dEdAAs_200x200.jpg",
+      "joined": "Sat May 04 18:21:54 +0000 2019",
+      "protected": false,
+      "website": {
+        "url": "http://www.the-syllabus.com",
+        "display_url": "the-syllabus.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 6,
+    "likes": 22,
+    "bookmarks": 5,
+    "quotes": 0,
+    "created_at": "Tue Jan 07 13:10:01 +0000 2025",
+    "created_timestamp": 1736255401,
+    "possibly_sensitive": false,
+    "views": 3177,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1876617282903769088",
+          "url": "https://pbs.twimg.com/media/GgsVed7WgAAD4bc.jpg?name=orig",
+          "width": 2160,
+          "height": 2160
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1876617282903769088",
+          "url": "https://pbs.twimg.com/media/GgsVed7WgAAD4bc.jpg?name=orig",
+          "width": 2160,
+          "height": 2160
+        }
+      ]
+    },
+    "source": "Buffer App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1876723078387962267"
+}

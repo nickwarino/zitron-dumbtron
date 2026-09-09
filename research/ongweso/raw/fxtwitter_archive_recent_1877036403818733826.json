@@ -1,0 +1,85 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/JustJokes247/status/1876988792491405475",
+    "id": "1876988792491405475",
+    "text": "I wrote about ecoterror in fiction and film, from Edward Abbey to Rachel Kushner's latest. It's a wide-ranging piece—I'm trying to understand something about the gaps between environmental crisis, violence, and the way we depict both. Anyway, enjoy! https://thebaffler.com/latest/abbeys-road-wallace",
+    "raw_text": {
+      "text": "I wrote about ecoterror in fiction and film, from Edward Abbey to Rachel Kushner's latest. It's a wide-ranging piece—I'm trying to understand something about the gaps between environmental crisis, violence, and the way we depict both. Anyway, enjoy! https://t.co/LXrMCWvxz4",
+      "display_text_range": [
+        0,
+        273
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            250,
+            273
+          ],
+          "original": "https://t.co/LXrMCWvxz4",
+          "replacement": "https://thebaffler.com/latest/abbeys-road-wallace",
+          "display": "thebaffler.com/latest/abbeys-…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "JustJokes247",
+      "url": "https://x.com/JustJokes247",
+      "id": "1149674792",
+      "followers": 1114,
+      "following": 1263,
+      "likes": 6241,
+      "media_count": 65,
+      "name": "David S Wallace",
+      "description": "Writing and editing here and there. Just kidding about the jokes.",
+      "raw_description": {
+        "text": "Writing and editing here and there. Just kidding about the jokes.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1149674792/1529094088",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1007717019297419264/0IVIJxvv_200x200.jpg",
+      "joined": "Tue Feb 05 02:17:27 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "http://www.davidswallace.com",
+        "display_url": "davidswallace.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 26,
+    "likes": 159,
+    "bookmarks": 83,
+    "quotes": 5,
+    "created_at": "Wed Jan 08 13:46:15 +0000 2025",
+    "created_timestamp": 1736343975,
+    "possibly_sensitive": false,
+    "views": 15108,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1877036403818733826"
+}

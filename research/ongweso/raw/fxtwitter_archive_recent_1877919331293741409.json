@@ -1,0 +1,208 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DanBuk4/status/1877786621837296126",
+    "id": "1877786621837296126",
+    "text": "Silicon Valley's Class War and The New Defense-Industrial Complex https://tinyurl.com/549sb65d @bigblackjacobin @jathansadowski @doctorow @mattkibbe @machinekillspod @BigMeanInternet @dbessner @chafkin @CathyYoung63 @AthertonKD @ENBrown @nickgillespie @nsarwark",
+    "raw_text": {
+      "text": "Silicon Valley's Class War and The New Defense-Industrial Complex https://t.co/2Q2nWC9Lbl @bigblackjacobin @jathansadowski @doctorow @mattkibbe @machinekillspod @BigMeanInternet @dbessner @chafkin @CathyYoung63 @AthertonKD @ENBrown @nickgillespie @nsarwark",
+      "display_text_range": [
+        0,
+        256
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            66,
+            89
+          ],
+          "original": "https://t.co/2Q2nWC9Lbl",
+          "replacement": "https://tinyurl.com/549sb65d",
+          "display": "tinyurl.com/549sb65d"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            90,
+            106
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            107,
+            122
+          ],
+          "original": "jathansadowski",
+          "id": "561722062"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            123,
+            132
+          ],
+          "original": "doctorow",
+          "id": "2729061"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            133,
+            143
+          ],
+          "original": "mattkibbe",
+          "id": "24466578"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            144,
+            160
+          ],
+          "original": "machinekillspod",
+          "id": "1287887700566011904"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            161,
+            177
+          ],
+          "original": "BigMeanInternet",
+          "id": "205360130"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            178,
+            187
+          ],
+          "original": "dbessner",
+          "id": "17076330"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            188,
+            196
+          ],
+          "original": "chafkin",
+          "id": "9717472"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            197,
+            210
+          ],
+          "original": "CathyYoung63",
+          "id": "482388629"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            211,
+            222
+          ],
+          "original": "AthertonKD",
+          "id": "14794913"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            223,
+            231
+          ],
+          "original": "ENBrown",
+          "id": "3264081"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            232,
+            246
+          ],
+          "original": "nickgillespie",
+          "id": "18950712"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            247,
+            256
+          ],
+          "original": "nsarwark",
+          "id": "33221250"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DanBuk4",
+      "url": "https://x.com/DanBuk4",
+      "id": "2649357284",
+      "followers": 2084,
+      "following": 7475,
+      "likes": 13971,
+      "media_count": 33800,
+      "name": "Daniel Buk",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/489259604883165186/ui1i5dL0_200x200.jpeg",
+      "joined": "Tue Jul 15 22:34:54 +0000 2014",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 3,
+    "likes": 4,
+    "bookmarks": 4,
+    "quotes": 0,
+    "created_at": "Fri Jan 10 18:36:32 +0000 2025",
+    "created_timestamp": 1736534192,
+    "possibly_sensitive": false,
+    "views": 3541,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "external": {
+        "type": "video",
+        "url": "https://www.youtube.com/embed/B8Gw_Uoki24",
+        "width": 1280,
+        "height": 720,
+        "thumbnail_url": "https://img.youtube.com/vi/B8Gw_Uoki24/maxresdefault.jpg"
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1877919331293741409"
+}

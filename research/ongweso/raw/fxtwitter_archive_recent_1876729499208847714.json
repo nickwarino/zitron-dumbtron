@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/QWongSJ/status/1876311641069084976",
+    "id": "1876311641069084976",
+    "text": "An industry 'behemoth.’ Inside the federal government’s efforts to break up Google. @thewendylee and I dive into the tech giant's antitrust battles: https://www.latimes.com/business/story/2025-01-06/google-antitrust-alphabet-doj-you-tube-chrome-internet",
+    "raw_text": {
+      "text": "An industry 'behemoth.’ Inside the federal government’s efforts to break up Google. @thewendylee and I dive into the tech giant's antitrust battles: https://t.co/zaBWYivhdw",
+      "display_text_range": [
+        0,
+        172
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            84,
+            96
+          ],
+          "original": "thewendylee",
+          "id": "43875529"
+        },
+        {
+          "type": "url",
+          "indices": [
+            149,
+            172
+          ],
+          "original": "https://t.co/zaBWYivhdw",
+          "replacement": "https://www.latimes.com/business/story/2025-01-06/google-antitrust-alphabet-doj-you-tube-chrome-internet",
+          "display": "latimes.com/business/story…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "QWongSJ",
+      "url": "https://x.com/QWongSJ",
+      "id": "396137874",
+      "followers": 4109,
+      "following": 1336,
+      "likes": 505,
+      "media_count": 1255,
+      "name": "Queenie Wong",
+      "description": "LA Times tech reporter",
+      "raw_description": {
+        "text": "LA Times tech reporter",
+        "facets": []
+      },
+      "location": "San Francisco, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/396137874/1686680290",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1668684151594295301/KpQXky31_200x200.jpg",
+      "joined": "Sat Oct 22 20:14:35 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "http://queeniewrites.com",
+        "display_url": "queeniewrites.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 5,
+    "likes": 11,
+    "bookmarks": 2,
+    "quotes": 1,
+    "created_at": "Mon Jan 06 16:55:30 +0000 2025",
+    "created_timestamp": 1736182530,
+    "possibly_sensitive": false,
+    "views": 2454,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.latimes.com/business/story/2025-01-06/google-antitrust-alphabet-doj-you-tube-chrome-internet",
+      "title": "An 'industry behemoth.' Inside the federal government's efforts to break up Google",
+      "description": "Google, the Mountain View-based search and digital advertising giant, is facing increasing scrutiny as the government has recommended it be broken up and its lucrative search index opened to rivals.",
+      "domain": "www.latimes.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096764659906854914/PPPqIWiR?format=jpg&name=800x419",
+        "alt": "illustration of the Google G logo being pulled apart by mechanical arms with engraved hands"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1876729499208847714"
+}

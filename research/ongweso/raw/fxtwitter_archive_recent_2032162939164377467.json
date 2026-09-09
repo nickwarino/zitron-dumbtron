@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2032162939164377467",
+    "id": "2032162939164377467",
+    "text": "no it won’t",
+    "raw_text": {
+      "text": "no it won’t",
+      "display_text_range": [
+        0,
+        11
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 25,
+    "likes": 504,
+    "bookmarks": 6,
+    "quotes": 0,
+    "created_at": "Thu Mar 12 18:32:55 +0000 2026",
+    "created_timestamp": 1773340375,
+    "views": 15073,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/GeneralMCNews/status/2032090202336882726",
+      "id": "2032090202336882726",
+      "text": "BREAKING: CEO of OpenAI, Sam Altman, says that in the future everyone’s intelligence will be a utility like electricity or water, and people will buy it from us on a meter.",
+      "raw_text": {
+        "text": "BREAKING: CEO of OpenAI, Sam Altman, says that in the future everyone’s intelligence will be a utility like electricity or water, and people will buy it from us on a meter.",
+        "display_text_range": [
+          0,
+          172
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "GeneralMCNews",
+        "url": "https://x.com/GeneralMCNews",
+        "id": "1601768561650941954",
+        "followers": 275376,
+        "following": 0,
+        "likes": 0,
+        "media_count": 6475,
+        "name": "The General",
+        "description": "Follow my newsletter: http://GeneralMCNews.substack.com",
+        "raw_description": {
+          "text": "Follow my newsletter: https://t.co/YkWYmR9j5P",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                22,
+                45
+              ],
+              "original": "https://t.co/YkWYmR9j5P",
+              "replacement": "http://GeneralMCNews.substack.com",
+              "display": "GeneralMCNews.substack.com"
+            }
+          ]
+        },
+        "location": "Turn Notifications ON 🔔",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1601768561650941954/1670865776",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1601768744669282304/S-WFCxAC_200x200.jpg",
+        "joined": "Sun Dec 11 02:39:30 +0000 2022",
+        "protected": false,
+        "website": {
+          "url": "http://t.me/GeneralMCNews",
+          "display_url": "t.me/GeneralMCNews"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 897,
+      "retweets": 582,
+      "likes": 4515,
+      "bookmarks": 907,
+      "quotes": 613,
+      "created_at": "Thu Mar 12 13:43:53 +0000 2026",
+      "created_timestamp": 1773323033,
+      "views": 909289,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for Android",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2032162939164377467"
+}

@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sherrying/status/1801866913498411365",
+    "id": "1801866913498411365",
+    "text": "Those surprised by the signaling done by OpenAI appointing the former head of the NSA to the board would benefit from skimming this in depth report showing receipts of tech & military relations https://techinquiry.org/SiliconValley-Military/",
+    "raw_text": {
+      "text": "Those surprised by the signaling done by OpenAI appointing the former head of the NSA to the board would benefit from skimming this in depth report showing receipts of tech &amp; military relations https://t.co/aaTbZVpS1h",
+      "display_text_range": [
+        0,
+        221
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            198,
+            221
+          ],
+          "original": "https://t.co/aaTbZVpS1h",
+          "replacement": "https://techinquiry.org/SiliconValley-Military/",
+          "display": "techinquiry.org/SiliconValley-…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sherrying",
+      "url": "https://x.com/sherrying",
+      "id": "15078456",
+      "followers": 3332,
+      "following": 3591,
+      "likes": 9276,
+      "media_count": 633,
+      "name": "Şerife (Sherry) Wong",
+      "description": "Artist, AI & data governance, Icarus Salon (she/her) http://artificiallifecoach.com performing over tiktok & insta",
+      "raw_description": {
+        "text": "Artist, AI & data governance, Icarus Salon (she/her) https://t.co/fVTKaVYurq performing over tiktok & insta",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              53,
+              76
+            ],
+            "original": "https://t.co/fVTKaVYurq",
+            "replacement": "http://artificiallifecoach.com",
+            "display": "artificiallifecoach.com"
+          }
+        ]
+      },
+      "location": "San Francisco, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/15078456/1627928572",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1536792338965700609/_LtpvbDZ_200x200.jpg",
+      "joined": "Tue Jun 10 22:08:07 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://icarussalon.com",
+        "display_url": "icarussalon.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 17,
+    "likes": 34,
+    "bookmarks": 15,
+    "quotes": 0,
+    "created_at": "Sat Jun 15 06:38:43 +0000 2024",
+    "created_timestamp": 1718433523,
+    "possibly_sensitive": false,
+    "views": 5058,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for Android",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1802063621314502895"
+}

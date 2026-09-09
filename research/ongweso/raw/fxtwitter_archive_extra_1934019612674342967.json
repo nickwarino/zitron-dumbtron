@@ -1,0 +1,158 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1934019612674342967",
+    "id": "1934019612674342967",
+    "text": "Zohran Mamdani",
+    "raw_text": {
+      "text": "Zohran Mamdani https://t.co/HVi6YGeGt5",
+      "display_text_range": [
+        0,
+        14
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            15,
+            38
+          ],
+          "id": "1934019594588442624",
+          "display": "pic.x.com/HVi6YGeGt5",
+          "original": "https://t.co/HVi6YGeGt5",
+          "replacement": "https://x.com/bigblackjacobin/status/1934019612674342967/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 10,
+    "retweets": 54,
+    "likes": 2836,
+    "bookmarks": 13,
+    "quotes": 1,
+    "created_at": "Sat Jun 14 22:46:22 +0000 2025",
+    "created_timestamp": 1749941182,
+    "possibly_sensitive": false,
+    "views": 47780,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1934019594588442624",
+          "url": "https://pbs.twimg.com/media/GtcEkwwW0AAWg51.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1934019594588442624",
+          "url": "https://pbs.twimg.com/media/GtcEkwwW0AAWg51.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/BumpyNUX/status/1933443151274127791",
+      "id": "1933443151274127791",
+      "text": "you can just tweet “Zohran Mamdani” and immediately get 1000 likes",
+      "raw_text": {
+        "text": "you can just tweet “Zohran Mamdani” and immediately get 1000 likes",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "BumpyNUX",
+        "url": "https://x.com/BumpyNUX",
+        "id": "442141845",
+        "followers": 3382,
+        "following": 1329,
+        "likes": 178837,
+        "media_count": 2927,
+        "name": "B. Nux",
+        "description": "Ryan from @DemSocialists // I get computers putin' and organize with @organizeworkers and @breadrosesDSA",
+        "raw_description": {
+          "text": "Ryan from @DemSocialists // I get computers putin' and organize with @organizeworkers and @breadrosesDSA",
+          "facets": []
+        },
+        "location": "Apartamento 512",
+        "banner_url": "https://pbs.twimg.com/profile_banners/442141845/1687883406",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2069766925668712448/HER9g-Wi_200x200.jpg",
+        "joined": "Tue Dec 20 20:03:27 +0000 2011",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 530,
+      "retweets": 766,
+      "likes": 29328,
+      "bookmarks": 637,
+      "quotes": 5973,
+      "created_at": "Fri Jun 13 08:35:43 +0000 2025",
+      "created_timestamp": 1749803743,
+      "views": 26195193,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1934019612674342967"
+}

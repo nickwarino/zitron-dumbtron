@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2027838113687462273",
+    "id": "2027838113687462273",
+    "text": "lol the vultures are circling",
+    "raw_text": {
+      "text": "lol the vultures are circling",
+      "display_text_range": [
+        0,
+        29
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 7,
+    "likes": 80,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Sat Feb 28 20:07:36 +0000 2026",
+    "created_timestamp": 1772309256,
+    "views": 4808,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/Jason/status/2027518386641449400",
+      "id": "2027518386641449400",
+      "text": "Anyone building a war-focused LLM that’s looking for funding?",
+      "raw_text": {
+        "text": "Anyone building a war-focused LLM that’s looking for funding?",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "Jason",
+        "url": "https://x.com/Jason",
+        "id": "3840",
+        "followers": 1745524,
+        "following": 7170,
+        "likes": 125339,
+        "media_count": 14609,
+        "name": "@jason",
+        "description": "Host: @twistartups @theallinpod @thisweeknai; I invest in 100 startups a year @launch & @founderuni jason@calacanis.com for life",
+        "raw_description": {
+          "text": "Host: @twistartups @theallinpod @thisweeknai; I invest in 100 startups a year @launch & @founderuni jason@calacanis.com for life",
+          "facets": []
+        },
+        "location": "austin ",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3840/1694810043",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1828870492633104384/o37xorx4_200x200.jpg",
+        "joined": "Sat Aug 05 23:31:27 +0000 2006",
+        "protected": false,
+        "website": {
+          "url": "http://calacanis.com",
+          "display_url": "calacanis.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 639,
+      "retweets": 66,
+      "likes": 2126,
+      "bookmarks": 270,
+      "quotes": 132,
+      "created_at": "Fri Feb 27 22:57:07 +0000 2026",
+      "created_timestamp": 1772233027,
+      "views": 611559,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2027838113687462273"
+}

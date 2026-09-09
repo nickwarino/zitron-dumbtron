@@ -1,0 +1,84 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jackmirkinson/status/1877074000947360094",
+    "id": "1877074000947360094",
+    "text": "The wildfires and the genocide raise the same question: how much pain and suffering are we willing to inflict on ourselves, each other, and our world before we do anything different? How bad does it have to get? I deeply fear the answer to that question.",
+    "raw_text": {
+      "text": "The wildfires and the genocide raise the same question: how much pain and suffering are we willing to inflict on ourselves, each other, and our world before we do anything different? How bad does it have to get? I deeply fear the answer to that question.",
+      "display_text_range": [
+        0,
+        254
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "jackmirkinson",
+      "url": "https://x.com/jackmirkinson",
+      "id": "193462725",
+      "followers": 13140,
+      "following": 2140,
+      "likes": 2805,
+      "media_count": 2187,
+      "name": "Jack Mirkinson",
+      "description": "Editor @thenation / @discourse_blog \nBluesky: https://bsky.app/profile/jackmirkinson \nEmail: jmirkinson @ thenation dot com / jack @ discourseblog dot com",
+      "raw_description": {
+        "text": "Editor @thenation / @discourse_blog \nBluesky: https://t.co/0wYidsHwMI \nEmail: jmirkinson @ thenation dot com / jack @ discourseblog dot com",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              46,
+              69
+            ],
+            "original": "https://t.co/0wYidsHwMI",
+            "replacement": "https://bsky.app/profile/jackmirkinson",
+            "display": "bsky.app/profile/jackmi…"
+          }
+        ]
+      },
+      "location": "New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/193462725/1714242267",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1768961508669612032/8aKatcfo_200x200.jpg",
+      "joined": "Tue Sep 21 21:50:11 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "http://discourseblog.com",
+        "display_url": "discourseblog.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 61,
+    "retweets": 3034,
+    "likes": 11031,
+    "bookmarks": 448,
+    "quotes": 95,
+    "created_at": "Wed Jan 08 19:24:50 +0000 2025",
+    "created_timestamp": 1736364290,
+    "views": 300350,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1877170496640331860"
+}

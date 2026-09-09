@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jmailarchive/status/2024198924568056063",
+    "id": "2024198924568056063",
+    "text": "@bigblackjacobin Reminded of what Jeffrey Epstein said to Thiel as well",
+    "raw_text": {
+      "text": "@bigblackjacobin Reminded of what Jeffrey Epstein said to Thiel as well https://t.co/MYiOeuvxxT",
+      "display_text_range": [
+        17,
+        71
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            16
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "2024198634733191168",
+          "display": "pic.x.com/MYiOeuvxxT",
+          "original": "https://t.co/MYiOeuvxxT",
+          "replacement": "https://x.com/jmailarchive/status/2024198924568056063/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jmailarchive",
+      "url": "https://x.com/jmailarchive",
+      "id": "2018820828855754752",
+      "followers": 141248,
+      "following": 166,
+      "likes": 599,
+      "media_count": 63,
+      "name": "Jmail",
+      "description": "Official account for the Jmail suite, an interactive archive tracking the Jeffrey Epstein scandal",
+      "raw_description": {
+        "text": "Official account for the Jmail suite, an interactive archive tracking the Jeffrey Epstein scandal",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2018820828855754752/1770162717",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2018835320717111296/A0GkhPvE_200x200.jpg",
+      "joined": "Tue Feb 03 22:56:27 +0000 2026",
+      "protected": false,
+      "website": {
+        "url": "https://jmail.world",
+        "display_url": "jmail.world"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 13,
+    "likes": 49,
+    "bookmarks": 11,
+    "quotes": 0,
+    "created_at": "Wed Feb 18 19:06:46 +0000 2026",
+    "created_timestamp": 1771441606,
+    "possibly_sensitive": false,
+    "views": 5136,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "2023959139739693125",
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2024198634733191168",
+          "url": "https://pbs.twimg.com/media/HBdl7wIaQAAckzR.jpg?name=orig",
+          "width": 1376,
+          "height": 1326
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2024198634733191168",
+          "url": "https://pbs.twimg.com/media/HBdl7wIaQAAckzR.jpg?name=orig",
+          "width": 1376,
+          "height": 1326
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2024200159979082028"
+}

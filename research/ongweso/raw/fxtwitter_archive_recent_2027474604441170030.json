@@ -1,0 +1,98 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2027474604441170030",
+    "id": "2027474604441170030",
+    "text": "@SubmarineDUI New one every 1-3 months https://youtube.com/playlist?list=PLCsx_OFEYH6sosqM6P4zrwHbScfFGlR0M&si=7tD4KTvtbqLvU__D",
+    "raw_text": {
+      "text": "@SubmarineDUI New one every 1-3 months https://t.co/0MXk5j2t1j",
+      "display_text_range": [
+        14,
+        62
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            13
+          ],
+          "original": "SubmarineDUI",
+          "id": "1172694602152910849"
+        },
+        {
+          "type": "url",
+          "indices": [
+            39,
+            62
+          ],
+          "original": "https://t.co/0MXk5j2t1j",
+          "replacement": "https://youtube.com/playlist?list=PLCsx_OFEYH6sosqM6P4zrwHbScfFGlR0M&si=7tD4KTvtbqLvU__D",
+          "display": "youtube.com/playlist?list=…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 8,
+    "bookmarks": 12,
+    "quotes": 0,
+    "created_at": "Fri Feb 27 20:03:09 +0000 2026",
+    "created_timestamp": 1772222589,
+    "possibly_sensitive": false,
+    "views": 7971,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "SubmarineDUI",
+    "replying_to_status": "2027474146549239923",
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://youtube.com/playlist?list=PLCsx_OFEYH6sosqM6P4zrwHbScfFGlR0M&si=7tD4KTvtbqLvU__D",
+      "title": "The Winds of Winter...sort of",
+      "domain": "www.youtube.com",
+      "image": {
+        "width": 270,
+        "height": 270,
+        "url": "https://pbs.twimg.com/card_img/2095154978545352704/YRFqCW28?format=jpg&name=280x280_2"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2027474604441170030"
+}

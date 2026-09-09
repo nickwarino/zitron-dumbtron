@@ -1,0 +1,111 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DavidKlion/status/2014444152436539874",
+    "id": "2014444152436539874",
+    "text": "For @TheIdeasLetter, I've written a profile of @davidrieff, the son of Susan Sontag and Philip Rieff and a globetrotting humanitarian intellectual who in recent years has taken a striking anti-woke and anti-trans turn. https://www.theideasletter.org/essay/woke-obsessions/",
+    "raw_text": {
+      "text": "For @TheIdeasLetter, I've written a profile of @davidrieff, the son of Susan Sontag and Philip Rieff and a globetrotting humanitarian intellectual who in recent years has taken a striking anti-woke and anti-trans turn. https://t.co/Hr0jp33hQB",
+      "display_text_range": [
+        0,
+        242
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            4,
+            19
+          ],
+          "original": "TheIdeasLetter",
+          "id": "1838985720507023367"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            47,
+            58
+          ],
+          "original": "davidrieff",
+          "id": "17632091"
+        },
+        {
+          "type": "url",
+          "indices": [
+            219,
+            242
+          ],
+          "original": "https://t.co/Hr0jp33hQB",
+          "replacement": "https://www.theideasletter.org/essay/woke-obsessions/",
+          "display": "theideasletter.org/essay/woke-obs…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DavidKlion",
+      "url": "https://x.com/DavidKlion",
+      "id": "25466022",
+      "followers": 69106,
+      "following": 6316,
+      "likes": 120362,
+      "media_count": 1161,
+      "name": "David Klion",
+      "description": "Working on a book about the legacy of neoconservatism. Columnist @thenation, contributing editor @jewishcurrents, writer for many lefty mags. KLEE-on",
+      "raw_description": {
+        "text": "Working on a book about the legacy of neoconservatism. Columnist @thenation, contributing editor @jewishcurrents, writer for many lefty mags. KLEE-on",
+        "facets": []
+      },
+      "location": "Brooklyn",
+      "banner_url": "https://pbs.twimg.com/profile_banners/25466022/1446855776",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1705439788138971136/fEhj0ynm_200x200.jpg",
+      "joined": "Fri Mar 20 05:23:13 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 12,
+    "retweets": 27,
+    "likes": 150,
+    "bookmarks": 97,
+    "quotes": 7,
+    "created_at": "Thu Jan 22 21:04:47 +0000 2026",
+    "created_timestamp": 1769115887,
+    "possibly_sensitive": false,
+    "views": 54907,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.theideasletter.org/essay/woke-obsessions/",
+      "title": "Woke Obsessions",
+      "description": "Klion traces the intellectual and moral trajectory of David Rieff, from a childhood spent in the forbidding shadow of his mother, Susan Sontag, to a successful journalistic career of his…",
+      "domain": "www.theideasletter.org",
+      "image": {
+        "width": 240,
+        "height": 240,
+        "url": "https://pbs.twimg.com/card_img/2096207593572093955/S8crKL3B?format=jpg&name=280x280_2"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2014446502353998243"
+}

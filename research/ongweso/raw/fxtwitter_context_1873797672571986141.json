@@ -1,0 +1,74 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/funisnotenough/status/1873797672571986141",
+    "id": "1873797672571986141",
+    "text": "@bigblackjacobin If we're going to do some turbo DEI, please don't forget the Japanese-Japanese and Japanese-Americans.  The axis side took two nukes, and the allied side were thrown in concentration camps losing all their assets.",
+    "raw_text": {
+      "text": "@bigblackjacobin If we're going to do some turbo DEI, please don't forget the Japanese-Japanese and Japanese-Americans.  The axis side took two nukes, and the allied side were thrown in concentration camps losing all their assets.",
+      "display_text_range": [
+        17,
+        230
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            16
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "funisnotenough",
+      "url": "https://x.com/funisnotenough",
+      "id": "183803207",
+      "followers": 204,
+      "following": 263,
+      "likes": 54670,
+      "media_count": 71,
+      "name": "saku",
+      "description": "Where there's a will!",
+      "raw_description": {
+        "text": "Where there's a will!",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/183803207/1669079587",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1594859740563128322/wtEJLOlT_200x200.jpg",
+      "joined": "Fri Aug 27 23:03:21 +0000 2010",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 24,
+    "bookmarks": 2,
+    "quotes": 1,
+    "created_at": "Mon Dec 30 18:25:53 +0000 2024",
+    "created_timestamp": 1735583153,
+    "views": 27669,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1873438207586746867",
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1873797672571986141"
+}

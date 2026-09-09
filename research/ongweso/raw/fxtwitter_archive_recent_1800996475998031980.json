@@ -1,0 +1,203 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/BattleRapBum/status/1800957762958131288",
+    "id": "1800957762958131288",
+    "text": "elon made them likes private huh",
+    "raw_text": {
+      "text": "elon made them likes private huh https://t.co/B94e5yth0p",
+      "display_text_range": [
+        0,
+        32
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            33,
+            56
+          ],
+          "id": "1800957711623897089",
+          "display": "pic.x.com/B94e5yth0p",
+          "original": "https://t.co/B94e5yth0p",
+          "replacement": "https://x.com/BattleRapBum/status/1800957762958131288/video/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "BattleRapBum",
+      "url": "https://x.com/BattleRapBum",
+      "id": "4841831232",
+      "followers": 102609,
+      "following": 15591,
+      "likes": 335004,
+      "media_count": 27426,
+      "name": "bum",
+      "description": "🇵🇷🇩🇴 • manager: @lawyernumberone",
+      "raw_description": {
+        "text": "🇵🇷🇩🇴 • manager: @lawyernumberone",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/4841831232/1766812947",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1695987672022470656/MFGhWRJn_200x200.jpg",
+      "joined": "Sun Jan 31 23:10:21 +0000 2016",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 55,
+    "retweets": 3825,
+    "likes": 27024,
+    "bookmarks": 1709,
+    "quotes": 208,
+    "created_at": "Wed Jun 12 18:26:05 +0000 2024",
+    "created_timestamp": 1718216765,
+    "possibly_sensitive": false,
+    "views": 993009,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "id": "1800957711623897089",
+          "url": "https://video.twimg.com/amplify_video/1800957711623897089/vid/avc1/1474x644/8nRoHbWOkKNVKhZ9.mp4?tag=16",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/1800957711623897089/img/oYyr1UdKcUGgjS1F.jpg",
+          "duration": 4.49,
+          "width": 1474,
+          "height": 644,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/pl/wE204kkx77qfkv0L.m3u8?tag=16&v=cfc",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/vid/avc1/616x270/R58p0SpGdrUdMU8M.mp4?tag=16",
+              "bitrate": 288000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/vid/avc1/822x360/OgGw-cgtc9BsQldB.mp4?tag=16",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/vid/avc1/1474x644/8nRoHbWOkKNVKhZ9.mp4?tag=16",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/pl/wE204kkx77qfkv0L.m3u8?tag=16&v=cfc",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/vid/avc1/616x270/R58p0SpGdrUdMU8M.mp4?tag=16",
+              "bitrate": 288000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/vid/avc1/822x360/OgGw-cgtc9BsQldB.mp4?tag=16",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/vid/avc1/1474x644/8nRoHbWOkKNVKhZ9.mp4?tag=16",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "1800957711623897089",
+          "url": "https://video.twimg.com/amplify_video/1800957711623897089/vid/avc1/1474x644/8nRoHbWOkKNVKhZ9.mp4?tag=16",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/1800957711623897089/img/oYyr1UdKcUGgjS1F.jpg",
+          "duration": 4.49,
+          "width": 1474,
+          "height": 644,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/pl/wE204kkx77qfkv0L.m3u8?tag=16&v=cfc",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/vid/avc1/616x270/R58p0SpGdrUdMU8M.mp4?tag=16",
+              "bitrate": 288000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/vid/avc1/822x360/OgGw-cgtc9BsQldB.mp4?tag=16",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/vid/avc1/1474x644/8nRoHbWOkKNVKhZ9.mp4?tag=16",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/pl/wE204kkx77qfkv0L.m3u8?tag=16&v=cfc",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/vid/avc1/616x270/R58p0SpGdrUdMU8M.mp4?tag=16",
+              "bitrate": 288000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/vid/avc1/822x360/OgGw-cgtc9BsQldB.mp4?tag=16",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1800957711623897089/vid/avc1/1474x644/8nRoHbWOkKNVKhZ9.mp4?tag=16",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1800996475998031980"
+}

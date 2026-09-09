@@ -1,0 +1,108 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TaylorLorenz/status/1930709949245698511",
+    "id": "1930709949245698511",
+    "text": "All day today",
+    "raw_text": {
+      "text": "All day today https://t.co/KAf09Y6fzg",
+      "display_text_range": [
+        0,
+        13
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            14,
+            37
+          ],
+          "id": "1930709946993377281",
+          "display": "pic.x.com/KAf09Y6fzg",
+          "original": "https://t.co/KAf09Y6fzg",
+          "replacement": "https://x.com/TaylorLorenz/status/1930709949245698511/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "TaylorLorenz",
+      "url": "https://x.com/TaylorLorenz",
+      "id": "208725869",
+      "followers": 358733,
+      "following": 12991,
+      "likes": 666265,
+      "media_count": 1800,
+      "name": "Taylor Lorenz",
+      "description": "Technology journalist and content creator. Subscribe to my newsletter @usermagazine. FREE SPEECH ENTHUSIAST 📢",
+      "raw_description": {
+        "text": "Technology journalist and content creator. Subscribe to my newsletter @usermagazine. FREE SPEECH ENTHUSIAST 📢",
+        "facets": []
+      },
+      "location": "Los Angeles, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/208725869/1734632738",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1653562547147243522/omMhX57a_200x200.jpg",
+      "joined": "Wed Oct 27 20:40:40 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "http://usermag.co",
+        "display_url": "usermag.co"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 2908,
+    "likes": 33643,
+    "bookmarks": 561,
+    "quotes": 32,
+    "created_at": "Thu Jun 05 19:34:57 +0000 2025",
+    "created_timestamp": 1749152097,
+    "possibly_sensitive": false,
+    "views": 702408,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1930709946993377281",
+          "url": "https://pbs.twimg.com/media/GstCd6ragAEFfnK.jpg?name=orig",
+          "width": 1125,
+          "height": 389,
+          "altText": "Tweet reading I feel bad for this country but this is amazing content"
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1930709946993377281",
+          "url": "https://pbs.twimg.com/media/GstCd6ragAEFfnK.jpg?name=orig",
+          "width": 1125,
+          "height": 389,
+          "altText": "Tweet reading I feel bad for this country but this is amazing content"
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1930711533077528832"
+}

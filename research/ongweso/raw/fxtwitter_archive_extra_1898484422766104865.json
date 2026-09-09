@@ -1,0 +1,114 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/glory2thenight/status/1898284092367515832",
+    "id": "1898284092367515832",
+    "text": "#InternationalWomensDay",
+    "raw_text": {
+      "text": "#InternationalWomensDay https://t.co/duXspqCvSs",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": [
+        {
+          "type": "hashtag",
+          "indices": [
+            0,
+            23
+          ],
+          "original": "InternationalWomensDay"
+        },
+        {
+          "type": "media",
+          "indices": [
+            24,
+            47
+          ],
+          "id": "1898284087070072832",
+          "display": "pic.x.com/duXspqCvSs",
+          "original": "https://t.co/duXspqCvSs",
+          "replacement": "https://x.com/glory2thenight/status/1898284092367515832/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "glory2thenight",
+      "url": "https://x.com/glory2thenight",
+      "id": "828178237377363968",
+      "followers": 1831,
+      "following": 575,
+      "likes": 330357,
+      "media_count": 6208,
+      "name": "mia goth🛸",
+      "description": "the lady of sorrows",
+      "raw_description": {
+        "text": "the lady of sorrows",
+        "facets": []
+      },
+      "location": "she/her ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/828178237377363968/1784901113",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1773642942655221760/WqLzWOJh_200x200.jpg",
+      "joined": "Sun Feb 05 09:47:33 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://boxd.it/1FgUV",
+        "display_url": "boxd.it/1FgUV"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 50,
+    "retweets": 12940,
+    "likes": 84860,
+    "bookmarks": 2203,
+    "quotes": 218,
+    "created_at": "Sat Mar 08 08:06:10 +0000 2025",
+    "created_timestamp": 1741421170,
+    "possibly_sensitive": false,
+    "views": 2186733,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1898284087070072832",
+          "url": "https://pbs.twimg.com/media/GlgPUdSWoAAsdkW.jpg?name=orig",
+          "width": 959,
+          "height": 539
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1898284087070072832",
+          "url": "https://pbs.twimg.com/media/GlgPUdSWoAAsdkW.jpg?name=orig",
+          "width": 959,
+          "height": 539
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1898484422766104865"
+}

@@ -1,0 +1,73 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/EisakuOtomo/status/2015576008083026137",
+    "id": "2015576008083026137",
+    "text": "How do we get Pusha T on Dune Messiah",
+    "raw_text": {
+      "text": "How do we get Pusha T on Dune Messiah",
+      "display_text_range": [
+        0,
+        37
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "EisakuOtomo",
+      "url": "https://x.com/EisakuOtomo",
+      "id": "1298718749281853442",
+      "followers": 6923,
+      "following": 917,
+      "likes": 441861,
+      "media_count": 59043,
+      "name": "Sinking",
+      "description": "I can go further.",
+      "raw_description": {
+        "text": "I can go further.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1298718749281853442/1777581949",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2049954475121524736/AU5bawbK_200x200.jpg",
+      "joined": "Wed Aug 26 20:27:49 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "http://boxd.it/1GFxz",
+        "display_url": "boxd.it/1GFxz"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 58,
+    "retweets": 1635,
+    "likes": 14274,
+    "bookmarks": 459,
+    "quotes": 91,
+    "created_at": "Mon Jan 26 00:02:22 +0000 2026",
+    "created_timestamp": 1769385742,
+    "views": 257613,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2015654053322359205"
+}

@@ -1,0 +1,90 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1919026974858658142",
+    "id": "1919026974858658142",
+    "text": "really liked this piece—the bursts of psychosis induced by the internet are both personal & universal. Cultural production, social relations, political dynamics, public health, but also your own internal sense of the world, this is all being sabotaged https://www.newyorker.com/culture/the-weekend-essay/my-brain-finally-broke",
+    "raw_text": {
+      "text": "really liked this piece—the bursts of psychosis induced by the internet are both personal &amp; universal. Cultural production, social relations, political dynamics, public health, but also your own internal sense of the world, this is all being sabotaged https://t.co/020vDNrlrg",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            256,
+            279
+          ],
+          "original": "https://t.co/020vDNrlrg",
+          "replacement": "https://www.newyorker.com/culture/the-weekend-essay/my-brain-finally-broke",
+          "display": "newyorker.com/culture/the-we…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 64,
+    "likes": 465,
+    "bookmarks": 304,
+    "quotes": 5,
+    "created_at": "Sun May 04 13:50:59 +0000 2025",
+    "created_timestamp": 1746366659,
+    "possibly_sensitive": false,
+    "views": 26682,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.newyorker.com/culture/the-weekend-essay/my-brain-finally-broke",
+      "title": "My Brain Finally Broke",
+      "description": "Much of what we see now is fake, and the reality we face is full of horrors. More and more of the world is slipping beyond my comprehension.",
+      "domain": "www.newyorker.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095487435673313281/iIlSyG1w?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1919026974858658142"
+}

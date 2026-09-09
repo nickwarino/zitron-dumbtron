@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jason_kint/status/1920184312667807851",
+    "id": "1920184312667807851",
+    "text": "Great reply here. McAleer works for OpenAI and very much suggests its ChatGPT replaces the market opportunity for nonfiction publishers. That’s important to their attempt to train on nonfiction publishers without compensation and explicit consent.",
+    "raw_text": {
+      "text": "Great reply here. McAleer works for OpenAI and very much suggests its ChatGPT replaces the market opportunity for nonfiction publishers. That’s important to their attempt to train on nonfiction publishers without compensation and explicit consent. https://t.co/JUSq7pXvzX",
+      "display_text_range": [
+        0,
+        247
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            248,
+            271
+          ],
+          "id": "1920184308389568512",
+          "display": "pic.x.com/JUSq7pXvzX",
+          "original": "https://t.co/JUSq7pXvzX",
+          "replacement": "https://x.com/jason_kint/status/1920184312667807851/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jason_kint",
+      "url": "https://x.com/jason_kint",
+      "id": "75209239",
+      "followers": 78562,
+      "following": 3247,
+      "likes": 51657,
+      "media_count": 21953,
+      "name": "Jason Kint",
+      "description": "CEO of @dcnorg working to advance the future of trusted news & entertainment, living through AI-driven disruption. \n#HoldTheLine #PressFreedom",
+      "raw_description": {
+        "text": "CEO of @dcnorg working to advance the future of trusted news & entertainment, living through AI-driven disruption. \n#HoldTheLine #PressFreedom",
+        "facets": []
+      },
+      "location": "DC, NYC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/75209239/1621392869",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1775330530537443328/_LMyBKny_200x200.jpg",
+      "joined": "Fri Sep 18 05:34:39 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://www.digitalcontentnext.org",
+        "display_url": "digitalcontentnext.org"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 68,
+    "likes": 271,
+    "bookmarks": 29,
+    "quotes": 7,
+    "created_at": "Wed May 07 18:29:50 +0000 2025",
+    "created_timestamp": 1746642590,
+    "possibly_sensitive": false,
+    "views": 10383,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1920184308389568512",
+          "url": "https://pbs.twimg.com/media/GqXddHTW4AAeczr.jpg?name=orig",
+          "width": 1170,
+          "height": 1349
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1920184308389568512",
+          "url": "https://pbs.twimg.com/media/GqXddHTW4AAeczr.jpg?name=orig",
+          "width": 1170,
+          "height": 1349
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1920480177789788182"
+}

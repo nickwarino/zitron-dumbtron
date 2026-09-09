@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/nbj914/status/1797028003496538457",
+    "id": "1797028003496538457",
+    "text": "Magazine stories too. We used to do this at Pacific Standard. https://psmag.com/ideas/most-controversial-tree-in-the-world-gmo-genetic-engineering",
+    "raw_text": {
+      "text": "Magazine stories too. We used to do this at Pacific Standard. https://t.co/Z6KBpWX8G9 https://t.co/NbVrlvFVgc",
+      "display_text_range": [
+        0,
+        85
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            62,
+            85
+          ],
+          "original": "https://t.co/Z6KBpWX8G9",
+          "replacement": "https://psmag.com/ideas/most-controversial-tree-in-the-world-gmo-genetic-engineering",
+          "display": "psmag.com/ideas/most-con…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            86,
+            109
+          ],
+          "id": "1797027898630578176",
+          "display": "pic.x.com/NbVrlvFVgc",
+          "original": "https://t.co/NbVrlvFVgc",
+          "replacement": "https://x.com/nbj914/status/1797028003496538457/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "nbj914",
+      "url": "https://x.com/nbj914",
+      "id": "14059338",
+      "followers": 9528,
+      "following": 1397,
+      "likes": 23062,
+      "media_count": 794,
+      "name": "Nick Jackson",
+      "description": "4x EIC, winner of awards, fan of media. Led @AtlasObscura and Pacific Standard. Alum: IMSA, Medill/NU, @TheAtlantic, @BuiltIn, @Slate, @SSIReview, Outside….",
+      "raw_description": {
+        "text": "4x EIC, winner of awards, fan of media. Led @AtlasObscura and Pacific Standard. Alum: IMSA, Medill/NU, @TheAtlantic, @BuiltIn, @Slate, @SSIReview, Outside….",
+        "facets": []
+      },
+      "location": "Chicago",
+      "banner_url": "https://pbs.twimg.com/profile_banners/14059338/1775023180",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2039221022864375808/OC_x8_d-_200x200.jpg",
+      "joined": "Fri Feb 29 05:56:45 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://nbjackson.com/",
+        "display_url": "nbjackson.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 7,
+    "likes": 61,
+    "bookmarks": 5,
+    "quotes": 0,
+    "created_at": "Sat Jun 01 22:10:37 +0000 2024",
+    "created_timestamp": 1717279837,
+    "possibly_sensitive": false,
+    "views": 14036,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1797027898630578176",
+          "url": "https://pbs.twimg.com/media/GPBTWk1XoAAeQuQ.jpg?name=orig",
+          "width": 1788,
+          "height": 1142
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1797027898630578176",
+          "url": "https://pbs.twimg.com/media/GPBTWk1XoAAeQuQ.jpg?name=orig",
+          "width": 1788,
+          "height": 1142
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1797052735109431774"
+}

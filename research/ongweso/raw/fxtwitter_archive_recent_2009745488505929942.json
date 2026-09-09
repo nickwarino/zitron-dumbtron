@@ -1,0 +1,154 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/coolzonemedia/status/2009733942463922430",
+    "id": "2009733942463922430",
+    "text": "Better Offline CES 2026: Part Six (Thursday)\n\n@edzitron @bigblackjacobin @chloebadcliffe @mattbinder\n\nhttps://podcasts.apple.com/us/podcast/ces-2026-part-six-thursday/id1730587238?i=1000744370602",
+    "raw_text": {
+      "text": "Better Offline CES 2026: Part Six (Thursday)\n\n@edzitron @bigblackjacobin @chloebadcliffe @mattbinder\n\nhttps://t.co/Qb15RI7O5P https://t.co/cNBLKMuhg6",
+      "display_text_range": [
+        0,
+        125
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            46,
+            55
+          ],
+          "original": "edzitron",
+          "id": "18359716"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            56,
+            72
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            73,
+            88
+          ],
+          "original": "chloebadcliffe",
+          "id": "1661430302"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            89,
+            100
+          ],
+          "original": "mattbinder",
+          "id": "14931637"
+        },
+        {
+          "type": "url",
+          "indices": [
+            102,
+            125
+          ],
+          "original": "https://t.co/Qb15RI7O5P",
+          "replacement": "https://podcasts.apple.com/us/podcast/ces-2026-part-six-thursday/id1730587238?i=1000744370602",
+          "display": "podcasts.apple.com/us/podcast/ces…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            126,
+            149
+          ],
+          "id": "2009733509036871680",
+          "display": "pic.x.com/cNBLKMuhg6",
+          "original": "https://t.co/cNBLKMuhg6",
+          "replacement": "https://x.com/coolzonemedia/status/2009733942463922430/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "coolzonemedia",
+      "url": "https://x.com/coolzonemedia",
+      "id": "1395503262359457792",
+      "followers": 24206,
+      "following": 59,
+      "likes": 94,
+      "media_count": 2976,
+      "name": "coolzonemedia",
+      "description": "Chronicling the collapse as it happens in order to build a brighter future. Cool Zone Media is a podcast network helmed by @iwriteok & @why_sophie_why.",
+      "raw_description": {
+        "text": "Chronicling the collapse as it happens in order to build a brighter future. Cool Zone Media is a podcast network helmed by @iwriteok & @why_sophie_why.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1395503262359457792/1628802114",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1427739721564782593/WmNtLvI8_200x200.jpg",
+      "joined": "Thu May 20 22:15:04 +0000 2021",
+      "protected": false,
+      "website": {
+        "url": "http://www.coolzonemedia.com",
+        "display_url": "coolzonemedia.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 2,
+    "likes": 6,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Fri Jan 09 21:08:05 +0000 2026",
+    "created_timestamp": 1767992885,
+    "possibly_sensitive": false,
+    "views": 1696,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2009733509036871680",
+          "url": "https://pbs.twimg.com/media/G-QB-ntXkAA8py8.jpg?name=orig",
+          "width": 2000,
+          "height": 2000,
+          "altText": "Better Offline CES 2026: Part Six (Thursday)\n\n@edzitron @bigblackjacobin @chloebadcliffe @mattbinder\n\nhttps://podcasts.apple.com/us/podcast/ces-2026-part-six-thursday/id1730587238?i=1000744370602"
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2009733509036871680",
+          "url": "https://pbs.twimg.com/media/G-QB-ntXkAA8py8.jpg?name=orig",
+          "width": 2000,
+          "height": 2000,
+          "altText": "Better Offline CES 2026: Part Six (Thursday)\n\n@edzitron @bigblackjacobin @chloebadcliffe @mattbinder\n\nhttps://podcasts.apple.com/us/podcast/ces-2026-part-six-thursday/id1730587238?i=1000744370602"
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2009745488505929942"
+}

@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MattZeitlin/status/2033566482739974412",
+    "id": "2033566482739974412",
+    "text": "“One of the most amusing things about my infrequent visits to the Bay Area is how every single person has the same heterodox takes at the same time.” - @JerusalemDemsas",
+    "raw_text": {
+      "text": "“One of the most amusing things about my infrequent visits to the Bay Area is how every single person has the same heterodox takes at the same time.” - @JerusalemDemsas https://t.co/6NSENHguKF",
+      "display_text_range": [
+        0,
+        168
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            152,
+            168
+          ],
+          "original": "JerusalemDemsas",
+          "id": "350078359"
+        },
+        {
+          "type": "media",
+          "indices": [
+            169,
+            192
+          ],
+          "id": "2033566477371269120",
+          "display": "pic.x.com/6NSENHguKF",
+          "original": "https://t.co/6NSENHguKF",
+          "replacement": "https://x.com/MattZeitlin/status/2033566482739974412/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "MattZeitlin",
+      "url": "https://x.com/MattZeitlin",
+      "id": "12263542",
+      "followers": 77606,
+      "following": 3846,
+      "likes": 42274,
+      "media_count": 16010,
+      "name": "Matthew Zeitlin",
+      "description": "correspondent @heatmap_news matthew at heatmap dot news",
+      "raw_description": {
+        "text": "correspondent @heatmap_news matthew at heatmap dot news",
+        "facets": []
+      },
+      "location": "New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/12263542/1586530402",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1710414226064314368/5AhSWZHk_200x200.jpg",
+      "joined": "Tue Jan 15 09:57:55 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://matthewzeitlin.com",
+        "display_url": "matthewzeitlin.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 15,
+    "retweets": 45,
+    "likes": 886,
+    "bookmarks": 91,
+    "quotes": 11,
+    "created_at": "Mon Mar 16 15:30:05 +0000 2026",
+    "created_timestamp": 1773675005,
+    "possibly_sensitive": false,
+    "views": 80759,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2033566477371269120",
+          "url": "https://pbs.twimg.com/media/HDit79bbYAA6S0W.jpg?name=orig",
+          "width": 827,
+          "height": 962
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2033566477371269120",
+          "url": "https://pbs.twimg.com/media/HDit79bbYAA6S0W.jpg?name=orig",
+          "width": 827,
+          "height": 962
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2033577927913492897"
+}

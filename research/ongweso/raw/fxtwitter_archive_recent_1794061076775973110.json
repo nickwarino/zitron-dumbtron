@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/podcastyforme/status/1794040712448901240",
+    "id": "1794040712448901240",
+    "text": "📚NEW EP📚 In what many are calling \"The May 24th Incident,\" we're disemboweling Paul Schrader's 1985 biopic MISHIMA: A LIFE IN FOUR CHAPTERS with @Comrade_Yui! Art! Fascism! Philip Glass! \n\nListen or you can't come visit the general with us 😉\n\nhttp://podcastyforme.com",
+    "raw_text": {
+      "text": "📚NEW EP📚 In what many are calling \"The May 24th Incident,\" we're disemboweling Paul Schrader's 1985 biopic MISHIMA: A LIFE IN FOUR CHAPTERS with @Comrade_Yui! Art! Fascism! Philip Glass! \n\nListen or you can't come visit the general with us 😉\n\nhttps://t.co/gzupgXxtwC https://t.co/wqHuFl8tML",
+      "display_text_range": [
+        0,
+        266
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            243,
+            266
+          ],
+          "original": "https://t.co/gzupgXxtwC",
+          "replacement": "http://podcastyforme.com",
+          "display": "podcastyforme.com"
+        },
+        {
+          "type": "media",
+          "indices": [
+            267,
+            290
+          ],
+          "id": "1794037925296185344",
+          "display": "pic.x.com/wqHuFl8tML",
+          "original": "https://t.co/wqHuFl8tML",
+          "replacement": "https://x.com/podcastyforme/status/1794040712448901240/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "podcastyforme",
+      "url": "https://x.com/podcastyforme",
+      "id": "1592312498635407360",
+      "followers": 870,
+      "following": 1260,
+      "likes": 23389,
+      "media_count": 953,
+      "name": "Sōd Casty For Me",
+      "description": "The podcast about left politics and Steven Soderbergh movies (formerly Eastwood, Schrader). Hosted by @JakeInternet and @IanRhine.\n\nEvery other Friday.",
+      "raw_description": {
+        "text": "The podcast about left politics and Steven Soderbergh movies (formerly Eastwood, Schrader). Hosted by @JakeInternet and @IanRhine.\n\nEvery other Friday.",
+        "facets": []
+      },
+      "location": "Los Angeles/Oaxaca",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1592312498635407360/1739216225",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1889035874504974338/puYX_QZz_200x200.jpg",
+      "joined": "Tue Nov 15 00:24:25 +0000 2022",
+      "protected": false,
+      "website": {
+        "url": "https://www.podcastyforme.com/",
+        "display_url": "podcastyforme.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 8,
+    "likes": 23,
+    "bookmarks": 11,
+    "quotes": 2,
+    "created_at": "Fri May 24 16:20:12 +0000 2024",
+    "created_timestamp": 1716567612,
+    "possibly_sensitive": false,
+    "views": 9038,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1794037925296185344",
+          "url": "https://pbs.twimg.com/media/GOWz_OLboAA84_v.jpg?name=orig",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1794037925296185344",
+          "url": "https://pbs.twimg.com/media/GOWz_OLboAA84_v.jpg?name=orig",
+          "width": 1080,
+          "height": 1080
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1794061076775973110"
+}

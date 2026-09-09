@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/KateAronoff/status/1890428278772547841",
+    "id": "1890428278772547841",
+    "text": "I wrote about one of the more unsettling parts of Trump 2.0: the unholy, AI-fueled alliance between tech and fossil fuel interests",
+    "raw_text": {
+      "text": "I wrote about one of the more unsettling parts of Trump 2.0: the unholy, AI-fueled alliance between tech and fossil fuel interests https://t.co/iwMsoZDWvd",
+      "display_text_range": [
+        0,
+        130
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            131,
+            154
+          ],
+          "id": "1890428203941949441",
+          "display": "pic.x.com/iwMsoZDWvd",
+          "original": "https://t.co/iwMsoZDWvd",
+          "replacement": "https://x.com/KateAronoff/status/1890428278772547841/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "KateAronoff",
+      "url": "https://x.com/KateAronoff",
+      "id": "637196658",
+      "followers": 81799,
+      "following": 1755,
+      "likes": 16066,
+      "media_count": 5915,
+      "name": "Kate Aronoff",
+      "description": "staff writer @NewRepublic \n📚 Overheated @BoldTypeBooks + A Planet To Win @VersoBooks",
+      "raw_description": {
+        "text": "staff writer @NewRepublic \n📚 Overheated @BoldTypeBooks + A Planet To Win @VersoBooks",
+        "facets": []
+      },
+      "location": "Brooklyn",
+      "banner_url": "https://pbs.twimg.com/profile_banners/637196658/1648483200",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1989090536074993664/v2pBHcrU_200x200.jpg",
+      "joined": "Mon Jul 16 16:59:31 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://newrepublic.com/authors/kate-aronoff",
+        "display_url": "newrepublic.com/authors/kate-a…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 51,
+    "likes": 182,
+    "bookmarks": 35,
+    "quotes": 2,
+    "created_at": "Fri Feb 14 15:49:58 +0000 2025",
+    "created_timestamp": 1739548198,
+    "possibly_sensitive": false,
+    "views": 21935,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1890428203941949441",
+          "url": "https://pbs.twimg.com/media/Gjwmb4FW8AElkCB.jpg?name=orig",
+          "width": 1170,
+          "height": 1583
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1890428203941949441",
+          "url": "https://pbs.twimg.com/media/Gjwmb4FW8AElkCB.jpg?name=orig",
+          "width": 1170,
+          "height": 1583
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1890790697390715252"
+}

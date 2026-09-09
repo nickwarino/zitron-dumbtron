@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/austinahlman/status/2010070126448787519",
+    "id": "2010070126448787519",
+    "text": "Preventing two guys who own 6% of the stock from perpetually controlling the board of the most powerful corporation in history is good, actually.",
+    "raw_text": {
+      "text": "Preventing two guys who own 6% of the stock from perpetually controlling the board of the most powerful corporation in history is good, actually. https://t.co/PAxyX3GhDo",
+      "display_text_range": [
+        0,
+        145
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            146,
+            169
+          ],
+          "id": "2010070123260846080",
+          "display": "pic.x.com/PAxyX3GhDo",
+          "original": "https://t.co/PAxyX3GhDo",
+          "replacement": "https://x.com/austinahlman/status/2010070126448787519/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "austinahlman",
+      "url": "https://x.com/austinahlman",
+      "id": "2655326287",
+      "followers": 15878,
+      "following": 4087,
+      "likes": 17402,
+      "media_count": 303,
+      "name": "Austin Ahlman",
+      "description": "Fighting for the little guy.",
+      "raw_description": {
+        "text": "Fighting for the little guy.",
+        "facets": []
+      },
+      "location": "Norfolk, NE",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2655326287/1785088751",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2082443324053499904/pupuokOW_200x200.jpg",
+      "joined": "Fri Jul 18 00:42:18 +0000 2014",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 594,
+    "retweets": 242,
+    "likes": 4716,
+    "bookmarks": 452,
+    "quotes": 102,
+    "created_at": "Sat Jan 10 19:23:58 +0000 2026",
+    "created_timestamp": 1768073038,
+    "possibly_sensitive": false,
+    "views": 1561475,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2010070123260846080",
+          "url": "https://pbs.twimg.com/media/G-U0IJaWoAAGm_g.jpg?name=orig",
+          "width": 1206,
+          "height": 1712
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2010070123260846080",
+          "url": "https://pbs.twimg.com/media/G-U0IJaWoAAGm_g.jpg?name=orig",
+          "width": 1206,
+          "height": 1712
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2010109466155594056"
+}

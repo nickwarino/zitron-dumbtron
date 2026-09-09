@@ -1,0 +1,157 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1801794623200776258",
+    "id": "1801794623200776258",
+    "text": "I would’ve gone crazy in the Citadel the maesters would’ve had to assassinate me",
+    "raw_text": {
+      "text": "I would’ve gone crazy in the Citadel the maesters would’ve had to assassinate me",
+      "display_text_range": [
+        0,
+        80
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 2,
+    "likes": 47,
+    "bookmarks": 9,
+    "quotes": 0,
+    "created_at": "Sat Jun 15 01:51:28 +0000 2024",
+    "created_timestamp": 1718416288,
+    "views": 15441,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/hveumetcam/status/1801346162512859604",
+      "id": "1801346162512859604",
+      "text": "i am ready for june 16th",
+      "raw_text": {
+        "text": "i am ready for june 16th https://t.co/NtqLs4b3CG",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              25,
+              48
+            ],
+            "id": "1801346159518121984",
+            "display": "pic.x.com/NtqLs4b3CG",
+            "original": "https://t.co/NtqLs4b3CG",
+            "replacement": "https://x.com/hveumetcam/status/1801346162512859604/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "hveumetcam",
+        "url": "https://x.com/hveumetcam",
+        "id": "1610881568070930434",
+        "followers": 1957,
+        "following": 593,
+        "likes": 61909,
+        "media_count": 3652,
+        "name": "cam is defending rhaenyra targaryen",
+        "description": "@hveumetcameron | he/him | toxic daenerys & rhaenyra stan. don’t reply to my post with stupid shit.",
+        "raw_description": {
+          "text": "@hveumetcameron | he/him | toxic daenerys & rhaenyra stan. don’t reply to my post with stupid shit.",
+          "facets": []
+        },
+        "location": "Valyria ",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1610881568070930434/1718465053",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1757237286813515776/XI2Yqpsy_200x200.jpg",
+        "joined": "Thu Jan 05 06:11:22 +0000 2023",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 11,
+      "retweets": 2121,
+      "likes": 9971,
+      "bookmarks": 285,
+      "quotes": 78,
+      "created_at": "Thu Jun 13 20:09:27 +0000 2024",
+      "created_timestamp": 1718309367,
+      "possibly_sensitive": false,
+      "views": 353394,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1801346159518121984",
+            "url": "https://pbs.twimg.com/media/GP-qycOXgAAse-o.jpg?name=orig",
+            "width": 1262,
+            "height": 1312
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1801346159518121984",
+            "url": "https://pbs.twimg.com/media/GP-qycOXgAAse-o.jpg?name=orig",
+            "width": 1262,
+            "height": 1312
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1801794623200776258"
+}

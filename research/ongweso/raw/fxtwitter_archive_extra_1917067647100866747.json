@@ -1,0 +1,230 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/BedoyaUSA/status/1916915419115622895",
+    "id": "1916915419115622895",
+    "text": "this is exactly what I told @reckless last week",
+    "raw_text": {
+      "text": "this is exactly what I told @reckless last week https://t.co/DtdyKwqjHd",
+      "display_text_range": [
+        0,
+        47
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            28,
+            37
+          ],
+          "original": "reckless",
+          "id": "3496641"
+        },
+        {
+          "type": "media",
+          "indices": [
+            48,
+            71
+          ],
+          "id": "1916915047952994304",
+          "display": "pic.x.com/DtdyKwqjHd",
+          "original": "https://t.co/DtdyKwqjHd",
+          "replacement": "https://x.com/BedoyaFTC/status/1916915419115622895/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "BedoyaUSA",
+      "url": "https://x.com/BedoyaUSA",
+      "id": "1527667673668239364",
+      "followers": 16911,
+      "following": 1421,
+      "likes": 1489,
+      "media_count": 478,
+      "name": "Alvaro Bedoya",
+      "description": "For the little guy. Former FTC commissioner. Sr. Advisor @econliberties. Co-host @thefairfightpod.",
+      "raw_description": {
+        "text": "For the little guy. Former FTC commissioner. Sr. Advisor @econliberties. Co-host @thefairfightpod.",
+        "facets": []
+      },
+      "location": "Rockville, MD",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1527667673668239364/1749652317",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2048040268256235520/7bU29_9E_200x200.jpg",
+      "joined": "Fri May 20 15:09:43 +0000 2022",
+      "protected": false,
+      "website": {
+        "url": "https://newrepublic.com/article/201171/alvaro-bedoya-ftc-became-populist",
+        "display_url": "newrepublic.com/article/201171…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 28,
+    "likes": 117,
+    "bookmarks": 24,
+    "quotes": 0,
+    "created_at": "Mon Apr 28 18:00:25 +0000 2025",
+    "created_timestamp": 1745863225,
+    "possibly_sensitive": false,
+    "views": 11246,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1916915047952994304",
+          "url": "https://pbs.twimg.com/media/GppAFHHW0AAinSa.jpg?name=orig",
+          "width": 1159,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1916915047952994304",
+          "url": "https://pbs.twimg.com/media/GppAFHHW0AAinSa.jpg?name=orig",
+          "width": 1159,
+          "height": 2048
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/edzitron/status/1916903519594156407",
+      "id": "1916903519594156407",
+      "text": "Newsletter: I am sick and tired of everybody pretending that generative AI is the next big thing. The media is complicit in accepting fantastical nonsense - both in the numbers put out by OpenAI and the silly jobs created by Anthropic - it has to stop.\nhttps://www.wheresyoured.at/reality-check/",
+      "raw_text": {
+        "text": "Newsletter: I am sick and tired of everybody pretending that generative AI is the next big thing. The media is complicit in accepting fantastical nonsense - both in the numbers put out by OpenAI and the silly jobs created by Anthropic - it has to stop.\nhttps://t.co/yHDPV9RpCy",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              253,
+              276
+            ],
+            "original": "https://t.co/yHDPV9RpCy",
+            "replacement": "https://www.wheresyoured.at/reality-check/",
+            "display": "wheresyoured.at/reality-check/"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "edzitron",
+        "url": "https://x.com/edzitron",
+        "id": "18359716",
+        "followers": 149314,
+        "following": 5579,
+        "likes": 238588,
+        "media_count": 9255,
+        "name": "Ed Zitron",
+        "description": "Newsletter http://wheresyoured.at - Better Offline Podcast - http://betteroffline.com - CEO at http://EZPR.com",
+        "raw_description": {
+          "text": "Newsletter https://t.co/D5qDgUKaNR - Better Offline Podcast - https://t.co/pUoGsuaQTw - CEO at https://t.co/5idt8AyPqr",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                11,
+                34
+              ],
+              "original": "https://t.co/D5qDgUKaNR",
+              "replacement": "http://wheresyoured.at",
+              "display": "wheresyoured.at"
+            },
+            {
+              "type": "url",
+              "indices": [
+                62,
+                85
+              ],
+              "original": "https://t.co/pUoGsuaQTw",
+              "replacement": "http://betteroffline.com",
+              "display": "betteroffline.com"
+            },
+            {
+              "type": "url",
+              "indices": [
+                95,
+                118
+              ],
+              "original": "https://t.co/5idt8AyPqr",
+              "replacement": "http://EZPR.com",
+              "display": "EZPR.com"
+            }
+          ]
+        },
+        "location": "Beautful Las Vegas Nevada",
+        "banner_url": "https://pbs.twimg.com/profile_banners/18359716/1664415649",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2070326703281553408/ILxQjQF7_200x200.jpg",
+        "joined": "Wed Dec 24 16:04:52 +0000 2008",
+        "protected": false,
+        "website": {
+          "url": "http://www.ezpr.com",
+          "display_url": "ezpr.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 88,
+      "retweets": 229,
+      "likes": 1538,
+      "bookmarks": 351,
+      "quotes": 62,
+      "created_at": "Mon Apr 28 17:13:08 +0000 2025",
+      "created_timestamp": 1745860388,
+      "possibly_sensitive": false,
+      "views": 546756,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "card": {
+        "url": "https://www.wheresyoured.at/reality-check/",
+        "title": "Reality Check",
+        "description": "Like this newsletter? Why not listen to the podcast version on Better Offline? Part 1 is out now (here're other links), and Part 2 comes out Friday May 2nd! I'm sick and god-damn tired of this! I...",
+        "domain": "www.wheresyoured.at",
+        "image": {
+          "width": 800,
+          "height": 419,
+          "url": "https://pbs.twimg.com/card_img/2093333399427567617/vq6NkGQq?format=jpg&name=800x419"
+        }
+      },
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1917067647100866747"
+}

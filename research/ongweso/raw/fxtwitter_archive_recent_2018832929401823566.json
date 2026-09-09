@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/LaurenGoode/status/2018757548531491211",
+    "id": "2018757548531491211",
+    "text": "The tech elites in the Epstein files https://www.wired.com/story/epstein-files-tech-elites-gates-thiel-musk/",
+    "raw_text": {
+      "text": "The tech elites in the Epstein files https://t.co/6xTpgiWKMz",
+      "display_text_range": [
+        0,
+        60
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            37,
+            60
+          ],
+          "original": "https://t.co/6xTpgiWKMz",
+          "replacement": "https://www.wired.com/story/epstein-files-tech-elites-gates-thiel-musk/",
+          "display": "wired.com/story/epstein-…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "LaurenGoode",
+      "url": "https://x.com/LaurenGoode",
+      "id": "22843337",
+      "followers": 90347,
+      "following": 2846,
+      "likes": 36075,
+      "media_count": 536,
+      "name": "Lauren Goode",
+      "description": "Senior Correspondent @WIRED. DMs open. Send me tips on what's happening in Silicon Valley and beyond on Signal @ ChaoticGoode.12 (no PR pitches there)",
+      "raw_description": {
+        "text": "Senior Correspondent @WIRED. DMs open. Send me tips on what's happening in Silicon Valley and beyond on Signal @ ChaoticGoode.12 (no PR pitches there)",
+        "facets": []
+      },
+      "location": "San Francisco",
+      "banner_url": "https://pbs.twimg.com/profile_banners/22843337/1615558860",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1995978640937660416/PDN_rQVI_200x200.jpg",
+      "joined": "Wed Mar 04 22:09:23 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://www.wired.com/",
+        "display_url": "wired.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 15,
+    "retweets": 469,
+    "likes": 1006,
+    "bookmarks": 196,
+    "quotes": 15,
+    "created_at": "Tue Feb 03 18:44:40 +0000 2026",
+    "created_timestamp": 1770144280,
+    "possibly_sensitive": false,
+    "views": 74885,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.wired.com/story/epstein-files-tech-elites-gates-thiel-musk/",
+      "title": "The Tech Elites in the Epstein Files",
+      "description": "The Department of Justice has released more than 3 million documents and photos related to Jeffrey Epstein. Here’s who shows up from Big Tech the most often—and what the files reveal.",
+      "domain": "www.wired.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095078302847229962/UKVNJOxW?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2018832929401823566"
+}

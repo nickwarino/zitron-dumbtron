@@ -1,0 +1,70 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bubbleboi/status/2011576301896024295",
+    "id": "2011576301896024295",
+    "text": "*OPENAI STRIKES OVER $10B COMPUTING DEAL WITH NOBODY BECAUSE THEY DONT HAVE THE FUNDS FOR THAT: WSJ*",
+    "raw_text": {
+      "text": "*OPENAI STRIKES OVER $10B COMPUTING DEAL WITH NOBODY BECAUSE THEY DONT HAVE THE FUNDS FOR THAT: WSJ*",
+      "display_text_range": [
+        0,
+        100
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bubbleboi",
+      "url": "https://x.com/bubbleboi",
+      "id": "878311861384613888",
+      "followers": 106875,
+      "following": 6018,
+      "likes": 110178,
+      "media_count": 1091,
+      "name": "bubble boi",
+      "description": "mascot @thru_xyz. no investment advice.",
+      "raw_description": {
+        "text": "mascot @thru_xyz. no investment advice.",
+        "facets": []
+      },
+      "location": "California ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/878311861384613888/1759188595",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2033464084700766208/lp1X6XQY_200x200.jpg",
+      "joined": "Fri Jun 23 18:00:40 +0000 2017",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 15,
+    "retweets": 70,
+    "likes": 1614,
+    "bookmarks": 33,
+    "quotes": 2,
+    "created_at": "Wed Jan 14 23:08:58 +0000 2026",
+    "created_timestamp": 1768432138,
+    "views": 65411,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2011862468914799079"
+}

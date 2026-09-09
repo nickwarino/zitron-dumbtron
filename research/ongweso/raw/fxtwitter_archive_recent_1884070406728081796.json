@@ -1,0 +1,163 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1858996454687469999",
+    "id": "1858996454687469999",
+    "text": "Press the button Xi",
+    "raw_text": {
+      "text": "Press the button Xi",
+      "display_text_range": [
+        0,
+        19
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 81,
+    "likes": 1399,
+    "bookmarks": 9,
+    "quotes": 0,
+    "created_at": "Tue Nov 19 22:11:07 +0000 2024",
+    "created_timestamp": 1732054267,
+    "views": 34367,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/hastifliche/status/1858856838898610397",
+      "id": "1858856838898610397",
+      "text": "",
+      "raw_text": {
+        "text": "https://t.co/GbqsLuEPaN",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              0,
+              23
+            ],
+            "id": "1858856809165139968",
+            "display": "pic.x.com/GbqsLuEPaN",
+            "original": "https://t.co/GbqsLuEPaN",
+            "replacement": "https://x.com/hastifliche/status/1858856838898610397/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "hastifliche",
+        "url": "https://x.com/hastifliche",
+        "id": "1508551868070301698",
+        "followers": 9044,
+        "following": 384,
+        "likes": 53345,
+        "media_count": 2101,
+        "name": "WH",
+        "description": "The wery hunter, slepinge in his bed,\nTo wode ayein his minde goeth anon",
+        "raw_description": {
+          "text": "The wery hunter, slepinge in his bed,\nTo wode ayein his minde goeth anon",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1508551868070301698/1684108628",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1508783727518031879/iK6_zfOX_200x200.jpg",
+        "joined": "Mon Mar 28 21:09:47 +0000 2022",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 137,
+      "retweets": 256,
+      "likes": 5667,
+      "bookmarks": 198,
+      "quotes": 158,
+      "created_at": "Tue Nov 19 12:56:20 +0000 2024",
+      "created_timestamp": 1732020980,
+      "possibly_sensitive": false,
+      "views": 318756,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": null,
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1858856809165139968",
+            "url": "https://pbs.twimg.com/media/Gcv8a1aasAAqNX7.jpg?name=orig",
+            "width": 2048,
+            "height": 1130
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1858856809165139968",
+            "url": "https://pbs.twimg.com/media/Gcv8a1aasAAqNX7.jpg?name=orig",
+            "width": 2048,
+            "height": 1130
+          }
+        ]
+      },
+      "source": "Twitter Web App",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1884070406728081796"
+}

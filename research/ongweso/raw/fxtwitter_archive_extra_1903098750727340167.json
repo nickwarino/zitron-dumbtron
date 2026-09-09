@@ -1,0 +1,124 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1903098750727340167",
+    "id": "1903098750727340167",
+    "text": "Welcome back to the casino",
+    "raw_text": {
+      "text": "Welcome back to the casino",
+      "display_text_range": [
+        0,
+        26
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 3,
+    "likes": 77,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Fri Mar 21 14:57:54 +0000 2025",
+    "created_timestamp": 1742569074,
+    "views": 7197,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/DeItaone/status/1903093547437318195",
+      "id": "1903093547437318195",
+      "text": "US REMOVES SANCTIONS AGAINST CRYPTOCURRENCY MIXER TORNADO CASH",
+      "raw_text": {
+        "text": "US REMOVES SANCTIONS AGAINST CRYPTOCURRENCY MIXER TORNADO CASH",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "DeItaone",
+        "url": "https://x.com/DeItaone",
+        "id": "2704294333",
+        "followers": 1922884,
+        "following": 40,
+        "likes": 8361,
+        "media_count": 6052,
+        "name": "*Walter Bloomberg",
+        "description": "",
+        "raw_description": {
+          "text": "",
+          "facets": []
+        },
+        "location": "Geneva, Switzerland",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2704294333/1771002964",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2088360110095478784/El9anzXH_200x200.jpg",
+        "joined": "Sun Aug 03 14:34:52 +0000 2014",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 81,
+      "retweets": 175,
+      "likes": 1725,
+      "bookmarks": 50,
+      "quotes": 85,
+      "created_at": "Fri Mar 21 14:37:14 +0000 2025",
+      "created_timestamp": 1742567834,
+      "views": 311007,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "TweetDeck Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1903098750727340167"
+}

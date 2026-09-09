@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/BigMeanInternet/status/1925188422873784752",
+    "id": "1925188422873784752",
+    "text": "I wrote about Vivek Chibber's Marxism a few years ago, if people are interested https://nymag.com/intelligencer/2022/06/back-to-class.html",
+    "raw_text": {
+      "text": "I wrote about Vivek Chibber's Marxism a few years ago, if people are interested https://t.co/HdFjTumLSF https://t.co/0Fuknwr1jy",
+      "display_text_range": [
+        0,
+        103
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            80,
+            103
+          ],
+          "original": "https://t.co/HdFjTumLSF",
+          "replacement": "https://nymag.com/intelligencer/2022/06/back-to-class.html",
+          "display": "nymag.com/intelligencer/…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            104,
+            127
+          ],
+          "id": "1925188418905968640",
+          "display": "pic.x.com/0Fuknwr1jy",
+          "original": "https://t.co/0Fuknwr1jy",
+          "replacement": "https://x.com/BigMeanInternet/status/1925188422873784752/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "BigMeanInternet",
+      "url": "https://x.com/BigMeanInternet",
+      "id": "205360130",
+      "followers": 55580,
+      "following": 2792,
+      "likes": 70130,
+      "media_count": 5218,
+      "name": "Malcolm Harris",
+      "description": "writer CONVENIENCED (2027), PALO ALTO, WHAT'S LEFT, KIDS THESE DAYS, SHIT IS FUCKED UP AND BULLSHIT malcolmpharris@gmail California communist (him)",
+      "raw_description": {
+        "text": "writer CONVENIENCED (2027), PALO ALTO, WHAT'S LEFT, KIDS THESE DAYS, SHIT IS FUCKED UP AND BULLSHIT malcolmpharris@gmail California communist (him)",
+        "facets": []
+      },
+      "location": "Philadelphia, PA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/205360130/1782695886",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1959997783252869121/dzMGWnLe_200x200.jpg",
+      "joined": "Wed Oct 20 18:08:07 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://bookshop.org/a/135/9780316577410",
+        "display_url": "bookshop.org/a/135/97803165…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 8,
+    "retweets": 26,
+    "likes": 354,
+    "bookmarks": 197,
+    "quotes": 3,
+    "created_at": "Wed May 21 13:54:22 +0000 2025",
+    "created_timestamp": 1747835662,
+    "possibly_sensitive": false,
+    "views": 20300,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1925188418905968640",
+          "url": "https://pbs.twimg.com/media/GrekqrqWEAAXlxh.jpg?name=orig",
+          "width": 1080,
+          "height": 1601
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1925188418905968640",
+          "url": "https://pbs.twimg.com/media/GrekqrqWEAAXlxh.jpg?name=orig",
+          "width": 1080,
+          "height": 1601
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1925221118123585731"
+}

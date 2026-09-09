@@ -1,0 +1,99 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1635302872291381248",
+    "id": "1635302872291381248",
+    "text": "My debut at @Slate: Venture capitalists are parasites who couldn't be trusted with the financial institution that held up their industry, let alone the direction of our technological development. Euthanizing them is imperative if we want a better world.\n\nhttps://slate.com/technology/2023/03/silicon-valley-bank-rescue-venture-capital-calacanis-sacks-ackman-tantrum.html",
+    "raw_text": {
+      "text": "My debut at @Slate: Venture capitalists are parasites who couldn't be trusted with the financial institution that held up their industry, let alone the direction of our technological development. Euthanizing them is imperative if we want a better world.\n\nhttps://t.co/FyHocUXEX0",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            12,
+            18
+          ],
+          "original": "Slate",
+          "id": "15164565"
+        },
+        {
+          "type": "url",
+          "indices": [
+            255,
+            278
+          ],
+          "original": "https://t.co/FyHocUXEX0",
+          "replacement": "https://slate.com/technology/2023/03/silicon-valley-bank-rescue-venture-capital-calacanis-sacks-ackman-tantrum.html",
+          "display": "slate.com/technology/202…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220242,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 323,
+    "retweets": 1906,
+    "likes": 9074,
+    "bookmarks": 1185,
+    "quotes": 514,
+    "created_at": "Mon Mar 13 15:32:41 +0000 2023",
+    "created_timestamp": 1678721561,
+    "possibly_sensitive": false,
+    "views": 2967111,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://slate.com/technology/2023/03/silicon-valley-bank-rescue-venture-capital-calacanis-sacks-ackman-tantrum.html",
+      "title": "The Incredible Tantrum Venture Capitalists Threw Over Silicon Valley Bank",
+      "description": "Remind me why, exactly, these guys have so much control over technological innovation?",
+      "domain": "slate.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2097137889708847104/8eD1Mbxa?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1635302872291381248"
+}

@@ -1,0 +1,114 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ddayen/status/1797376085652553843",
+    "id": "1797376085652553843",
+    "text": "Coming Monday...",
+    "raw_text": {
+      "text": "Coming Monday... https://t.co/5btLB7tB7Y",
+      "display_text_range": [
+        0,
+        16
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            17,
+            40
+          ],
+          "id": "1797376013548277761",
+          "display": "pic.x.com/5btLB7tB7Y",
+          "original": "https://t.co/5btLB7tB7Y",
+          "replacement": "https://x.com/ddayen/status/1797376085652553843/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ddayen",
+      "url": "https://x.com/ddayen",
+      "id": "7864222",
+      "followers": 94392,
+      "following": 1141,
+      "likes": 6326,
+      "media_count": 7647,
+      "name": "David Dayen",
+      "description": "Executive editor, @TheProspect. Author, Chain of Title and Monopolized. Organized Money podcast, http://organizedmoney.fm. Tips/pitches: ddayen at prospect dot org.",
+      "raw_description": {
+        "text": "Executive editor, @TheProspect. Author, Chain of Title and Monopolized. Organized Money podcast, https://t.co/7n78H1Tykt. Tips/pitches: ddayen at prospect dot org.",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              97,
+              120
+            ],
+            "original": "https://t.co/7n78H1Tykt",
+            "replacement": "http://organizedmoney.fm",
+            "display": "organizedmoney.fm"
+          }
+        ]
+      },
+      "location": "Los Angeles",
+      "banner_url": "https://pbs.twimg.com/profile_banners/7864222/1673189319",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1846035257297883136/Jeguuhy0_200x200.jpg",
+      "joined": "Wed Aug 01 01:02:40 +0000 2007",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 117,
+    "likes": 603,
+    "bookmarks": 178,
+    "quotes": 9,
+    "created_at": "Sun Jun 02 21:13:47 +0000 2024",
+    "created_timestamp": 1717362827,
+    "possibly_sensitive": false,
+    "views": 180307,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1797376013548277761",
+          "url": "https://pbs.twimg.com/media/GPGP9h9aUAE3-3d.jpg?name=orig",
+          "width": 1068,
+          "height": 1342
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1797376013548277761",
+          "url": "https://pbs.twimg.com/media/GPGP9h9aUAE3-3d.jpg?name=orig",
+          "width": 1068,
+          "height": 1342
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1797384595698020588"
+}

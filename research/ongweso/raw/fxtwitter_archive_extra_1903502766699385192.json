@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/picharbonnier/status/1903152565161795998",
+    "id": "1903152565161795998",
+    "text": "I'm sorry for the shameful self promotion, but for anyone interested in the new \"abundance\" debate, here is my suggestion...",
+    "raw_text": {
+      "text": "I'm sorry for the shameful self promotion, but for anyone interested in the new \"abundance\" debate, here is my suggestion... https://t.co/QYPLkJBdYd",
+      "display_text_range": [
+        0,
+        124
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            125,
+            148
+          ],
+          "id": "1903152510745165824",
+          "display": "pic.x.com/QYPLkJBdYd",
+          "original": "https://t.co/QYPLkJBdYd",
+          "replacement": "https://x.com/picharbonnier/status/1903152565161795998/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "picharbonnier",
+      "url": "https://x.com/picharbonnier",
+      "id": "38652138",
+      "followers": 34384,
+      "following": 2003,
+      "likes": 26362,
+      "media_count": 1376,
+      "name": "Pierre Charbonnier",
+      "description": "Chercheur CNRS, prof. Sciences Po.\nPolitiques de la transition: climat, énergie, société.\n\nCo-fondateur @construirecolo\n\nViews my own.",
+      "raw_description": {
+        "text": "Chercheur CNRS, prof. Sciences Po.\nPolitiques de la transition: climat, énergie, société.\n\nCo-fondateur @construirecolo\n\nViews my own.",
+        "facets": []
+      },
+      "location": "Paris",
+      "banner_url": "https://pbs.twimg.com/profile_banners/38652138/1724176416",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2043778450175995904/o5kIkxEa_200x200.jpg",
+      "joined": "Fri May 08 11:59:51 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 6,
+    "retweets": 89,
+    "likes": 668,
+    "bookmarks": 370,
+    "quotes": 5,
+    "created_at": "Fri Mar 21 18:31:45 +0000 2025",
+    "created_timestamp": 1742581905,
+    "possibly_sensitive": false,
+    "views": 52321,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1903152510745165824",
+          "url": "https://pbs.twimg.com/media/GmlbIAxbwAACFq2.jpg?name=orig",
+          "width": 927,
+          "height": 1393
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1903152510745165824",
+          "url": "https://pbs.twimg.com/media/GmlbIAxbwAACFq2.jpg?name=orig",
+          "width": 927,
+          "height": 1393
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1903502766699385192"
+}

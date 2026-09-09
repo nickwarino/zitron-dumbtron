@@ -1,0 +1,164 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MattZeitlin/status/2010798427861569717",
+    "id": "2010798427861569717",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/3lFKOWiG7O",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2010798423654461440",
+          "display": "pic.x.com/3lFKOWiG7O",
+          "original": "https://t.co/3lFKOWiG7O",
+          "replacement": "https://x.com/MattZeitlin/status/2010798427861569717/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "MattZeitlin",
+      "url": "https://x.com/MattZeitlin",
+      "id": "12263542",
+      "followers": 77605,
+      "following": 3846,
+      "likes": 42274,
+      "media_count": 16010,
+      "name": "Matthew Zeitlin",
+      "description": "correspondent @heatmap_news matthew at heatmap dot news",
+      "raw_description": {
+        "text": "correspondent @heatmap_news matthew at heatmap dot news",
+        "facets": []
+      },
+      "location": "New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/12263542/1586530402",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1710414226064314368/5AhSWZHk_200x200.jpg",
+      "joined": "Tue Jan 15 09:57:55 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://matthewzeitlin.com",
+        "display_url": "matthewzeitlin.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 41,
+    "likes": 893,
+    "bookmarks": 35,
+    "quotes": 1,
+    "created_at": "Mon Jan 12 19:37:58 +0000 2026",
+    "created_timestamp": 1768246678,
+    "possibly_sensitive": false,
+    "views": 44034,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2010798423654461440",
+          "url": "https://pbs.twimg.com/media/G-fKgzzW8AAi8ja.jpg?name=orig",
+          "width": 827,
+          "height": 914
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2010798423654461440",
+          "url": "https://pbs.twimg.com/media/G-fKgzzW8AAi8ja.jpg?name=orig",
+          "width": 827,
+          "height": 914
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/DeItaone/status/2010785119053693004",
+      "id": "2010785119053693004",
+      "text": "🚨 BESSENT TOLD TRUMP LATE SUNDAY THAT FEDERAL INVESTIGATION INTO POWELL \"MADE A MESS\" AND COULD BE BAD FOR FINANCIAL MARKETS-AXIOS",
+      "raw_text": {
+        "text": "🚨 BESSENT TOLD TRUMP LATE SUNDAY THAT FEDERAL INVESTIGATION INTO POWELL \"MADE A MESS\" AND COULD BE BAD FOR FINANCIAL MARKETS-AXIOS",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "DeItaone",
+        "url": "https://x.com/DeItaone",
+        "id": "2704294333",
+        "followers": 1922879,
+        "following": 40,
+        "likes": 8361,
+        "media_count": 6052,
+        "name": "*Walter Bloomberg",
+        "description": "",
+        "raw_description": {
+          "text": "",
+          "facets": []
+        },
+        "location": "Geneva, Switzerland",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2704294333/1771002964",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2088360110095478784/El9anzXH_200x200.jpg",
+        "joined": "Sun Aug 03 14:34:52 +0000 2014",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 119,
+      "retweets": 168,
+      "likes": 2426,
+      "bookmarks": 92,
+      "quotes": 55,
+      "created_at": "Mon Jan 12 18:45:05 +0000 2026",
+      "created_timestamp": 1768243505,
+      "views": 351654,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "TweetDeck Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2010881678609105121"
+}

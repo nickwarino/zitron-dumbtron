@@ -1,0 +1,160 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1839515207934042293",
+    "id": "1839515207934042293",
+    "text": "god this is so fucking funny",
+    "raw_text": {
+      "text": "god this is so fucking funny",
+      "display_text_range": [
+        0,
+        28
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220242,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 17,
+    "likes": 224,
+    "bookmarks": 4,
+    "quotes": 0,
+    "created_at": "Fri Sep 27 03:59:36 +0000 2024",
+    "created_timestamp": 1727409576,
+    "views": 11138,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/Ali_Najmi/status/1839336789234131051",
+      "id": "1839336789234131051",
+      "text": "Imagine getting up from a voluntary meeting with the FBI, excusing yourself to the bathroom, and deleting messages and communications they are asking you about...",
+      "raw_text": {
+        "text": "Imagine getting up from a voluntary meeting with the FBI, excusing yourself to the bathroom, and deleting messages and communications they are asking you about... https://t.co/7jq0kelYGH",
+        "display_text_range": [
+          0,
+          162
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              163,
+              186
+            ],
+            "id": "1839336784154783745",
+            "display": "pic.x.com/7jq0kelYGH",
+            "original": "https://t.co/7jq0kelYGH",
+            "replacement": "https://x.com/Ali_Najmi/status/1839336789234131051/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "Ali_Najmi",
+        "url": "https://x.com/Ali_Najmi",
+        "id": "254147536",
+        "followers": 6373,
+        "following": 4269,
+        "likes": 21835,
+        "media_count": 1601,
+        "name": "Ali Najmi",
+        "description": "NYC Attorney. Election Law, Civil Rights, Personal Injury and Complex Civil Litigation. The People's Champ.",
+        "raw_description": {
+          "text": "NYC Attorney. Election Law, Civil Rights, Personal Injury and Complex Civil Litigation. The People's Champ.",
+          "facets": []
+        },
+        "location": "#Queens, NY ",
+        "banner_url": "https://pbs.twimg.com/profile_banners/254147536/1674504043",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1981202767726211072/-O4L7R80_200x200.jpg",
+        "joined": "Fri Feb 18 18:09:00 +0000 2011",
+        "protected": false,
+        "website": {
+          "url": "http://www.najmilaw.com",
+          "display_url": "najmilaw.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 338,
+      "retweets": 3673,
+      "likes": 28368,
+      "bookmarks": 1827,
+      "quotes": 630,
+      "created_at": "Thu Sep 26 16:10:38 +0000 2024",
+      "created_timestamp": 1727367038,
+      "possibly_sensitive": false,
+      "views": 4412204,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1839336784154783745",
+            "url": "https://pbs.twimg.com/media/GYajD1na8AEzXVr.jpg?name=orig",
+            "width": 1290,
+            "height": 399
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1839336784154783745",
+            "url": "https://pbs.twimg.com/media/GYajD1na8AEzXVr.jpg?name=orig",
+            "width": 1290,
+            "height": 399
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1839515207934042293"
+}

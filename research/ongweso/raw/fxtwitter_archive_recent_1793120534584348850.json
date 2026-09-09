@@ -1,0 +1,332 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bilaltwovec/status/1792789526764716440",
+    "id": "1792789526764716440",
+    "text": "another classic isosteph tweet",
+    "raw_text": {
+      "text": "another classic isosteph tweet https://t.co/ZOKWxx3VA4",
+      "display_text_range": [
+        0,
+        30
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            31,
+            54
+          ],
+          "id": "1792789028032626688",
+          "display": "pic.x.com/ZOKWxx3VA4",
+          "original": "https://t.co/ZOKWxx3VA4",
+          "replacement": "https://x.com/bilaltwovec/status/1792789526764716440/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bilaltwovec",
+      "url": "https://x.com/bilaltwovec",
+      "id": "4831580349",
+      "followers": 3630,
+      "following": 1096,
+      "likes": 94173,
+      "media_count": 901,
+      "name": "bilal",
+      "description": "✨ solve all disease @isomorphiclabs",
+      "raw_description": {
+        "text": "✨ solve all disease @isomorphiclabs",
+        "facets": []
+      },
+      "location": "London",
+      "banner_url": "https://pbs.twimg.com/profile_banners/4831580349/1731382882",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2001244596278583298/cQwfughF_200x200.jpg",
+      "joined": "Thu Jan 21 03:34:27 +0000 2016",
+      "protected": false,
+      "website": {
+        "url": "http://bilal2vec.com",
+        "display_url": "bilal2vec.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 49,
+    "likes": 1183,
+    "bookmarks": 116,
+    "quotes": 1,
+    "created_at": "Tue May 21 05:28:26 +0000 2024",
+    "created_timestamp": 1716269306,
+    "possibly_sensitive": false,
+    "views": 86731,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1792789028032626688",
+          "url": "https://pbs.twimg.com/media/GOFEH1UaQAAFOG3.png?name=orig",
+          "width": 778,
+          "height": 430
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1792789028032626688",
+          "url": "https://pbs.twimg.com/media/GOFEH1UaQAAFOG3.png?name=orig",
+          "width": 778,
+          "height": 430
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/not_nang/status/1792735940957352437",
+      "id": "1792735940957352437",
+      "text": "Just quit my $300k/yr SWE job to chase my dream :) Follow for the journey 🗣️🗣️🗣️\n\n#coding #programming #startup #nang",
+      "raw_text": {
+        "text": "Just quit my $300k/yr SWE job to chase my dream :) Follow for the journey 🗣️🗣️🗣️\n\n#coding #programming #startup #nang https://t.co/nLfy7OLwDP",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "facets": [
+          {
+            "type": "hashtag",
+            "indices": [
+              82,
+              89
+            ],
+            "original": "coding"
+          },
+          {
+            "type": "hashtag",
+            "indices": [
+              90,
+              102
+            ],
+            "original": "programming"
+          },
+          {
+            "type": "hashtag",
+            "indices": [
+              103,
+              111
+            ],
+            "original": "startup"
+          },
+          {
+            "type": "hashtag",
+            "indices": [
+              112,
+              117
+            ],
+            "original": "nang"
+          },
+          {
+            "type": "media",
+            "indices": [
+              118,
+              141
+            ],
+            "id": "1792735692193234944",
+            "display": "pic.x.com/nLfy7OLwDP",
+            "original": "https://t.co/nLfy7OLwDP",
+            "replacement": "https://x.com/not_nang/status/1792735940957352437/video/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "not_nang",
+        "url": "https://x.com/not_nang",
+        "id": "820497945858428928",
+        "followers": 6839,
+        "following": 973,
+        "likes": 3581,
+        "media_count": 195,
+        "name": "🟢 nang 🟢",
+        "description": "Making great streaming tech: @streamablerun 🟢150k youtube🤯 prev: YC, @carnegiemellon ms&bs, 2sig, chef apprentice",
+        "raw_description": {
+          "text": "Making great streaming tech: @streamablerun 🟢150k youtube🤯 prev: YC, @carnegiemellon ms&bs, 2sig, chef apprentice",
+          "facets": []
+        },
+        "location": "San Francisco, CA",
+        "banner_url": "https://pbs.twimg.com/profile_banners/820497945858428928/1783028249",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1961170522663739392/kEHZy5oS_200x200.jpg",
+        "joined": "Sun Jan 15 05:08:49 +0000 2017",
+        "protected": false,
+        "website": {
+          "url": "https://www.nang88.com",
+          "display_url": "nang88.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 23,
+      "retweets": 1,
+      "likes": 168,
+      "bookmarks": 45,
+      "quotes": 11,
+      "created_at": "Tue May 21 01:55:30 +0000 2024",
+      "created_timestamp": 1716256530,
+      "possibly_sensitive": false,
+      "views": 109986,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "id": "1792735692193234944",
+            "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/vid/avc1/720x1280/wodCVa7h2PgWeuFH.mp4?tag=12",
+            "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1792735692193234944/pu/img/qcaoJYsRUdDYnqb4.jpg",
+            "duration": 78.101,
+            "width": 720,
+            "height": 1280,
+            "format": "video/mp4",
+            "type": "video",
+            "formats": [
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/pl/2sCiLzi0I3LqcbMY.m3u8?tag=12&v=4e4",
+                "container": "m3u8"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/vid/avc1/320x568/_ALhKi1MgQeGe9Os.mp4?tag=12",
+                "bitrate": 632000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/vid/avc1/480x852/CCJrCIAyWSuurKyt.mp4?tag=12",
+                "bitrate": 950000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/vid/avc1/720x1280/wodCVa7h2PgWeuFH.mp4?tag=12",
+                "bitrate": 2176000,
+                "container": "mp4",
+                "codec": "h264"
+              }
+            ],
+            "publisher": null,
+            "variants": [
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/pl/2sCiLzi0I3LqcbMY.m3u8?tag=12&v=4e4",
+                "bitrate": 0,
+                "content_type": "application/x-mpegURL"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/vid/avc1/320x568/_ALhKi1MgQeGe9Os.mp4?tag=12",
+                "bitrate": 632000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/vid/avc1/480x852/CCJrCIAyWSuurKyt.mp4?tag=12",
+                "bitrate": 950000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/vid/avc1/720x1280/wodCVa7h2PgWeuFH.mp4?tag=12",
+                "bitrate": 2176000,
+                "content_type": "video/mp4"
+              }
+            ]
+          }
+        ],
+        "videos": [
+          {
+            "id": "1792735692193234944",
+            "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/vid/avc1/720x1280/wodCVa7h2PgWeuFH.mp4?tag=12",
+            "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1792735692193234944/pu/img/qcaoJYsRUdDYnqb4.jpg",
+            "duration": 78.101,
+            "width": 720,
+            "height": 1280,
+            "format": "video/mp4",
+            "type": "video",
+            "formats": [
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/pl/2sCiLzi0I3LqcbMY.m3u8?tag=12&v=4e4",
+                "container": "m3u8"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/vid/avc1/320x568/_ALhKi1MgQeGe9Os.mp4?tag=12",
+                "bitrate": 632000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/vid/avc1/480x852/CCJrCIAyWSuurKyt.mp4?tag=12",
+                "bitrate": 950000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/vid/avc1/720x1280/wodCVa7h2PgWeuFH.mp4?tag=12",
+                "bitrate": 2176000,
+                "container": "mp4",
+                "codec": "h264"
+              }
+            ],
+            "publisher": null,
+            "variants": [
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/pl/2sCiLzi0I3LqcbMY.m3u8?tag=12&v=4e4",
+                "bitrate": 0,
+                "content_type": "application/x-mpegURL"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/vid/avc1/320x568/_ALhKi1MgQeGe9Os.mp4?tag=12",
+                "bitrate": 632000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/vid/avc1/480x852/CCJrCIAyWSuurKyt.mp4?tag=12",
+                "bitrate": 950000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/ext_tw_video/1792735692193234944/pu/vid/avc1/720x1280/wodCVa7h2PgWeuFH.mp4?tag=12",
+                "bitrate": 2176000,
+                "content_type": "video/mp4"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "player",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1793120534584348850"
+}

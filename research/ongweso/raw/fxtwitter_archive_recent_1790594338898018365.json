@@ -1,0 +1,218 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/alexnpress/status/1790578412349714702",
+    "id": "1790578412349714702",
+    "text": "absolutely",
+    "raw_text": {
+      "text": "absolutely https://t.co/CmiAYggpIn",
+      "display_text_range": [
+        0,
+        10
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            11,
+            34
+          ],
+          "id": "1790578409304657920",
+          "display": "pic.x.com/CmiAYggpIn",
+          "original": "https://t.co/CmiAYggpIn",
+          "replacement": "https://x.com/alexnpress/status/1790578412349714702/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "alexnpress",
+      "url": "https://x.com/alexnpress",
+      "id": "2789857374",
+      "followers": 82933,
+      "following": 2052,
+      "likes": 124240,
+      "media_count": 4638,
+      "name": "Alex Press",
+      "description": "labor reporter 📬: saxlepres@gmail.com 📝 https://jacobin.com/author/alex-press @radio_cio",
+      "raw_description": {
+        "text": "labor reporter 📬: saxlepres@gmail.com 📝 https://t.co/KVgxqVezeL @radio_cio",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              40,
+              63
+            ],
+            "original": "https://t.co/KVgxqVezeL",
+            "replacement": "https://jacobin.com/author/alex-press",
+            "display": "jacobin.com/author/alex-pr…"
+          }
+        ]
+      },
+      "location": "New York City",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2789857374/1564282690",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1832853101088264192/3h_1ISnF_200x200.jpg",
+      "joined": "Thu Sep 04 14:28:22 +0000 2014",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 14,
+    "likes": 280,
+    "bookmarks": 12,
+    "quotes": 0,
+    "created_at": "Wed May 15 03:02:15 +0000 2024",
+    "created_timestamp": 1715742135,
+    "possibly_sensitive": false,
+    "views": 34714,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1790578409304657920",
+          "url": "https://pbs.twimg.com/media/GNlpk40WkAAJtku.jpg?name=orig",
+          "width": 1178,
+          "height": 668
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1790578409304657920",
+          "url": "https://pbs.twimg.com/media/GNlpk40WkAAJtku.jpg?name=orig",
+          "width": 1178,
+          "height": 668
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/nypost/status/1790440290643308804",
+      "id": "1790440290643308804",
+      "text": "Mayor Adams suggests migrants could fill NYC’s lifeguard shortage — because ‘they’re excellent swimmers’ https://trib.al/TC3rSzl",
+      "raw_text": {
+        "text": "Mayor Adams suggests migrants could fill NYC’s lifeguard shortage — because ‘they’re excellent swimmers’ https://t.co/bYIVv5UtTE https://t.co/6D2nbyuXf7",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              105,
+              128
+            ],
+            "original": "https://t.co/bYIVv5UtTE",
+            "replacement": "https://trib.al/TC3rSzl",
+            "display": "trib.al/TC3rSzl"
+          },
+          {
+            "type": "media",
+            "indices": [
+              129,
+              152
+            ],
+            "id": "1790440287946383360",
+            "display": "pic.x.com/6D2nbyuXf7",
+            "original": "https://t.co/6D2nbyuXf7",
+            "replacement": "https://x.com/nypost/status/1790440290643308804/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "nypost",
+        "url": "https://x.com/nypost",
+        "id": "17469289",
+        "followers": 4151099,
+        "following": 9999,
+        "likes": 1998,
+        "media_count": 725390,
+        "name": "New York Post",
+        "description": "Breaking news, features and more from the NY Post. Follow ➡️ @pagesix, @nypmetro, @nypostbiz, @nypostsports, @nypfashion, @nypostopinion, @vrtpod, @_nynext",
+        "raw_description": {
+          "text": "Breaking news, features and more from the NY Post. Follow ➡️ @pagesix, @nypmetro, @nypostbiz, @nypostsports, @nypfashion, @nypostopinion, @vrtpod, @_nynext",
+          "facets": []
+        },
+        "location": "New York, NY",
+        "banner_url": "https://pbs.twimg.com/profile_banners/17469289/1444326181",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2073490215327715328/4wOfTM9__200x200.jpg",
+        "joined": "Tue Nov 18 19:46:36 +0000 2008",
+        "protected": false,
+        "website": {
+          "url": "http://www.nypost.com",
+          "display_url": "nypost.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "organization"
+        },
+        "avatar_color": null
+      },
+      "replies": 1659,
+      "retweets": 914,
+      "likes": 4586,
+      "bookmarks": 632,
+      "quotes": 2571,
+      "created_at": "Tue May 14 17:53:24 +0000 2024",
+      "created_timestamp": 1715709204,
+      "possibly_sensitive": false,
+      "views": 7398718,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1790440287946383360",
+            "url": "https://pbs.twimg.com/media/GNjr9KqXoAAhxG2.jpg?name=orig",
+            "width": 1024,
+            "height": 684
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1790440287946383360",
+            "url": "https://pbs.twimg.com/media/GNjr9KqXoAAhxG2.jpg?name=orig",
+            "width": 1024,
+            "height": 684
+          }
+        ]
+      },
+      "source": "SocialFlow",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1790594338898018365"
+}

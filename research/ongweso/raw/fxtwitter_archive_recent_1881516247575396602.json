@@ -1,0 +1,163 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/NeilNevins/status/1881462965138030685",
+    "id": "1881462965138030685",
+    "text": "First president to unlock the Mysterious Stranger perk",
+    "raw_text": {
+      "text": "First president to unlock the Mysterious Stranger perk",
+      "display_text_range": [
+        0,
+        54
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "NeilNevins",
+      "url": "https://x.com/NeilNevins",
+      "id": "275771727",
+      "followers": 8427,
+      "following": 1423,
+      "likes": 203734,
+      "media_count": 15762,
+      "name": "Blake ™",
+      "description": "I just tweet stuff",
+      "raw_description": {
+        "text": "I just tweet stuff",
+        "facets": []
+      },
+      "location": "Chicago, IL",
+      "banner_url": "https://pbs.twimg.com/profile_banners/275771727/1654464958",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1745982939479900160/5lc0fy4V_200x200.jpg",
+      "joined": "Fri Apr 01 23:54:27 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 27,
+    "retweets": 6643,
+    "likes": 141797,
+    "bookmarks": 4506,
+    "quotes": 113,
+    "created_at": "Mon Jan 20 22:05:01 +0000 2025",
+    "created_timestamp": 1737410701,
+    "views": 4372454,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/billybinion/status/1881420621231607873",
+      "id": "1881420621231607873",
+      "text": "I’m SCREAMING",
+      "raw_text": {
+        "text": "I’m SCREAMING https://t.co/aUOhT34Gjb",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              14,
+              37
+            ],
+            "id": "1881420615006990336",
+            "display": "pic.x.com/aUOhT34Gjb",
+            "original": "https://t.co/aUOhT34Gjb",
+            "replacement": "https://x.com/billybinion/status/1881420621231607873/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "billybinion",
+        "url": "https://x.com/billybinion",
+        "id": "829754846941167617",
+        "followers": 55989,
+        "following": 906,
+        "likes": 50499,
+        "media_count": 3184,
+        "name": "Billy Binion",
+        "description": "Reporter @reason covering all things injustice. Yes, this is my real name.",
+        "raw_description": {
+          "text": "Reporter @reason covering all things injustice. Yes, this is my real name.",
+          "facets": []
+        },
+        "location": "Washington, DC",
+        "banner_url": "https://pbs.twimg.com/profile_banners/829754846941167617/1655398801",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1990535616929398784/GmYio-c3_200x200.jpg",
+        "joined": "Thu Feb 09 18:12:26 +0000 2017",
+        "protected": false,
+        "website": {
+          "url": "http://www.reason.com",
+          "display_url": "reason.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 3395,
+      "retweets": 3690,
+      "likes": 131783,
+      "bookmarks": 5979,
+      "quotes": 3783,
+      "created_at": "Mon Jan 20 19:16:45 +0000 2025",
+      "created_timestamp": 1737400605,
+      "possibly_sensitive": false,
+      "views": 19240503,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1881420615006990336",
+            "url": "https://pbs.twimg.com/media/GhwmFMaWsAAWRm6.jpg?name=orig",
+            "width": 1536,
+            "height": 2048
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1881420615006990336",
+            "url": "https://pbs.twimg.com/media/GhwmFMaWsAAWRm6.jpg?name=orig",
+            "width": 1536,
+            "height": 2048
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1881516247575396602"
+}

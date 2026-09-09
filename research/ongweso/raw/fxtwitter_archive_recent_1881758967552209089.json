@@ -1,0 +1,93 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jake_romm/status/1881727692154036397",
+    "id": "1881727692154036397",
+    "text": "You can, in fact, be a Nazi and love Israel. \n\nThese are, in fact, two ways of saying the same thing.\n\nhttps://www.parapraxismagazine.com/articles/elements-of-anti-semitism",
+    "raw_text": {
+      "text": "You can, in fact, be a Nazi and love Israel. \n\nThese are, in fact, two ways of saying the same thing.\n\nhttps://t.co/80EOUpXTjg",
+      "display_text_range": [
+        0,
+        126
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            103,
+            126
+          ],
+          "original": "https://t.co/80EOUpXTjg",
+          "replacement": "https://www.parapraxismagazine.com/articles/elements-of-anti-semitism",
+          "display": "parapraxismagazine.com/articles/eleme…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jake_romm",
+      "url": "https://x.com/jake_romm",
+      "id": "63787914",
+      "followers": 10578,
+      "following": 2841,
+      "likes": 182026,
+      "media_count": 1909,
+      "name": "Jake Romm",
+      "description": "your pal | writer | associate editor @proteanmag | US Representative for the @HindRFoundation | let me write for you: jakeromm(at)icloud(dot)com",
+      "raw_description": {
+        "text": "your pal | writer | associate editor @proteanmag | US Representative for the @HindRFoundation | let me write for you: jakeromm(at)icloud(dot)com",
+        "facets": []
+      },
+      "location": "nyc",
+      "banner_url": "https://pbs.twimg.com/profile_banners/63787914/1778080884",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1973067289126735872/GNiGiVco_200x200.jpg",
+      "joined": "Fri Aug 07 18:01:36 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 87,
+    "likes": 566,
+    "bookmarks": 239,
+    "quotes": 4,
+    "created_at": "Tue Jan 21 15:36:57 +0000 2025",
+    "created_timestamp": 1737473817,
+    "possibly_sensitive": false,
+    "views": 48622,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.parapraxismagazine.com/articles/elements-of-anti-semitism",
+      "title": "Elements of Anti-Semitism — Parapraxis",
+      "description": "The limits of Zionism Jake Romm",
+      "domain": "www.parapraxismagazine.com",
+      "image": {
+        "width": 420,
+        "height": 420,
+        "url": "https://pbs.twimg.com/card_img/2097472569448562688/pDwR8zy4?format=jpg&name=420x420_2"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1881758967552209089"
+}

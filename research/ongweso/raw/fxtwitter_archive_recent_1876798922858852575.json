@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/beyond_breakers/status/1876775474312945947",
+    "id": "1876775474312945947",
+    "text": "looking good @jathansadowski",
+    "raw_text": {
+      "text": "looking good @jathansadowski https://t.co/EUGBbEfnA2",
+      "display_text_range": [
+        0,
+        28
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            13,
+            28
+          ],
+          "original": "jathansadowski",
+          "id": "561722062"
+        },
+        {
+          "type": "media",
+          "indices": [
+            29,
+            52
+          ],
+          "id": "1876775470210957312",
+          "display": "pic.x.com/EUGBbEfnA2",
+          "original": "https://t.co/EUGBbEfnA2",
+          "replacement": "https://x.com/beyond_breakers/status/1876775474312945947/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "beyond_breakers",
+      "url": "https://x.com/beyond_breakers",
+      "id": "1387449166767529984",
+      "followers": 1427,
+      "following": 1908,
+      "likes": 65583,
+      "media_count": 2874,
+      "name": "Beyond the Breakers Podcast",
+      "description": "‘At some point, safety is just pure waste.’ \nShipwrecks, loss, lessons learned from maritime disasters. \nTaylor & @HiveFleetHodag. Transphobes get keelhauled.",
+      "raw_description": {
+        "text": "‘At some point, safety is just pure waste.’ \nShipwrecks, loss, lessons learned from maritime disasters. \nTaylor & @HiveFleetHodag. Transphobes get keelhauled.",
+        "facets": []
+      },
+      "location": "Dayton, OH / Menasha, WI",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1387449166767529984/1677552504",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2075418346963509248/h4s--pr8_200x200.jpg",
+      "joined": "Wed Apr 28 16:50:41 +0000 2021",
+      "protected": false,
+      "website": {
+        "url": "https://linktr.ee/beyondthebreakers",
+        "display_url": "linktr.ee/beyondthebreak…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 6,
+    "likes": 22,
+    "bookmarks": 6,
+    "quotes": 0,
+    "created_at": "Tue Jan 07 23:38:36 +0000 2025",
+    "created_timestamp": 1736293116,
+    "possibly_sensitive": false,
+    "views": 2831,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1876775470210957312",
+          "url": "https://pbs.twimg.com/media/GgulWLkXQAAwzgr.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1876775470210957312",
+          "url": "https://pbs.twimg.com/media/GgulWLkXQAAwzgr.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1876798922858852575"
+}

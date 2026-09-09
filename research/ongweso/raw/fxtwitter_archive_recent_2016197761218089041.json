@@ -1,0 +1,279 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/mer__edith/status/2016140426076450857",
+    "id": "2016140426076450857",
+    "text": "My point here is that the implementations of AI agents esp in the OS, w the pervasive permissions, insecure MCP architectures, and requirement for data access, undermine Signal’s (and others’) ability to provide privacy via e2ee at the application layer. This is a big problem.",
+    "raw_text": {
+      "text": "My point here is that the implementations of AI agents esp in the OS, w the pervasive permissions, insecure MCP architectures, and requirement for data access, undermine Signal’s (and others’) ability to provide privacy via e2ee at the application layer. This is a big problem.",
+      "display_text_range": [
+        0,
+        277
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "mer__edith",
+      "url": "https://x.com/mer__edith",
+      "id": "2492917412",
+      "followers": 120891,
+      "following": 4328,
+      "likes": 78126,
+      "media_count": 321,
+      "name": "Meredith Whittaker",
+      "description": "President of @signalapp, Chief Advisor to @ainowinstitute (Also on Mastodon @mer__edith@mastodon.world, also on bsky @meredithmeredith.bsky.social)",
+      "raw_description": {
+        "text": "President of @signalapp, Chief Advisor to @ainowinstitute (Also on Mastodon @mer__edith@mastodon.world, also on bsky @meredithmeredith.bsky.social)",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2492917412/1724924471",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1829091572912209920/e676zQKd_200x200.jpg",
+      "joined": "Tue May 13 12:39:44 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://signal.org/",
+        "display_url": "signal.org"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 62,
+    "retweets": 302,
+    "likes": 1429,
+    "bookmarks": 258,
+    "quotes": 19,
+    "created_at": "Tue Jan 27 13:25:10 +0000 2026",
+    "created_timestamp": 1769520310,
+    "views": 88662,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/vitrupo/status/2015815296272203801",
+      "id": "2015815296272203801",
+      "text": "Meredith Whittaker says AI agents make encryption irrelevant.\n\nTo be useful digital employees, they need system-level access to your messages, browser, files, and clicks.\n\nThat collapses the blood-brain barrier between applications and the operating system.\n\n“Our encryption no longer matters.”",
+      "raw_text": {
+        "text": "Meredith Whittaker says AI agents make encryption irrelevant.\n\nTo be useful digital employees, they need system-level access to your messages, browser, files, and clicks.\n\nThat collapses the blood-brain barrier between applications and the operating system.\n\n“Our encryption no longer matters.”",
+        "display_text_range": [
+          0,
+          294
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              278,
+              301
+            ],
+            "id": "2015808947710517249",
+            "display": "pic.x.com/07aG62oubm",
+            "original": "https://t.co/07aG62oubm",
+            "replacement": "https://x.com/vitrupo/status/2015815296272203801/video/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "vitrupo",
+        "url": "https://x.com/vitrupo",
+        "id": "1371310867346681858",
+        "followers": 37417,
+        "following": 953,
+        "likes": 8399,
+        "media_count": 2266,
+        "name": "vitrupo",
+        "description": "AGI, minds, systems, meaning, intelligence.",
+        "raw_description": {
+          "text": "AGI, minds, systems, meaning, intelligence.",
+          "facets": []
+        },
+        "location": "liminal space",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1371310867346681858/1775183925",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1905435709407985666/RfAHID81_200x200.jpg",
+        "joined": "Mon Mar 15 04:04:06 +0000 2021",
+        "protected": false,
+        "website": {
+          "url": "https://buymeacoffee.com/vitrupo",
+          "display_url": "buymeacoffee.com/vitrupo"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 160,
+      "retweets": 359,
+      "likes": 1713,
+      "bookmarks": 962,
+      "quotes": 139,
+      "created_at": "Mon Jan 26 15:53:13 +0000 2026",
+      "created_timestamp": 1769442793,
+      "possibly_sensitive": false,
+      "views": 327431,
+      "is_note_tweet": true,
+      "community_note": {
+        "text": "She doesn't say that encryption never matters anymore. In context she is clearly saying that if you run an agent that has been given access to all your data then the agent is now the weak link in the security chain and attackers don't need to circumvent encryption.\n\nx.com/i/status/20158…",
+        "entities": [
+          {
+            "fromIndex": 267,
+            "ref": {
+              "type": "TimelineUrl",
+              "url": "https://t.co/0zrDNPZb7y",
+              "urlType": "ExternalUrl"
+            },
+            "toIndex": 288
+          }
+        ]
+      },
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "id": "2015808947710517249",
+            "url": "https://video.twimg.com/amplify_video/2015808947710517249/vid/avc1/960x720/xSTbl51UF_4vClWt.mp4?tag=21",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2015808947710517249/img/_mVG3qjaXrbWPyko.jpg",
+            "duration": 123.1,
+            "width": 960,
+            "height": 720,
+            "format": "video/mp4",
+            "type": "video",
+            "formats": [
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/pl/dqDDhTX2ASs9Wqd8.m3u8?tag=21&v=0ef",
+                "container": "m3u8"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/vid/avc1/360x270/BsWgyknN5iGTigww.mp4?tag=21",
+                "bitrate": 256000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/vid/avc1/480x360/jzbZ-VuQLpg6Fpim.mp4?tag=21",
+                "bitrate": 832000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/vid/avc1/960x720/xSTbl51UF_4vClWt.mp4?tag=21",
+                "bitrate": 2176000,
+                "container": "mp4",
+                "codec": "h264"
+              }
+            ],
+            "publisher": null,
+            "variants": [
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/pl/dqDDhTX2ASs9Wqd8.m3u8?tag=21&v=0ef",
+                "bitrate": 0,
+                "content_type": "application/x-mpegURL"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/vid/avc1/360x270/BsWgyknN5iGTigww.mp4?tag=21",
+                "bitrate": 256000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/vid/avc1/480x360/jzbZ-VuQLpg6Fpim.mp4?tag=21",
+                "bitrate": 832000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/vid/avc1/960x720/xSTbl51UF_4vClWt.mp4?tag=21",
+                "bitrate": 2176000,
+                "content_type": "video/mp4"
+              }
+            ]
+          }
+        ],
+        "videos": [
+          {
+            "id": "2015808947710517249",
+            "url": "https://video.twimg.com/amplify_video/2015808947710517249/vid/avc1/960x720/xSTbl51UF_4vClWt.mp4?tag=21",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2015808947710517249/img/_mVG3qjaXrbWPyko.jpg",
+            "duration": 123.1,
+            "width": 960,
+            "height": 720,
+            "format": "video/mp4",
+            "type": "video",
+            "formats": [
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/pl/dqDDhTX2ASs9Wqd8.m3u8?tag=21&v=0ef",
+                "container": "m3u8"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/vid/avc1/360x270/BsWgyknN5iGTigww.mp4?tag=21",
+                "bitrate": 256000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/vid/avc1/480x360/jzbZ-VuQLpg6Fpim.mp4?tag=21",
+                "bitrate": 832000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/vid/avc1/960x720/xSTbl51UF_4vClWt.mp4?tag=21",
+                "bitrate": 2176000,
+                "container": "mp4",
+                "codec": "h264"
+              }
+            ],
+            "publisher": null,
+            "variants": [
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/pl/dqDDhTX2ASs9Wqd8.m3u8?tag=21&v=0ef",
+                "bitrate": 0,
+                "content_type": "application/x-mpegURL"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/vid/avc1/360x270/BsWgyknN5iGTigww.mp4?tag=21",
+                "bitrate": 256000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/vid/avc1/480x360/jzbZ-VuQLpg6Fpim.mp4?tag=21",
+                "bitrate": 832000,
+                "content_type": "video/mp4"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2015808947710517249/vid/avc1/960x720/xSTbl51UF_4vClWt.mp4?tag=21",
+                "bitrate": 2176000,
+                "content_type": "video/mp4"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "Twitter Web App",
+      "twitter_card": "player",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2016197761218089041"
+}

@@ -1,0 +1,124 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ddayen/status/1803060980223787301",
+    "id": "1803060980223787301",
+    "text": "When landlords should have been filling empty apartments, RealPage gave them the tools to extract ever-higher revenues while keeping vacancies high.\nIn other words, RealPage altered the market logic of rental housing. https://prospect.org/infrastructure/housing/2024-06-18-how-algorithm-turned-apartment-pools-green/",
+    "raw_text": {
+      "text": "When landlords should have been filling empty apartments, RealPage gave them the tools to extract ever-higher revenues while keeping vacancies high.\nIn other words, RealPage altered the market logic of rental housing. https://t.co/xHjjvlyyzx https://t.co/OpJxw9eIF3",
+      "display_text_range": [
+        0,
+        241
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            218,
+            241
+          ],
+          "original": "https://t.co/xHjjvlyyzx",
+          "replacement": "https://prospect.org/infrastructure/housing/2024-06-18-how-algorithm-turned-apartment-pools-green/",
+          "display": "prospect.org/infrastructure…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            242,
+            265
+          ],
+          "id": "1803060971537342464",
+          "display": "pic.x.com/OpJxw9eIF3",
+          "original": "https://t.co/OpJxw9eIF3",
+          "replacement": "https://x.com/ddayen/status/1803060980223787301/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ddayen",
+      "url": "https://x.com/ddayen",
+      "id": "7864222",
+      "followers": 94392,
+      "following": 1141,
+      "likes": 6326,
+      "media_count": 7647,
+      "name": "David Dayen",
+      "description": "Executive editor, @TheProspect. Author, Chain of Title and Monopolized. Organized Money podcast, http://organizedmoney.fm. Tips/pitches: ddayen at prospect dot org.",
+      "raw_description": {
+        "text": "Executive editor, @TheProspect. Author, Chain of Title and Monopolized. Organized Money podcast, https://t.co/7n78H1Tykt. Tips/pitches: ddayen at prospect dot org.",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              97,
+              120
+            ],
+            "original": "https://t.co/7n78H1Tykt",
+            "replacement": "http://organizedmoney.fm",
+            "display": "organizedmoney.fm"
+          }
+        ]
+      },
+      "location": "Los Angeles",
+      "banner_url": "https://pbs.twimg.com/profile_banners/7864222/1673189319",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1846035257297883136/Jeguuhy0_200x200.jpg",
+      "joined": "Wed Aug 01 01:02:40 +0000 2007",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 67,
+    "likes": 189,
+    "bookmarks": 27,
+    "quotes": 13,
+    "created_at": "Tue Jun 18 13:43:31 +0000 2024",
+    "created_timestamp": 1718718211,
+    "possibly_sensitive": false,
+    "views": 24465,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "ddayen",
+    "replying_to_status": "1803060047293120634",
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1803060971537342464",
+          "url": "https://pbs.twimg.com/media/GQXCZozaoAAnoqf.jpg?name=orig",
+          "width": 1456,
+          "height": 1252
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1803060971537342464",
+          "url": "https://pbs.twimg.com/media/GQXCZozaoAAnoqf.jpg?name=orig",
+          "width": 1456,
+          "height": 1252
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1803088106939183181"
+}

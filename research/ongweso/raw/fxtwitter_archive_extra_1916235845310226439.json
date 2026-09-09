@@ -1,0 +1,128 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/molly0xFFF/status/1916141824177045797",
+    "id": "1916141824177045797",
+    "text": "Looking forward to the full-throated condemnation of this letter by those who accused the Biden administration of pressuring social media firms to moderate COVID-19 and election fraud misinfo! Any second now...\n\nhttps://www.theverge.com/news/656720/ed-martin-dc-attorney-wikipedia-nonprofit-threat",
+    "raw_text": {
+      "text": "Looking forward to the full-throated condemnation of this letter by those who accused the Biden administration of pressuring social media firms to moderate COVID-19 and election fraud misinfo! Any second now...\n\nhttps://t.co/uxDeTaAlPD",
+      "display_text_range": [
+        0,
+        235
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            212,
+            235
+          ],
+          "original": "https://t.co/uxDeTaAlPD",
+          "replacement": "https://www.theverge.com/news/656720/ed-martin-dc-attorney-wikipedia-nonprofit-threat",
+          "display": "theverge.com/news/656720/ed…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "molly0xFFF",
+      "url": "https://x.com/molly0xFFF",
+      "id": "545445165",
+      "followers": 121715,
+      "following": 2064,
+      "likes": 28343,
+      "media_count": 3807,
+      "name": "Molly White",
+      "description": "bsky: @​http://molly.wiki\n\ncrypto & tech industry researcher & critic at http://citationneeded.news & @web3isgreat\n\nsupport my work: http://citationneeded.news/signup",
+      "raw_description": {
+        "text": "bsky: @​https://t.co/jJXL8GfoBs\n\ncrypto & tech industry researcher & critic at https://t.co/hb1tT2Q3bJ & @web3isgreat\n\nsupport my work: https://t.co/FPG3uvikH0",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              8,
+              31
+            ],
+            "original": "https://t.co/jJXL8GfoBs",
+            "replacement": "http://molly.wiki",
+            "display": "molly.wiki"
+          },
+          {
+            "type": "url",
+            "indices": [
+              79,
+              102
+            ],
+            "original": "https://t.co/hb1tT2Q3bJ",
+            "replacement": "http://citationneeded.news",
+            "display": "citationneeded.news"
+          },
+          {
+            "type": "url",
+            "indices": [
+              136,
+              159
+            ],
+            "original": "https://t.co/FPG3uvikH0",
+            "replacement": "http://citationneeded.news/signup",
+            "display": "citationneeded.news/signup"
+          }
+        ]
+      },
+      "location": "she/her 💗💜💙",
+      "banner_url": "https://pbs.twimg.com/profile_banners/545445165/1679274939",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1624591082494255104/BqIgOsLt_200x200.jpg",
+      "joined": "Wed Apr 04 19:00:12 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://www.mollywhite.net/linktree",
+        "display_url": "mollywhite.net/linktree"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 49,
+    "retweets": 125,
+    "likes": 529,
+    "bookmarks": 65,
+    "quotes": 21,
+    "created_at": "Sat Apr 26 14:46:25 +0000 2025",
+    "created_timestamp": 1745678785,
+    "possibly_sensitive": false,
+    "views": 274398,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.theverge.com/news/656720/ed-martin-dc-attorney-wikipedia-nonprofit-threat",
+      "title": "Trump DOJ goon threatens Wikipedia",
+      "description": "Wikipedia is facing another threat.",
+      "domain": "www.theverge.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095894814185431040/fecMnz6b?format=jpg&name=800x419",
+        "alt": "An image of the Wikipedia logo on a blue and black background"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1916235845310226439"
+}

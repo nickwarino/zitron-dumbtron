@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/hannahdreier/status/1879986265837453539",
+    "id": "1879986265837453539",
+    "text": "In its last hours, Biden's Department of Labor has secured deals with major companies to pay millions of dollars in restitution to migrant children who worked dangerous jobs across the country.",
+    "raw_text": {
+      "text": "In its last hours, Biden's Department of Labor has secured deals with major companies to pay millions of dollars in restitution to migrant children who worked dangerous jobs across the country. https://t.co/JBqAvACO2p",
+      "display_text_range": [
+        0,
+        193
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            194,
+            217
+          ],
+          "id": "1879986052695277568",
+          "display": "pic.x.com/JBqAvACO2p",
+          "original": "https://t.co/JBqAvACO2p",
+          "replacement": "https://x.com/hannahdreier/status/1879986265837453539/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "hannahdreier",
+      "url": "https://x.com/hannahdreier",
+      "id": "92854623",
+      "followers": 57843,
+      "following": 1418,
+      "likes": 22117,
+      "media_count": 519,
+      "name": "Hannah Dreier",
+      "description": "New York Times reporter. Previously covered Venezuela for AP, and wrote for The Washington Post and ProPublica. hannah.dreier@nytimes.com",
+      "raw_description": {
+        "text": "New York Times reporter. Previously covered Venezuela for AP, and wrote for The Washington Post and ProPublica. hannah.dreier@nytimes.com",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/92854623/1757333979",
+      "avatar_url": "https://pbs.twimg.com/profile_images/878991384006377472/sHTP7lS7_200x200.jpg",
+      "joined": "Thu Nov 26 23:04:23 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://www.nytimes.com/by/hannah-dreier",
+        "display_url": "nytimes.com/by/hannah-drei…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 176,
+    "likes": 450,
+    "bookmarks": 34,
+    "quotes": 5,
+    "created_at": "Thu Jan 16 20:17:08 +0000 2025",
+    "created_timestamp": 1737058628,
+    "possibly_sensitive": false,
+    "views": 37530,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1879986052695277568",
+          "url": "https://pbs.twimg.com/media/GhcNWrWXQAAJAGo.jpg?name=orig",
+          "width": 1190,
+          "height": 730
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1879986052695277568",
+          "url": "https://pbs.twimg.com/media/GhcNWrWXQAAJAGo.jpg?name=orig",
+          "width": 1190,
+          "height": 730
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1880471353847083181"
+}

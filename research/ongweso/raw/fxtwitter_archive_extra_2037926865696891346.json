@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/weiss_hadas/status/2037770102326649034",
+    "id": "2037770102326649034",
+    "text": "i promise this is the last one",
+    "raw_text": {
+      "text": "i promise this is the last one https://t.co/2IGIAsTBcS",
+      "display_text_range": [
+        0,
+        30
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            31,
+            54
+          ],
+          "id": "2037769962862088193",
+          "display": "pic.x.com/2IGIAsTBcS",
+          "original": "https://t.co/2IGIAsTBcS",
+          "replacement": "https://x.com/weiss_hadas/status/2037770102326649034/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "weiss_hadas",
+      "url": "https://x.com/weiss_hadas",
+      "id": "837765044016398336",
+      "followers": 15870,
+      "following": 8529,
+      "likes": 29802,
+      "media_count": 1666,
+      "name": "Hadas Weiss",
+      "description": "\"I used to be just like you before I started going to therapy\"\n\nThe Wayward Anthropologist coming April 2027",
+      "raw_description": {
+        "text": "\"I used to be just like you before I started going to therapy\"\n\nThe Wayward Anthropologist coming April 2027",
+        "facets": []
+      },
+      "location": "Lisbon, Portugal",
+      "banner_url": "https://pbs.twimg.com/profile_banners/837765044016398336/1512908379",
+      "avatar_url": "https://pbs.twimg.com/profile_images/986517212562427904/29M8SRyY_200x200.jpg",
+      "joined": "Fri Mar 03 20:42:06 +0000 2017",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 22,
+    "retweets": 925,
+    "likes": 17093,
+    "bookmarks": 428,
+    "quotes": 27,
+    "created_at": "Sat Mar 28 05:53:46 +0000 2026",
+    "created_timestamp": 1774677226,
+    "possibly_sensitive": false,
+    "views": 209572,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2037769962862088193",
+          "url": "https://pbs.twimg.com/media/HEec_BJbEAEPDdP.jpg?name=orig",
+          "width": 982,
+          "height": 978
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2037769962862088193",
+          "url": "https://pbs.twimg.com/media/HEec_BJbEAEPDdP.jpg?name=orig",
+          "width": 982,
+          "height": 978
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2037926865696891346"
+}

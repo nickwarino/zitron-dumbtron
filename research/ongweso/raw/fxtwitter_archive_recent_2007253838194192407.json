@@ -1,0 +1,188 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/NeilBahadur/status/2007234775296422267",
+    "id": "2007234775296422267",
+    "text": "We are so back lol",
+    "raw_text": {
+      "text": "We are so back lol https://t.co/gcu64kK1NW",
+      "display_text_range": [
+        0,
+        18
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            19,
+            42
+          ],
+          "id": "2007234773346045952",
+          "display": "pic.x.com/gcu64kK1NW",
+          "original": "https://t.co/gcu64kK1NW",
+          "replacement": "https://x.com/NeilBahadur/status/2007234775296422267/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            19,
+            42
+          ],
+          "id": "2007234773518016512",
+          "display": "pic.x.com/gcu64kK1NW",
+          "original": "https://t.co/gcu64kK1NW",
+          "replacement": "https://x.com/NeilBahadur/status/2007234775296422267/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            19,
+            42
+          ],
+          "id": "2007234773643890688",
+          "display": "pic.x.com/gcu64kK1NW",
+          "original": "https://t.co/gcu64kK1NW",
+          "replacement": "https://x.com/NeilBahadur/status/2007234775296422267/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            19,
+            42
+          ],
+          "id": "2007234773681614850",
+          "display": "pic.x.com/gcu64kK1NW",
+          "original": "https://t.co/gcu64kK1NW",
+          "replacement": "https://x.com/NeilBahadur/status/2007234775296422267/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "NeilBahadur",
+      "url": "https://x.com/NeilBahadur",
+      "id": "332474468",
+      "followers": 12199,
+      "following": 1444,
+      "likes": 395101,
+      "media_count": 5074,
+      "name": "Neil Bahadur",
+      "description": "writer-filmmaker",
+      "raw_description": {
+        "text": "writer-filmmaker",
+        "facets": []
+      },
+      "location": "Canada",
+      "banner_url": "https://pbs.twimg.com/profile_banners/332474468/1672459219",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1955183062633025536/bpau2ux3_200x200.jpg",
+      "joined": "Sat Jul 09 21:43:49 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://letterboxd.com/NeilBahadur/",
+        "display_url": "letterboxd.com/NeilBahadur/"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 6,
+    "retweets": 96,
+    "likes": 1011,
+    "bookmarks": 258,
+    "quotes": 3,
+    "created_at": "Fri Jan 02 23:37:17 +0000 2026",
+    "created_timestamp": 1767397037,
+    "possibly_sensitive": false,
+    "views": 54353,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2007234773346045952",
+          "url": "https://pbs.twimg.com/media/G9shZD4aUAARjUV.jpg?name=orig",
+          "width": 461,
+          "height": 1024
+        },
+        {
+          "type": "photo",
+          "id": "2007234773518016512",
+          "url": "https://pbs.twimg.com/media/G9shZEhaYAAW3Im.jpg?name=orig",
+          "width": 461,
+          "height": 1024
+        },
+        {
+          "type": "photo",
+          "id": "2007234773643890688",
+          "url": "https://pbs.twimg.com/media/G9shZE_bEAAt171.jpg?name=orig",
+          "width": 461,
+          "height": 1024
+        },
+        {
+          "type": "photo",
+          "id": "2007234773681614850",
+          "url": "https://pbs.twimg.com/media/G9shZFIasAINaKD.jpg?name=orig",
+          "width": 461,
+          "height": 1024
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2007234773346045952",
+          "url": "https://pbs.twimg.com/media/G9shZD4aUAARjUV.jpg?name=orig",
+          "width": 461,
+          "height": 1024
+        },
+        {
+          "type": "photo",
+          "id": "2007234773518016512",
+          "url": "https://pbs.twimg.com/media/G9shZEhaYAAW3Im.jpg?name=orig",
+          "width": 461,
+          "height": 1024
+        },
+        {
+          "type": "photo",
+          "id": "2007234773643890688",
+          "url": "https://pbs.twimg.com/media/G9shZE_bEAAt171.jpg?name=orig",
+          "width": 461,
+          "height": 1024
+        },
+        {
+          "type": "photo",
+          "id": "2007234773681614850",
+          "url": "https://pbs.twimg.com/media/G9shZFIasAINaKD.jpg?name=orig",
+          "width": 461,
+          "height": 1024
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2007234775296422267/G9shZD4aUAARjUV/G9shZEhaYAAW3Im/G9shZE_bEAAt171/G9shZFIasAINaKD",
+          "webp": "https://mosaic.fxtwitter.com/webp/2007234775296422267/G9shZD4aUAARjUV/G9shZEhaYAAW3Im/G9shZE_bEAAt171/G9shZFIasAINaKD"
+        }
+      }
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2007253838194192407"
+}

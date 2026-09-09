@@ -1,0 +1,126 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/harpersmagunion/status/1797705119670083590",
+    "id": "1797705119670083590",
+    "text": "BREAKING NEWS: We, the staff of @Harpers, have formed a union with @Local2110UAW. Read more about why we have formed a union here.\n\n1/5",
+    "raw_text": {
+      "text": "BREAKING NEWS: We, the staff of @Harpers, have formed a union with @Local2110UAW. Read more about why we have formed a union here.\n\n1/5 https://t.co/ZhuxQGj5oU",
+      "display_text_range": [
+        0,
+        135
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            32,
+            40
+          ],
+          "original": "Harpers",
+          "id": "14287094"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            67,
+            80
+          ],
+          "original": "Local2110UAW",
+          "id": "3372678880"
+        },
+        {
+          "type": "media",
+          "indices": [
+            136,
+            159
+          ],
+          "id": "1797697106171346944",
+          "display": "pic.x.com/ZhuxQGj5oU",
+          "original": "https://t.co/ZhuxQGj5oU",
+          "replacement": "https://x.com/harpersmagunion/status/1797705119670083590/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "harpersmagunion",
+      "url": "https://x.com/harpersmagunion",
+      "id": "1797664705261035523",
+      "followers": 415,
+      "following": 165,
+      "likes": 95,
+      "media_count": 17,
+      "name": "Harper's Magazine Union",
+      "description": "The organized staff of Harper's Magazine\nLocal 2110 UAW\n\nharpersmagazineunion@2110uaw.org",
+      "raw_description": {
+        "text": "The organized staff of Harper's Magazine\nLocal 2110 UAW\n\nharpersmagazineunion@2110uaw.org",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1797664705261035523/1717438733",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1797693250569998337/HU9jBGYN_200x200.jpg",
+      "joined": "Mon Jun 03 16:21:02 +0000 2024",
+      "protected": false,
+      "website": {
+        "url": "https://www.harpersmagazineunion.com/",
+        "display_url": "harpersmagazineunion.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 9,
+    "retweets": 144,
+    "likes": 698,
+    "bookmarks": 18,
+    "quotes": 54,
+    "created_at": "Mon Jun 03 19:01:14 +0000 2024",
+    "created_timestamp": 1717441274,
+    "possibly_sensitive": false,
+    "views": 226626,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1797697106171346944",
+          "url": "https://pbs.twimg.com/media/GPKz_lMXQAAc--q.jpg?name=orig",
+          "width": 1080,
+          "height": 1080,
+          "altText": "White text on blue background: The employees of Harper’s Magazine are proud to announce that we are forming a union, represented by UAW Local 2110. We believe that organized labor is a necessary next step for our 174-year-old publication—the oldest general-interest monthly in the nation—and in that spirit have presented management with a request for voluntary recognition after receiving overwhelming support from across the staff."
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1797697106171346944",
+          "url": "https://pbs.twimg.com/media/GPKz_lMXQAAc--q.jpg?name=orig",
+          "width": 1080,
+          "height": 1080,
+          "altText": "White text on blue background: The employees of Harper’s Magazine are proud to announce that we are forming a union, represented by UAW Local 2110. We believe that organized labor is a necessary next step for our 174-year-old publication—the oldest general-interest monthly in the nation—and in that spirit have presented management with a request for voluntary recognition after receiving overwhelming support from across the staff."
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1797720683595587689"
+}

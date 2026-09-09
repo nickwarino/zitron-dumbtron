@@ -1,0 +1,134 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/_KarenHao/status/1924828680850727211",
+    "id": "1924828680850727211",
+    "text": "Another thoughtful review of EMPIRE OF AI from @benwallacewells for @NewYorker:\n\n\"Admirably detailed\"\n\"Hao's reporting inside OpenAI is exceptional, and she's persuasive in her argument\"\n\nOrder the book: http://empireofai.com.\n\nhttps://www.newyorker.com/books/under-review/can-sam-altman-be-trusted-with-the-future",
+    "raw_text": {
+      "text": "Another thoughtful review of EMPIRE OF AI from @benwallacewells for @NewYorker:\n\n\"Admirably detailed\"\n\"Hao's reporting inside OpenAI is exceptional, and she's persuasive in her argument\"\n\nOrder the book: https://t.co/i5rNJ44HXQ.\n\nhttps://t.co/xg0YbGSw8N",
+      "display_text_range": [
+        0,
+        253
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            47,
+            63
+          ],
+          "original": "benwallacewells",
+          "id": "22794767"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            68,
+            78
+          ],
+          "original": "NewYorker",
+          "id": "14677919"
+        },
+        {
+          "type": "url",
+          "indices": [
+            204,
+            227
+          ],
+          "original": "https://t.co/i5rNJ44HXQ",
+          "replacement": "http://empireofai.com",
+          "display": "empireofai.com"
+        },
+        {
+          "type": "url",
+          "indices": [
+            230,
+            253
+          ],
+          "original": "https://t.co/xg0YbGSw8N",
+          "replacement": "https://www.newyorker.com/books/under-review/can-sam-altman-be-trusted-with-the-future",
+          "display": "newyorker.com/books/under-re…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "_KarenHao",
+      "url": "https://x.com/_KarenHao",
+      "id": "4922450361",
+      "followers": 85648,
+      "following": 1197,
+      "likes": 6006,
+      "media_count": 304,
+      "name": "Karen Hao",
+      "description": "NYT bestselling author of EMPIRE OF AI: http://empireofai.com. ai reporter. american national magazine award winner. in @MorePerfectUS @theatlantic @wsj @techreview",
+      "raw_description": {
+        "text": "NYT bestselling author of EMPIRE OF AI: https://t.co/wh5mCWc2mo. ai reporter. american national magazine award winner. in @MorePerfectUS @theatlantic @wsj @techreview",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              40,
+              63
+            ],
+            "original": "https://t.co/wh5mCWc2mo",
+            "replacement": "http://empireofai.com",
+            "display": "empireofai.com"
+          }
+        ]
+      },
+      "location": "Hong Kong",
+      "banner_url": "https://pbs.twimg.com/profile_banners/4922450361/1745572554",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1905964698631380993/kWKDXj4K_200x200.jpg",
+      "joined": "Wed Feb 17 05:07:17 +0000 2016",
+      "protected": false,
+      "website": {
+        "url": "http://www.karendhao.com/",
+        "display_url": "karendhao.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 14,
+    "likes": 79,
+    "bookmarks": 20,
+    "quotes": 2,
+    "created_at": "Tue May 20 14:04:53 +0000 2025",
+    "created_timestamp": 1747749893,
+    "possibly_sensitive": false,
+    "views": 6691,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "http://empireofai.com",
+      "title": "Karen Hao",
+      "domain": "karendhao.com",
+      "image": {
+        "width": 420,
+        "height": 420,
+        "url": "https://pbs.twimg.com/card_img/2094594740658556929/Mxs3egd2?format=jpg&name=420x420_2"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1924928210006876311"
+}

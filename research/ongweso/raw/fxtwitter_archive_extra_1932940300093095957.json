@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/car0linehaskins/status/1932871817972363542",
+    "id": "1932871817972363542",
+    "text": "We've all seen the burning Waymos in CA, but people may not know that Waymos have a ton of cameras capturing footage of its surroundings + its passengers. I took a look at how Waymo handles this footage, and when it gives it to police:\nhttps://www.wired.com/story/waymo-data-privacy-protests-los-angeles/",
+    "raw_text": {
+      "text": "We've all seen the burning Waymos in CA, but people may not know that Waymos have a ton of cameras capturing footage of its surroundings + its passengers. I took a look at how Waymo handles this footage, and when it gives it to police:\nhttps://t.co/ex9RpjU9n5",
+      "display_text_range": [
+        0,
+        259
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            236,
+            259
+          ],
+          "original": "https://t.co/ex9RpjU9n5",
+          "replacement": "https://www.wired.com/story/waymo-data-privacy-protests-los-angeles/",
+          "display": "wired.com/story/waymo-da…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "car0linehaskins",
+      "url": "https://x.com/car0linehaskins",
+      "id": "532672756",
+      "followers": 10577,
+      "following": 2459,
+      "likes": 42442,
+      "media_count": 940,
+      "name": "Caroline Haskins",
+      "description": "reporter @WIRED • caroline_haskins@wired.com • 785-813-1084 • Bsky: carolinehaskins",
+      "raw_description": {
+        "text": "reporter @WIRED • caroline_haskins@wired.com • 785-813-1084 • Bsky: carolinehaskins",
+        "facets": []
+      },
+      "location": "NYC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/532672756/1771455769",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1474865913035952130/2xTqJpAO_200x200.jpg",
+      "joined": "Thu Mar 22 00:13:41 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://www.wired.com/author/caroline-haskins/",
+        "display_url": "wired.com/author/carolin…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 8,
+    "retweets": 70,
+    "likes": 136,
+    "bookmarks": 41,
+    "quotes": 3,
+    "created_at": "Wed Jun 11 18:45:27 +0000 2025",
+    "created_timestamp": 1749667527,
+    "possibly_sensitive": false,
+    "views": 38878,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.wired.com/story/waymo-data-privacy-protests-los-angeles/",
+      "title": "How Waymo Handles Footage From Events Like the LA Immigration Protests",
+      "description": "Waymo driverless taxis capture troves of video footage in order to operate, but the company reveals very little about how much data is stored—and for how long.",
+      "domain": "www.wired.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095087846990184451/Cd3aJEW-?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1932940300093095957"
+}

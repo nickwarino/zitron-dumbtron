@@ -1,0 +1,239 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ExtremeBlitz__/status/2025268028678475900",
+    "id": "2025268028678475900",
+    "text": "First Board of Peace meeting:",
+    "raw_text": {
+      "text": "First Board of Peace meeting: https://t.co/97KoIsjFvK",
+      "display_text_range": [
+        0,
+        29
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            30,
+            53
+          ],
+          "id": "2025185308040376320",
+          "display": "pic.x.com/97KoIsjFvK",
+          "original": "https://t.co/97KoIsjFvK",
+          "replacement": "https://x.com/ExtremeBlitz__/status/2025268028678475900/video/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ExtremeBlitz__",
+      "url": "https://x.com/ExtremeBlitz__",
+      "id": "1099082900056739840",
+      "followers": 1175175,
+      "following": 641,
+      "likes": 22153,
+      "media_count": 7214,
+      "name": "duck",
+      "description": "real - shawarma enthusiast",
+      "raw_description": {
+        "text": "real - shawarma enthusiast",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1099082900056739840/1677946852",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1705880241531502592/7pn9NVaJ_200x200.jpg",
+      "joined": "Fri Feb 22 23:05:58 +0000 2019",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 72,
+    "retweets": 6272,
+    "likes": 78574,
+    "bookmarks": 5221,
+    "quotes": 50,
+    "created_at": "Sat Feb 21 17:55:00 +0000 2026",
+    "created_timestamp": 1771696500,
+    "possibly_sensitive": false,
+    "views": 1758891,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "id": "2025185308040376320",
+          "url": "https://video.twimg.com/amplify_video/2025185308040376320/vid/avc1/576x400/2aZyp8bTeyjgle8C.mp4?tag=21",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2025185308040376320/img/cQ-3Vkuj5Gy6vYXT.jpg",
+          "duration": 17,
+          "width": 576,
+          "height": 400,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2025185308040376320/pl/H3u1wzfD0HSB0RHa.m3u8?tag=21",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2025185308040376320/vid/avc1/388x270/pnNChkvYz4FihP8G.mp4?tag=21",
+              "bitrate": 256000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2025185308040376320/vid/avc1/576x400/2aZyp8bTeyjgle8C.mp4?tag=21",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2025185308040376320/pl/H3u1wzfD0HSB0RHa.m3u8?tag=21",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2025185308040376320/vid/avc1/388x270/pnNChkvYz4FihP8G.mp4?tag=21",
+              "bitrate": 256000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2025185308040376320/vid/avc1/576x400/2aZyp8bTeyjgle8C.mp4?tag=21",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "2025185308040376320",
+          "url": "https://video.twimg.com/amplify_video/2025185308040376320/vid/avc1/576x400/2aZyp8bTeyjgle8C.mp4?tag=21",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2025185308040376320/img/cQ-3Vkuj5Gy6vYXT.jpg",
+          "duration": 17,
+          "width": 576,
+          "height": 400,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2025185308040376320/pl/H3u1wzfD0HSB0RHa.m3u8?tag=21",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2025185308040376320/vid/avc1/388x270/pnNChkvYz4FihP8G.mp4?tag=21",
+              "bitrate": 256000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2025185308040376320/vid/avc1/576x400/2aZyp8bTeyjgle8C.mp4?tag=21",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/2025185308040376320/pl/H3u1wzfD0HSB0RHa.m3u8?tag=21",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2025185308040376320/vid/avc1/388x270/pnNChkvYz4FihP8G.mp4?tag=21",
+              "bitrate": 256000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/2025185308040376320/vid/avc1/576x400/2aZyp8bTeyjgle8C.mp4?tag=21",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/NewsWire_US/status/2021621289631592948",
+      "id": "2021621289631592948",
+      "text": "NETANYAHU: SIGNED ON AS A MEMBER OF THE BOARD OF PEACE",
+      "raw_text": {
+        "text": "NETANYAHU: SIGNED ON AS A MEMBER OF THE BOARD OF PEACE",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "NewsWire_US",
+        "url": "https://x.com/NewsWire_US",
+        "id": "1178773799287885825",
+        "followers": 156662,
+        "following": 208,
+        "likes": 1563,
+        "media_count": 2924,
+        "name": "NewsWire",
+        "description": "U.S. and world news. Turn on notifications 🔔",
+        "raw_description": {
+          "text": "U.S. and world news. Turn on notifications 🔔",
+          "facets": []
+        },
+        "location": "Washington, D.C.",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1178773799287885825/1779917648",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1820825737982517248/yDHyolRX_200x200.jpg",
+        "joined": "Mon Sep 30 20:49:40 +0000 2019",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "organization"
+        },
+        "avatar_color": null
+      },
+      "replies": 382,
+      "retweets": 166,
+      "likes": 2410,
+      "bookmarks": 405,
+      "quotes": 806,
+      "created_at": "Wed Feb 11 16:24:10 +0000 2026",
+      "created_timestamp": 1770827050,
+      "views": 5293309,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2025322320160596080"
+}

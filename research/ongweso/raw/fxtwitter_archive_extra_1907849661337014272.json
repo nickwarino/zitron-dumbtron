@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1907849661337014272",
+    "id": "1907849661337014272",
+    "text": "lol good question brother",
+    "raw_text": {
+      "text": "lol good question brother",
+      "display_text_range": [
+        0,
+        25
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 9,
+    "retweets": 38,
+    "likes": 853,
+    "bookmarks": 10,
+    "quotes": 1,
+    "created_at": "Thu Apr 03 17:36:20 +0000 2025",
+    "created_timestamp": 1743701780,
+    "views": 33128,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/stoolpresidente/status/1907812997105373364",
+      "id": "1907812997105373364",
+      "text": "I have a dumb bitcoin/crypto question.  If the point of Bitcoin is to be independent of the US Dollar and non regulated why does it basically trade exactly like the Us stock market nowadays? Market up bitcoin up.   Market down bitcoin down.",
+      "raw_text": {
+        "text": "I have a dumb bitcoin/crypto question.  If the point of Bitcoin is to be independent of the US Dollar and non regulated why does it basically trade exactly like the Us stock market nowadays? Market up bitcoin up.   Market down bitcoin down.",
+        "display_text_range": [
+          0,
+          240
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "stoolpresidente",
+        "url": "https://x.com/stoolpresidente",
+        "id": "43775786",
+        "followers": 3876064,
+        "following": 1637,
+        "likes": 5101,
+        "media_count": 26188,
+        "name": "Dave Portnoy",
+        "description": "I invented Barstool Sports. 6 time Super Bowl champ. Owner of #DDTG Global. Owner of http://Mutstack.com A DraftKings Man.",
+        "raw_description": {
+          "text": "I invented Barstool Sports. 6 time Super Bowl champ. Owner of #DDTG Global. Owner of https://t.co/2YkZbnXoQC A DraftKings Man.",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                85,
+                108
+              ],
+              "original": "https://t.co/2YkZbnXoQC",
+              "replacement": "http://Mutstack.com",
+              "display": "Mutstack.com"
+            }
+          ]
+        },
+        "location": "Boston",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2031028919751573504/m_4Tu1Hv_200x200.jpg",
+        "joined": "Sun May 31 23:08:06 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "http://barstoolsports.com",
+          "display_url": "barstoolsports.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 4491,
+      "retweets": 858,
+      "likes": 33191,
+      "bookmarks": 1304,
+      "quotes": 713,
+      "created_at": "Thu Apr 03 15:10:38 +0000 2025",
+      "created_timestamp": 1743693038,
+      "views": 5563395,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1907849661337014272"
+}

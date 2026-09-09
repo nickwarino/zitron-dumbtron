@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Vanessa_ABee/status/1914814261509152943",
+    "id": "1914814261509152943",
+    "text": "COPAGANDA!  now available everywhere books are sold!",
+    "raw_text": {
+      "text": "COPAGANDA!  now available everywhere books are sold! https://t.co/zDZeA8LwSm",
+      "display_text_range": [
+        0,
+        52
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            53,
+            76
+          ],
+          "id": "1914814253766193152",
+          "display": "pic.x.com/zDZeA8LwSm",
+          "original": "https://t.co/zDZeA8LwSm",
+          "replacement": "https://x.com/Vanessa_ABee/status/1914814261509152943/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Vanessa_ABee",
+      "url": "https://x.com/Vanessa_ABee",
+      "id": "1654179943",
+      "followers": 30720,
+      "following": 964,
+      "likes": 110423,
+      "media_count": 3329,
+      "name": "vibe instructor✌🏾🐝",
+      "description": "🌴 🦜",
+      "raw_description": {
+        "text": "🌴 🦜",
+        "facets": []
+      },
+      "location": "she & her",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1654179943/1741403770",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1367124373975543811/YMj0neG7_200x200.jpg",
+      "joined": "Thu Aug 08 00:03:44 +0000 2013",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 32,
+    "likes": 493,
+    "bookmarks": 13,
+    "quotes": 0,
+    "created_at": "Tue Apr 22 22:51:10 +0000 2025",
+    "created_timestamp": 1745362270,
+    "possibly_sensitive": false,
+    "views": 11344,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1914814253766193152",
+          "url": "https://pbs.twimg.com/media/GpLJay6WsAA4mbj.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1914814253766193152",
+          "url": "https://pbs.twimg.com/media/GpLJay6WsAA4mbj.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1914815763518472647"
+}

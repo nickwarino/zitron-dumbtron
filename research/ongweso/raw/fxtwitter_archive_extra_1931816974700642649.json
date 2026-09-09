@@ -1,0 +1,134 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1931816974700642649",
+    "id": "1931816974700642649",
+    "text": "You probably can, what of it?",
+    "raw_text": {
+      "text": "You probably can, what of it?",
+      "display_text_range": [
+        0,
+        29
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 1,
+    "likes": 94,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Sun Jun 08 20:53:52 +0000 2025",
+    "created_timestamp": 1749416032,
+    "views": 7449,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1931789502407917947",
+    "quote": {
+      "url": "https://x.com/viriditax/status/1931807347535663415",
+      "id": "1931807347535663415",
+      "text": "@bigblackjacobin you can make the same argument about tractors or stoves, tho",
+      "raw_text": {
+        "text": "@bigblackjacobin you can make the same argument about tractors or stoves, tho",
+        "display_text_range": [
+          17,
+          77
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              16
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "viriditax",
+        "url": "https://x.com/viriditax",
+        "id": "1176728356047351809",
+        "followers": 1177,
+        "following": 903,
+        "likes": 83512,
+        "media_count": 747,
+        "name": "oddgoo",
+        "description": "tumor immunology, chemoresistance, translational research | heavy metal, human health, & hiking",
+        "raw_description": {
+          "text": "tumor immunology, chemoresistance, translational research | heavy metal, human health, & hiking",
+          "facets": []
+        },
+        "location": "within the shimmering blob",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1176728356047351809/1682997722",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1482188003376205824/XVP2aQnH_200x200.jpg",
+        "joined": "Wed Sep 25 05:21:29 +0000 2019",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 1,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "quotes": 1,
+      "created_at": "Sun Jun 08 20:15:37 +0000 2025",
+      "created_timestamp": 1749413737,
+      "views": 7591,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "bigblackjacobin",
+      "replying_to_status": "1931789502407917947",
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1931816974700642649"
+}

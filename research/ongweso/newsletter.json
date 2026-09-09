@@ -1,0 +1,261 @@
+{
+  "coverage": {
+    "subject": "Edward Ongweso Jr newsletter and blog writing on AI, LLMs, AGI, AI art, AI infrastructure, and related political economy",
+    "window": "2020-09-08 through 2026-09-08",
+    "outlet": "The Tech Bubble",
+    "enumeration_method": "Paginated public archive API (offset 0 and 20, limit 20), archive/about pages, indexed individual posts, and targeted searches for AI, artificial intelligence, generative AI, LLM, AGI, ChatGPT, data centers, AI bubble, and AI art.",
+    "archive_api": "https://www.thetechbubble.info/api/v1/archive?sort=new&offset={offset}&limit=20",
+    "indexed_archive_count": 35,
+    "indexed_archive_date_bounds": "2022-12-27 through 2026-09-01",
+    "indexed_archive_limit": "The API returned 35 newsletter entries (20 + 15) and the archive page itself exposes only a recent slice. This is the complete indexed set returned by the public endpoint at audit time, not proof that no deleted/unlisted post exists. The about page says This Machine Kills began in 2020; it does not establish that the newsletter itself began then. The earliest AI-specific newsletter post found in this source set is 2023-01-18; no 2020-22 AI post was found, which is a search limitation rather than proof of absence.",
+    "relevant_source_rows": 26,
+    "fully_read_or_visible_sources": 20,
+    "paid_excerpt_only_sources": 6,
+    "source_count": 27
+  },
+  "sources": [
+    {
+      "title": "The Tech Bubble archive",
+      "date": null,
+      "url": "https://www.thetechbubble.info/archive",
+      "outlet": "The Tech Bubble",
+      "access": "public archive page plus paginated public API; API returned 35 newsletter entries dated 2022-12-27 through 2026-09-01",
+      "claims": ["The API enumeration provides a durable count and date bound for the indexed newsletter run; 26 relevant AI/LLM rows are inventoried below and 8 other indexed entries are outside the topical scope."],
+      "short_quotes": []
+    },
+    {
+      "title": "Crypto, AI art, the gig economy, China, and some recommendations",
+      "date": "2023-01-18",
+      "url": "https://www.thetechbubble.info/p/crypto-ai-art-the-gig-economy-china",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Compares AI-art hype to crypto/NFT market promises and criticizes efficiency arguments as irrelevant to copyright and insufficient as a social goal.", "Uses Nick Cave's claim that ChatGPT imitates without inner experience; the quote is Cave's, not Ongweso's original capability test.", "Says public platforms could seize and operate data, algorithms, know-how, and computational infrastructure."],
+      "short_quotes": ["AI art tools increase efficiency, yes.", "I think we should simply seize all of this and operate it publicly."]
+    },
+    {
+      "title": "AI, life engineering, and digital hygiene",
+      "date": "2024-10-11",
+      "url": "https://www.thetechbubble.info/p/ai-life-engineering-and-digital-hygiene",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Frames AI-enabled life engineering as a possible route for reviving eugenic and reactionary projects.", "Says Valley origins and ideologies do not by themselves condemn artificial intelligence, while rejecting the credibility of many life-engineering promises.", "Treats AI-generated content as an internet-hygiene problem requiring public institutional response."],
+      "short_quotes": ["AI as a vector to revitalize eugenics", "it doesn’t outright condemn artificial intelligence"]
+    },
+    {
+      "title": "AI, slavery, surveillance, and capitalism",
+      "date": "2024-11-04",
+      "url": "https://www.thetechbubble.info/p/ai-slavery-surveillance-and-capitalism",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Argues corporate AI language naturalizes marketing categories and obscures what systems do.", "Characterizes current systems as narrow cognitive activity, including pattern recognition, aimed at making humans calculable for prediction and replication.", "Rejects uncritical claims that ChatGPT can reason and links computation to labor discipline, surveillance, and social control.", "Connects modern AI deployments to labor automation, border militarization, targeting, and worker organizing suppression."],
+      "short_quotes": ["AI == SOCIAL CONTROL", "What we call ‘artificial intelligence’ has little to do with intelligence itself"]
+    },
+    {
+      "title": "Tech Bubble Consumer Dispatch #1",
+      "date": "2024-11-09",
+      "url": "https://www.thetechbubble.info/p/tech-bubble-consumer-dispatch-1",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Recommends and endorses frameworks treating AI as augmenting discrimination, exploitation, and violence.", "Says current AI is oriented toward prediction, surveillance, discrimination, securitization, dispossession, terror, and regimentation.", "Endorses democratic oversight mechanisms including abolition, regulation, and licensure; some passages quote recommended books."],
+      "short_quotes": ["the future of democracy depends on the ability of citizens to reclaim that power"]
+    },
+    {
+      "title": "Tech Bubble Consumer Dispatch #2",
+      "date": "2024-11-19",
+      "url": "https://www.thetechbubble.info/p/tech-consumer-dispatch-2",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Quotes Trevor Paglen on generative AI, adtech, recommendation algorithms, and machine learning forming feedback loops that shape perception and extract value.", "Says he prefers a material account of digital technology to the surveillance-capitalism label; this is a recommendation post rather than new model evaluation."],
+      "short_quotes": ["Generative AI, Adtech, recommendation algorithms", "I’m a big critic of surveillance capitalism"]
+    },
+    {
+      "title": "The phony comforts of useful idiots",
+      "date": "2024-12-08",
+      "url": "https://www.thetechbubble.info/p/the-phony-comforts-of-useful-idiots",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Rejects Casey Newton's real/dangerous versus fake/sucks binary.", "Explicitly says AI can be real, fake, bad, and dangerous in different configurations; recommendation algorithms count as real.", "Separates LLM capability and use from profitability, citing OpenAI burn rate, energy input, scaling, and training-data concerns.", "Treats military targeting, oil-extraction software, insurance tools, and algorithmic systems as real deployments with material harms.", "Quotes Ali Alkhatib's political-artifact framework; the quoted framework is Alkhatib's while Ongweso adopts it as useful."],
+      "short_quotes": ["AI can be real and fake and suck and dangerous", "None of this has anything to do with whether AI is ‘real’ or ‘fake.’"]
+    },
+    {
+      "title": "Trapped in the Maw of a Stillborn God",
+      "date": "2025-01-20",
+      "url": "https://www.thetechbubble.info/p/trapped-in-the-maw-of-a-stillborn",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Uses CES reporting to argue vendors rebrand existing recommendation, chatbot, smart-glasses, and other features as AI innovation.", "Treats LLMs as far below promised capabilities and calls AI marketing a threat to institutional imagination.", "Links AI hype to surveillance, reactionary ideology, data-center overbuild, and a possible subprime AI crisis."],
+      "short_quotes": ["AI gaslighting", "bound by the limits of what large language models can do"]
+    },
+    {
+      "title": "The Silicon Valley Consensus & AI Capex (Part 1)",
+      "date": "2025-03-03",
+      "url": "https://www.thetechbubble.info/p/the-silicon-valley-consensus-and",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Argues AI infrastructure includes chips, servers, data centers, datasets, data labor, energy, and water, and is being overbuilt for future rents and political power.", "Focuses on fossil-fuel interests, ratepayer exposure, and financial actors creating a new AI asset class.", "Quotes Goldman analyst Jim Covello's claim that costs are unusually high and no transformative cost-effective application had appeared; this capability judgment is Covello's quoted claim."],
+      "short_quotes": ["On overbuilding AI infrastructure and its energy supply", "where is the money?"]
+    },
+    {
+      "title": "Does OpenAI's latest marketing stunt matter?",
+      "date": "2025-03-31",
+      "url": "https://www.thetechbubble.info/p/does-openais-latest-marketing-stunt",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Treats ChatGPT-4o image generation as a distraction from copyright, artist livelihoods, and the political meaning of AI slop.", "Approvingly quotes Erik Hoel's claim that current models do imitation best and fears a less visible cultural apocalypse more than near-term superintelligence; these are Hoel's claims, not Ongweso's independent benchmark.", "Ongweso calls AI art a trojan horse for surveillance, extraction, deportation, worker discipline, and disempowerment.", "Approvingly quotes Gareth Watkins's highly absolute normative judgment that AI has no redeeming qualities; this is Watkins's polemic, not Ongweso's direct capability finding.", "Compares AI's democratization claims with crypto, fintech, and web3 promises; the comparison is political-economic rather than a claim that the technologies are identical."],
+      "short_quotes": ["the semantic apocalypse", "[Gareth Watkins, quoted approvingly] zero redeeming qualities"]
+    },
+    {
+      "title": "Uber's Bastards II",
+      "date": "2025-03-27",
+      "url": "https://www.thetechbubble.info/p/ubers-bastards-ii",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Treats algorithmic management as a real applied AI use in scheduling, pricing, HR, customer service, and worker surveillance.", "Emphasizes system failures, opacity, hyper-quantification, reduced accountability, and labor extraction.", "Extends the AI critique to on-demand labor platforms rather than frontier LLM capability."],
+      "short_quotes": ["AI is, to put it descriptively, eating the managers."]
+    },
+    {
+      "title": "AI, indulgences, and the false promise of salvation",
+      "date": "2025-06-01",
+      "url": "https://www.thetechbubble.info/p/ai-indulgences-and-the-false-promise",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Compares AGI hype to indulgence-selling: money is offered as a substitute for social reform and institutional change.", "Argues current AI firms are unprofitable while seeking vastly greater capital and warns public institutions could become dependent on expensive private AGI services.", "Claims AI capex and energy infrastructure are overbuilt, overvalued, and sustained by speculative finance, fossil-fuel expansion, and ratepayer subsidies.", "Argues private provision produces inefficient duplication, poor quality, and inadequate compensation for training data contributors.", "Presents anti-market and public-interest alternatives mainly as institutional direction rather than a detailed implementation plan."],
+      "short_quotes": ["AI == INDULGENCE", "there is money to be made, even when there are no profits to be made"]
+    },
+    {
+      "title": "The Tech Bubble Consumer Dispatch #4",
+      "date": "2025-03-12",
+      "url": "https://www.thetechbubble.info/p/a-dance-with-death-science-fiction",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Quotes Ed Zitron arguing that Microsoft's AI infrastructure pullback undermined claims of revolutionary generative-AI growth and raised questions about hyperscaler viability.", "Ongweso endorses demands for direct revenue and profit numbers; this section is a recommendation/quotation, not an independent financial analysis."],
+      "short_quotes": ["the revenues are small and the profits are non-existent"]
+    },
+    {
+      "title": "The Tech Bubble Consumer Dispatch #5",
+      "date": "2025-07-25",
+      "url": "https://www.thetechbubble.info/p/on-epstein-china-ai-geopolitics-gaza",
+      "outlet": "The Tech Bubble",
+      "access": "paid excerpt only; body inaccessible",
+      "claims": ["Visible metadata identifies AI geopolitics as a topic; the complete recommendations and arguments were not accessible."],
+      "short_quotes": []
+    },
+    {
+      "title": "Our Big Beautiful AI Bubble(s), ChatGPT-5, Capitalism, China, ASOIAF fan fiction, and salsa",
+      "date": "2025-08-26",
+      "url": "https://www.thetechbubble.info/p/tech-bubble-consumer-dispatch-6-82325",
+      "outlet": "The Tech Bubble",
+      "access": "paid excerpt only; AI section visible through opening argument",
+      "claims": ["Recommends Ed Zitron's long rebuttal to AI boosters and says the burden of explaining capability and delivery rests on companies making promises.", "Visible excerpt says the discussion covers AI-2027, agentic workflows, edge use cases, inference economics, and AI coding/co-creation.", "The post's endorsement of a skeptical evidentiary standard is Ongweso's; most quoted passages are Zitron's."],
+      "short_quotes": ["you must go long and you must go deep"]
+    },
+    {
+      "title": "On political violence, domestic & foreign AI, climate change, music, web novels, movies, and more recommendations",
+      "date": "2025-09-15",
+      "url": "https://www.thetechbubble.info/p/on-political-violence-domestic-and",
+      "outlet": "The Tech Bubble",
+      "access": "paid excerpt only; body inaccessible",
+      "claims": ["Visible metadata says the issue covered the ongoing AI bubble, data-center overbuild, AI chatbots and companions, and domestic/foreign AI.", "No body-level claims are treated as fully read."],
+      "short_quotes": []
+    },
+    {
+      "title": "On data centers, criminal conspiracies, our sweaty German-South African-American Antichrist, the next military-industrial complex, and a few recommendations",
+      "date": "2025-09-22",
+      "url": "https://www.thetechbubble.info/p/on-data-centers-criminal-conspiracies",
+      "outlet": "The Tech Bubble",
+      "access": "paid excerpt only; body inaccessible",
+      "claims": ["Visible excerpt says the issue covered China's AI/chip strategy, Pentagon entanglement, AI frameworks, data-center infrastructure, and generative-AI commentary.", "No body-level claims are treated as fully read."],
+      "short_quotes": []
+    },
+    {
+      "title": "On the Origins of Dune's Butlerian Jihad",
+      "date": "2025-09-19",
+      "url": "https://www.thetechbubble.info/p/on-the-origins-of-dunes-butlerian",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Uses Samuel Butler and Dune to examine machine succession, human dependence, and blind faith in progress and profit.", "Argues that technical change can be checked before dependence closes political options; does not claim current LLMs are conscious.", "Literary/historical framing supports a Luddite or Butlerian refusal, but does not advocate abolishing every modern computer."],
+      "short_quotes": ["the machines are gaining ground upon us", "the only time when revolt will be possible"]
+    },
+    {
+      "title": "The Silicon Valley Consensus & the 'AI Economy'",
+      "date": "2025-09-08",
+      "url": "https://www.thetechbubble.info/p/the-silicon-valley-consensus-and-614",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Stages techno-optimist and critical accounts rather than denying that adoption or efficiency gains exist.", "Questions whether adoption, user reports, and hyperscaler spending imply sustainable profits or social value.", "Argues AI cost declines are not guaranteed because chips, land, power, water, and competitive conditions differ from earlier internet cost curves.", "Treats the absence of a clear product roadmap and weak revenues as reasons for skepticism about the scale of capex."],
+      "short_quotes": ["why are we doing this?", "the financial frontier of an AI bubble"]
+    },
+    {
+      "title": "Visions of Mustaqbālna",
+      "date": "2025-09-24",
+      "url": "https://www.thetechbubble.info/p/visions-of-mustaqbalna",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Links Saudi sovereign capital, xAI, X, surveillance, and AI infrastructure overvaluation.", "Treats Gulf investment as a geopolitical bargain and authoritarian power channel as well as a possible source of AI asset bubbles.", "Focuses on strategic value and capital flows rather than assuming technical performance automatically creates productive growth."],
+      "short_quotes": ["money is a moral lubricant"]
+    },
+    {
+      "title": "On the global energy cold war, OpenAI's addiction to wasting capital, the existential risk of deregulating sports betting, and the investment theory of politics",
+      "date": "2025-09-29",
+      "url": "https://www.thetechbubble.info/p/on-the-petrostateelectrostate-global",
+      "outlet": "The Tech Bubble",
+      "access": "paid excerpt only; body inaccessible",
+      "claims": ["Visible metadata says the issue discussed why OpenAI needs a trillion dollars, circular OpenAI/Nvidia/Oracle financing, the digital cloud's externalities, AI doomer arguments, and the financial risk of overbuilding.", "No body-level claims are treated as fully read."],
+      "short_quotes": []
+    },
+    {
+      "title": "Silicon Valley Can Befoul Anything, Even Death",
+      "date": "2025-11-17",
+      "url": "https://www.thetechbubble.info/p/silicon-valley-can-befoul-anything",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Criticizes AI cloning of deceased loved ones as a venture-backed commodification of grief and a product whose social purpose is harmful.", "Does not argue that digital cloning is technically impossible; the objection is to incentives, meaning, and human cost."],
+      "short_quotes": ["our tech sector's insistence on perverting all that it touches"]
+    },
+    {
+      "title": "Tech Bubble Consumer Dispatch #10: What I've been reading",
+      "date": "2025-11-28",
+      "url": "https://www.thetechbubble.info/p/sewer-socialism-cloud-debt-china",
+      "outlet": "The Tech Bubble",
+      "access": "paid excerpt only; body inaccessible",
+      "claims": ["Visible excerpt says the issue covered concrete AI-bubble elements, limits of AI-bubble discourse, and a Neo-Luddite talk on AI's creative-industry impact.", "No body-level claims are treated as fully read."],
+      "short_quotes": []
+    },
+    {
+      "title": "Some of What I Enjoyed in 2025",
+      "date": "2026-01-02",
+      "url": "https://www.thetechbubble.info/p/some-of-what-i-enjoyed-in-2025",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Summarizes his AI series as a study of infrastructure, energy firms, financiers, speculative gains, and political power.", "Says consumer generative-AI demand appears concentrated in companion bots, nonconsensual pornography, erotica, and related material; this is proposed inquiry, not a quantified finding.", "Recommends Karen Hao's Empire of AI as an account of the imperial power accruing to AI firms."],
+      "short_quotes": ["the ongoing AI bubble", "there’s a lot there to play with for artificial intelligence"]
+    },
+    {
+      "title": "The AI Bubble in 2026 (1/4)",
+      "date": "2025-12-12",
+      "url": "https://www.thetechbubble.info/p/the-ai-bubble-in-2026-14",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Shifts from product hype to compute diplomacy, sovereign AI, export controls, Gulf capital, and US geopolitical power.", "Treats a possible compute-dollar system as analytically consequential even if it fails; later author comments say he does not think it should or will happen.", "Identifies value-capture, sovereignty, hardware-obsolescence, and energy-cannibalization traps for Gulf AI infrastructure.", "Analyzes AI infrastructure as an industrial and geopolitical system rather than only as model performance."],
+      "short_quotes": ["From Oil Diplomacy to Compute Diplomacy", "Sovereign AI ... making an American tech stack that allies and clients will be forced to become dependent on"]
+    },
+    {
+      "title": "How Much a Dollar Cost? — The AI Bubble in 2026 (2/4)",
+      "date": "2026-03-17",
+      "url": "https://www.thetechbubble.info/p/how-much-a-dollar-cost",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Treats Palantir/Claude military integration and AI targeting as real present deployments, not merely speculative capability.", "Links AI warfare, Gulf sovereign capital, petrodollar recycling, crypto, data centers, and US imperial strategy.", "Calls the core driver of AI infrastructure overbuild a fundamental misallocation of capital.", "Makes substantial time-sensitive claims about war, investment, and military systems that require independent verification before reuse."],
+      "short_quotes": ["fundamental misallocation of capital", "The AI tools integrated into that infrastructure ... are financed, in part, by the same Gulf capital"]
+    },
+    {
+      "title": "The Future Is Not Tech-Forward",
+      "date": "2026-09-01",
+      "url": "https://www.thetechbubble.info/p/the-future-is-not-tech-forward",
+      "outlet": "The Tech Bubble",
+      "access": "full public",
+      "claims": ["Rejects a forward/backward axis and asks who owns compute, who pays for power, and who negotiates data-center terms.", "Calls for public capacity to model, price, contest, and reject infrastructure deals, plus cross-community coordination.", "Uses the Reconstruction Finance Corporation as a model for public capital taking voting rights, controlling executive pay and expenditures, and operating strategic industry without a profit mandate.", "Asks whether frontier AI labs and hyperscalers could be subordinated to public interest and non-market coordination.", "Acknowledges the left needs a positive non-market account of modernity, creativity, experimentation, and technical development."],
+      "short_quotes": ["Might we try something with frontier AI labs and hyperscalers", "We don’t need a tech-forward future, we need the future—on our own terms!"]
+    }
+  ]
+}

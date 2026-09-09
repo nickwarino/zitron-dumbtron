@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/philosophysux/status/1790770026124886330",
+    "id": "1790770026124886330",
+    "text": "Philosophy will sink into eternal obscurity unless it can reacquaint itself with its fundamental power (making statements like this)",
+    "raw_text": {
+      "text": "Philosophy will sink into eternal obscurity unless it can reacquaint itself with its fundamental power (making statements like this) https://t.co/4GbMmtwjaF",
+      "display_text_range": [
+        0,
+        132
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            133,
+            156
+          ],
+          "id": "1790770022551359488",
+          "display": "pic.x.com/4GbMmtwjaF",
+          "original": "https://t.co/4GbMmtwjaF",
+          "replacement": "https://x.com/philosophysux/status/1790770026124886330/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "philosophysux",
+      "url": "https://x.com/philosophysux",
+      "id": "2800706539",
+      "followers": 9999,
+      "following": 566,
+      "likes": 54849,
+      "media_count": 2779,
+      "name": "Judith Butler Bible Thumper",
+      "description": "forgive my abstractions..",
+      "raw_description": {
+        "text": "forgive my abstractions..",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2800706539/1552971718",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1778872930564247553/bmx9jaFA_200x200.jpg",
+      "joined": "Tue Sep 09 22:40:58 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://letterboxd.com/panoptishawn/",
+        "display_url": "letterboxd.com/panoptishawn/"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 182,
+    "likes": 3098,
+    "bookmarks": 468,
+    "quotes": 37,
+    "created_at": "Wed May 15 15:43:39 +0000 2024",
+    "created_timestamp": 1715787819,
+    "possibly_sensitive": false,
+    "views": 120208,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1790770022551359488",
+          "url": "https://pbs.twimg.com/media/GNoX2PyXkAAi3a1.jpg?name=orig",
+          "width": 941,
+          "height": 935
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1790770022551359488",
+          "url": "https://pbs.twimg.com/media/GNoX2PyXkAAi3a1.jpg?name=orig",
+          "width": 941,
+          "height": 935
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1791244929244512663"
+}

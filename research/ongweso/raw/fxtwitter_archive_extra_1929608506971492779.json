@@ -1,0 +1,102 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/nikhil_palsingh/status/1929607097068802428",
+    "id": "1929607097068802428",
+    "text": "This piece by @AvaKofman on Yarvin is brilliant and reading it will save you from wasting a lot of time reading Yarvin: https://www.newyorker.com/magazine/2025/06/09/curtis-yarvin-profile",
+    "raw_text": {
+      "text": "This piece by @AvaKofman on Yarvin is brilliant and reading it will save you from wasting a lot of time reading Yarvin: https://t.co/saUiDHGFJ9",
+      "display_text_range": [
+        0,
+        143
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            14,
+            24
+          ],
+          "original": "AvaKofman",
+          "id": "309197522"
+        },
+        {
+          "type": "url",
+          "indices": [
+            120,
+            143
+          ],
+          "original": "https://t.co/saUiDHGFJ9",
+          "replacement": "https://www.newyorker.com/magazine/2025/06/09/curtis-yarvin-profile",
+          "display": "newyorker.com/magazine/2025/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "nikhil_palsingh",
+      "url": "https://x.com/nikhil_palsingh",
+      "id": "395283583",
+      "followers": 25247,
+      "following": 4628,
+      "likes": 99237,
+      "media_count": 1430,
+      "name": "Nikhil Pal Singh",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/395283583/1624640650",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1930686191952629760/RjjMP1Zn_200x200.jpg",
+      "joined": "Fri Oct 21 12:38:54 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 9,
+    "likes": 24,
+    "bookmarks": 10,
+    "quotes": 1,
+    "created_at": "Mon Jun 02 18:32:36 +0000 2025",
+    "created_timestamp": 1748889156,
+    "possibly_sensitive": false,
+    "views": 3948,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.newyorker.com/magazine/2025/06/09/curtis-yarvin-profile",
+      "title": "Curtis Yarvin’s Plot Against America",
+      "description": "The reactionary blogger’s call for a monarch to rule the country once seemed like a joke. Now the right is ready to bend the knee.",
+      "domain": "www.newyorker.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2097461730708176897/Ic5xsRWo?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1929608506971492779"
+}

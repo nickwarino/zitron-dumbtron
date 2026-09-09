@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DeeperThrill/status/1795536941082984547",
+    "id": "1795536941082984547",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/i7y6Rmrodm",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1795536932815945728",
+          "display": "pic.x.com/i7y6Rmrodm",
+          "original": "https://t.co/i7y6Rmrodm",
+          "replacement": "https://x.com/DeeperThrill/status/1795536941082984547/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DeeperThrill",
+      "url": "https://x.com/DeeperThrill",
+      "id": "2252943488",
+      "followers": 37159,
+      "following": 5920,
+      "likes": 558377,
+      "media_count": 9373,
+      "name": "Deep Thrill",
+      "description": "🤖 Entrepreneur. Healthcare AI. Biomedical Engineer PhD. Futurist. Optimist. Unvaxxed. 39 yo.",
+      "raw_description": {
+        "text": "🤖 Entrepreneur. Healthcare AI. Biomedical Engineer PhD. Futurist. Optimist. Unvaxxed. 39 yo.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2252943488/1648402073",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2083998412484009984/2o2RuLb0_200x200.jpg",
+      "joined": "Thu Dec 19 04:06:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://t.me/deepthrill",
+        "display_url": "t.me/deepthrill"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 32,
+    "retweets": 434,
+    "likes": 4052,
+    "bookmarks": 910,
+    "quotes": 53,
+    "created_at": "Tue May 28 19:25:40 +0000 2024",
+    "created_timestamp": 1716924340,
+    "possibly_sensitive": false,
+    "views": 247458,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1795536932815945728",
+          "url": "https://pbs.twimg.com/media/GOsHU8WWwAAKYYk.jpg?name=orig",
+          "width": 776,
+          "height": 1611
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1795536932815945728",
+          "url": "https://pbs.twimg.com/media/GOsHU8WWwAAKYYk.jpg?name=orig",
+          "width": 776,
+          "height": 1611
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1795877339907174575"
+}

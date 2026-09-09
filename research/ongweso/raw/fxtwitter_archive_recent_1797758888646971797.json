@@ -1,0 +1,135 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/matthewstoller/status/1797631399278923992",
+    "id": "1797631399278923992",
+    "text": "The new issue of the American Prospect is designed to annoy the Federal Reserve with all their dumb models on inflation. @ddayen and @owenslindsay1 write about how pricing *really* works. Like in reality, not macro-economist fantasy-land. https://prospect.org/economy/2024-06-03-age-of-recoupment/",
+    "raw_text": {
+      "text": "The new issue of the American Prospect is designed to annoy the Federal Reserve with all their dumb models on inflation. @ddayen and @owenslindsay1 write about how pricing *really* works. Like in reality, not macro-economist fantasy-land. https://t.co/AkqghzzC6a",
+      "display_text_range": [
+        0,
+        262
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            121,
+            128
+          ],
+          "original": "ddayen",
+          "id": "7864222"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            133,
+            147
+          ],
+          "original": "owenslindsay1",
+          "id": "2815373552"
+        },
+        {
+          "type": "url",
+          "indices": [
+            239,
+            262
+          ],
+          "original": "https://t.co/AkqghzzC6a",
+          "replacement": "https://prospect.org/economy/2024-06-03-age-of-recoupment/",
+          "display": "prospect.org/economy/2024-0…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "matthewstoller",
+      "url": "https://x.com/matthewstoller",
+      "id": "2030711",
+      "followers": 163824,
+      "following": 2596,
+      "likes": 9777,
+      "media_count": 7432,
+      "name": "Matt Stoller",
+      "description": "Opinions my own\n\nWriter for BIG: https://www.thebignewsletter.com/\nCo-host, Organized Money: https://www.organizedmoney.fm/\nResearcher at AELP",
+      "raw_description": {
+        "text": "Opinions my own\n\nWriter for BIG: https://t.co/8QDW3bGtIv\nCo-host, Organized Money: https://t.co/nyRbG31qns\nResearcher at AELP",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              33,
+              56
+            ],
+            "original": "https://t.co/8QDW3bGtIv",
+            "replacement": "https://www.thebignewsletter.com/",
+            "display": "thebignewsletter.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              83,
+              106
+            ],
+            "original": "https://t.co/nyRbG31qns",
+            "replacement": "https://www.organizedmoney.fm/",
+            "display": "organizedmoney.fm"
+          }
+        ]
+      },
+      "location": "Washington, DC",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1274443690480631809/tphZ0U99_200x200.jpg",
+      "joined": "Fri Mar 23 17:05:29 +0000 2007",
+      "protected": false,
+      "website": {
+        "url": "https://mattstoller.com",
+        "display_url": "mattstoller.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 43,
+    "likes": 147,
+    "bookmarks": 41,
+    "quotes": 2,
+    "created_at": "Mon Jun 03 14:08:18 +0000 2024",
+    "created_timestamp": 1717423698,
+    "possibly_sensitive": false,
+    "views": 24934,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://prospect.org/economy/2024-06-03-age-of-recoupment/",
+      "title": "The Age of Recoupment - The American Prospect",
+      "description": "How power, technology, and opportunity have come together to gouge consumers",
+      "domain": "prospect.org",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095164937232613376/e82vsFI2?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1797758888646971797"
+}

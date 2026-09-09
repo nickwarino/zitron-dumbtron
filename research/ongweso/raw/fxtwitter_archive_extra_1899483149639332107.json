@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/brian_callaci/status/1899468702778626304",
+    "id": "1899468702778626304",
+    "text": "You often see bogus arguments that privatization never happened because government spending has remained stable of the past 40 years. Nice short piece eviscerating that nonsense.  https://theconversation.com/trumps-doge-campaign-accelerates-50-year-trend-of-government-privatization-249439",
+    "raw_text": {
+      "text": "You often see bogus arguments that privatization never happened because government spending has remained stable of the past 40 years. Nice short piece eviscerating that nonsense.  https://t.co/vJjgBCyOpA",
+      "display_text_range": [
+        0,
+        203
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            180,
+            203
+          ],
+          "original": "https://t.co/vJjgBCyOpA",
+          "replacement": "https://theconversation.com/trumps-doge-campaign-accelerates-50-year-trend-of-government-privatization-249439",
+          "display": "theconversation.com/trumps-doge-ca…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "brian_callaci",
+      "url": "https://x.com/brian_callaci",
+      "id": "3396094085",
+      "followers": 6140,
+      "following": 989,
+      "likes": 45822,
+      "media_count": 1061,
+      "name": "Brian Callaci",
+      "description": "Economist | Union guy | Personal account | he/him",
+      "raw_description": {
+        "text": "Economist | Union guy | Personal account | he/him",
+        "facets": []
+      },
+      "location": "Peekskill, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/3396094085/1763845183",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1721916478104956928/TIHuyRDL_200x200.jpg",
+      "joined": "Thu Jul 30 20:45:34 +0000 2015",
+      "protected": false,
+      "website": {
+        "url": "http://www.briancallaci.com",
+        "display_url": "briancallaci.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 22,
+    "likes": 82,
+    "bookmarks": 20,
+    "quotes": 0,
+    "created_at": "Tue Mar 11 14:33:23 +0000 2025",
+    "created_timestamp": 1741703603,
+    "possibly_sensitive": false,
+    "views": 4648,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://theconversation.com/trumps-doge-campaign-accelerates-50-year-trend-of-government-privatization-249439",
+      "title": "Trump’s DOGE campaign accelerates 50-year trend of government privatization",
+      "description": "The president’s executive orders are part of a decades-long trend of shrinking government’s role while expanding private sector control over public services.",
+      "domain": "theconversation.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096864446664658947/zlh9XORw?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1899483149639332107"
+}

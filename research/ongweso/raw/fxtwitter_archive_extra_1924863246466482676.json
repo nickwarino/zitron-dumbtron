@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Bernstein/status/1924844205785903521",
+    "id": "1924844205785903521",
+    "text": "My father was a Nazi hunter, until he was killed in the Lockerbie bombing, when I was four. Now, a man will stand trial for the crime. What does it mean, after nearly forty years, to seek justice for the crimes of history? My new cover story for @NYTmag: https://www.nytimes.com/2025/05/20/magazine/lockerbie-bombing-justice-father.html",
+    "raw_text": {
+      "text": "My father was a Nazi hunter, until he was killed in the Lockerbie bombing, when I was four. Now, a man will stand trial for the crime. What does it mean, after nearly forty years, to seek justice for the crimes of history? My new cover story for @NYTmag: https://t.co/9eqtzUqdTA",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            246,
+            253
+          ],
+          "original": "NYTmag",
+          "id": "16929600"
+        },
+        {
+          "type": "url",
+          "indices": [
+            255,
+            278
+          ],
+          "original": "https://t.co/9eqtzUqdTA",
+          "replacement": "https://www.nytimes.com/2025/05/20/magazine/lockerbie-bombing-justice-father.html",
+          "display": "nytimes.com/2025/05/20/mag…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Bernstein",
+      "url": "https://x.com/Bernstein",
+      "id": "18121069",
+      "followers": 38851,
+      "following": 3453,
+      "likes": 44486,
+      "media_count": 583,
+      "name": "Joe Bernstein",
+      "description": "reporter\njoseph.bernstein@nytimes.com",
+      "raw_description": {
+        "text": "reporter\njoseph.bernstein@nytimes.com",
+        "facets": []
+      },
+      "location": "New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/18121069/1726775321",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2090850529073315840/KH0ODRIO_200x200.jpg",
+      "joined": "Sun Dec 14 19:25:19 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.nytimes.com/by/joseph-bernstein",
+        "display_url": "nytimes.com/by/joseph-bern…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 84,
+    "retweets": 342,
+    "likes": 1755,
+    "bookmarks": 775,
+    "quotes": 28,
+    "created_at": "Tue May 20 15:06:35 +0000 2025",
+    "created_timestamp": 1747753595,
+    "possibly_sensitive": false,
+    "views": 529567,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.nytimes.com/2025/05/20/magazine/lockerbie-bombing-justice-father.html",
+      "title": "My Father Prosecuted History’s Crimes. Then He Died in One. (Published 2025)",
+      "description": "He was a Nazi hunter — and was killed in the Lockerbie bombing. What does it mean to seek justice for his death?",
+      "domain": "www.nytimes.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096497524106301442/o62168Oy?format=jpg&name=800x419",
+        "alt": ""
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1924863246466482676"
+}

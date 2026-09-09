@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sreekyshooter/status/1796295802601504962",
+    "id": "1796295802601504962",
+    "text": "Trump",
+    "raw_text": {
+      "text": "Trump https://t.co/vrh2RBu5pS",
+      "display_text_range": [
+        0,
+        5
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            6,
+            29
+          ],
+          "id": "1796295739540185088",
+          "display": "pic.x.com/vrh2RBu5pS",
+          "original": "https://t.co/vrh2RBu5pS",
+          "replacement": "https://x.com/sreekyshooter/status/1796295802601504962/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sreekyshooter",
+      "url": "https://x.com/sreekyshooter",
+      "id": "1506139898",
+      "followers": 43653,
+      "following": 655,
+      "likes": 48600,
+      "media_count": 6790,
+      "name": "sreeky",
+      "description": "here for a bad time. taking photos during the good times (IG: shotsbysreekar).",
+      "raw_description": {
+        "text": "here for a bad time. taking photos during the good times (IG: shotsbysreekar).",
+        "facets": []
+      },
+      "location": "Chicago",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1506139898/1682043008",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1649233982016614400/QVRtcEm1_200x200.jpg",
+      "joined": "Tue Jun 11 19:37:58 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://shotsbysreekar.com",
+        "display_url": "shotsbysreekar.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 43,
+    "retweets": 4526,
+    "likes": 55697,
+    "bookmarks": 1782,
+    "quotes": 95,
+    "created_at": "Thu May 30 21:41:07 +0000 2024",
+    "created_timestamp": 1717105267,
+    "possibly_sensitive": false,
+    "views": 2562062,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1796295739540185088",
+          "url": "https://pbs.twimg.com/media/GO25dTrXIAAmXVq.jpg?name=orig",
+          "width": 1200,
+          "height": 1200
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1796295739540185088",
+          "url": "https://pbs.twimg.com/media/GO25dTrXIAAmXVq.jpg?name=orig",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1796589483221197004"
+}

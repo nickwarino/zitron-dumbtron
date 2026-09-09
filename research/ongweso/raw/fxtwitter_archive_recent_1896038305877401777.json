@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/blewmarine/status/1895549342553161891",
+    "id": "1895549342553161891",
+    "text": "watching instagram stories off a strangers phone on public transport",
+    "raw_text": {
+      "text": "watching instagram stories off a strangers phone on public transport https://t.co/kFYWpfFhVS",
+      "display_text_range": [
+        0,
+        68
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            69,
+            92
+          ],
+          "id": "1895549339042304000",
+          "display": "pic.x.com/kFYWpfFhVS",
+          "original": "https://t.co/kFYWpfFhVS",
+          "replacement": "https://x.com/blewmarine/status/1895549342553161891/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "blewmarine",
+      "url": "https://x.com/blewmarine",
+      "id": "1514798608343711744",
+      "followers": 3480,
+      "following": 846,
+      "likes": 16624,
+      "media_count": 142,
+      "name": "vivian",
+      "description": "long live the new flesh",
+      "raw_description": {
+        "text": "long live the new flesh",
+        "facets": []
+      },
+      "location": "Montréal, Québec",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1514798608343711744/1747678937",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2019541797777600513/aTK3vJn8_200x200.jpg",
+      "joined": "Fri Apr 15 02:52:01 +0000 2022",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 44,
+    "retweets": 7610,
+    "likes": 145207,
+    "bookmarks": 2887,
+    "quotes": 257,
+    "created_at": "Fri Feb 28 18:59:15 +0000 2025",
+    "created_timestamp": 1740769155,
+    "possibly_sensitive": false,
+    "views": 1973339,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1895549339042304000",
+          "url": "https://pbs.twimg.com/media/Gk5YFK_X0AARBTk.jpg?name=orig",
+          "width": 1084,
+          "height": 676
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1895549339042304000",
+          "url": "https://pbs.twimg.com/media/Gk5YFK_X0AARBTk.jpg?name=orig",
+          "width": 1084,
+          "height": 676
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1896038305877401777"
+}

@@ -1,0 +1,114 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MadMenQts/status/2013208103848730746",
+    "id": "2013208103848730746",
+    "text": "#MLKDay",
+    "raw_text": {
+      "text": "#MLKDay https://t.co/CYyWBc64ez",
+      "display_text_range": [
+        0,
+        7
+      ],
+      "facets": [
+        {
+          "type": "hashtag",
+          "indices": [
+            0,
+            7
+          ],
+          "original": "MLKDay"
+        },
+        {
+          "type": "media",
+          "indices": [
+            8,
+            31
+          ],
+          "id": "2013208100124102656",
+          "display": "pic.x.com/CYyWBc64ez",
+          "original": "https://t.co/CYyWBc64ez",
+          "replacement": "https://x.com/MadMenQts/status/2013208103848730746/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "MadMenQts",
+      "url": "https://x.com/MadMenQts",
+      "id": "2541819282",
+      "followers": 137621,
+      "following": 1031,
+      "likes": 71995,
+      "media_count": 8946,
+      "name": "Mad Men Quotes",
+      "description": "Mad Men Bon Mots / The best moments from #MadMen, fan-curated. \"Listen to me, I have a life, and it only goes in one direction—forward.\"",
+      "raw_description": {
+        "text": "Mad Men Bon Mots / The best moments from #MadMen, fan-curated. \"Listen to me, I have a life, and it only goes in one direction—forward.\"",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2541819282/1401729759",
+      "avatar_url": "https://pbs.twimg.com/profile_images/581458024465719297/p2HRJJYn_200x200.jpg",
+      "joined": "Mon Jun 02 16:57:12 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://www.instagram.com/madmenqts/",
+        "display_url": "instagram.com/madmenqts/"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 347,
+    "likes": 8346,
+    "bookmarks": 426,
+    "quotes": 12,
+    "created_at": "Mon Jan 19 11:13:10 +0000 2026",
+    "created_timestamp": 1768821190,
+    "possibly_sensitive": false,
+    "views": 221523,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2013208100124102656",
+          "url": "https://pbs.twimg.com/media/G_BaGcLWEAAn9a6.jpg?name=orig",
+          "width": 2048,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2013208100124102656",
+          "url": "https://pbs.twimg.com/media/G_BaGcLWEAAn9a6.jpg?name=orig",
+          "width": 2048,
+          "height": 2048
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2013301763080585673"
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/idreesali114/status/1931884116426862970",
+    "id": "1931884116426862970",
+    "text": "A man waves a flag as smoke and flames rise from a burning vehicle during a protest against federal immigration sweeps, in downtown Los Angeles, California, U.S. June 8, 2025. REUTERS/David Swanson",
+    "raw_text": {
+      "text": "A man waves a flag as smoke and flames rise from a burning vehicle during a protest against federal immigration sweeps, in downtown Los Angeles, California, U.S. June 8, 2025. REUTERS/David Swanson https://t.co/MsS6LvO1EP",
+      "display_text_range": [
+        0,
+        197
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            198,
+            221
+          ],
+          "id": "1931884113574670336",
+          "display": "pic.x.com/MsS6LvO1EP",
+          "original": "https://t.co/MsS6LvO1EP",
+          "replacement": "https://x.com/idreesali114/status/1931884116426862970/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "idreesali114",
+      "url": "https://x.com/idreesali114",
+      "id": "268636316",
+      "followers": 71136,
+      "following": 4268,
+      "likes": 26777,
+      "media_count": 2435,
+      "name": "Idrees Ali",
+      "description": "@Reuters National Security Correspondent covering the Pentagon. Reach me on signal at idreesali1141.43",
+      "raw_description": {
+        "text": "@Reuters National Security Correspondent covering the Pentagon. Reach me on signal at idreesali1141.43",
+        "facets": []
+      },
+      "location": "Washington D.C. via Karachi",
+      "banner_url": "https://pbs.twimg.com/profile_banners/268636316/1497143088",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2006347748941922304/t-RoKWeW_200x200.jpg",
+      "joined": "Sat Mar 19 04:57:55 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://www.reuters.com/authors/idrees-ali/",
+        "display_url": "reuters.com/authors/idrees…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 262,
+    "retweets": 7129,
+    "likes": 49921,
+    "bookmarks": 2427,
+    "quotes": 370,
+    "created_at": "Mon Jun 09 01:20:40 +0000 2025",
+    "created_timestamp": 1749432040,
+    "possibly_sensitive": false,
+    "views": 1538017,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1931884113574670336",
+          "url": "https://pbs.twimg.com/media/Gs9uXaDWsAAa-Dp.jpg?name=orig",
+          "width": 1290,
+          "height": 855
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1931884113574670336",
+          "url": "https://pbs.twimg.com/media/Gs9uXaDWsAAa-Dp.jpg?name=orig",
+          "width": 1290,
+          "height": 855
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1931902933513212118"
+}

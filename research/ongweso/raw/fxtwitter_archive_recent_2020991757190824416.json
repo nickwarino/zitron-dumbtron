@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ErrorTheorist/status/2020922907711738060",
+    "id": "2020922907711738060",
+    "text": "Read this to see the future",
+    "raw_text": {
+      "text": "Read this to see the future https://t.co/555UKYUoms",
+      "display_text_range": [
+        0,
+        27
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            28,
+            51
+          ],
+          "id": "2020922901407391744",
+          "display": "pic.x.com/555UKYUoms",
+          "original": "https://t.co/555UKYUoms",
+          "replacement": "https://x.com/ErrorTheorist/status/2020922907711738060/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ErrorTheorist",
+      "url": "https://x.com/ErrorTheorist",
+      "id": "519591373",
+      "followers": 7991,
+      "following": 657,
+      "likes": 5473,
+      "media_count": 1486,
+      "name": "John",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/519591373/1770607050",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1075845128848330752/MlXaoHrQ_200x200.jpg",
+      "joined": "Fri Mar 09 15:52:14 +0000 2012",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 10,
+    "retweets": 166,
+    "likes": 1805,
+    "bookmarks": 971,
+    "quotes": 20,
+    "created_at": "Mon Feb 09 18:09:02 +0000 2026",
+    "created_timestamp": 1770660542,
+    "possibly_sensitive": false,
+    "views": 69234,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2020922901407391744",
+          "url": "https://pbs.twimg.com/media/HAvCq-jW4AArW1Z.jpg?name=orig",
+          "width": 452,
+          "height": 678
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2020922901407391744",
+          "url": "https://pbs.twimg.com/media/HAvCq-jW4AArW1Z.jpg?name=orig",
+          "width": 452,
+          "height": 678
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2020991757190824416"
+}

@@ -1,0 +1,83 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TheStalwart/status/2029919547885560312",
+    "id": "2029919547885560312",
+    "text": "Really brutal assessment \n\n\"...this is about a labor market that is so soft that it cannot withstand a strike of -31k physicians in health care, because no one else is hiring.\" -- @fcastofthemonth on the jobs report",
+    "raw_text": {
+      "text": "Really brutal assessment \n\n\"...this is about a labor market that is so soft that it cannot withstand a strike of -31k physicians in health care, because no one else is hiring.\" -- @fcastofthemonth on the jobs report",
+      "display_text_range": [
+        0,
+        215
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            180,
+            196
+          ],
+          "original": "fcastofthemonth",
+          "id": "1139479326607286272"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "TheStalwart",
+      "url": "https://x.com/TheStalwart",
+      "id": "14096763",
+      "followers": 448286,
+      "following": 7119,
+      "likes": 324795,
+      "media_count": 34712,
+      "name": "Joe Weisenthal",
+      "description": "One half of Bloomberg's Odd Lots Podcast. One quarter of Light Sweet Crude.",
+      "raw_description": {
+        "text": "One half of Bloomberg's Odd Lots Podcast. One quarter of Light Sweet Crude.",
+        "facets": []
+      },
+      "location": "New York City",
+      "banner_url": "https://pbs.twimg.com/profile_banners/14096763/1495849810",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2066048089908199424/0iHOXOcE_200x200.jpg",
+      "joined": "Fri Mar 07 19:37:09 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.bloomberg.com/account/newsletters/odd-lots",
+        "display_url": "bloomberg.com/account/newsle…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 17,
+    "retweets": 274,
+    "likes": 2900,
+    "bookmarks": 246,
+    "quotes": 16,
+    "created_at": "Fri Mar 06 13:58:28 +0000 2026",
+    "created_timestamp": 1772805508,
+    "views": 192149,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2029992556197466539"
+}

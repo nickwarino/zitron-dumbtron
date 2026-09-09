@@ -1,0 +1,99 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1872408881940566387",
+    "id": "1872408881940566387",
+    "text": "@GuardianUS for my newsletter I wrote about a bad debate over AI skepticism sparked by Casey Newton https://thetechbubble.substack.com/p/the-phony-comforts-of-useful-idiots",
+    "raw_text": {
+      "text": "@GuardianUS for my newsletter I wrote about a bad debate over AI skepticism sparked by Casey Newton https://t.co/OUDvDgVqKi",
+      "display_text_range": [
+        12,
+        123
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            11
+          ],
+          "original": "GuardianUS",
+          "id": "16042794"
+        },
+        {
+          "type": "url",
+          "indices": [
+            100,
+            123
+          ],
+          "original": "https://t.co/OUDvDgVqKi",
+          "replacement": "https://thetechbubble.substack.com/p/the-phony-comforts-of-useful-idiots",
+          "display": "thetechbubble.substack.com/p/the-phony-co…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220242,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 4,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Thu Dec 26 22:27:19 +0000 2024",
+    "created_timestamp": 1735252039,
+    "possibly_sensitive": false,
+    "views": 613,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1872408745093022082",
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://thetechbubble.substack.com/p/the-phony-comforts-of-useful-idiots",
+      "title": "The phony comforts of useful idiots",
+      "description": "On Casey Newton and the shallowness of anti-skepticism.",
+      "domain": "www.thetechbubble.info",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096843601141760000/uroLohKF?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1872408881940566387"
+}

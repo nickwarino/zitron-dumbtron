@@ -1,0 +1,112 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sundaylongread/status/1797651985501737216",
+    "id": "1797651985501737216",
+    "text": "Three drug makers that control the insulin industry have made prices unaffordable. So how did we get there? This story by @bigblackjacobin & @athenasofides takes you through all of the reasons. @thebafflermag  https://thebaffler.com/after-the-fact/the-insulin-empire-ongweso-jr-sofides",
+    "raw_text": {
+      "text": "Three drug makers that control the insulin industry have made prices unaffordable. So how did we get there? This story by @bigblackjacobin &amp; @athenasofides takes you through all of the reasons. @thebafflermag  https://t.co/mWKwF86jer",
+      "display_text_range": [
+        0,
+        237
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            122,
+            138
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            145,
+            159
+          ],
+          "original": "athenasofides",
+          "id": "1710737818287304704"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            198,
+            212
+          ],
+          "original": "thebafflermag",
+          "id": "54619276"
+        },
+        {
+          "type": "url",
+          "indices": [
+            214,
+            237
+          ],
+          "original": "https://t.co/mWKwF86jer",
+          "replacement": "https://thebaffler.com/after-the-fact/the-insulin-empire-ongweso-jr-sofides",
+          "display": "thebaffler.com/after-the-fact…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sundaylongread",
+      "url": "https://x.com/sundaylongread",
+      "id": "2944922649",
+      "followers": 8764,
+      "following": 1096,
+      "likes": 1372,
+      "media_count": 832,
+      "name": "The Sunday Long Read",
+      "description": "The best longform journalism, every Sunday from @DVNJr & @JacobFeldman4. “A newsletter born of love.” — @AirMailWeekly. Since 2014. And: True Crime. The Lineup",
+      "raw_description": {
+        "text": "The best longform journalism, every Sunday from @DVNJr & @JacobFeldman4. “A newsletter born of love.” — @AirMailWeekly. Since 2014. And: True Crime. The Lineup",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2944922649/1521498993",
+      "avatar_url": "https://pbs.twimg.com/profile_images/976484512568881152/FYwcwrwR_200x200.jpg",
+      "joined": "Sat Dec 27 23:37:24 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "http://sundaylongread.com/subscribe/",
+        "display_url": "sundaylongread.com/subscribe/"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 8,
+    "likes": 12,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Mon Jun 03 15:30:06 +0000 2024",
+    "created_timestamp": 1717428606,
+    "possibly_sensitive": false,
+    "views": 4206,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1797660589604638962"
+}

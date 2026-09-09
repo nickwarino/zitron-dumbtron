@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/P_Remarks/status/2037180684482064538",
+    "id": "2037180684482064538",
+    "text": "Meta shareholders every 3 years",
+    "raw_text": {
+      "text": "Meta shareholders every 3 years https://t.co/TqtH5O1VfI",
+      "display_text_range": [
+        0,
+        31
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            32,
+            55
+          ],
+          "id": "2037180679012663297",
+          "display": "pic.x.com/TqtH5O1VfI",
+          "original": "https://t.co/TqtH5O1VfI",
+          "replacement": "https://x.com/P_Remarks/status/2037180684482064538/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "P_Remarks",
+      "url": "https://x.com/P_Remarks",
+      "id": "238667872",
+      "followers": 35027,
+      "following": 959,
+      "likes": 10786,
+      "media_count": 683,
+      "name": "Prepared Remarks",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2032335677615194114/9cXxfMz0_200x200.jpg",
+      "joined": "Sat Jan 15 18:50:11 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://preparedresearch.substack.com/",
+        "display_url": "preparedresearch.substack.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 28,
+    "retweets": 85,
+    "likes": 2564,
+    "bookmarks": 112,
+    "quotes": 6,
+    "created_at": "Thu Mar 26 14:51:38 +0000 2026",
+    "created_timestamp": 1774536698,
+    "possibly_sensitive": false,
+    "views": 140176,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2037180679012663297",
+          "url": "https://pbs.twimg.com/media/HEWFCLvWwAEksPt.jpg?name=orig",
+          "width": 733,
+          "height": 733
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2037180679012663297",
+          "url": "https://pbs.twimg.com/media/HEWFCLvWwAEksPt.jpg?name=orig",
+          "width": 733,
+          "height": 733
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2037216588508651947"
+}

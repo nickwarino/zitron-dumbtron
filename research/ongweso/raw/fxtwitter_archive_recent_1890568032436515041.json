@@ -1,0 +1,149 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1890568032436515041",
+    "id": "1890568032436515041",
+    "text": "@billburr come on our pod brother",
+    "raw_text": {
+      "text": "@billburr come on our pod brother",
+      "display_text_range": [
+        0,
+        33
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            9
+          ],
+          "original": "billburr",
+          "id": "156411211"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 1,
+    "likes": 4,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Sat Feb 15 01:05:18 +0000 2025",
+    "created_timestamp": 1739581518,
+    "views": 211,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "billburr",
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/TMZ/status/1890125262169272739",
+      "id": "1890125262169272739",
+      "text": "Bill Burr Says Billionaires Should Be Put Down Like Rabid Dogs   |  Click to read more 👇 http://www.tmz.me/KjFKPZK",
+      "raw_text": {
+        "text": "Bill Burr Says Billionaires Should Be Put Down Like Rabid Dogs   |  Click to read more 👇 https://t.co/kscjo2Mo1S",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              89,
+              112
+            ],
+            "original": "https://t.co/kscjo2Mo1S",
+            "replacement": "http://www.tmz.me/KjFKPZK",
+            "display": "tmz.me/KjFKPZK"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "TMZ",
+        "url": "https://x.com/TMZ",
+        "id": "16331010",
+        "followers": 8922913,
+        "following": 939,
+        "likes": 1564,
+        "media_count": 87622,
+        "name": "TMZ",
+        "description": "Breaking entertainment news as it happens ⚡️",
+        "raw_description": {
+          "text": "Breaking entertainment news as it happens ⚡️",
+          "facets": []
+        },
+        "location": "Los Angeles, CA",
+        "banner_url": "https://pbs.twimg.com/profile_banners/16331010/1763756000",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1984736147386613766/ZhO2bCxn_200x200.jpg",
+        "joined": "Wed Sep 17 15:50:22 +0000 2008",
+        "protected": false,
+        "website": {
+          "url": "http://www.TMZ.com",
+          "display_url": "TMZ.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "organization"
+        },
+        "avatar_color": null
+      },
+      "replies": 2415,
+      "retweets": 4068,
+      "likes": 50327,
+      "bookmarks": 1720,
+      "quotes": 2331,
+      "created_at": "Thu Feb 13 19:45:53 +0000 2025",
+      "created_timestamp": 1739475953,
+      "possibly_sensitive": false,
+      "views": 18068224,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "SocialFlow",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1890568032436515041"
+}

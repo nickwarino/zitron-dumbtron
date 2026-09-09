@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/car0linehaskins/status/2032457182797541525",
+    "id": "2032457182797541525",
+    "text": "NEW: Tons of recent news reports have mentioned the fact that Claude works inside war tech from Palantir to help the Pentagon select its targets.\n\nBut how does this actually work? What specifically is Claude doing vs not doing?\n\nI broke down everything we know. Link in reply.",
+    "raw_text": {
+      "text": "NEW: Tons of recent news reports have mentioned the fact that Claude works inside war tech from Palantir to help the Pentagon select its targets.\n\nBut how does this actually work? What specifically is Claude doing vs not doing?\n\nI broke down everything we know. Link in reply. https://t.co/Vqak9GeuJh",
+      "display_text_range": [
+        0,
+        276
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            277,
+            300
+          ],
+          "id": "2032457179416993792",
+          "display": "pic.x.com/Vqak9GeuJh",
+          "original": "https://t.co/Vqak9GeuJh",
+          "replacement": "https://x.com/car0linehaskins/status/2032457182797541525/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "car0linehaskins",
+      "url": "https://x.com/car0linehaskins",
+      "id": "532672756",
+      "followers": 10577,
+      "following": 2459,
+      "likes": 42442,
+      "media_count": 940,
+      "name": "Caroline Haskins",
+      "description": "reporter @WIRED • caroline_haskins@wired.com • 785-813-1084 • Bsky: carolinehaskins",
+      "raw_description": {
+        "text": "reporter @WIRED • caroline_haskins@wired.com • 785-813-1084 • Bsky: carolinehaskins",
+        "facets": []
+      },
+      "location": "NYC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/532672756/1771455769",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1474865913035952130/2xTqJpAO_200x200.jpg",
+      "joined": "Thu Mar 22 00:13:41 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://www.wired.com/author/caroline-haskins/",
+        "display_url": "wired.com/author/carolin…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 115,
+    "likes": 272,
+    "bookmarks": 204,
+    "quotes": 4,
+    "created_at": "Fri Mar 13 14:02:08 +0000 2026",
+    "created_timestamp": 1773410528,
+    "possibly_sensitive": false,
+    "views": 39542,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2032457179416993792",
+          "url": "https://pbs.twimg.com/media/HDS9CUhXoAAseuq.jpg?name=orig",
+          "width": 960,
+          "height": 640
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2032457179416993792",
+          "url": "https://pbs.twimg.com/media/HDS9CUhXoAAseuq.jpg?name=orig",
+          "width": 960,
+          "height": 640
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2032481565268410685"
+}

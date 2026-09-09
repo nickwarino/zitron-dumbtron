@@ -1,0 +1,121 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/BMakuch/status/1891192238308303204",
+    "id": "1891192238308303204",
+    "text": "ICYMI, my piece in the @guardian last week on Musk and Doge, with some excellent comments from @bigblackjacobin and Harvard law professor emeritus Laurence Tribe.",
+    "raw_text": {
+      "text": "ICYMI, my piece in the @guardian last week on Musk and Doge, with some excellent comments from @bigblackjacobin and Harvard law professor emeritus Laurence Tribe. https://t.co/EnYKgT16Fh",
+      "display_text_range": [
+        0,
+        162
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            23,
+            32
+          ],
+          "original": "guardian",
+          "id": "87818409"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            95,
+            111
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "media",
+          "indices": [
+            163,
+            186
+          ],
+          "id": "1891192234508247040",
+          "display": "pic.x.com/EnYKgT16Fh",
+          "original": "https://t.co/EnYKgT16Fh",
+          "replacement": "https://x.com/BMakuch/status/1891192238308303204/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "BMakuch",
+      "url": "https://x.com/BMakuch",
+      "id": "438604270",
+      "followers": 16004,
+      "following": 992,
+      "likes": 14479,
+      "media_count": 123,
+      "name": "Ben Makuch",
+      "description": "Energy reporter @POLITICOEurope. Past: @CBCNews, @VICENews, @Cdnpressnews. benmakuch on Wire and BenMakuch.90 on Signal for tips.",
+      "raw_description": {
+        "text": "Energy reporter @POLITICOEurope. Past: @CBCNews, @VICENews, @Cdnpressnews. benmakuch on Wire and BenMakuch.90 on Signal for tips.",
+        "facets": []
+      },
+      "location": "Brussels ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/438604270/1403804157",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1765798897505468416/Jo_5UY7i_200x200.jpg",
+      "joined": "Fri Dec 16 19:57:56 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 3,
+    "likes": 25,
+    "bookmarks": 5,
+    "quotes": 1,
+    "created_at": "Sun Feb 16 18:25:40 +0000 2025",
+    "created_timestamp": 1739730340,
+    "possibly_sensitive": false,
+    "views": 19036,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1891192234508247040",
+          "url": "https://pbs.twimg.com/media/Gj7dUTvXYAAv-v3.jpg?name=orig",
+          "width": 828,
+          "height": 1244
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1891192234508247040",
+          "url": "https://pbs.twimg.com/media/Gj7dUTvXYAAv-v3.jpg?name=orig",
+          "width": 828,
+          "height": 1244
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1891192352607248858"
+}

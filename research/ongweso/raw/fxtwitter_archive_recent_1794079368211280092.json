@@ -1,0 +1,112 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/emgeejay/status/1793792546503852098",
+    "id": "1793792546503852098",
+    "text": "@screenrant probably a good article, but I’m finding it a bit hard to read",
+    "raw_text": {
+      "text": "@screenrant probably a good article, but I’m finding it a bit hard to read https://t.co/UlUOMjhQER",
+      "display_text_range": [
+        12,
+        74
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            11
+          ],
+          "original": "screenrant",
+          "id": "14892220"
+        },
+        {
+          "type": "media",
+          "indices": [
+            75,
+            98
+          ],
+          "id": "1793792542720602112",
+          "display": "pic.x.com/UlUOMjhQER",
+          "original": "https://t.co/UlUOMjhQER",
+          "replacement": "https://x.com/emgeejay/status/1793792546503852098/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "emgeejay",
+      "url": "https://x.com/emgeejay",
+      "id": "84516411",
+      "followers": 709,
+      "following": 4093,
+      "likes": 327331,
+      "media_count": 3508,
+      "name": "real Bob Wiley",
+      "description": "I feel good. I feel great. I feel wonderful.",
+      "raw_description": {
+        "text": "I feel good. I feel great. I feel wonderful.",
+        "facets": []
+      },
+      "location": "he/him",
+      "banner_url": "https://pbs.twimg.com/profile_banners/84516411/1572586086",
+      "avatar_url": "https://pbs.twimg.com/profile_images/851833321654857728/dpma0JS3_200x200.jpg",
+      "joined": "Fri Oct 23 05:50:00 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 20,
+    "retweets": 385,
+    "likes": 6472,
+    "bookmarks": 94,
+    "quotes": 13,
+    "created_at": "Thu May 23 23:54:04 +0000 2024",
+    "created_timestamp": 1716508444,
+    "possibly_sensitive": false,
+    "views": 97807,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "screenrant",
+    "replying_to_status": "1793469500194525642",
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1793792542720602112",
+          "url": "https://pbs.twimg.com/media/GOTU0E2bMAAOd0L.jpg?name=orig",
+          "width": 2048,
+          "height": 1152
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1793792542720602112",
+          "url": "https://pbs.twimg.com/media/GOTU0E2bMAAOd0L.jpg?name=orig",
+          "width": 2048,
+          "height": 1152
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1794079368211280092"
+}

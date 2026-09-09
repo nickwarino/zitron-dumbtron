@@ -1,0 +1,105 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/veenadubal/status/1799156623224742083",
+    "id": "1799156623224742083",
+    "text": "“[T]he digital ride-hail model…is fundamentally broken. It is inefficient & expensive, exploitative & discriminatory. It does not work w/o a deregulated market, exorbitant investor subsidies &a…political machine to protect it.” ⁦@bigblackjacobin⁩  https://www.theguardian.com/technology/article/2024/jun/07/uber-lyft-wage-increase-big-tech-win",
+    "raw_text": {
+      "text": "“[T]he digital ride-hail model…is fundamentally broken. It is inefficient &amp; expensive, exploitative &amp; discriminatory. It does not work w/o a deregulated market, exorbitant investor subsidies &amp;a…political machine to protect it.” ⁦@bigblackjacobin⁩  https://t.co/nG286F6dUT",
+      "display_text_range": [
+        0,
+        283
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            241,
+            257
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "url",
+          "indices": [
+            260,
+            283
+          ],
+          "original": "https://t.co/nG286F6dUT",
+          "replacement": "https://www.theguardian.com/technology/article/2024/jun/07/uber-lyft-wage-increase-big-tech-win",
+          "display": "theguardian.com/technology/art…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "veenadubal",
+      "url": "https://x.com/veenadubal",
+      "id": "22837115",
+      "followers": 27571,
+      "following": 4696,
+      "likes": 80443,
+      "media_count": 1036,
+      "name": "Veena Dubal",
+      "description": "Professor of Law, University of CA, Irvine • Technology & Society • Work Law • Precarity • General Counsel AAUP • Sam's sister",
+      "raw_description": {
+        "text": "Professor of Law, University of CA, Irvine • Technology & Society • Work Law • Precarity • General Counsel AAUP • Sam's sister",
+        "facets": []
+      },
+      "location": "San Francisco",
+      "banner_url": "https://pbs.twimg.com/profile_banners/22837115/1750190705",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1326967649767731200/vf9BNyqM_200x200.jpg",
+      "joined": "Wed Mar 04 21:26:17 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1780991",
+        "display_url": "papers.ssrn.com/sol3/cf_dev/Ab…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 37,
+    "likes": 72,
+    "bookmarks": 13,
+    "quotes": 2,
+    "created_at": "Fri Jun 07 19:09:00 +0000 2024",
+    "created_timestamp": 1717787340,
+    "possibly_sensitive": false,
+    "views": 8921,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.theguardian.com/technology/article/2024/jun/07/uber-lyft-wage-increase-big-tech-win",
+      "title": "Uber and Lyft made a deal to raise drivers’ wages. It was another victory for big tech | Edward...",
+      "description": "Minneapolis struck a deal with the companies, but it preserves integral parts of their model, allowing the firms to undermine the compromise later",
+      "domain": "www.theguardian.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095349273177010180/h-2ILyYA?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1799164199035076670"
+}

@@ -1,0 +1,93 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/josh_wingrove/status/2037124893062439343",
+    "id": "2037124893062439343",
+    "text": "“Five Nights at Epstein’s” is sweeping through classrooms across the country: https://www.bloomberg.com/news/articles/2026-03-26/-five-nights-at-epstein-s-game-goes-viral-at-us-school-campuses",
+    "raw_text": {
+      "text": "“Five Nights at Epstein’s” is sweeping through classrooms across the country: https://t.co/TkMcc7W1Ms",
+      "display_text_range": [
+        0,
+        101
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            78,
+            101
+          ],
+          "original": "https://t.co/TkMcc7W1Ms",
+          "replacement": "https://www.bloomberg.com/news/articles/2026-03-26/-five-nights-at-epstein-s-game-goes-viral-at-us-school-campuses",
+          "display": "bloomberg.com/news/articles/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "josh_wingrove",
+      "url": "https://x.com/josh_wingrove",
+      "id": "164075542",
+      "followers": 63170,
+      "following": 8515,
+      "likes": 21805,
+      "media_count": 6552,
+      "name": "Josh Wingrove",
+      "description": "Washington & White House Correspondent, Bloomberg. Proud husband and dad. Views my own. 🇨🇦 in 🇺🇸. e: jwingrove4@bloomberg.net. Insta: josh_wingrove.",
+      "raw_description": {
+        "text": "Washington & White House Correspondent, Bloomberg. Proud husband and dad. Views my own. 🇨🇦 in 🇺🇸. e: jwingrove4@bloomberg.net. Insta: josh_wingrove.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/164075542/1760403775",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1977903104625422336/V61nsFGF_200x200.jpg",
+      "joined": "Thu Jul 08 00:15:20 +0000 2010",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 37,
+    "retweets": 387,
+    "likes": 4837,
+    "bookmarks": 1280,
+    "quotes": 137,
+    "created_at": "Thu Mar 26 11:09:57 +0000 2026",
+    "created_timestamp": 1774523397,
+    "possibly_sensitive": false,
+    "views": 1311675,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.bloomberg.com/news/articles/2026-03-26/-five-nights-at-epstein-s-game-goes-viral-at-us-school-campuses",
+      "title": "‘Five Nights at Epstein’s’ Game Goes Viral at US School Campuses",
+      "description": "Merve Lapus’s 13-year-old daughter told her dad she was horrified: This month, whenever her teacher stepped out of the room, kids in the class used their devices to play a new online game called Five...",
+      "domain": "www.bloomberg.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2093096291374878720/zoBuuWdK?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2037218830217343312"
+}

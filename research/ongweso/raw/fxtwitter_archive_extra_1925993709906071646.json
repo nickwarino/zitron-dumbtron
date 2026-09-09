@@ -1,0 +1,187 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/colin_fraser/status/1925941531115913546",
+    "id": "1925941531115913546",
+    "text": "Idk about Plato but total Chomsky vindication",
+    "raw_text": {
+      "text": "Idk about Plato but total Chomsky vindication",
+      "display_text_range": [
+        0,
+        45
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "colin_fraser",
+      "url": "https://x.com/colin_fraser",
+      "id": "15746170",
+      "followers": 14182,
+      "following": 770,
+      "likes": 10606,
+      "media_count": 2945,
+      "name": "Find me on bsky @colin-fraser.net",
+      "description": "AI tweet bot.",
+      "raw_description": {
+        "text": "AI tweet bot.",
+        "facets": []
+      },
+      "location": "Vancouver, BC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/15746170/1644023125",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1113863715659509760/JcFgUPjD_200x200.png",
+      "joined": "Wed Aug 06 04:39:00 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://colin-fraser.net",
+        "display_url": "colin-fraser.net"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 22,
+    "retweets": 28,
+    "likes": 462,
+    "bookmarks": 207,
+    "quotes": 5,
+    "created_at": "Fri May 23 15:46:57 +0000 2025",
+    "created_timestamp": 1748015217,
+    "views": 98135,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/emollick/status/1925744569636856072",
+      "id": "1925744569636856072",
+      "text": "Huh. Looks like Plato was right.\n\nA new paper shows all language models converge on the same \"universal geometry\" of meaning. Researchers can translate between ANY model's embeddings without seeing the original text.\n\nImplications for philosophy and vector databases alike.",
+      "raw_text": {
+        "text": "Huh. Looks like Plato was right.\n\nA new paper shows all language models converge on the same \"universal geometry\" of meaning. Researchers can translate between ANY model's embeddings without seeing the original text.\n\nImplications for philosophy and vector databases alike. https://t.co/AINeTddgdW",
+        "display_text_range": [
+          0,
+          273
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              274,
+              297
+            ],
+            "id": "1925744520106254336",
+            "display": "pic.x.com/AINeTddgdW",
+            "original": "https://t.co/AINeTddgdW",
+            "replacement": "https://x.com/emollick/status/1925744569636856072/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "emollick",
+        "url": "https://x.com/emollick",
+        "id": "39125788",
+        "followers": 385817,
+        "following": 593,
+        "likes": 7308,
+        "media_count": 14559,
+        "name": "Ethan Mollick",
+        "description": "Professor @Wharton studying AI.\nNew book, Co-Existence, coming October 20. Preorder here: https://co-existence.ai/\nSubstack: https://www.oneusefulthing.org/",
+        "raw_description": {
+          "text": "Professor @Wharton studying AI.\nNew book, Co-Existence, coming October 20. Preorder here: https://t.co/hsDYf1xU9K\nSubstack: https://t.co/UIBhxu4bgq",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                90,
+                113
+              ],
+              "original": "https://t.co/hsDYf1xU9K",
+              "replacement": "https://co-existence.ai/",
+              "display": "co-existence.ai"
+            },
+            {
+              "type": "url",
+              "indices": [
+                124,
+                147
+              ],
+              "original": "https://t.co/UIBhxu4bgq",
+              "replacement": "https://www.oneusefulthing.org/",
+              "display": "oneusefulthing.org"
+            }
+          ]
+        },
+        "location": "Philadelphia, PA",
+        "banner_url": "https://pbs.twimg.com/profile_banners/39125788/1784742782",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+        "joined": "Sun May 10 22:33:52 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "https://mgmt.wharton.upenn.edu/profile/emollick/",
+          "display_url": "mgmt.wharton.upenn.edu/profile/emolli…"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 384,
+      "retweets": 1489,
+      "likes": 12655,
+      "bookmarks": 10524,
+      "quotes": 363,
+      "created_at": "Fri May 23 02:44:18 +0000 2025",
+      "created_timestamp": 1747968258,
+      "possibly_sensitive": false,
+      "views": 1715966,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1925744520106254336",
+            "url": "https://pbs.twimg.com/media/GrmecCEWoAAUc_x.png?name=orig",
+            "width": 716,
+            "height": 852
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1925744520106254336",
+            "url": "https://pbs.twimg.com/media/GrmecCEWoAAUc_x.png?name=orig",
+            "width": 716,
+            "height": 852
+          }
+        ]
+      },
+      "source": "Twitter Web App",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1925993709906071646"
+}

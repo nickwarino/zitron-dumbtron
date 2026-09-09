@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/N0VlTIATE/status/1875639490745921571",
+    "id": "1875639490745921571",
+    "text": "mulholland drive",
+    "raw_text": {
+      "text": "mulholland drive https://t.co/2c8sJ58bRr",
+      "display_text_range": [
+        0,
+        16
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            17,
+            40
+          ],
+          "id": "1875639485930606592",
+          "display": "pic.x.com/2c8sJ58bRr",
+          "original": "https://t.co/2c8sJ58bRr",
+          "replacement": "https://x.com/N0VlTIATE/status/1875639490745921571/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "N0VlTIATE",
+      "url": "https://x.com/N0VlTIATE",
+      "id": "1378511712769441794",
+      "followers": 1047,
+      "following": 849,
+      "likes": 106763,
+      "media_count": 3334,
+      "name": "hannah ☆",
+      "description": "part time shampoo cow appreciation account 𓃽 ♡ priv @ricechipz",
+      "raw_description": {
+        "text": "part time shampoo cow appreciation account 𓃽 ♡ priv @ricechipz",
+        "facets": []
+      },
+      "location": "she/they • 25 • lesbian • nyc",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1378511712769441794/1742323298",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1863294136968704000/TN9262p0_200x200.jpg",
+      "joined": "Sun Apr 04 00:56:28 +0000 2021",
+      "protected": false,
+      "website": {
+        "url": "https://boxd.it/yx5x",
+        "display_url": "boxd.it/yx5x"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 894,
+    "likes": 9773,
+    "bookmarks": 375,
+    "quotes": 36,
+    "created_at": "Sat Jan 04 20:24:36 +0000 2025",
+    "created_timestamp": 1736022276,
+    "possibly_sensitive": false,
+    "views": 217076,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "da",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1875639485930606592",
+          "url": "https://pbs.twimg.com/media/GgecLMWXEAA-Yom.jpg?name=orig",
+          "width": 970,
+          "height": 663
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1875639485930606592",
+          "url": "https://pbs.twimg.com/media/GgecLMWXEAA-Yom.jpg?name=orig",
+          "width": 970,
+          "height": 663
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1876025914108367226"
+}

@@ -1,0 +1,264 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/mannyfidel/status/1930721918896009714",
+    "id": "1930721918896009714",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/Kj9UEqAAh5",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1930721865682591744",
+          "display": "pic.x.com/Kj9UEqAAh5",
+          "original": "https://t.co/Kj9UEqAAh5",
+          "replacement": "https://x.com/mannyfidel/status/1930721918896009714/video/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "mannyfidel",
+      "url": "https://x.com/mannyfidel",
+      "id": "180514753",
+      "followers": 27665,
+      "following": 3493,
+      "likes": 57235,
+      "media_count": 5214,
+      "name": "manny",
+      "description": "host of the NO SUCH THING pod on The Atlantic's \"Best of 2025\" list | words/vid in @GQmagazine @msnbc @businessinsider @theonion + more | 🇪🇷 | nyc via ohio",
+      "raw_description": {
+        "text": "host of the NO SUCH THING pod on The Atlantic's \"Best of 2025\" list | words/vid in @GQmagazine @msnbc @businessinsider @theonion + more | 🇪🇷 | nyc via ohio",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/180514753/1739487560",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2044185730239361025/x6FmO5ye_200x200.jpg",
+      "joined": "Thu Aug 19 20:39:14 +0000 2010",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 1150,
+    "likes": 20319,
+    "bookmarks": 609,
+    "quotes": 3,
+    "created_at": "Thu Jun 05 20:22:31 +0000 2025",
+    "created_timestamp": 1749154951,
+    "possibly_sensitive": false,
+    "views": 511294,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "id": "1930721865682591744",
+          "url": "https://video.twimg.com/amplify_video/1930721865682591744/vid/avc1/1280x720/57tWR8UfAvU72CBo.mp4?tag=14",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/1930721865682591744/img/KBCd0V34jwIjFQ8Y.jpg",
+          "duration": 7.757,
+          "width": 1920,
+          "height": 1080,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/pl/f1bse2X7r0BnL7kO.m3u8?tag=14",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/vid/avc1/480x270/E90bZPB8x4PXOsSX.mp4?tag=14",
+              "bitrate": 288000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/vid/avc1/640x360/rpQ74AfhSY4RjjsT.mp4?tag=14",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/vid/avc1/1280x720/57tWR8UfAvU72CBo.mp4?tag=14",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/pl/f1bse2X7r0BnL7kO.m3u8?tag=14",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/vid/avc1/480x270/E90bZPB8x4PXOsSX.mp4?tag=14",
+              "bitrate": 288000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/vid/avc1/640x360/rpQ74AfhSY4RjjsT.mp4?tag=14",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/vid/avc1/1280x720/57tWR8UfAvU72CBo.mp4?tag=14",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "1930721865682591744",
+          "url": "https://video.twimg.com/amplify_video/1930721865682591744/vid/avc1/1280x720/57tWR8UfAvU72CBo.mp4?tag=14",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/1930721865682591744/img/KBCd0V34jwIjFQ8Y.jpg",
+          "duration": 7.757,
+          "width": 1920,
+          "height": 1080,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/pl/f1bse2X7r0BnL7kO.m3u8?tag=14",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/vid/avc1/480x270/E90bZPB8x4PXOsSX.mp4?tag=14",
+              "bitrate": 288000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/vid/avc1/640x360/rpQ74AfhSY4RjjsT.mp4?tag=14",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/vid/avc1/1280x720/57tWR8UfAvU72CBo.mp4?tag=14",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/pl/f1bse2X7r0BnL7kO.m3u8?tag=14",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/vid/avc1/480x270/E90bZPB8x4PXOsSX.mp4?tag=14",
+              "bitrate": 288000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/vid/avc1/640x360/rpQ74AfhSY4RjjsT.mp4?tag=14",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1930721865682591744/vid/avc1/1280x720/57tWR8UfAvU72CBo.mp4?tag=14",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/DonaldJTrumpJr/status/1802127167666470921",
+      "id": "1802127167666470921",
+      "text": "You know who’s not on the Epstein list? My father… because if he was, it would have leaked in about half a second!!!! \nThat’s a fact!",
+      "raw_text": {
+        "text": "You know who’s not on the Epstein list? My father… because if he was, it would have leaked in about half a second!!!! \nThat’s a fact!",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "DonaldJTrumpJr",
+        "url": "https://x.com/DonaldJTrumpJr",
+        "id": "39344374",
+        "followers": 16194244,
+        "following": 2339,
+        "likes": 39931,
+        "media_count": 3483,
+        "name": "Donald Trump Jr.",
+        "description": "Co-Founder @worldlibertyfi",
+        "raw_description": {
+          "text": "Co-Founder @worldlibertyfi",
+          "facets": []
+        },
+        "location": "Florida, USA",
+        "banner_url": "https://pbs.twimg.com/profile_banners/39344374/1674355501",
+        "avatar_url": "https://pbs.twimg.com/profile_images/766652495858896897/LjrJJB9a_200x200.jpg",
+        "joined": "Mon May 11 21:18:33 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "https://linktr.ee/donaldjtrumpjr",
+          "display_url": "linktr.ee/donaldjtrumpjr"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 7211,
+      "retweets": 9511,
+      "likes": 49466,
+      "bookmarks": 726,
+      "quotes": 1209,
+      "created_at": "Sat Jun 15 23:52:53 +0000 2024",
+      "created_timestamp": 1718495573,
+      "views": 10366165,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1930724559583433138"
+}

@@ -1,0 +1,148 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2007493914337653182",
+    "id": "2007493914337653182",
+    "text": "@soobin https://x.com/bigblackjacobin/status/2007251692270882895",
+    "raw_text": {
+      "text": "@soobin https://t.co/pz3SoOOmnJ",
+      "display_text_range": [
+        8,
+        31
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            7
+          ],
+          "original": "soobin",
+          "id": "17177020"
+        },
+        {
+          "type": "url",
+          "indices": [
+            8,
+            31
+          ],
+          "original": "https://t.co/pz3SoOOmnJ",
+          "replacement": "https://x.com/bigblackjacobin/status/2007251692270882895",
+          "display": "x.com/bigblackjacobi…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 1,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Sat Jan 03 16:47:01 +0000 2026",
+    "created_timestamp": 1767458821,
+    "possibly_sensitive": false,
+    "views": 225,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": "soobin",
+    "replying_to_status": "2007378404904251830",
+    "quote": {
+      "url": "https://x.com/bigblackjacobin/status/2007251692270882895",
+      "id": "2007251692270882895",
+      "text": "Look. If you work at one of these companies. And you’re about to leave for a cushy job or you hate the type of work you do but keep your head down. You got a voice in your head asking why you’re doing this work despite the pay. \n\nGo ahead and leak something",
+      "raw_text": {
+        "text": "Look. If you work at one of these companies. And you’re about to leave for a cushy job or you hate the type of work you do but keep your head down. You got a voice in your head asking why you’re doing this work despite the pay. \n\nGo ahead and leak something",
+        "display_text_range": [
+          0,
+          257
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "bigblackjacobin",
+        "url": "https://x.com/bigblackjacobin",
+        "id": "1135622396",
+        "followers": 64859,
+        "following": 4668,
+        "likes": 220243,
+        "media_count": 687,
+        "name": "Edward Ongweso Jr",
+        "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "raw_description": {
+          "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+          "facets": []
+        },
+        "location": "Brooklyn, NY",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+        "joined": "Thu Jan 31 00:48:21 +0000 2013",
+        "protected": false,
+        "website": {
+          "url": "https://www.thetechbubble.info/",
+          "display_url": "thetechbubble.info"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 1,
+      "retweets": 78,
+      "likes": 719,
+      "bookmarks": 51,
+      "quotes": 1,
+      "created_at": "Sat Jan 03 00:44:31 +0000 2026",
+      "created_timestamp": 1767401071,
+      "views": 31821,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2007493914337653182"
+}

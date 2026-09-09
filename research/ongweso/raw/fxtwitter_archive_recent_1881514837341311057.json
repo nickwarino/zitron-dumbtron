@@ -1,0 +1,161 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1881514837341311057",
+    "id": "1881514837341311057",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/YfiozOwDQb",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1881514832815362048",
+          "display": "pic.x.com/YfiozOwDQb",
+          "original": "https://t.co/YfiozOwDQb",
+          "replacement": "https://x.com/bigblackjacobin/status/1881514837341311057/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 9,
+    "likes": 67,
+    "bookmarks": 6,
+    "quotes": 1,
+    "created_at": "Tue Jan 21 01:31:08 +0000 2025",
+    "created_timestamp": 1737423068,
+    "possibly_sensitive": false,
+    "views": 8663,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1881514832815362048",
+          "url": "https://pbs.twimg.com/media/Ghx7xZGWkAAXTZG.jpg?name=orig",
+          "width": 640,
+          "height": 393
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1881514832815362048",
+          "url": "https://pbs.twimg.com/media/Ghx7xZGWkAAXTZG.jpg?name=orig",
+          "width": 640,
+          "height": 393
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/jstein_notus/status/1881506632276099483",
+      "id": "1881506632276099483",
+      "text": "Trump: Musk is getting an office of about 20 people in the White House",
+      "raw_text": {
+        "text": "Trump: Musk is getting an office of about 20 people in the White House",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "jstein_notus",
+        "url": "https://x.com/jstein_notus",
+        "id": "334385278",
+        "followers": 162695,
+        "following": 2715,
+        "likes": 71112,
+        "media_count": 3627,
+        "name": "Jeff Stein",
+        "description": "NOTUS. Writing a Bernie Sanders biography. Former chief economics correspondent @washingtonpost. 2026 Pulitzer Prize. Founder @ithacavoice. 9178872891",
+        "raw_description": {
+          "text": "NOTUS. Writing a Bernie Sanders biography. Former chief economics correspondent @washingtonpost. 2026 Pulitzer Prize. Founder @ithacavoice. 9178872891",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/334385278/1786714068",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1937945743907557376/8f39uxgw_200x200.jpg",
+        "joined": "Wed Jul 13 00:54:04 +0000 2011",
+        "protected": false,
+        "website": {
+          "url": "https://www.washingtonpost.com/people/jeff-stein/",
+          "display_url": "washingtonpost.com/people/jeff-st…"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 25,
+      "retweets": 91,
+      "likes": 271,
+      "bookmarks": 43,
+      "quotes": 31,
+      "created_at": "Tue Jan 21 00:58:32 +0000 2025",
+      "created_timestamp": 1737421112,
+      "views": 86764,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1881514837341311057"
+}

@@ -1,0 +1,94 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/machinekillspod/status/1883304789892898928",
+    "id": "1883304789892898928",
+    "text": "🚨Premium – 391. TMK x CES x Vegas🚨\n\nWe get a full run down of @bigblackjacobin's trip to CES Vegas where Ed witnessed the birth of a great becoming in the exhibition hall. We hear all about the biggest trends, hottest products, and stupidest bullshit. https://www.patreon.com/posts/120738150?pr=true",
+    "raw_text": {
+      "text": "🚨Premium – 391. TMK x CES x Vegas🚨\n\nWe get a full run down of @bigblackjacobin's trip to CES Vegas where Ed witnessed the birth of a great becoming in the exhibition hall. We hear all about the biggest trends, hottest products, and stupidest bullshit. https://t.co/8H24Rg96iC",
+      "display_text_range": [
+        0,
+        275
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            62,
+            78
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "url",
+          "indices": [
+            252,
+            275
+          ],
+          "original": "https://t.co/8H24Rg96iC",
+          "replacement": "https://www.patreon.com/posts/120738150?pr=true",
+          "display": "patreon.com/posts/12073815…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "machinekillspod",
+      "url": "https://x.com/machinekillspod",
+      "id": "1287887700566011904",
+      "followers": 9831,
+      "following": 85,
+      "likes": 880,
+      "media_count": 66,
+      "name": "This Machine Kills",
+      "description": "podcast on tech and political economy /// agitprop against innovation and capital /// hosted by @jathansadowski and @bigblackjacobin, produced by @braunestahl",
+      "raw_description": {
+        "text": "podcast on tech and political economy /// agitprop against innovation and capital /// hosted by @jathansadowski and @bigblackjacobin, produced by @braunestahl",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1287887700566011904/1611093754",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1351651281912299526/RpdN4r3U_200x200.jpg",
+      "joined": "Mon Jul 27 23:09:20 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "https://www.patreon.com/thismachinekills",
+        "display_url": "patreon.com/thismachinekil…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 3,
+    "likes": 7,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Sun Jan 26 00:03:46 +0000 2025",
+    "created_timestamp": 1737849826,
+    "possibly_sensitive": false,
+    "views": 3037,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1883306083252568516"
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/lpolgreen/status/1933209786419397078",
+    "id": "1933209786419397078",
+    "text": "Shout it from the rooftops!",
+    "raw_text": {
+      "text": "Shout it from the rooftops! https://t.co/FdXqmNFZet",
+      "display_text_range": [
+        0,
+        27
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            28,
+            51
+          ],
+          "id": "1933209721890082816",
+          "display": "pic.x.com/FdXqmNFZet",
+          "original": "https://t.co/FdXqmNFZet",
+          "replacement": "https://x.com/lpolgreen/status/1933209786419397078/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "lpolgreen",
+      "url": "https://x.com/lpolgreen",
+      "id": "17152685",
+      "followers": 100651,
+      "following": 2304,
+      "likes": 36831,
+      "media_count": 198,
+      "name": "Lydia Polgreen",
+      "description": "Reachable via email or on Signal @lpolgreen.39",
+      "raw_description": {
+        "text": "Reachable via email or on Signal @lpolgreen.39",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1704299045462691840/ijj2_tnd_200x200.jpg",
+      "joined": "Tue Nov 04 10:18:01 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.nytimes.com/by/lydia-polgreen",
+        "display_url": "nytimes.com/by/lydia-polgr…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 104,
+    "likes": 861,
+    "bookmarks": 42,
+    "quotes": 16,
+    "created_at": "Thu Jun 12 17:08:25 +0000 2025",
+    "created_timestamp": 1749748105,
+    "possibly_sensitive": false,
+    "views": 187319,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1933209721890082816",
+          "url": "https://pbs.twimg.com/media/GtQj_92XEAAkW14.jpg?name=orig",
+          "width": 1202,
+          "height": 330
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1933209721890082816",
+          "url": "https://pbs.twimg.com/media/GtQj_92XEAAkW14.jpg?name=orig",
+          "width": 1202,
+          "height": 330
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1933217006909898972"
+}

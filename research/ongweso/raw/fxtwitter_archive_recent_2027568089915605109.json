@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/_DavidMorrell/status/2027523631312736263",
+    "id": "2027523631312736263",
+    "text": "If you’re not familiar with Dan’s amazing work, start with the genre-changing vampire novel CARRION COMFORT and his polar-explorer nightmare THE TERROR (the basis for an AMC limited television series).",
+    "raw_text": {
+      "text": "If you’re not familiar with Dan’s amazing work, start with the genre-changing vampire novel CARRION COMFORT and his polar-explorer nightmare THE TERROR (the basis for an AMC limited television series). https://t.co/KUwNB0Tpw9",
+      "display_text_range": [
+        0,
+        201
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            202,
+            225
+          ],
+          "id": "2027523410130321408",
+          "display": "pic.x.com/KUwNB0Tpw9",
+          "original": "https://t.co/KUwNB0Tpw9",
+          "replacement": "https://x.com/_DavidMorrell/status/2027523631312736263/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            202,
+            225
+          ],
+          "id": "2027523535128928256",
+          "display": "pic.x.com/KUwNB0Tpw9",
+          "original": "https://t.co/KUwNB0Tpw9",
+          "replacement": "https://x.com/_DavidMorrell/status/2027523631312736263/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "_DavidMorrell",
+      "url": "https://x.com/_DavidMorrell",
+      "id": "383489255",
+      "followers": 12430,
+      "following": 1154,
+      "likes": 7072,
+      "media_count": 5754,
+      "name": "_DavidMorrell",
+      "description": "Award-winning author of 32 books, including First Blood, which introduced the world to Rambo. 18 million copies in print translated into 30 languages.",
+      "raw_description": {
+        "text": "Award-winning author of 32 books, including First Blood, which introduced the world to Rambo. 18 million copies in print translated into 30 languages.",
+        "facets": []
+      },
+      "location": "Santa Fe",
+      "banner_url": "https://pbs.twimg.com/profile_banners/383489255/1682378352",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2215218704/morrell-profile_200x200.jpg",
+      "joined": "Sun Oct 02 00:02:55 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "http://davidmorrell.net",
+        "display_url": "davidmorrell.net"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 26,
+    "retweets": 56,
+    "likes": 638,
+    "bookmarks": 132,
+    "quotes": 3,
+    "created_at": "Fri Feb 27 23:17:57 +0000 2026",
+    "created_timestamp": 1772234277,
+    "possibly_sensitive": false,
+    "views": 20133,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2027523410130321408",
+          "url": "https://pbs.twimg.com/media/HCM1zJqbQAAUVyT.jpg?name=orig",
+          "width": 189,
+          "height": 270
+        },
+        {
+          "type": "photo",
+          "id": "2027523535128928256",
+          "url": "https://pbs.twimg.com/media/HCM16bUaoAAEVUL.jpg?name=orig",
+          "width": 173,
+          "height": 270
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2027523410130321408",
+          "url": "https://pbs.twimg.com/media/HCM1zJqbQAAUVyT.jpg?name=orig",
+          "width": 189,
+          "height": 270
+        },
+        {
+          "type": "photo",
+          "id": "2027523535128928256",
+          "url": "https://pbs.twimg.com/media/HCM16bUaoAAEVUL.jpg?name=orig",
+          "width": 173,
+          "height": 270
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2027523631312736263/HCM1zJqbQAAUVyT/HCM16bUaoAAEVUL",
+          "webp": "https://mosaic.fxtwitter.com/webp/2027523631312736263/HCM1zJqbQAAUVyT/HCM16bUaoAAEVUL"
+        }
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2027568089915605109"
+}

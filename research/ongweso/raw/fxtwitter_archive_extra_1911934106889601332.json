@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/daniel_dsj2110/status/1911502923965530430",
+    "id": "1911502923965530430",
+    "text": "I am in total agreement with the millenarian framing of the right in this piece. I think it also applies to much of the liberal left, who have been warning for years about a democratic apocalypse, while not offering much of a robust material alternative. When we lose faith in this world is when apocalypse scenarios start to abound. https://www.theguardian.com/us-news/ng-interactive/2025/apr/13/end-times-fascism-far-right-trump-musk",
+    "raw_text": {
+      "text": "I am in total agreement with the millenarian framing of the right in this piece. I think it also applies to much of the liberal left, who have been warning for years about a democratic apocalypse, while not offering much of a robust material alternative. When we lose faith in this world is when apocalypse scenarios start to abound. https://t.co/HpHlhtC26Q",
+      "display_text_range": [
+        0,
+        357
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            277,
+            300
+          ],
+          "id": "1911502769803927553",
+          "display": "pic.x.com/0Fjyf4GAEU",
+          "original": "https://t.co/0Fjyf4GAEU",
+          "replacement": "https://x.com/daniel_dsj2110/status/1911502923965530430/photo/1"
+        },
+        {
+          "type": "url",
+          "indices": [
+            334,
+            357
+          ],
+          "original": "https://t.co/HpHlhtC26Q",
+          "replacement": "https://www.theguardian.com/us-news/ng-interactive/2025/apr/13/end-times-fascism-far-right-trump-musk",
+          "display": "theguardian.com/us-news/ng-int…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "daniel_dsj2110",
+      "url": "https://x.com/daniel_dsj2110",
+      "id": "3104249044",
+      "followers": 24500,
+      "following": 6952,
+      "likes": 35460,
+      "media_count": 5235,
+      "name": "Daniel Steinmetz-Jenkins",
+      "description": "Assist Prof, College of Social Studies, Wesleyan University; Doing interview series @thenation; Views are my own; \nSubstack: https://historyofnow.substack.com/",
+      "raw_description": {
+        "text": "Assist Prof, College of Social Studies, Wesleyan University; Doing interview series @thenation; Views are my own; \nSubstack: https://t.co/mG41XEFP5V",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              125,
+              148
+            ],
+            "original": "https://t.co/mG41XEFP5V",
+            "replacement": "https://historyofnow.substack.com/",
+            "display": "historyofnow.substack.com"
+          }
+        ]
+      },
+      "location": "New York, New York",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1948001995811328000/Z9d25jB3_200x200.jpg",
+      "joined": "Sun Mar 22 10:28:41 +0000 2015",
+      "protected": false,
+      "website": {
+        "url": "https://danielsteinmetzjenkins.squarespace.com/",
+        "display_url": "danielsteinmetzjenkins.squarespace.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 42,
+    "likes": 261,
+    "bookmarks": 162,
+    "quotes": 0,
+    "created_at": "Sun Apr 13 19:33:05 +0000 2025",
+    "created_timestamp": 1744572785,
+    "possibly_sensitive": false,
+    "views": 20187,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1911502769803927553",
+          "url": "https://pbs.twimg.com/media/GocFpD1WoAEX3Ck.jpg?name=orig",
+          "width": 1290,
+          "height": 1855
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1911502769803927553",
+          "url": "https://pbs.twimg.com/media/GocFpD1WoAEX3Ck.jpg?name=orig",
+          "width": 1290,
+          "height": 1855
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1911934106889601332"
+}

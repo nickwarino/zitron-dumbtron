@@ -1,0 +1,94 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/lmatsakis/status/1788685450216960378",
+    "id": "1788685450216960378",
+    "text": "This is the most empathetic and insightful thing I've ever read about ozempic. GLP-1 drugs may end up being a miracle for treating obesity, but they can't be divorced from America's dark history of weight loss gimmicks \n\ngood job @danengber https://www.theatlantic.com/magazine/archive/2024/06/ozempic-obesity-epidemic-weight-loss-debate/678211/",
+    "raw_text": {
+      "text": "This is the most empathetic and insightful thing I've ever read about ozempic. GLP-1 drugs may end up being a miracle for treating obesity, but they can't be divorced from America's dark history of weight loss gimmicks \n\ngood job @danengber https://t.co/Wj7fQhZVqB",
+      "display_text_range": [
+        0,
+        264
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            230,
+            240
+          ],
+          "original": "danengber",
+          "id": "15858751"
+        },
+        {
+          "type": "url",
+          "indices": [
+            241,
+            264
+          ],
+          "original": "https://t.co/Wj7fQhZVqB",
+          "replacement": "https://www.theatlantic.com/magazine/archive/2024/06/ozempic-obesity-epidemic-weight-loss-debate/678211/",
+          "display": "theatlantic.com/magazine/archi…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "lmatsakis",
+      "url": "https://x.com/lmatsakis",
+      "id": "1854373320",
+      "followers": 14387,
+      "following": 2624,
+      "likes": 25125,
+      "media_count": 786,
+      "name": "Louise Matsakis",
+      "description": "senior business & China editor @wired. My Signal is louise_matsakis.83",
+      "raw_description": {
+        "text": "senior business & China editor @wired. My Signal is louise_matsakis.83",
+        "facets": []
+      },
+      "location": "Los Angeles",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1854373320/1787605521",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1273343038623006727/X2_Z_dQa_200x200.jpg",
+      "joined": "Wed Sep 11 13:55:14 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "http://www.louisematsakis.com",
+        "display_url": "louisematsakis.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 4,
+    "likes": 17,
+    "bookmarks": 8,
+    "quotes": 0,
+    "created_at": "Thu May 09 21:40:18 +0000 2024",
+    "created_timestamp": 1715290818,
+    "possibly_sensitive": false,
+    "views": 4103,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1788686585489158566"
+}

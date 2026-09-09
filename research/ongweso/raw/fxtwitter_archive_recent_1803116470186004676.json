@@ -1,0 +1,136 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/rebexxxxa/status/1803105606062219439",
+    "id": "1803105606062219439",
+    "text": "chatted with the legendary @dieworkwear about why DC politicians can't dress https://www.vox.com/culture/355026/trump-red-tie-meanswear-guy-republican-style",
+    "raw_text": {
+      "text": "chatted with the legendary @dieworkwear about why DC politicians can't dress https://t.co/nNxXSThciH https://t.co/5aPV7yQ1k9",
+      "display_text_range": [
+        0,
+        100
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            27,
+            39
+          ],
+          "original": "dieworkwear",
+          "id": "250259063"
+        },
+        {
+          "type": "url",
+          "indices": [
+            77,
+            100
+          ],
+          "original": "https://t.co/nNxXSThciH",
+          "replacement": "https://www.vox.com/culture/355026/trump-red-tie-meanswear-guy-republican-style",
+          "display": "vox.com/culture/355026…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            101,
+            124
+          ],
+          "id": "1803105322690584577",
+          "display": "pic.x.com/5aPV7yQ1k9",
+          "original": "https://t.co/5aPV7yQ1k9",
+          "replacement": "https://x.com/rebexxxxa/status/1803105606062219439/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "rebexxxxa",
+      "url": "https://x.com/rebexxxxa",
+      "id": "280246440",
+      "followers": 41336,
+      "following": 2191,
+      "likes": 52638,
+      "media_count": 2006,
+      "name": "rebecca jennings",
+      "description": "features @nymag ! http://beccacore.substack.com",
+      "raw_description": {
+        "text": "features @nymag ! https://t.co/NrMhw2Bj1h",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              18,
+              41
+            ],
+            "original": "https://t.co/NrMhw2Bj1h",
+            "replacement": "http://beccacore.substack.com",
+            "display": "beccacore.substack.com"
+          }
+        ]
+      },
+      "location": "New Yawk",
+      "banner_url": "https://pbs.twimg.com/profile_banners/280246440/1590008528",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1536362145121718273/Ha-L0wpg_200x200.jpg",
+      "joined": "Sun Apr 10 23:29:11 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://linktr.ee/rebexxxxa",
+        "display_url": "linktr.ee/rebexxxxa"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 7,
+    "likes": 111,
+    "bookmarks": 14,
+    "quotes": 0,
+    "created_at": "Tue Jun 18 16:40:51 +0000 2024",
+    "created_timestamp": 1718728851,
+    "possibly_sensitive": false,
+    "views": 23723,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1803105322690584577",
+          "url": "https://pbs.twimg.com/media/GQXqvNuWoAEvps5.png?name=orig",
+          "width": 1090,
+          "height": 782
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1803105322690584577",
+          "url": "https://pbs.twimg.com/media/GQXqvNuWoAEvps5.png?name=orig",
+          "width": 1090,
+          "height": 782
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1803116470186004676"
+}

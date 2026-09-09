@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/buccocapital/status/1907532209147257319",
+    "id": "1907532209147257319",
+    "text": "All of FinTwit",
+    "raw_text": {
+      "text": "All of FinTwit https://t.co/rKJCSMEYK8",
+      "display_text_range": [
+        0,
+        14
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            15,
+            38
+          ],
+          "id": "1907532203061387264",
+          "display": "pic.x.com/rKJCSMEYK8",
+          "original": "https://t.co/rKJCSMEYK8",
+          "replacement": "https://x.com/buccocapital/status/1907532209147257319/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "buccocapital",
+      "url": "https://x.com/buccocapital",
+      "id": "1398828682828038146",
+      "followers": 185897,
+      "following": 1214,
+      "likes": 48328,
+      "media_count": 4593,
+      "name": "BuccoCapital Bloke",
+      "description": "Tweeting about tech and gabagool",
+      "raw_description": {
+        "text": "Tweeting about tech and gabagool",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1398828682828038146/1758716202",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2050523387152187392/dR__MJ21_200x200.jpg",
+      "joined": "Sun May 30 02:29:50 +0000 2021",
+      "protected": false,
+      "website": {
+        "url": "https://educatedguesser.substack.com/",
+        "display_url": "educatedguesser.substack.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 25,
+    "retweets": 164,
+    "likes": 4713,
+    "bookmarks": 108,
+    "quotes": 7,
+    "created_at": "Wed Apr 02 20:34:53 +0000 2025",
+    "created_timestamp": 1743626093,
+    "possibly_sensitive": false,
+    "views": 172823,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1907532203061387264",
+          "url": "https://pbs.twimg.com/media/GnjqbqEXoAAaEDP.png?name=orig",
+          "width": 623,
+          "height": 372
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1907532203061387264",
+          "url": "https://pbs.twimg.com/media/GnjqbqEXoAAaEDP.png?name=orig",
+          "width": 623,
+          "height": 372
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1907536936509526447"
+}

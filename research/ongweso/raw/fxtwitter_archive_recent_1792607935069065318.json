@@ -1,0 +1,123 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TerriGerstein/status/1792588482126246129",
+    "id": "1792588482126246129",
+    "text": ".@Uber @lyft et al avoid paying billions in unemployment &other taxes for “gig” workers powering their business. They essentially freeload off employers that pay their fair share. Why aren’t law-abiding businesses furious about this? My latest @Slate (1/10)https://slate.com/business/2024/05/uber-lyft-gig-economy-driver-classification-business-taxes-unemployment.html?utm_medium=social&utm_campaign=traffic&utm_source=article&utm_content=twitter_share",
+    "raw_text": {
+      "text": ".@Uber @lyft et al avoid paying billions in unemployment &amp;other taxes for “gig” workers powering their business. They essentially freeload off employers that pay their fair share. Why aren’t law-abiding businesses furious about this? My latest @Slate (1/10)https://t.co/qEb0jSj0fo",
+      "display_text_range": [
+        0,
+        284
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            1,
+            6
+          ],
+          "original": "Uber",
+          "id": "19103481"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            7,
+            12
+          ],
+          "original": "lyft",
+          "id": "569569550"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            248,
+            254
+          ],
+          "original": "Slate",
+          "id": "15164565"
+        },
+        {
+          "type": "url",
+          "indices": [
+            261,
+            284
+          ],
+          "original": "https://t.co/qEb0jSj0fo",
+          "replacement": "https://slate.com/business/2024/05/uber-lyft-gig-economy-driver-classification-business-taxes-unemployment.html?utm_medium=social&utm_campaign=traffic&utm_source=article&utm_content=twitter_share",
+          "display": "slate.com/business/2024/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "TerriGerstein",
+      "url": "https://x.com/TerriGerstein",
+      "id": "4183647317",
+      "followers": 7906,
+      "following": 3898,
+      "likes": 39456,
+      "media_count": 614,
+      "name": "Terri Gerstein",
+      "description": "Workers' rights lawyer. Sometimes writer. Director, @NYUWagner Labor Initiative. Fmr: @CLJEHarvard @EconomicPolicy @NewYorkStateAG. Mom of 2 ppl taller than me.",
+      "raw_description": {
+        "text": "Workers' rights lawyer. Sometimes writer. Director, @NYUWagner Labor Initiative. Fmr: @CLJEHarvard @EconomicPolicy @NewYorkStateAG. Mom of 2 ppl taller than me.",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/4183647317/1729803700",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2020963323941093376/pP1ALjAn_200x200.jpg",
+      "joined": "Sat Nov 14 04:16:58 +0000 2015",
+      "protected": false,
+      "website": {
+        "url": "http://www.terrigerstein.com",
+        "display_url": "terrigerstein.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 6,
+    "retweets": 60,
+    "likes": 101,
+    "bookmarks": 15,
+    "quotes": 4,
+    "created_at": "Mon May 20 16:09:33 +0000 2024",
+    "created_timestamp": 1716221373,
+    "possibly_sensitive": false,
+    "views": 11672,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://slate.com/business/2024/05/uber-lyft-gig-economy-driver-classification-business-taxes-unemployment.html?utm_medium=social&utm_campaign=traffic&utm_source=article&utm_content=twitter_share",
+      "title": "The Sneaky Move Uber and Lyft Are Using to Lower Their Tax Bill",
+      "description": "Gig corporations freeload off other employers that comply with laws and support safety nets.",
+      "domain": "slate.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096300347706716162/gmCJO7HW?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1792607935069065318"
+}

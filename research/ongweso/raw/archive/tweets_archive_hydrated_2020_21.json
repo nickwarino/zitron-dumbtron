@@ -1,0 +1,877 @@
+{
+  "scope": {
+    "input": "research/ongweso/raw/archive/xarchive_2020_21_input.json",
+    "exact_handle_filter": true,
+    "endpoint": "api.fxtwitter.com/status/{id}",
+    "max_concurrency": 2,
+    "raw_dir": "research/ongweso/raw"
+  },
+  "captured_at": "2026-09-09T01:41:24.361817+00:00",
+  "records": [],
+  "failures": [
+    {
+      "id": "1473518311954649092",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1473518311954649092.json"
+    },
+    {
+      "id": "1473158582707396611",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1473158582707396611.json"
+    },
+    {
+      "id": "1458422032136294402",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1458422032136294402.json"
+    },
+    {
+      "id": "1455518535673909249",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1455518535673909249.json"
+    },
+    {
+      "id": "1453806917134999562",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1453806917134999562.json"
+    },
+    {
+      "id": "1452618088889921540",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1452618088889921540.json"
+    },
+    {
+      "id": "1450660292569010178",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1450660292569010178.json"
+    },
+    {
+      "id": "1450184972246167562",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1450184972246167562.json"
+    },
+    {
+      "id": "1450159000172077058",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1450159000172077058.json"
+    },
+    {
+      "id": "1445461347957805059",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1445461347957805059.json"
+    },
+    {
+      "id": "1445135039138832399",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1445135039138832399.json"
+    },
+    {
+      "id": "1441134157950689284",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1441134157950689284.json"
+    },
+    {
+      "id": "1440428392441008131",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1440428392441008131.json"
+    },
+    {
+      "id": "1438616256228298757",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1438616256228298757.json"
+    },
+    {
+      "id": "1438504063809703936",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1438504063809703936.json"
+    },
+    {
+      "id": "1437501977152401410",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1437501977152401410.json"
+    },
+    {
+      "id": "1437446077377130505",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1437446077377130505.json"
+    },
+    {
+      "id": "1436010425783668738",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1436010425783668738.json"
+    },
+    {
+      "id": "1425130486024884231",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1425130486024884231.json"
+    },
+    {
+      "id": "1421133076965507072",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1421133076965507072.json"
+    },
+    {
+      "id": "1420744046205603840",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1420744046205603840.json"
+    },
+    {
+      "id": "1420738882832842752",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1420738882832842752.json"
+    },
+    {
+      "id": "1417228638307618816",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1417228638307618816.json"
+    },
+    {
+      "id": "1416142920810434568",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1416142920810434568.json"
+    },
+    {
+      "id": "1415443227113660420",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1415443227113660420.json"
+    },
+    {
+      "id": "1410675076433858563",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1410675076433858563.json"
+    },
+    {
+      "id": "1410267566212268034",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1410267566212268034.json"
+    },
+    {
+      "id": "1408437979065073666",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1408437979065073666.json"
+    },
+    {
+      "id": "1407075074323226632",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1407075074323226632.json"
+    },
+    {
+      "id": "1404856332776361990",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1404856332776361990.json"
+    },
+    {
+      "id": "1403344549339144195",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1403344549339144195.json"
+    },
+    {
+      "id": "1402352164337508361",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1402352164337508361.json"
+    },
+    {
+      "id": "1400322175555407872",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1400322175555407872.json"
+    },
+    {
+      "id": "1398629334823362561",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1398629334823362561.json"
+    },
+    {
+      "id": "1397966397465055239",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1397966397465055239.json"
+    },
+    {
+      "id": "1397692801865879552",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1397692801865879552.json"
+    },
+    {
+      "id": "1394783925835337732",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1394783925835337732.json"
+    },
+    {
+      "id": "1394344474411683842",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1394344474411683842.json"
+    },
+    {
+      "id": "1394343050319642631",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1394343050319642631.json"
+    },
+    {
+      "id": "1392612990738907137",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1392612990738907137.json"
+    },
+    {
+      "id": "1390726610903605251",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1390726610903605251.json"
+    },
+    {
+      "id": "1390691829578932227",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1390691829578932227.json"
+    },
+    {
+      "id": "1387067402790256643",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1387067402790256643.json"
+    },
+    {
+      "id": "1387066561320599562",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1387066561320599562.json"
+    },
+    {
+      "id": "1382406064843411459",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1382406064843411459.json"
+    },
+    {
+      "id": "1382386675981160459",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1382386675981160459.json"
+    },
+    {
+      "id": "1372966757065969672",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1372966757065969672.json"
+    },
+    {
+      "id": "1372943302765469703",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1372943302765469703.json"
+    },
+    {
+      "id": "1367888615112589312",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1367888615112589312.json"
+    },
+    {
+      "id": "1367194075963793411",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1367194075963793411.json"
+    },
+    {
+      "id": "1367125262643658753",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1367125262643658753.json"
+    },
+    {
+      "id": "1365059970723700742",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1365059970723700742.json"
+    },
+    {
+      "id": "1364752973373599744",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1364752973373599744.json"
+    },
+    {
+      "id": "1364602606174277637",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1364602606174277637.json"
+    },
+    {
+      "id": "1362104455316066305",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1362104455316066305.json"
+    },
+    {
+      "id": "1359508783098134530",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1359508783098134530.json"
+    },
+    {
+      "id": "1357799175681933323",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1357799175681933323.json"
+    },
+    {
+      "id": "1355229563471728648",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1355229563471728648.json"
+    },
+    {
+      "id": "1354889889096069129",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1354889889096069129.json"
+    },
+    {
+      "id": "1353799957548052480",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1353799957548052480.json"
+    },
+    {
+      "id": "1346989726184710144",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1346989726184710144.json"
+    },
+    {
+      "id": "1346549003064922116",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1346549003064922116.json"
+    },
+    {
+      "id": "1346093343453966338",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1346093343453966338.json"
+    },
+    {
+      "id": "1345844162072109057",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1345844162072109057.json"
+    },
+    {
+      "id": "1339794152066789376",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1339794152066789376.json"
+    },
+    {
+      "id": "1339768823751335936",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1339768823751335936.json"
+    },
+    {
+      "id": "1337489119027597312",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1337489119027597312.json"
+    },
+    {
+      "id": "1337487218454241281",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1337487218454241281.json"
+    },
+    {
+      "id": "1337486517221122059",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1337486517221122059.json"
+    },
+    {
+      "id": "1336750225965396032",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1336750225965396032.json"
+    },
+    {
+      "id": "1330936727108788225",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1330936727108788225.json"
+    },
+    {
+      "id": "1330927054083264512",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1330927054083264512.json"
+    },
+    {
+      "id": "1326277377190748161",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1326277377190748161.json"
+    },
+    {
+      "id": "1325129603220967427",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1325129603220967427.json"
+    },
+    {
+      "id": "1321202456647372800",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321202456647372800.json"
+    },
+    {
+      "id": "1321201737777205248",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321201737777205248.json"
+    },
+    {
+      "id": "1321201576405553154",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321201576405553154.json"
+    },
+    {
+      "id": "1321195000311545859",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321195000311545859.json"
+    },
+    {
+      "id": "1321194414140772355",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321194414140772355.json"
+    },
+    {
+      "id": "1321190651736793098",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321190651736793098.json"
+    },
+    {
+      "id": "1321190106372427778",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321190106372427778.json"
+    },
+    {
+      "id": "1321189599872487425",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321189599872487425.json"
+    },
+    {
+      "id": "1321189345957761025",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321189345957761025.json"
+    },
+    {
+      "id": "1321188440973676545",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321188440973676545.json"
+    },
+    {
+      "id": "1321188266863972357",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321188266863972357.json"
+    },
+    {
+      "id": "1321187408138903554",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321187408138903554.json"
+    },
+    {
+      "id": "1321185993190498304",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321185993190498304.json"
+    },
+    {
+      "id": "1321185706119778304",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321185706119778304.json"
+    },
+    {
+      "id": "1321185333648699394",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321185333648699394.json"
+    },
+    {
+      "id": "1321173911791407111",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321173911791407111.json"
+    },
+    {
+      "id": "1321171368180895744",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321171368180895744.json"
+    },
+    {
+      "id": "1321170196057542656",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321170196057542656.json"
+    },
+    {
+      "id": "1321167534176014336",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321167534176014336.json"
+    },
+    {
+      "id": "1321166858171633666",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321166858171633666.json"
+    },
+    {
+      "id": "1321166319539150848",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321166319539150848.json"
+    },
+    {
+      "id": "1321160880575401984",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321160880575401984.json"
+    },
+    {
+      "id": "1321160366588571649",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321160366588571649.json"
+    },
+    {
+      "id": "1321158648547168261",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321158648547168261.json"
+    },
+    {
+      "id": "1321157181199310848",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321157181199310848.json"
+    },
+    {
+      "id": "1321155952389881857",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321155952389881857.json"
+    },
+    {
+      "id": "1321154812977778691",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321154812977778691.json"
+    },
+    {
+      "id": "1321146467604717570",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321146467604717570.json"
+    },
+    {
+      "id": "1321146396746174468",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321146396746174468.json"
+    },
+    {
+      "id": "1321145551958740992",
+      "error": "OK",
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321145551958740992.json"
+    },
+    {
+      "id": "1321144224654544898",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321144224654544898.json"
+    },
+    {
+      "id": "1321144109202100230",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321144109202100230.json"
+    },
+    {
+      "id": "1321136459814940680",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321136459814940680.json"
+    },
+    {
+      "id": "1321130881235460096",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321130881235460096.json"
+    },
+    {
+      "id": "1321130583070748678",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321130583070748678.json"
+    },
+    {
+      "id": "1321114504424542208",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321114504424542208.json"
+    },
+    {
+      "id": "1321114213369237511",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321114213369237511.json"
+    },
+    {
+      "id": "1321112271280635904",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321112271280635904.json"
+    },
+    {
+      "id": "1321111011580063746",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321111011580063746.json"
+    },
+    {
+      "id": "1321110350146785286",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321110350146785286.json"
+    },
+    {
+      "id": "1321109552356610048",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321109552356610048.json"
+    },
+    {
+      "id": "1321108557383766016",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321108557383766016.json"
+    },
+    {
+      "id": "1321103687410946049",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321103687410946049.json"
+    },
+    {
+      "id": "1321094428744912899",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321094428744912899.json"
+    },
+    {
+      "id": "1321094043854622723",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321094043854622723.json"
+    },
+    {
+      "id": "1321093073770872834",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321093073770872834.json"
+    },
+    {
+      "id": "1321093001851056128",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321093001851056128.json"
+    },
+    {
+      "id": "1321090854581395458",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321090854581395458.json"
+    },
+    {
+      "id": "1321090652646629376",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321090652646629376.json"
+    },
+    {
+      "id": "1321088752605945861",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321088752605945861.json"
+    },
+    {
+      "id": "1321088390364880897",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321088390364880897.json"
+    },
+    {
+      "id": "1321086260811878409",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321086260811878409.json"
+    },
+    {
+      "id": "1321083594018852869",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321083594018852869.json"
+    },
+    {
+      "id": "1321083453706784768",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321083453706784768.json"
+    },
+    {
+      "id": "1321083419300909061",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321083419300909061.json"
+    },
+    {
+      "id": "1321079548318986241",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321079548318986241.json"
+    },
+    {
+      "id": "1321079495667974144",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321079495667974144.json"
+    },
+    {
+      "id": "1321079425178456064",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321079425178456064.json"
+    },
+    {
+      "id": "1321077890457456641",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321077890457456641.json"
+    },
+    {
+      "id": "1321077042813767682",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321077042813767682.json"
+    },
+    {
+      "id": "1321075090159710213",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1321075090159710213.json"
+    },
+    {
+      "id": "1320934362553221122",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1320934362553221122.json"
+    },
+    {
+      "id": "1320933769830928384",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1320933769830928384.json"
+    },
+    {
+      "id": "1320918834392551430",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1320918834392551430.json"
+    },
+    {
+      "id": "1320910471298453504",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1320910471298453504.json"
+    },
+    {
+      "id": "1320909857940275200",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1320909857940275200.json"
+    },
+    {
+      "id": "1320909502061969408",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1320909502061969408.json"
+    },
+    {
+      "id": "1320908251979042817",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1320908251979042817.json"
+    },
+    {
+      "id": "1320907882829938691",
+      "error": "HTTPError: HTTP Error 404: Not Found",
+      "http_status": 404,
+      "raw_path": "research/ongweso/raw/fxtwitter_archive2020_1320907882829938691.json"
+    }
+  ],
+  "rejected_input_records": [],
+  "stats": {
+    "selected_unique": 3468,
+    "success": 0,
+    "failure": 143,
+    "rate_limited": false
+  }
+}

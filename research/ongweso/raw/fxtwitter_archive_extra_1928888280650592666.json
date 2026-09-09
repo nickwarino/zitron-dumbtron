@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1928888280650592666",
+    "id": "1928888280650592666",
+    "text": "yeah that’s called thinking brother",
+    "raw_text": {
+      "text": "yeah that’s called thinking brother",
+      "display_text_range": [
+        0,
+        35
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 95,
+    "retweets": 4260,
+    "likes": 63960,
+    "bookmarks": 1025,
+    "quotes": 36,
+    "created_at": "Sat May 31 18:56:17 +0000 2025",
+    "created_timestamp": 1748717777,
+    "views": 1855802,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/patrickc/status/1928509708190757294",
+      "id": "1928509708190757294",
+      "text": "I want an AI product that inhabits my AirPods and continually mutters interesting things about the world around me, like an indefatigably burbling tour guide.\n\n\"The San Mateo Bridge was built in about a year. When it opened on 2 March 1929, it stretched 7.1 miles, making it longer than any other bridge on Earth at the time.\"\n\nI've driven over the bridge many times, but never thought to look into its origins until today.",
+      "raw_text": {
+        "text": "I want an AI product that inhabits my AirPods and continually mutters interesting things about the world around me, like an indefatigably burbling tour guide.\n\n\"The San Mateo Bridge was built in about a year. When it opened on 2 March 1929, it stretched 7.1 miles, making it longer than any other bridge on Earth at the time.\"\n\nI've driven over the bridge many times, but never thought to look into its origins until today.",
+        "display_text_range": [
+          0,
+          423
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "patrickc",
+        "url": "https://x.com/patrickc",
+        "id": "4939401",
+        "followers": 1727569,
+        "following": 28,
+        "likes": 28029,
+        "media_count": 947,
+        "name": "Patrick Collison",
+        "description": "@Stripe CEO, @ArcInstitute cofounder.",
+        "raw_description": {
+          "text": "@Stripe CEO, @ArcInstitute cofounder.",
+          "facets": []
+        },
+        "location": "patrick@stripe.com",
+        "banner_url": "https://pbs.twimg.com/profile_banners/4939401/1717860035",
+        "avatar_url": "https://pbs.twimg.com/profile_images/825622525342199809/_iAaSUQf_200x200.jpg",
+        "joined": "Tue Apr 17 01:46:27 +0000 2007",
+        "protected": false,
+        "website": {
+          "url": "http://patrickcollison.com",
+          "display_url": "patrickcollison.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 575,
+      "retweets": 169,
+      "likes": 5562,
+      "bookmarks": 1404,
+      "quotes": 825,
+      "created_at": "Fri May 30 17:51:59 +0000 2025",
+      "created_timestamp": 1748627519,
+      "views": 4274837,
+      "is_note_tweet": true,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1928888280650592666"
+}

@@ -1,0 +1,114 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/viajoshhunt/status/2036128659162145233",
+    "id": "2036128659162145233",
+    "text": "I really, really loved this @togglecoat piece on Ben Lerner in the new issue of @Harpers. The best piece of criticism I've read in a good long while. \n\nThis is a repost because I tagged the wrong Hannah Gold the first time — sorry! \nhttps://harpers.org/archive/2026/04/the-worlds-worst-journalist-hannah-gold-ben-lerner-transcriptions/",
+    "raw_text": {
+      "text": "I really, really loved this @togglecoat piece on Ben Lerner in the new issue of @Harpers. The best piece of criticism I've read in a good long while. \n\nThis is a repost because I tagged the wrong Hannah Gold the first time — sorry! \nhttps://t.co/vRXmHlG0tY",
+      "display_text_range": [
+        0,
+        256
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            28,
+            39
+          ],
+          "original": "togglecoat",
+          "id": "628698827"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            80,
+            88
+          ],
+          "original": "Harpers",
+          "id": "14287094"
+        },
+        {
+          "type": "url",
+          "indices": [
+            233,
+            256
+          ],
+          "original": "https://t.co/vRXmHlG0tY",
+          "replacement": "https://harpers.org/archive/2026/04/the-worlds-worst-journalist-hannah-gold-ben-lerner-transcriptions/",
+          "display": "harpers.org/archive/2026/0…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "viajoshhunt",
+      "url": "https://x.com/viajoshhunt",
+      "id": "24565483",
+      "followers": 7119,
+      "following": 1867,
+      "likes": 34582,
+      "media_count": 293,
+      "name": "Joshua Hunt",
+      "description": "GQ correspondent & writer for The New York Times Magazine, Harper's, Vanity Fair and The New York Review of Books • Photo by John Clayton Lee",
+      "raw_description": {
+        "text": "GQ correspondent & writer for The New York Times Magazine, Harper's, Vanity Fair and The New York Review of Books • Photo by John Clayton Lee",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/24565483/1773932113",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2023820330532564993/-ICbEDzO_200x200.jpg",
+      "joined": "Sun Mar 15 18:48:55 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://viajoshhunt.com",
+        "display_url": "viajoshhunt.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 15,
+    "likes": 150,
+    "bookmarks": 155,
+    "quotes": 0,
+    "created_at": "Mon Mar 23 17:11:16 +0000 2026",
+    "created_timestamp": 1774285876,
+    "possibly_sensitive": false,
+    "views": 15969,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://harpers.org/archive/2026/04/the-worlds-worst-journalist-hannah-gold-ben-lerner-transcriptions/",
+      "title": "The World’s Worst Journalist, by Hannah Gold",
+      "description": "Ben Lerner warps the record",
+      "domain": "harpers.org",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096879219045171200/q9Na3PMY?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2036298863393325327"
+}

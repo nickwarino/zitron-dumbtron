@@ -1,0 +1,174 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/valleyboyvoice/status/1919484528768516266",
+    "id": "1919484528768516266",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/a22j0gVhYk",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1919484527057240065",
+          "display": "pic.x.com/a22j0gVhYk",
+          "original": "https://t.co/a22j0gVhYk",
+          "replacement": "https://x.com/valleyboyvoice/status/1919484528768516266/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "valleyboyvoice",
+      "url": "https://x.com/valleyboyvoice",
+      "id": "1495060121583435777",
+      "followers": 684,
+      "following": 1012,
+      "likes": 130981,
+      "media_count": 4777,
+      "name": "dont",
+      "description": "free Palestine\nafk",
+      "raw_description": {
+        "text": "free Palestine\nafk",
+        "facets": []
+      },
+      "location": "the valley",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1495060121583435777/1705071882",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2086827963581145088/tWXEGm2-_200x200.jpg",
+      "joined": "Sat Feb 19 15:38:14 +0000 2022",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 331,
+    "likes": 9957,
+    "bookmarks": 198,
+    "quotes": 2,
+    "created_at": "Mon May 05 20:09:08 +0000 2025",
+    "created_timestamp": 1746475748,
+    "possibly_sensitive": false,
+    "views": 341968,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1919484527057240065",
+          "url": "https://pbs.twimg.com/media/GqNhAesbAAEGo4i.jpg?name=orig",
+          "width": 1076,
+          "height": 532
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1919484527057240065",
+          "url": "https://pbs.twimg.com/media/GqNhAesbAAEGo4i.jpg?name=orig",
+          "width": 1076,
+          "height": 532
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/JDVance/status/1919361967199826058",
+      "id": "1919361967199826058",
+      "text": "@JackPosobiec Prequels were underrated!",
+      "raw_text": {
+        "text": "@JackPosobiec Prequels were underrated!",
+        "display_text_range": [
+          14,
+          39
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              13
+            ],
+            "original": "JackPosobiec",
+            "id": "592730371"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "JDVance",
+        "url": "https://x.com/JDVance",
+        "id": "1542228578",
+        "followers": 5550222,
+        "following": 1142,
+        "likes": 8431,
+        "media_count": 665,
+        "name": "JD Vance",
+        "description": "Christian, husband, dad. Vice President of the United States.",
+        "raw_description": {
+          "text": "Christian, husband, dad. Vice President of the United States.",
+          "facets": []
+        },
+        "location": "Cincinnati, OH",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1542228578/1774966510",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1817220042578173953/5r-Qpvgt_200x200.jpg",
+        "joined": "Mon Jun 24 01:24:59 +0000 2013",
+        "protected": false,
+        "website": {
+          "url": "http://www.jdvance.com",
+          "display_url": "jdvance.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "government"
+        },
+        "avatar_color": null
+      },
+      "replies": 1041,
+      "retweets": 844,
+      "likes": 13129,
+      "bookmarks": 542,
+      "quotes": 2196,
+      "created_at": "Mon May 05 12:02:07 +0000 2025",
+      "created_timestamp": 1746446527,
+      "views": 8816884,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "JackPosobiec",
+      "replying_to_status": "1919186605379645823",
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1919603056666161277"
+}

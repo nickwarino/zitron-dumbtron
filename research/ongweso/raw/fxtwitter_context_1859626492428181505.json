@@ -1,0 +1,132 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1859626492428181505",
+    "id": "1859626492428181505",
+    "text": "The book's condemnation of predictive AI is great. Its cautious optimism of generative AI is a core issue. To explain/defend this tech, the authors offer an ahistorical narrative that centers on hype & peer reviewers, instead of real decisive influencers like the military!",
+    "raw_text": {
+      "text": "The book's condemnation of predictive AI is great. Its cautious optimism of generative AI is a core issue. To explain/defend this tech, the authors offer an ahistorical narrative that centers on hype &amp; peer reviewers, instead of real decisive influencers like the military! https://t.co/Rm5AnYe5MU",
+      "display_text_range": [
+        0,
+        277
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            278,
+            301
+          ],
+          "id": "1859626189909823488",
+          "display": "pic.x.com/Rm5AnYe5MU",
+          "original": "https://t.co/Rm5AnYe5MU",
+          "replacement": "https://x.com/bigblackjacobin/status/1859626492428181505/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            278,
+            301
+          ],
+          "id": "1859626189914042368",
+          "display": "pic.x.com/Rm5AnYe5MU",
+          "original": "https://t.co/Rm5AnYe5MU",
+          "replacement": "https://x.com/bigblackjacobin/status/1859626492428181505/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220242,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 1,
+    "likes": 21,
+    "bookmarks": 1,
+    "quotes": 1,
+    "created_at": "Thu Nov 21 15:54:40 +0000 2024",
+    "created_timestamp": 1732204480,
+    "possibly_sensitive": false,
+    "views": 2202,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1859626189909823488",
+          "url": "https://pbs.twimg.com/media/Gc64KsCWkAAAkB9.png?name=orig",
+          "width": 1294,
+          "height": 1488
+        },
+        {
+          "type": "photo",
+          "id": "1859626189914042368",
+          "url": "https://pbs.twimg.com/media/Gc64KsDW8AA9Kt9.png?name=orig",
+          "width": 1292,
+          "height": 1476
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1859626189909823488",
+          "url": "https://pbs.twimg.com/media/Gc64KsCWkAAAkB9.png?name=orig",
+          "width": 1294,
+          "height": 1488
+        },
+        {
+          "type": "photo",
+          "id": "1859626189914042368",
+          "url": "https://pbs.twimg.com/media/Gc64KsDW8AA9Kt9.png?name=orig",
+          "width": 1292,
+          "height": 1476
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1859626492428181505/Gc64KsCWkAAAkB9/Gc64KsDW8AA9Kt9",
+          "webp": "https://mosaic.fxtwitter.com/webp/1859626492428181505/Gc64KsCWkAAAkB9/Gc64KsDW8AA9Kt9"
+        }
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1859626492428181505"
+}

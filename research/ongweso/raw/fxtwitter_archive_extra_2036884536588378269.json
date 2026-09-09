@@ -1,0 +1,105 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/alex_sammon/status/2036840725753577959",
+    "id": "2036840725753577959",
+    "text": "Today in @slate, the story of—depending on who you ask—either the worst neighbor in America, or the best, and his long, quixotic fight to grow and keep his own private homeless camp in one of America’s most homeless cities.\nhttps://slate.com/business/2026/03/homes-new-mexico-book-store-homeless-trump.html?tpcc=giftedarticle",
+    "raw_text": {
+      "text": "Today in @slate, the story of—depending on who you ask—either the worst neighbor in America, or the best, and his long, quixotic fight to grow and keep his own private homeless camp in one of America’s most homeless cities.\nhttps://t.co/Ncs4GiIPSU",
+      "display_text_range": [
+        0,
+        247
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            9,
+            15
+          ],
+          "original": "Slate",
+          "id": "15164565"
+        },
+        {
+          "type": "url",
+          "indices": [
+            224,
+            247
+          ],
+          "original": "https://t.co/Ncs4GiIPSU",
+          "replacement": "https://slate.com/business/2026/03/homes-new-mexico-book-store-homeless-trump.html?tpcc=giftedarticle",
+          "display": "slate.com/business/2026/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "alex_sammon",
+      "url": "https://x.com/alex_sammon",
+      "id": "4765039760",
+      "followers": 17097,
+      "following": 1451,
+      "likes": 20666,
+      "media_count": 0,
+      "name": "alex sammon",
+      "description": "features writer @ slate | alex.sammon@slate.com | instagram: alex.sammon",
+      "raw_description": {
+        "text": "features writer @ slate | alex.sammon@slate.com | instagram: alex.sammon",
+        "facets": []
+      },
+      "location": "brooklyn",
+      "banner_url": "https://pbs.twimg.com/profile_banners/4765039760/1608435586",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1628982548272451584/3gFnrVl6_200x200.jpg",
+      "joined": "Fri Jan 15 22:40:59 +0000 2016",
+      "protected": false,
+      "website": {
+        "url": "https://www.alexandersammon.com/",
+        "display_url": "alexandersammon.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 9,
+    "retweets": 75,
+    "likes": 605,
+    "bookmarks": 629,
+    "quotes": 15,
+    "created_at": "Wed Mar 25 16:20:46 +0000 2026",
+    "created_timestamp": 1774455646,
+    "possibly_sensitive": false,
+    "views": 180550,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "alex_sammon",
+    "replying_to_status": "2036840570090410310",
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://slate.com/business/2026/03/homes-new-mexico-book-store-homeless-trump.html?tpcc=giftedarticle",
+      "title": "When the New Neighbor Arrived, They Were Excited. It Turned Into a Seven-Year Nightmare That Had...",
+      "description": "The seven-year war between the bookstore owner and the good liberals who went rogue.",
+      "domain": "slate.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096824969288351744/gMYtCy8J?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2036884536588378269"
+}

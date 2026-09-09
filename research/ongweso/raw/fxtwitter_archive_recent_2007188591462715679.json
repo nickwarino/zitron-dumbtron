@@ -1,0 +1,79 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2007188591462715679",
+    "id": "2007188591462715679",
+    "text": "\"America has already lost where it matters most—on institutional timeframes, because China runs a long-horizon technology policy that trades short-term losses for durable control over compute, tools, and talent.\" https://mronline.org/2025/12/09/164032/",
+    "raw_text": {
+      "text": "\"America has already lost where it matters most—on institutional timeframes, because China runs a long-horizon technology policy that trades short-term losses for durable control over compute, tools, and talent.\" https://t.co/wvdODEju0b",
+      "display_text_range": [
+        0,
+        236
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            213,
+            236
+          ],
+          "original": "https://t.co/wvdODEju0b",
+          "replacement": "https://mronline.org/2025/12/09/164032/",
+          "display": "mronline.org/2025/12/09/164…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 8,
+    "likes": 56,
+    "bookmarks": 21,
+    "quotes": 0,
+    "created_at": "Fri Jan 02 20:33:46 +0000 2026",
+    "created_timestamp": 1767386026,
+    "possibly_sensitive": false,
+    "views": 3926,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2007188591462715679"
+}

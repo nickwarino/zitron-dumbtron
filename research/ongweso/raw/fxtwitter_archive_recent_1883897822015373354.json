@@ -1,0 +1,145 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TheStalwart/status/1883835080470409266",
+    "id": "1883835080470409266",
+    "text": "MSFT CEO up late tweeting a link to the Wikipedia article on Jevon’s Paradox. This is getting serious.",
+    "raw_text": {
+      "text": "MSFT CEO up late tweeting a link to the Wikipedia article on Jevon’s Paradox. This is getting serious.",
+      "display_text_range": [
+        0,
+        102
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "TheStalwart",
+      "url": "https://x.com/TheStalwart",
+      "id": "14096763",
+      "followers": 448287,
+      "following": 7120,
+      "likes": 324796,
+      "media_count": 34712,
+      "name": "Joe Weisenthal",
+      "description": "One half of Bloomberg's Odd Lots Podcast. One quarter of Light Sweet Crude.",
+      "raw_description": {
+        "text": "One half of Bloomberg's Odd Lots Podcast. One quarter of Light Sweet Crude.",
+        "facets": []
+      },
+      "location": "New York City",
+      "banner_url": "https://pbs.twimg.com/profile_banners/14096763/1495849810",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2066048089908199424/0iHOXOcE_200x200.jpg",
+      "joined": "Fri Mar 07 19:37:09 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.bloomberg.com/account/newsletters/odd-lots",
+        "display_url": "bloomberg.com/account/newsle…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 65,
+    "retweets": 295,
+    "likes": 4857,
+    "bookmarks": 621,
+    "quotes": 15,
+    "created_at": "Mon Jan 27 11:10:57 +0000 2025",
+    "created_timestamp": 1737976257,
+    "views": 881662,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/satyanadella/status/1883753899255046301",
+      "id": "1883753899255046301",
+      "text": "Jevons paradox strikes again! As AI gets more efficient and accessible, we will see its use skyrocket, turning it into a commodity we just can't get enough of. https://en.m.wikipedia.org/wiki/Jevons_paradox",
+      "raw_text": {
+        "text": "Jevons paradox strikes again! As AI gets more efficient and accessible, we will see its use skyrocket, turning it into a commodity we just can't get enough of. https://t.co/omEcOPhdIz",
+        "display_text_range": [
+          0,
+          183
+        ],
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              160,
+              183
+            ],
+            "original": "https://t.co/omEcOPhdIz",
+            "replacement": "https://en.m.wikipedia.org/wiki/Jevons_paradox",
+            "display": "en.m.wikipedia.org/wiki/Jevons_pa…"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "satyanadella",
+        "url": "https://x.com/satyanadella",
+        "id": "20571756",
+        "followers": 9140010,
+        "following": 313,
+        "likes": 593,
+        "media_count": 274,
+        "name": "Satya Nadella",
+        "description": "Chairman and CEO at Microsoft",
+        "raw_description": {
+          "text": "Chairman and CEO at Microsoft",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/20571756/1781028621",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1221837516816306177/_Ld4un5A_200x200.jpg",
+        "joined": "Wed Feb 11 04:45:34 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "https://snscratchpad.com/",
+          "display_url": "snscratchpad.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 767,
+      "retweets": 1894,
+      "likes": 12589,
+      "bookmarks": 3217,
+      "quotes": 841,
+      "created_at": "Mon Jan 27 05:48:22 +0000 2025",
+      "created_timestamp": 1737956902,
+      "possibly_sensitive": false,
+      "views": 3877000,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1883897822015373354"
+}

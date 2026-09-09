@@ -1,0 +1,107 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/hamiltonnolan/status/1935692557201064037",
+    "id": "1935692557201064037",
+    "text": "Only freaks are scared of the subway. The subway is nice and good.\nhttps://www.hamiltonnolan.com/p/the-subway-is-not-scary",
+    "raw_text": {
+      "text": "Only freaks are scared of the subway. The subway is nice and good.\nhttps://t.co/aeHMaqjHkY",
+      "display_text_range": [
+        0,
+        90
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            67,
+            90
+          ],
+          "original": "https://t.co/aeHMaqjHkY",
+          "replacement": "https://www.hamiltonnolan.com/p/the-subway-is-not-scary",
+          "display": "hamiltonnolan.com/p/the-subway-i…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "hamiltonnolan",
+      "url": "https://x.com/hamiltonnolan",
+      "id": "123545062",
+      "followers": 49674,
+      "following": 197,
+      "likes": 9210,
+      "media_count": 1011,
+      "name": "Hamilton Nolan",
+      "description": "Labor writer, @InTheseTimesMag.\nMy site, How Things Work: http://HamiltonNolan.com\nAuthor of \"The Hammer.\" \nEmail: Hamilton.nolan@gmail.com",
+      "raw_description": {
+        "text": "Labor writer, @InTheseTimesMag.\nMy site, How Things Work: https://t.co/P5BG1ZNpba\nAuthor of \"The Hammer.\" \nEmail: Hamilton.nolan@gmail.com",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              58,
+              81
+            ],
+            "original": "https://t.co/P5BG1ZNpba",
+            "replacement": "http://HamiltonNolan.com",
+            "display": "HamiltonNolan.com"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/123545062/1704990406",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1103405519002365967/R1byyuOh_200x200.jpg",
+      "joined": "Tue Mar 16 12:24:41 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://www.hachettebookgroup.com/titles/hamilton-nolan/the-hammer/9780306830921/",
+        "display_url": "hachettebookgroup.com/titles/hamilto…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 23,
+    "retweets": 170,
+    "likes": 1499,
+    "bookmarks": 130,
+    "quotes": 26,
+    "created_at": "Thu Jun 19 13:34:03 +0000 2025",
+    "created_timestamp": 1750340043,
+    "possibly_sensitive": false,
+    "views": 68763,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.hamiltonnolan.com/p/the-subway-is-not-scary",
+      "title": "The Subway Is Not Scary",
+      "description": "Fear of the subway is a mark of low moral character.",
+      "domain": "www.hamiltonnolan.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095701331193610241/NXRhd3Eg?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1935819461749014636"
+}

@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/broderick/status/1881401944465686926",
+    "id": "1881401944465686926",
+    "text": "According to years of research we've done, there is actually no such thing as a \"TikTok trend,\" and there never was. American elites were given a glimpse of what modern America looks and sounds like and it scared them so bad they went insane.\nhttps://www.garbageday.email/p/holding-up-a-mirror-to-america",
+    "raw_text": {
+      "text": "According to years of research we've done, there is actually no such thing as a \"TikTok trend,\" and there never was. American elites were given a glimpse of what modern America looks and sounds like and it scared them so bad they went insane.\nhttps://t.co/huv5GtdluX https://t.co/hw0ftbMCnK",
+      "display_text_range": [
+        0,
+        266
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            243,
+            266
+          ],
+          "original": "https://t.co/huv5GtdluX",
+          "replacement": "https://www.garbageday.email/p/holding-up-a-mirror-to-america",
+          "display": "garbageday.email/p/holding-up-a…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            267,
+            290
+          ],
+          "id": "1881401936747892736",
+          "display": "pic.x.com/hw0ftbMCnK",
+          "original": "https://t.co/hw0ftbMCnK",
+          "replacement": "https://x.com/broderick/status/1881401944465686926/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "broderick",
+      "url": "https://x.com/broderick",
+      "id": "18205531",
+      "followers": 69077,
+      "following": 2734,
+      "likes": 18686,
+      "media_count": 14754,
+      "name": "Ryan Broderick",
+      "description": "Founder of Garbage Media, where I write the award-winning Garbage Day newsletter about web culture and host the Panic World podcast. They're both really good.",
+      "raw_description": {
+        "text": "Founder of Garbage Media, where I write the award-winning Garbage Day newsletter about web culture and host the Panic World podcast. They're both really good.",
+        "facets": []
+      },
+      "location": "New York, I guess",
+      "banner_url": "https://pbs.twimg.com/profile_banners/18205531/1422647849",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1419661731324956678/XFT3yMLU_200x200.jpg",
+      "joined": "Thu Dec 18 01:29:08 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.garbageday.email",
+        "display_url": "garbageday.email"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 36,
+    "likes": 163,
+    "bookmarks": 54,
+    "quotes": 1,
+    "created_at": "Mon Jan 20 18:02:32 +0000 2025",
+    "created_timestamp": 1737396152,
+    "possibly_sensitive": false,
+    "views": 18241,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1881401936747892736",
+          "url": "https://pbs.twimg.com/media/GhwVF-eXEAAyh76.png?name=orig",
+          "width": 1208,
+          "height": 428
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1881401936747892736",
+          "url": "https://pbs.twimg.com/media/GhwVF-eXEAAyh76.png?name=orig",
+          "width": 1208,
+          "height": 428
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1881435392513290432"
+}

@@ -1,0 +1,100 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1788632403570753822",
+    "id": "1788632403570753822",
+    "text": "Happy John Brown day to everyone except this guy",
+    "raw_text": {
+      "text": "Happy John Brown day to everyone except this guy https://t.co/TE34ZHDAZY",
+      "display_text_range": [
+        0,
+        48
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            49,
+            72
+          ],
+          "id": "1788632400815116289",
+          "display": "pic.x.com/TE34ZHDAZY",
+          "original": "https://t.co/TE34ZHDAZY",
+          "replacement": "https://x.com/bigblackjacobin/status/1788632403570753822/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 27,
+    "retweets": 98,
+    "likes": 1750,
+    "bookmarks": 12,
+    "quotes": 5,
+    "created_at": "Thu May 09 18:09:30 +0000 2024",
+    "created_timestamp": 1715278170,
+    "possibly_sensitive": false,
+    "views": 50151,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1788632400815116289",
+          "url": "https://pbs.twimg.com/media/GNJ_sSRW0AEN-Zn.jpg?name=orig",
+          "width": 1284,
+          "height": 980
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1788632400815116289",
+          "url": "https://pbs.twimg.com/media/GNJ_sSRW0AEN-Zn.jpg?name=orig",
+          "width": 1284,
+          "height": 980
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1788632403570753822"
+}

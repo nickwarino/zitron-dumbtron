@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/RossBarkan/status/2009674975150735640",
+    "id": "2009674975150735640",
+    "text": "Zohran Mamdani is in Bushwick today with UAW President Shawn Fain to endorse Claire Valdez for Congress. She is running against Antonio Reynoso to replace Nydia Velasquez",
+    "raw_text": {
+      "text": "Zohran Mamdani is in Bushwick today with UAW President Shawn Fain to endorse Claire Valdez for Congress. She is running against Antonio Reynoso to replace Nydia Velasquez https://t.co/fKszASKKNz",
+      "display_text_range": [
+        0,
+        170
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            171,
+            194
+          ],
+          "id": "2009674967474995200",
+          "display": "pic.x.com/fKszASKKNz",
+          "original": "https://t.co/fKszASKKNz",
+          "replacement": "https://x.com/RossBarkan/status/2009674975150735640/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "RossBarkan",
+      "url": "https://x.com/RossBarkan",
+      "id": "394046454",
+      "followers": 40665,
+      "following": 997,
+      "likes": 13489,
+      "media_count": 1997,
+      "name": "Ross Barkan",
+      "description": "Novels include GLASS CENTURY and COLOSSUS. Editor-in-Chief of @the_met_review. Words in many places.",
+      "raw_description": {
+        "text": "Novels include GLASS CENTURY and COLOSSUS. Editor-in-Chief of @the_met_review. Words in many places.",
+        "facets": []
+      },
+      "location": "ross@rossbarkan.com",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1916710047033315328/gU-tKg-X_200x200.jpg",
+      "joined": "Wed Oct 19 13:58:18 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://rosselliotbarkan.com/",
+        "display_url": "rosselliotbarkan.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 14,
+    "retweets": 48,
+    "likes": 493,
+    "bookmarks": 13,
+    "quotes": 5,
+    "created_at": "Fri Jan 09 17:13:46 +0000 2026",
+    "created_timestamp": 1767978826,
+    "possibly_sensitive": false,
+    "views": 15982,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2009674967474995200",
+          "url": "https://pbs.twimg.com/media/G-PMvDZXgAANZ47.jpg?name=orig",
+          "width": 2048,
+          "height": 1536
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2009674967474995200",
+          "url": "https://pbs.twimg.com/media/G-PMvDZXgAANZ47.jpg?name=orig",
+          "width": 2048,
+          "height": 1536
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2009699102519689259"
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/KateAronoff/status/1920843931446583653",
+    "id": "1920843931446583653",
+    "text": "I wrote about a Senate hearing yesterday featuring our aspiring AI overlords, who promise an “almost unimaginably bright” future while making the present shitty",
+    "raw_text": {
+      "text": "I wrote about a Senate hearing yesterday featuring our aspiring AI overlords, who promise an “almost unimaginably bright” future while making the present shitty https://t.co/ATai9e6wHK",
+      "display_text_range": [
+        0,
+        160
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            161,
+            184
+          ],
+          "id": "1920843631109324800",
+          "display": "pic.x.com/ATai9e6wHK",
+          "original": "https://t.co/ATai9e6wHK",
+          "replacement": "https://x.com/KateAronoff/status/1920843931446583653/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "KateAronoff",
+      "url": "https://x.com/KateAronoff",
+      "id": "637196658",
+      "followers": 81799,
+      "following": 1755,
+      "likes": 16066,
+      "media_count": 5915,
+      "name": "Kate Aronoff",
+      "description": "staff writer @NewRepublic \n📚 Overheated @BoldTypeBooks + A Planet To Win @VersoBooks",
+      "raw_description": {
+        "text": "staff writer @NewRepublic \n📚 Overheated @BoldTypeBooks + A Planet To Win @VersoBooks",
+        "facets": []
+      },
+      "location": "Brooklyn",
+      "banner_url": "https://pbs.twimg.com/profile_banners/637196658/1648483200",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1989090536074993664/v2pBHcrU_200x200.jpg",
+      "joined": "Mon Jul 16 16:59:31 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://newrepublic.com/authors/kate-aronoff",
+        "display_url": "newrepublic.com/authors/kate-a…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 12,
+    "retweets": 52,
+    "likes": 152,
+    "bookmarks": 12,
+    "quotes": 1,
+    "created_at": "Fri May 09 14:10:55 +0000 2025",
+    "created_timestamp": 1746799855,
+    "possibly_sensitive": false,
+    "views": 8833,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1920843631109324800",
+          "url": "https://pbs.twimg.com/media/Gqg1Gv1XwAAHsmP.jpg?name=orig",
+          "width": 1170,
+          "height": 1357
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1920843631109324800",
+          "url": "https://pbs.twimg.com/media/Gqg1Gv1XwAAHsmP.jpg?name=orig",
+          "width": 1170,
+          "height": 1357
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1920886646645363166"
+}

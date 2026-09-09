@@ -1,0 +1,161 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/PasteleSecond/status/2025365170818597190",
+    "id": "2025365170818597190",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/IPCQncfKpK",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2025365156947980288",
+          "display": "pic.x.com/IPCQncfKpK",
+          "original": "https://t.co/IPCQncfKpK",
+          "replacement": "https://x.com/PasteleSecond/status/2025365170818597190/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "PasteleSecond",
+      "url": "https://x.com/PasteleSecond",
+      "id": "2004959541025538049",
+      "followers": 358,
+      "following": 233,
+      "likes": 4785,
+      "media_count": 215,
+      "name": "Pastele | crr: ACOK",
+      "description": "Pfp by the goated and awesome @nitoisbored |\nhd by @Demonhonho |\nCatelynpilled Tullycel |\nYoru and Makima glazer |\n• ASOIAF • Chainsaw Man",
+      "raw_description": {
+        "text": "Pfp by the goated and awesome @nitoisbored |\nhd by @Demonhonho |\nCatelynpilled Tullycel |\nYoru and Makima glazer |\n• ASOIAF • Chainsaw Man",
+        "facets": []
+      },
+      "location": "he/him, 20",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2004959541025538049/1783721222",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2039803191785615360/xIqJg32c_200x200.jpg",
+      "joined": "Sat Dec 27 16:56:28 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 9,
+    "retweets": 176,
+    "likes": 4467,
+    "bookmarks": 150,
+    "quotes": 1,
+    "created_at": "Sun Feb 22 00:21:00 +0000 2026",
+    "created_timestamp": 1771719660,
+    "possibly_sensitive": false,
+    "views": 63152,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2025365156947980288",
+          "url": "https://pbs.twimg.com/media/HBuK4SBWcAAQa9u.jpg?name=orig",
+          "width": 1218,
+          "height": 886
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2025365156947980288",
+          "url": "https://pbs.twimg.com/media/HBuK4SBWcAAQa9u.jpg?name=orig",
+          "width": 1218,
+          "height": 886
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/h3xenbrenner2/status/2025320607303225378",
+      "id": "2025320607303225378",
+      "text": "(Hasn’t won a single one)well, you can’t win them all",
+      "raw_text": {
+        "text": "(Hasn’t won a single one)well, you can’t win them all",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "h3xenbrenner2",
+        "url": "https://x.com/h3xenbrenner2",
+        "id": "1388098411149279233",
+        "followers": 27068,
+        "following": 629,
+        "likes": 118997,
+        "media_count": 333,
+        "name": "hb",
+        "description": "here, catch",
+        "raw_description": {
+          "text": "here, catch",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1388098411149279233/1748690450",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2006090600274182145/QCXsjZvq_200x200.jpg",
+        "joined": "Fri Apr 30 11:50:32 +0000 2021",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 45,
+      "retweets": 11319,
+      "likes": 85952,
+      "bookmarks": 2951,
+      "quotes": 452,
+      "created_at": "Sat Feb 21 21:23:56 +0000 2026",
+      "created_timestamp": 1771709036,
+      "views": 2039033,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2025784121880875365"
+}

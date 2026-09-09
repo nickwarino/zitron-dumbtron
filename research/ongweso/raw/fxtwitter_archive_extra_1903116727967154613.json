@@ -1,0 +1,173 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thisishellradio/status/1903116281600975318",
+    "id": "1903116281600975318",
+    "text": "We're working on having @GregGrandin and @BigMeanInternet on back-to-back shows in April.",
+    "raw_text": {
+      "text": "We're working on having @GregGrandin and @BigMeanInternet on back-to-back shows in April.",
+      "display_text_range": [
+        0,
+        89
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            24,
+            36
+          ],
+          "original": "GregGrandin",
+          "id": "245107888"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            41,
+            57
+          ],
+          "original": "BigMeanInternet",
+          "id": "205360130"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thisishellradio",
+      "url": "https://x.com/thisishellradio",
+      "id": "96637391",
+      "followers": 7543,
+      "following": 4875,
+      "likes": 14096,
+      "media_count": 604,
+      "name": "This Is Hell!",
+      "description": "Manufacturing Dissent since 1996, livestream Tues., Weds. @ http://thisishell.com, and @ WNUR, WLPN, CKUW, KRFP, Beware the Radio\nhttps://patreon.com/thisishell",
+      "raw_description": {
+        "text": "Manufacturing Dissent since 1996, livestream Tues., Weds. @ https://t.co/46CcVHWkx0, and @ WNUR, WLPN, CKUW, KRFP, Beware the Radio\nhttps://t.co/h6pzbUCCNr",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              60,
+              83
+            ],
+            "original": "https://t.co/46CcVHWkx0",
+            "replacement": "http://thisishell.com",
+            "display": "thisishell.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              132,
+              155
+            ],
+            "original": "https://t.co/h6pzbUCCNr",
+            "replacement": "https://patreon.com/thisishell",
+            "display": "patreon.com/thisishell"
+          }
+        ]
+      },
+      "location": "Chicago, IL",
+      "banner_url": "https://pbs.twimg.com/profile_banners/96637391/1738269569",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1345765628683177985/1it5T9CB_200x200.jpg",
+      "joined": "Sun Dec 13 22:16:58 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://thisishell.com",
+        "display_url": "thisishell.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 2,
+    "likes": 4,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Fri Mar 21 16:07:34 +0000 2025",
+    "created_timestamp": 1742573254,
+    "views": 2976,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/GregGrandin/status/1902436164927205809",
+      "id": "1902436164927205809",
+      "text": "Can’t wait to read.",
+      "raw_text": {
+        "text": "Can’t wait to read.",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "GregGrandin",
+        "url": "https://x.com/GregGrandin",
+        "id": "245107888",
+        "followers": 25077,
+        "following": 1230,
+        "likes": 23771,
+        "media_count": 522,
+        "name": "Greg",
+        "description": "“An extraordinarily ambitious book . . . America, América reads at times as the historical equivalent of the great epic novels of Gabriel García Márquez.”",
+        "raw_description": {
+          "text": "“An extraordinarily ambitious book . . . America, América reads at times as the historical equivalent of the great epic novels of Gabriel García Márquez.”",
+          "facets": []
+        },
+        "location": "Brooklyn",
+        "banner_url": "https://pbs.twimg.com/profile_banners/245107888/1757285490",
+        "avatar_url": "https://pbs.twimg.com/profile_images/426688482933624832/P36y8emw_200x200.jpeg",
+        "joined": "Sun Jan 30 22:18:40 +0000 2011",
+        "protected": false,
+        "website": {
+          "url": "http://www.greggrandin.com",
+          "display_url": "greggrandin.com"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 2,
+      "retweets": 0,
+      "likes": 17,
+      "bookmarks": 4,
+      "quotes": 1,
+      "created_at": "Wed Mar 19 19:05:01 +0000 2025",
+      "created_timestamp": 1742411101,
+      "views": 5930,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1903116727967154613"
+}

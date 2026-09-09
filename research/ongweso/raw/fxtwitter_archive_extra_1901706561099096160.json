@@ -1,0 +1,109 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1901706561099096160",
+    "id": "1901706561099096160",
+    "text": "@TheStalwart now let’s see the coin minter",
+    "raw_text": {
+      "text": "@TheStalwart now let’s see the coin minter https://t.co/SUSfF2H4xx",
+      "display_text_range": [
+        13,
+        42
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            12
+          ],
+          "original": "TheStalwart",
+          "id": "14096763"
+        },
+        {
+          "type": "media",
+          "indices": [
+            43,
+            66
+          ],
+          "id": "1901706557819174912",
+          "display": "pic.x.com/SUSfF2H4xx",
+          "original": "https://t.co/SUSfF2H4xx",
+          "replacement": "https://x.com/bigblackjacobin/status/1901706561099096160/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 38,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Mon Mar 17 18:45:50 +0000 2025",
+    "created_timestamp": 1742237150,
+    "possibly_sensitive": false,
+    "views": 1602,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1901706557819174912",
+          "url": "https://pbs.twimg.com/media/GmQ4CeXXwAATdw7.jpg?name=orig",
+          "width": 600,
+          "height": 335
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1901706557819174912",
+          "url": "https://pbs.twimg.com/media/GmQ4CeXXwAATdw7.jpg?name=orig",
+          "width": 600,
+          "height": 335
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1901706561099096160"
+}

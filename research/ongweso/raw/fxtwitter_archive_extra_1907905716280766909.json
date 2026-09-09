@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/alexandrascaggs/status/1907896012036780149",
+    "id": "1907896012036780149",
+    "text": "\"oh, shit, OK\" - chief executive of RH (fka Restoration Hardware)",
+    "raw_text": {
+      "text": "\"oh, shit, OK\" - chief executive of RH (fka Restoration Hardware) https://t.co/Iw6TowuyT1",
+      "display_text_range": [
+        0,
+        65
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            66,
+            89
+          ],
+          "id": "1907895695677263872",
+          "display": "pic.x.com/Iw6TowuyT1",
+          "original": "https://t.co/Iw6TowuyT1",
+          "replacement": "https://x.com/alexandrascaggs/status/1907896012036780149/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "alexandrascaggs",
+      "url": "https://x.com/alexandrascaggs",
+      "id": "80881866",
+      "followers": 26421,
+      "following": 5119,
+      "likes": 177718,
+      "media_count": 2279,
+      "name": "alexandra scaggs",
+      "description": "@TheeHedge & @FTAlphaville (care work hiatus) / Rider-Waite financial analyst / @NYRFinance",
+      "raw_description": {
+        "text": "@TheeHedge & @FTAlphaville (care work hiatus) / Rider-Waite financial analyst / @NYRFinance",
+        "facets": []
+      },
+      "location": "Mid-Hudson Valley, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/80881866/1694139739",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2092806462573555712/MsUo0U24_200x200.jpg",
+      "joined": "Thu Oct 08 16:12:39 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://adage.com/images/random/0209/pepsi-arnell021109.pdf",
+        "display_url": "adage.com/images/random/…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 29,
+    "likes": 249,
+    "bookmarks": 8,
+    "quotes": 2,
+    "created_at": "Thu Apr 03 20:40:30 +0000 2025",
+    "created_timestamp": 1743712830,
+    "possibly_sensitive": false,
+    "views": 22366,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1907895695677263872",
+          "url": "https://pbs.twimg.com/media/Gno1BtlXEAAQmkf.png?name=orig",
+          "width": 728,
+          "height": 513
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1907895695677263872",
+          "url": "https://pbs.twimg.com/media/Gno1BtlXEAAQmkf.png?name=orig",
+          "width": 728,
+          "height": 513
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1907905716280766909"
+}

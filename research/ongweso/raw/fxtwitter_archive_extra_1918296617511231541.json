@@ -1,0 +1,161 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TNOQuoProQuid/status/1918028813734117486",
+    "id": "1918028813734117486",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/sNG1ONJWxB",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1918028795858046976",
+          "display": "pic.x.com/sNG1ONJWxB",
+          "original": "https://t.co/sNG1ONJWxB",
+          "replacement": "https://x.com/TNOQuoProQuid/status/1918028813734117486/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "TNOQuoProQuid",
+      "url": "https://x.com/TNOQuoProQuid",
+      "id": "855559759633764354",
+      "followers": 9727,
+      "following": 224,
+      "likes": 13796,
+      "media_count": 3396,
+      "name": "QuoProQuid",
+      "description": "he / him, 🏳️‍🌈 ✝️. i mainly tweet about richard nixon, 60s americana, and film. design lead for @TNOmod.",
+      "raw_description": {
+        "text": "he / him, 🏳️‍🌈 ✝️. i mainly tweet about richard nixon, 60s americana, and film. design lead for @TNOmod.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/855559759633764354/1667052097",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1586357589411041283/xy0gdkH2_200x200.jpg",
+      "joined": "Fri Apr 21 23:11:57 +0000 2017",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 13,
+    "retweets": 472,
+    "likes": 6535,
+    "bookmarks": 298,
+    "quotes": 2,
+    "created_at": "Thu May 01 19:44:39 +0000 2025",
+    "created_timestamp": 1746128679,
+    "possibly_sensitive": false,
+    "views": 185640,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1918028795858046976",
+          "url": "https://pbs.twimg.com/media/Gp41BxYW0AAHkr1.png?name=orig",
+          "width": 533,
+          "height": 273
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1918028795858046976",
+          "url": "https://pbs.twimg.com/media/Gp41BxYW0AAHkr1.png?name=orig",
+          "width": 533,
+          "height": 273
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/bwhizzerwhite/status/1918013955668103471",
+      "id": "1918013955668103471",
+      "text": "For those keeping track, Rubio is now SoS, acting NSA, acting administrator of USAID, and acting archivist of the United States",
+      "raw_text": {
+        "text": "For those keeping track, Rubio is now SoS, acting NSA, acting administrator of USAID, and acting archivist of the United States",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "bwhizzerwhite",
+        "url": "https://x.com/bwhizzerwhite",
+        "id": "1828476169177722880",
+        "followers": 117,
+        "following": 139,
+        "likes": 24732,
+        "media_count": 229,
+        "name": "First Name Last Name",
+        "description": "daft punk fan",
+        "raw_description": {
+          "text": "daft punk fan",
+          "facets": []
+        },
+        "location": "byron white",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1828476169177722880/1724779113",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1889673388873969664/y1P_dRpr_200x200.jpg",
+        "joined": "Tue Aug 27 16:54:30 +0000 2024",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 4,
+      "retweets": 29,
+      "likes": 395,
+      "bookmarks": 36,
+      "quotes": 24,
+      "created_at": "Thu May 01 18:45:36 +0000 2025",
+      "created_timestamp": 1746125136,
+      "views": 224171,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1918296617511231541"
+}

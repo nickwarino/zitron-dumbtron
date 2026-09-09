@@ -1,0 +1,114 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/davidzmorris/status/1888649904714572205",
+    "id": "1888649904714572205",
+    "text": "This shit's about to be a masterpiece. #ftx",
+    "raw_text": {
+      "text": "This shit's about to be a masterpiece. #ftx https://t.co/quRtT7BSE9",
+      "display_text_range": [
+        0,
+        43
+      ],
+      "facets": [
+        {
+          "type": "hashtag",
+          "indices": [
+            39,
+            43
+          ],
+          "original": "ftx"
+        },
+        {
+          "type": "media",
+          "indices": [
+            44,
+            67
+          ],
+          "id": "1888649741992398849",
+          "display": "pic.x.com/quRtT7BSE9",
+          "original": "https://t.co/quRtT7BSE9",
+          "replacement": "https://x.com/davidzmorris/status/1888649904714572205/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "davidzmorris",
+      "url": "https://x.com/davidzmorris",
+      "id": "31701010",
+      "followers": 16284,
+      "following": 6506,
+      "likes": 224275,
+      "media_count": 3679,
+      "name": "David Z. Morris",
+      "description": "\"Stealing the Future\": Techno-utopia is a financial fraud.\n\nTech + Finance Understander @ZKZeroKnowledge\n\n'Hardcore' - NYMag\n\nX-Fortune, CoinDesk\n\nPhD @uiowa",
+      "raw_description": {
+        "text": "\"Stealing the Future\": Techno-utopia is a financial fraud.\n\nTech + Finance Understander @ZKZeroKnowledge\n\n'Hardcore' - NYMag\n\nX-Fortune, CoinDesk\n\nPhD @uiowa",
+        "facets": []
+      },
+      "location": "Bushwick, Brooklyn",
+      "banner_url": "https://pbs.twimg.com/profile_banners/31701010/1766435648",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1917933294689083392/up4kLpgu_200x200.jpg",
+      "joined": "Thu Apr 16 09:11:19 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://zero-in.beehiiv.com/",
+        "display_url": "zero-in.beehiiv.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 11,
+    "likes": 170,
+    "bookmarks": 13,
+    "quotes": 3,
+    "created_at": "Sun Feb 09 18:03:21 +0000 2025",
+    "created_timestamp": 1739124201,
+    "possibly_sensitive": false,
+    "views": 20378,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1888649741992398849",
+          "url": "https://pbs.twimg.com/media/GjXU7xCXEAERl5I.png?name=orig",
+          "width": 742,
+          "height": 312
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1888649741992398849",
+          "url": "https://pbs.twimg.com/media/GjXU7xCXEAERl5I.png?name=orig",
+          "width": 742,
+          "height": 312
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1888693083396796709"
+}

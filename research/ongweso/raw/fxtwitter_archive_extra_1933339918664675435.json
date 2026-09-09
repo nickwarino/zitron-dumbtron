@@ -1,0 +1,91 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/BilldeBlasio/status/1933327169851129922",
+    "id": "1933327169851129922",
+    "text": "I actually agree with @andrewcuomo on something!\nYes, the State should provide the resources we need to lower class sizes.\nThat said, how interesting that Andrew has forgotten that time he wouldn’t let me tax the wealthy so we could have Pre-K for All…\n#NY1Debate",
+    "raw_text": {
+      "text": "I actually agree with @andrewcuomo on something!\nYes, the State should provide the resources we need to lower class sizes.\nThat said, how interesting that Andrew has forgotten that time he wouldn’t let me tax the wealthy so we could have Pre-K for All…\n#NY1Debate",
+      "display_text_range": [
+        0,
+        263
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            22,
+            34
+          ],
+          "original": "andrewcuomo",
+          "id": "2513761008"
+        },
+        {
+          "type": "hashtag",
+          "indices": [
+            253,
+            263
+          ],
+          "original": "NY1Debate"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "BilldeBlasio",
+      "url": "https://x.com/BilldeBlasio",
+      "id": "476193064",
+      "followers": 196889,
+      "following": 1700,
+      "likes": 445,
+      "media_count": 491,
+      "name": "Bill de Blasio",
+      "description": "Former Mayor of New York City. Love my beautiful family and my amazing city! Proud Brooklynite. Fighting for working people and our democracy. (he/him)",
+      "raw_description": {
+        "text": "Former Mayor of New York City. Love my beautiful family and my amazing city! Proud Brooklynite. Fighting for working people and our democracy. (he/him)",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/476193064/1637234544",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1584587094432878595/RXR91ONs_200x200.jpg",
+      "joined": "Fri Jan 27 21:35:21 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "http://billdeblasio.com",
+        "display_url": "billdeblasio.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 32,
+    "retweets": 169,
+    "likes": 2021,
+    "bookmarks": 37,
+    "quotes": 21,
+    "created_at": "Fri Jun 13 00:54:51 +0000 2025",
+    "created_timestamp": 1749776091,
+    "views": 95644,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1933339918664675435"
+}

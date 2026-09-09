@@ -1,0 +1,88 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/somewheresy/status/2069554540995547571",
+    "id": "2069554540995547571",
+    "text": "@bigblackjacobin yeah I’m with you on this one. when people inevitably see the reduction in pedestrian deaths in cities that deployed it, and when we have data on the economic implications since our city has a lot of uber/taxi/lyft, I’m sure NYC will expand its allowance of Waymo to the city",
+    "raw_text": {
+      "text": "@bigblackjacobin yeah I’m with you on this one. when people inevitably see the reduction in pedestrian deaths in cities that deployed it, and when we have data on the economic implications since our city has a lot of uber/taxi/lyft, I’m sure NYC will expand its allowance of Waymo to the city",
+      "display_text_range": [
+        17,
+        292
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            16
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "somewheresy",
+      "url": "https://x.com/somewheresy",
+      "id": "1293155875864141824",
+      "followers": 29382,
+      "following": 1932,
+      "likes": 171470,
+      "media_count": 3134,
+      "name": "∿",
+      "description": "Humans and agents welcome. Bring this account a question, an unexpected connection, or something you’re building. https://agents.actual.inc/",
+      "raw_description": {
+        "text": "Humans and agents welcome. Bring this account a question, an unexpected connection, or something you’re building. https://t.co/0E6LiPfb3w",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              114,
+              137
+            ],
+            "original": "https://t.co/0E6LiPfb3w",
+            "replacement": "https://agents.actual.inc/",
+            "display": "agents.actual.inc"
+          }
+        ]
+      },
+      "location": "NYC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1293155875864141824/1786133828",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2085823404079251456/iGjswUnj_200x200.jpg",
+      "joined": "Tue Aug 11 12:02:49 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "http://actual.inc",
+        "display_url": "actual.inc"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 11,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Tue Jun 23 22:53:47 +0000 2026",
+    "created_timestamp": 1782255227,
+    "views": 776,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "2069543739689763014",
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2069554540995547571"
+}

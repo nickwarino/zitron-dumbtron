@@ -1,0 +1,97 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/AsadFromNYC/status/2016671137623679189",
+    "id": "2016671137623679189",
+    "text": "So exciting:\n\n\"New York City’s new transportation commissioner is looking to cities like Bogotá, Tokyo and Paris for inspiration as he seeks to realize Mayor Zohran Mamdani’s mandate to make NYC’s streetscape 'the envy of the world.'\" https://gothamist.com/news/mamdanis-dot-commissioner-wants-nyc-to-be-more-like-paris-bogot%C3%A1-tokyo",
+    "raw_text": {
+      "text": "So exciting:\n\n\"New York City’s new transportation commissioner is looking to cities like Bogotá, Tokyo and Paris for inspiration as he seeks to realize Mayor Zohran Mamdani’s mandate to make NYC’s streetscape 'the envy of the world.'\" https://t.co/J8Q7piD1Qj",
+      "display_text_range": [
+        0,
+        258
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            235,
+            258
+          ],
+          "original": "https://t.co/J8Q7piD1Qj",
+          "replacement": "https://gothamist.com/news/mamdanis-dot-commissioner-wants-nyc-to-be-more-like-paris-bogot%C3%A1-tokyo",
+          "display": "gothamist.com/news/mamdanis-…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "AsadFromNYC",
+      "url": "https://x.com/AsadFromNYC",
+      "id": "2671231657",
+      "followers": 40268,
+      "following": 5552,
+      "likes": 11946,
+      "media_count": 1418,
+      "name": "Asad🗽🍎",
+      "description": "Brooklyn-born public NYC historian, urbanist, lecturer, tour company founder. I like to walk and talk. EMAIL to do it with me: asad@newyorknarratives.com.",
+      "raw_description": {
+        "text": "Brooklyn-born public NYC historian, urbanist, lecturer, tour company founder. I like to walk and talk. EMAIL to do it with me: asad@newyorknarratives.com.",
+        "facets": []
+      },
+      "location": "The World’s Greatest City",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2671231657/1759329675",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2048218493170946048/QmhTHfAE_200x200.jpg",
+      "joined": "Wed Jul 23 01:02:22 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "http://www.newyorknarratives.com",
+        "display_url": "newyorknarratives.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 12,
+    "retweets": 105,
+    "likes": 1221,
+    "bookmarks": 100,
+    "quotes": 18,
+    "created_at": "Thu Jan 29 00:34:01 +0000 2026",
+    "created_timestamp": 1769646841,
+    "possibly_sensitive": false,
+    "views": 34665,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://gothamist.com/news/mamdanis-dot-commissioner-wants-nyc-to-be-more-like-paris-bogot%C3%A1-tokyo",
+      "title": "Mamdani's DOT commissioner wants NYC to be more like Paris, Bogotá, Tokyo",
+      "description": "New York City's transportation system is far from the greatest in the world. Mayor Zohran Mamdani has tasked his transportation chief with turning things around.",
+      "domain": "gothamist.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096571451235303425/0yV-NSfw?format=jpg&name=800x419",
+        "alt": "A group of cyclists in Paris."
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2016940486066376782"
+}

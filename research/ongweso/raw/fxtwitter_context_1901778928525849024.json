@@ -1,0 +1,98 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/holmesworcester/status/1901778928525849024",
+    "id": "1901778928525849024",
+    "text": "@bigblackjacobin Yeah but a car that can drive itself or a robot that can show up and fix your sink doesn't necessarily need a lot of expensive compute per unit sold. It needs a lot of training compute, and it needs a big GPU, but once it works sufficiently well that's it, it's useful.",
+    "raw_text": {
+      "text": "@bigblackjacobin Yeah but a car that can drive itself or a robot that can show up and fix your sink doesn't necessarily need a lot of expensive compute per unit sold. It needs a lot of training compute, and it needs a big GPU, but once it works sufficiently well that's it, it's useful.",
+      "display_text_range": [
+        17,
+        286
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            16
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "holmesworcester",
+      "url": "https://x.com/holmesworcester",
+      "id": "17022152",
+      "followers": 836,
+      "following": 431,
+      "likes": 1726,
+      "media_count": 110,
+      "name": "Holmes Wilson",
+      "description": "Co-founded http://fightforthefuture.org. Now building a peer-to-peer Discord called Quiet: https://tryquiet.org",
+      "raw_description": {
+        "text": "Co-founded https://t.co/eWyuqwbcwt. Now building a peer-to-peer Discord called Quiet: https://t.co/qoRvx4Qq9M",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              11,
+              34
+            ],
+            "original": "https://t.co/eWyuqwbcwt",
+            "replacement": "http://fightforthefuture.org",
+            "display": "fightforthefuture.org"
+          },
+          {
+            "type": "url",
+            "indices": [
+              86,
+              109
+            ],
+            "original": "https://t.co/qoRvx4Qq9M",
+            "replacement": "https://tryquiet.org",
+            "display": "tryquiet.org"
+          }
+        ]
+      },
+      "location": "Worcester, MA USA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/17022152/1631906707",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1952499490507632640/GG6GDV2j_200x200.jpg",
+      "joined": "Tue Oct 28 14:47:42 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://tryquiet.org",
+        "display_url": "tryquiet.org"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 1,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Mon Mar 17 23:33:24 +0000 2025",
+    "created_timestamp": 1742254404,
+    "views": 81,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for Android",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1901778928525849024"
+}

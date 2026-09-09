@@ -1,0 +1,134 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1897859323453194262",
+    "id": "1897859323453194262",
+    "text": "I do not believe “more compute” is a good way to recreate intelligence !",
+    "raw_text": {
+      "text": "I do not believe “more compute” is a good way to recreate intelligence !",
+      "display_text_range": [
+        0,
+        72
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 2,
+    "likes": 125,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Fri Mar 07 03:58:17 +0000 2025",
+    "created_timestamp": 1741319897,
+    "views": 6630,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1897857121984618683",
+    "quote": {
+      "url": "https://x.com/ba7694/status/1897858922540941648",
+      "id": "1897858922540941648",
+      "text": "@bigblackjacobin Why ?",
+      "raw_text": {
+        "text": "@bigblackjacobin Why ?",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              16
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "ba7694",
+        "url": "https://x.com/ba7694",
+        "id": "1715996843203506176",
+        "followers": 27,
+        "following": 676,
+        "likes": 1414,
+        "media_count": 0,
+        "name": "james johnson",
+        "description": "",
+        "raw_description": {
+          "text": "",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1716153681597370368/Xxnf_QCX_200x200.jpg",
+        "joined": "Sun Oct 22 07:41:55 +0000 2023",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 2,
+      "retweets": 0,
+      "likes": 1,
+      "bookmarks": 0,
+      "quotes": 1,
+      "created_at": "Fri Mar 07 03:56:42 +0000 2025",
+      "created_timestamp": 1741319802,
+      "views": 7035,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": null,
+      "replying_to": "bigblackjacobin",
+      "replying_to_status": "1897857121984618683",
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1897859323453194262"
+}

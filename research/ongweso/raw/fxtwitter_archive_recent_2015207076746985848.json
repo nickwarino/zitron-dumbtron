@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/LeeHepner/status/2015110778718953669",
+    "id": "2015110778718953669",
+    "text": "Alex Karp has been publicly saying that Palantir is going to kill people, and a lot of people gave him a pass for being some kooky eccentric. He should be on trial for the murders in Minneapolis.",
+    "raw_text": {
+      "text": "Alex Karp has been publicly saying that Palantir is going to kill people, and a lot of people gave him a pass for being some kooky eccentric. He should be on trial for the murders in Minneapolis. https://t.co/ZAz7RbpO9K",
+      "display_text_range": [
+        0,
+        195
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            196,
+            219
+          ],
+          "id": "2015110774008463360",
+          "display": "pic.x.com/ZAz7RbpO9K",
+          "original": "https://t.co/ZAz7RbpO9K",
+          "replacement": "https://x.com/LeeHepner/status/2015110778718953669/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "LeeHepner",
+      "url": "https://x.com/LeeHepner",
+      "id": "150012381",
+      "followers": 11204,
+      "following": 1531,
+      "likes": 44787,
+      "media_count": 1960,
+      "name": "Lee Hepner",
+      "description": "anti-monopoly law and policy at @econliberties. post a lot about corporate abuse and the scam economy.\n\nviews and endorsements are personal!",
+      "raw_description": {
+        "text": "anti-monopoly law and policy at @econliberties. post a lot about corporate abuse and the scam economy.\n\nviews and endorsements are personal!",
+        "facets": []
+      },
+      "location": "San Francisco, California",
+      "banner_url": "https://pbs.twimg.com/profile_banners/150012381/1616785616",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2027456231615438848/vbuLRcie_200x200.jpg",
+      "joined": "Sun May 30 20:56:42 +0000 2010",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 29,
+    "retweets": 787,
+    "likes": 3026,
+    "bookmarks": 308,
+    "quotes": 34,
+    "created_at": "Sat Jan 24 17:13:43 +0000 2026",
+    "created_timestamp": 1769274823,
+    "possibly_sensitive": false,
+    "views": 58388,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2015110774008463360",
+          "url": "https://pbs.twimg.com/media/G_cckovWQAABOjz.jpg?name=orig",
+          "width": 975,
+          "height": 608
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2015110774008463360",
+          "url": "https://pbs.twimg.com/media/G_cckovWQAABOjz.jpg?name=orig",
+          "width": 975,
+          "height": 608
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2015207076746985848"
+}

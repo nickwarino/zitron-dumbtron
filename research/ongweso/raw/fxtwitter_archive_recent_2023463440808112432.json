@@ -1,0 +1,133 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/AlexSJacquez/status/2023124728278405220",
+    "id": "2023124728278405220",
+    "text": "Banks would rather lend at 6.5% than let you assume your seller's 2.5%. Unlocking assumable and portable mortgages won't fix the housing crisis, but it could kickstart a stagnant market.\n\n@BharatRamamurti and @Groundwork's research on mobile mortgages featured on @NPR:",
+    "raw_text": {
+      "text": "Banks would rather lend at 6.5% than let you assume your seller's 2.5%. Unlocking assumable and portable mortgages won't fix the housing crisis, but it could kickstart a stagnant market.\n\n@BharatRamamurti and @Groundwork's research on mobile mortgages featured on @NPR: https://t.co/BRnqEjGlU8",
+      "display_text_range": [
+        0,
+        269
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            188,
+            204
+          ],
+          "original": "BharatRamamurti",
+          "id": "887924208"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            209,
+            220
+          ],
+          "original": "Groundwork",
+          "id": "1112830424844255236"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            264,
+            268
+          ],
+          "original": "NPR",
+          "id": "5392522"
+        },
+        {
+          "type": "media",
+          "indices": [
+            270,
+            293
+          ],
+          "id": "2023124061090623488",
+          "display": "pic.x.com/BRnqEjGlU8",
+          "original": "https://t.co/BRnqEjGlU8",
+          "replacement": "https://x.com/AlexSJacquez/status/2023124728278405220/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "AlexSJacquez",
+      "url": "https://x.com/AlexSJacquez",
+      "id": "2829987121",
+      "followers": 10963,
+      "following": 2646,
+      "likes": 19411,
+      "media_count": 816,
+      "name": "Alex Jacquez",
+      "description": "svp @groundwork\nbefore: @whitehouse46, @berniesanders, @senatedems, @obamawhitehouse\nwashed up: @lehighbaseball",
+      "raw_description": {
+        "text": "svp @groundwork\nbefore: @whitehouse46, @berniesanders, @senatedems, @obamawhitehouse\nwashed up: @lehighbaseball",
+        "facets": []
+      },
+      "location": "Washington, DC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2829987121/1737394560",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1905825160646496256/vh-56U8q_200x200.jpg",
+      "joined": "Wed Sep 24 14:08:44 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://groundworkcollaborative.org/",
+        "display_url": "groundworkcollaborative.org"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 5,
+    "likes": 34,
+    "bookmarks": 8,
+    "quotes": 0,
+    "created_at": "Sun Feb 15 19:58:17 +0000 2026",
+    "created_timestamp": 1771185497,
+    "possibly_sensitive": false,
+    "views": 3717,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2023124061090623488",
+          "url": "https://pbs.twimg.com/media/HBOUnVXaMAAWNC3.jpg?name=orig",
+          "width": 2010,
+          "height": 648
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2023124061090623488",
+          "url": "https://pbs.twimg.com/media/HBOUnVXaMAAWNC3.jpg?name=orig",
+          "width": 2010,
+          "height": 648
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2023463440808112432"
+}

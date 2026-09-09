@@ -1,0 +1,144 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/RollingStone/status/1795629647960399970",
+    "id": "1795629647960399970",
+    "text": "Bad Boy for Life. A six-month investigation by Rolling Stone.\n\nFor decades, Sean “Diddy” Combs was hip-hop’s boisterous showman. Now, dozens of former friends, employees, and Bad Boy artists allege an abusive, violent figure behind the facade.\n\nRead: https://www.rollingstone.com/music/music-features/diddy-friends-bad-boy-artists-abuse-violence-1235028178/",
+    "raw_text": {
+      "text": "Bad Boy for Life. A six-month investigation by Rolling Stone.\n\nFor decades, Sean “Diddy” Combs was hip-hop’s boisterous showman. Now, dozens of former friends, employees, and Bad Boy artists allege an abusive, violent figure behind the facade.\n\nRead: https://t.co/EXfafX5tZh",
+      "display_text_range": [
+        0,
+        274
+      ],
+      "facets": [
+        {
+          "type": "bold",
+          "indices": [
+            0,
+            17
+          ]
+        },
+        {
+          "type": "url",
+          "indices": [
+            251,
+            274
+          ],
+          "original": "https://t.co/EXfafX5tZh",
+          "replacement": "https://www.rollingstone.com/music/music-features/diddy-friends-bad-boy-artists-abuse-violence-1235028178/",
+          "display": "rollingstone.com/music/music-fe…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            275,
+            298
+          ],
+          "id": "1795620526913642496",
+          "display": "pic.x.com/FvuXLB3KiH",
+          "original": "https://t.co/FvuXLB3KiH",
+          "replacement": "https://x.com/RollingStone/status/1795629647960399970/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "RollingStone",
+      "url": "https://x.com/RollingStone",
+      "id": "14780915",
+      "followers": 6300030,
+      "following": 613,
+      "likes": 3168,
+      "media_count": 122769,
+      "name": "Rolling Stone",
+      "description": "The latest news and more from Rolling Stone magazine and http://RollingStone.com. Got a tip? Share it here: http://rol.st/tips",
+      "raw_description": {
+        "text": "The latest news and more from Rolling Stone magazine and https://t.co/yJnSOtbi68. Got a tip? Share it here: https://t.co/4pKrTBMI3A",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              57,
+              80
+            ],
+            "original": "https://t.co/yJnSOtbi68",
+            "replacement": "http://RollingStone.com",
+            "display": "RollingStone.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              108,
+              131
+            ],
+            "original": "https://t.co/4pKrTBMI3A",
+            "replacement": "http://rol.st/tips",
+            "display": "rol.st/tips"
+          }
+        ]
+      },
+      "location": "New York, New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/14780915/1785848793",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1976248415068532736/GlyRd63M_200x200.jpg",
+      "joined": "Thu May 15 02:52:27 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://www.rollingstone.com",
+        "display_url": "rollingstone.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "organization"
+      },
+      "avatar_color": null
+    },
+    "replies": 298,
+    "retweets": 3567,
+    "likes": 9708,
+    "bookmarks": 8881,
+    "quotes": 1217,
+    "created_at": "Wed May 29 01:34:03 +0000 2024",
+    "created_timestamp": 1716946443,
+    "possibly_sensitive": false,
+    "views": 9737273,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1795620526913642496",
+          "url": "https://pbs.twimg.com/media/GOtTWwoWYAA9Vkw.jpg?name=orig",
+          "width": 1600,
+          "height": 2000
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1795620526913642496",
+          "url": "https://pbs.twimg.com/media/GOtTWwoWYAA9Vkw.jpg?name=orig",
+          "width": 1600,
+          "height": 2000
+        }
+      ]
+    },
+    "source": "TweetDeck Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1795841549202551083"
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/geothrmlescpism/status/1914785968319590643",
+    "id": "1914785968319590643",
+    "text": "here we go",
+    "raw_text": {
+      "text": "here we go https://t.co/VHLwhuZ640",
+      "display_text_range": [
+        0,
+        10
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            11,
+            34
+          ],
+          "id": "1914785961394810881",
+          "display": "pic.x.com/VHLwhuZ640",
+          "original": "https://t.co/VHLwhuZ640",
+          "replacement": "https://x.com/geothrmlescpism/status/1914785968319590643/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "geothrmlescpism",
+      "url": "https://x.com/geothrmlescpism",
+      "id": "1227315079215009792",
+      "followers": 3487,
+      "following": 2526,
+      "likes": 483814,
+      "media_count": 6445,
+      "name": "theo deadbeat oomf",
+      "description": "i like films and also tv. and music! conclaver. abed nadir irl. son of cain. 🇨🇩🇸🇩🇵🇸 ☭ land back - free sápmi",
+      "raw_description": {
+        "text": "i like films and also tv. and music! conclaver. abed nadir irl. son of cain. 🇨🇩🇸🇩🇵🇸 ☭ land back - free sápmi",
+        "facets": []
+      },
+      "location": "20 audhd he/her sometimes nsfw",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1227315079215009792/1785795599",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2055989505723682817/09mWahpN_200x200.jpg",
+      "joined": "Tue Feb 11 19:35:33 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "https://geothrmlespism.straw.page",
+        "display_url": "geothrmlespism.straw.page"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 73,
+    "retweets": 8853,
+    "likes": 113667,
+    "bookmarks": 2421,
+    "quotes": 320,
+    "created_at": "Tue Apr 22 20:58:44 +0000 2025",
+    "created_timestamp": 1745355524,
+    "possibly_sensitive": false,
+    "views": 1884062,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1914785961394810881",
+          "url": "https://pbs.twimg.com/media/GpKvr9nXsAEdjkH.jpg?name=orig",
+          "width": 1110,
+          "height": 1034
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1914785961394810881",
+          "url": "https://pbs.twimg.com/media/GpKvr9nXsAEdjkH.jpg?name=orig",
+          "width": 1110,
+          "height": 1034
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1914870961196707961"
+}

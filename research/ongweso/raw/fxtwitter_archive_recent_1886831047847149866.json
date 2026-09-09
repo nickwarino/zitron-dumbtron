@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/NathanTankus/status/1886785595239706800",
+    "id": "1886785595239706800",
+    "text": "I'm mutuals with a ton of mainstream reporters. Even if you can't confirm @WIRED and my independent reporting (as well as @joshtpm apparently), you should be publishing what we've reported. You can explicitly say \"we can't independently confirm this\".",
+    "raw_text": {
+      "text": "I'm mutuals with a ton of mainstream reporters. Even if you can't confirm @WIRED and my independent reporting (as well as @joshtpm apparently), you should be publishing what we've reported. You can explicitly say \"we can't independently confirm this\".",
+      "display_text_range": [
+        0,
+        251
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            74,
+            80
+          ],
+          "original": "WIRED",
+          "id": "1344951"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            122,
+            130
+          ],
+          "original": "joshtpm",
+          "id": "21268897"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "NathanTankus",
+      "url": "https://x.com/NathanTankus",
+      "id": "1117369118",
+      "followers": 106617,
+      "following": 1290,
+      "likes": 163322,
+      "media_count": 2575,
+      "name": "Nathan FOIA Tankus",
+      "description": "I am no longer on this website since I'm shadowbanned. Find me elsewhere\n\nhttps://linktr.ee/crisesnotes\nemail: crisesnotes@gmail(dot)com\nSignal: NathanTankus.01",
+      "raw_description": {
+        "text": "I am no longer on this website since I'm shadowbanned. Find me elsewhere\n\nhttps://t.co/e8ikG2gzW0\nemail: crisesnotes@gmail(dot)com\nSignal: NathanTankus.01",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              74,
+              97
+            ],
+            "original": "https://t.co/e8ikG2gzW0",
+            "replacement": "https://linktr.ee/crisesnotes",
+            "display": "linktr.ee/crisesnotes"
+          }
+        ]
+      },
+      "location": "New York, New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1117369118/1732924363",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1918544947638054912/DU1q9LWd_200x200.jpg",
+      "joined": "Thu Jan 24 17:55:15 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.crisesnotes.com/#/portal",
+        "display_url": "crisesnotes.com/#/portal"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 63,
+    "likes": 387,
+    "bookmarks": 12,
+    "quotes": 0,
+    "created_at": "Tue Feb 04 14:35:15 +0000 2025",
+    "created_timestamp": 1738679715,
+    "views": 16178,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1886831047847149866"
+}

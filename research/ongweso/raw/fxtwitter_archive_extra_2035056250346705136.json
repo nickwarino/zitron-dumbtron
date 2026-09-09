@@ -1,0 +1,121 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/noahsloss/status/2034831607031631885",
+    "id": "2034831607031631885",
+    "text": "I’m at the combination @BayAreaCurrent and @machinekillspod event",
+    "raw_text": {
+      "text": "I’m at the combination @BayAreaCurrent and @machinekillspod event https://t.co/TdA13yHDQP",
+      "display_text_range": [
+        0,
+        65
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            23,
+            38
+          ],
+          "original": "BayAreaCurrent",
+          "id": "1929553149930700800"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            43,
+            59
+          ],
+          "original": "machinekillspod",
+          "id": "1287887700566011904"
+        },
+        {
+          "type": "media",
+          "indices": [
+            66,
+            89
+          ],
+          "id": "2034831598550675456",
+          "display": "pic.x.com/TdA13yHDQP",
+          "original": "https://t.co/TdA13yHDQP",
+          "replacement": "https://x.com/noahsloss/status/2034831607031631885/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "noahsloss",
+      "url": "https://x.com/noahsloss",
+      "id": "20785617",
+      "followers": 1548,
+      "following": 1880,
+      "likes": 130327,
+      "media_count": 2241,
+      "name": "Noah Sloss",
+      "description": "Not actually John McLaughlin • “Totally low key” SFUSD parent • board member @ppssf • views expressed are mine alone",
+      "raw_description": {
+        "text": "Not actually John McLaughlin • “Totally low key” SFUSD parent • board member @ppssf • views expressed are mine alone",
+        "facets": []
+      },
+      "location": "San Francisco",
+      "banner_url": "https://pbs.twimg.com/profile_banners/20785617/1479885897",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1536472957270298625/1bwtR-ao_200x200.jpg",
+      "joined": "Fri Feb 13 17:00:11 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 6,
+    "likes": 23,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Fri Mar 20 03:17:15 +0000 2026",
+    "created_timestamp": 1773976635,
+    "possibly_sensitive": false,
+    "views": 1880,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2034831598550675456",
+          "url": "https://pbs.twimg.com/media/HD0sjtFacAAJnCC.jpg?name=orig",
+          "width": 2048,
+          "height": 1999
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2034831598550675456",
+          "url": "https://pbs.twimg.com/media/HD0sjtFacAAJnCC.jpg?name=orig",
+          "width": 2048,
+          "height": 1999
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2035056250346705136"
+}

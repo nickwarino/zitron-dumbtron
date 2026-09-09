@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/mr_scientism/status/2008938310270619867",
+    "id": "2008938310270619867",
+    "text": "AI has achieved sentience.",
+    "raw_text": {
+      "text": "AI has achieved sentience. https://t.co/jVaRIhuo8K",
+      "display_text_range": [
+        0,
+        26
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            27,
+            50
+          ],
+          "id": "2008938055432908800",
+          "display": "pic.x.com/jVaRIhuo8K",
+          "original": "https://t.co/jVaRIhuo8K",
+          "replacement": "https://x.com/mr_scientism/status/2008938310270619867/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "mr_scientism",
+      "url": "https://x.com/mr_scientism",
+      "id": "2864960801",
+      "followers": 34223,
+      "following": 50,
+      "likes": 6892,
+      "media_count": 1303,
+      "name": "scientism",
+      "description": "infinite zeal",
+      "raw_description": {
+        "text": "infinite zeal",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2864960801/1430266847",
+      "avatar_url": "https://pbs.twimg.com/profile_images/604479324742369280/5yqKRd8q_200x200.jpg",
+      "joined": "Fri Nov 07 01:54:50 +0000 2014",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 18,
+    "retweets": 64,
+    "likes": 1423,
+    "bookmarks": 150,
+    "quotes": 7,
+    "created_at": "Wed Jan 07 16:26:32 +0000 2026",
+    "created_timestamp": 1767803192,
+    "possibly_sensitive": false,
+    "views": 49201,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2008938055432908800",
+          "url": "https://pbs.twimg.com/media/G-EuhIHXsAAkQg8.jpg?name=orig",
+          "width": 1137,
+          "height": 333
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2008938055432908800",
+          "url": "https://pbs.twimg.com/media/G-EuhIHXsAAkQg8.jpg?name=orig",
+          "width": 1137,
+          "height": 333
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2009118013828849801"
+}

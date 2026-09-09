@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/equalityAlec/status/1895487737324826710",
+    "id": "1895487737324826710",
+    "text": "I just received the first copy of Copaganda! It will be sold anywhere books are sold. I try to explain the role of the media, the police, and academia in how we got to this authoritarian moment.",
+    "raw_text": {
+      "text": "I just received the first copy of Copaganda! It will be sold anywhere books are sold. I try to explain the role of the media, the police, and academia in how we got to this authoritarian moment. https://t.co/CcT5vM9Cgh",
+      "display_text_range": [
+        0,
+        194
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            195,
+            218
+          ],
+          "id": "1895486560000147456",
+          "display": "pic.x.com/CcT5vM9Cgh",
+          "original": "https://t.co/CcT5vM9Cgh",
+          "replacement": "https://x.com/equalityAlec/status/1895487737324826710/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            195,
+            218
+          ],
+          "id": "1895486560016994304",
+          "display": "pic.x.com/CcT5vM9Cgh",
+          "original": "https://t.co/CcT5vM9Cgh",
+          "replacement": "https://x.com/equalityAlec/status/1895487737324826710/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "equalityAlec",
+      "url": "https://x.com/equalityAlec",
+      "id": "2365887990",
+      "followers": 157113,
+      "following": 26,
+      "likes": 17198,
+      "media_count": 1180,
+      "name": "Alec Karakatsanis",
+      "description": "founder, @CivRightsCorps\ncivil rights lawyer\nauthor of usual cruelty (2019) and \ncopaganda (2025)\n\nviews here are my own, not civil rights corps",
+      "raw_description": {
+        "text": "founder, @CivRightsCorps\ncivil rights lawyer\nauthor of usual cruelty (2019) and \ncopaganda (2025)\n\nviews here are my own, not civil rights corps",
+        "facets": []
+      },
+      "location": "Washington, DC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2365887990/1654263796",
+      "avatar_url": "https://pbs.twimg.com/profile_images/439454198136963073/xY_rFtYG_200x200.jpeg",
+      "joined": "Fri Feb 28 17:10:26 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://civilrightscorps.org/team/alec-karakatsanis/",
+        "display_url": "civilrightscorps.org/team/alec-kara…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 60,
+    "retweets": 928,
+    "likes": 5142,
+    "bookmarks": 1335,
+    "quotes": 61,
+    "created_at": "Fri Feb 28 14:54:27 +0000 2025",
+    "created_timestamp": 1740754467,
+    "possibly_sensitive": false,
+    "views": 524034,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1895486560000147456",
+          "url": "https://pbs.twimg.com/media/Gk4e-81WAAAaTYd.jpg?name=orig",
+          "width": 1544,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "1895486560016994304",
+          "url": "https://pbs.twimg.com/media/Gk4e-85XEAARy31.jpg?name=orig",
+          "width": 1512,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1895486560000147456",
+          "url": "https://pbs.twimg.com/media/Gk4e-81WAAAaTYd.jpg?name=orig",
+          "width": 1544,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "1895486560016994304",
+          "url": "https://pbs.twimg.com/media/Gk4e-85XEAARy31.jpg?name=orig",
+          "width": 1512,
+          "height": 2048
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1895487737324826710/Gk4e-81WAAAaTYd/Gk4e-85XEAARy31",
+          "webp": "https://mosaic.fxtwitter.com/webp/1895487737324826710/Gk4e-81WAAAaTYd/Gk4e-85XEAARy31"
+        }
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1895836468628857174"
+}

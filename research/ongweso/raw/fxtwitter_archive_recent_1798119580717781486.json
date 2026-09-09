@@ -1,0 +1,149 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1798119580717781486",
+    "id": "1798119580717781486",
+    "text": "@shereeny Oh I’m so excited to show you this",
+    "raw_text": {
+      "text": "@shereeny Oh I’m so excited to show you this",
+      "display_text_range": [
+        10,
+        44
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            9
+          ],
+          "original": "shereeny",
+          "id": "612159362"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 6,
+    "retweets": 1,
+    "likes": 48,
+    "bookmarks": 5,
+    "quotes": 0,
+    "created_at": "Tue Jun 04 22:28:10 +0000 2024",
+    "created_timestamp": 1717540090,
+    "views": 3508,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/nfr_podcast/status/1797770555132957028",
+      "id": "1797770555132957028",
+      "text": "SNOWD4Y x DRAKE\n\nWAH GWAN DELILAH\n(HEY THERE DELILAH REMIX)\n\n🚨OUT NOW🚨\nhttps://x.com/mediaacct0313/status/1797770262458614094/video/1",
+      "raw_text": {
+        "text": "SNOWD4Y x DRAKE\n\nWAH GWAN DELILAH\n(HEY THERE DELILAH REMIX)\n\n🚨OUT NOW🚨\nhttps://t.co/ouD3gUecyx",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              71,
+              94
+            ],
+            "original": "https://t.co/ouD3gUecyx",
+            "replacement": "https://x.com/mediaacct0313/status/1797770262458614094/video/1",
+            "display": "x.com/mediaacct0313/…"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "nfr_podcast",
+        "url": "https://x.com/nfr_podcast",
+        "id": "952300389092790272",
+        "followers": 428534,
+        "following": 1254,
+        "likes": 144024,
+        "media_count": 18292,
+        "name": "NFR Podcast",
+        "description": "Follow for Hip-Hop/Rap News & Content | contact@nfrpodcast.com",
+        "raw_description": {
+          "text": "Follow for Hip-Hop/Rap News & Content | contact@nfrpodcast.com",
+          "facets": []
+        },
+        "location": " 🔔 Turn Notifications On 🔔",
+        "banner_url": "https://pbs.twimg.com/profile_banners/952300389092790272/1665502901",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1579858751833735221/GB-xdVzN_200x200.jpg",
+        "joined": "Sat Jan 13 22:04:40 +0000 2018",
+        "protected": false,
+        "website": {
+          "url": "https://linktr.ee/nfrpodcast",
+          "display_url": "linktr.ee/nfrpodcast"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 3404,
+      "retweets": 2362,
+      "likes": 24724,
+      "bookmarks": 8824,
+      "quotes": 21396,
+      "created_at": "Mon Jun 03 23:21:15 +0000 2024",
+      "created_timestamp": 1717456875,
+      "possibly_sensitive": false,
+      "views": 38090113,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1798119580717781486"
+}

@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/curaffairs/status/1932490947310338112",
+    "id": "1932490947310338112",
+    "text": "A company donated $400,000 to Cuomo’s campaign—then got $25 million in public grants. They used the money on luxury art, mood music systems, and fake flowers. Cuomo’s office redacted the financial records. https://www.currentaffairs.org/news/andrew-cuomo-is-worse-than-you-even-know",
+    "raw_text": {
+      "text": "A company donated $400,000 to Cuomo’s campaign—then got $25 million in public grants. They used the money on luxury art, mood music systems, and fake flowers. Cuomo’s office redacted the financial records. https://t.co/PpirIVPIIN",
+      "display_text_range": [
+        0,
+        229
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            206,
+            229
+          ],
+          "original": "https://t.co/PpirIVPIIN",
+          "replacement": "https://www.currentaffairs.org/news/andrew-cuomo-is-worse-than-you-even-know",
+          "display": "currentaffairs.org/news/andrew-cu…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "curaffairs",
+      "url": "https://x.com/curaffairs",
+      "id": "4128420672",
+      "followers": 185160,
+      "following": 714,
+      "likes": 4720,
+      "media_count": 8351,
+      "name": "Current Affairs",
+      "description": "A magazine of political commentary, analysis, and amusements.",
+      "raw_description": {
+        "text": "A magazine of political commentary, analysis, and amusements.",
+        "facets": []
+      },
+      "location": "New Orleans, LA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/4128420672/1613428169",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1361194372843397120/2V37QnIF_200x200.jpg",
+      "joined": "Wed Nov 04 22:31:45 +0000 2015",
+      "protected": false,
+      "website": {
+        "url": "https://linktr.ee/CurrentAffairs",
+        "display_url": "linktr.ee/CurrentAffairs"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 34,
+    "retweets": 1070,
+    "likes": 2950,
+    "bookmarks": 219,
+    "quotes": 62,
+    "created_at": "Tue Jun 10 17:32:00 +0000 2025",
+    "created_timestamp": 1749576720,
+    "possibly_sensitive": false,
+    "views": 192290,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.currentaffairs.org/news/andrew-cuomo-is-worse-than-you-even-know",
+      "title": "Andrew Cuomo Is Worse Than You Even Know",
+      "description": "The former governor is a corrupt sexual harasser with a pro-corporate agenda and a proven track record of deadly negligence. He will do nothing to improve New Yorkers’ lives. Why on Earth is he a...",
+      "domain": "www.currentaffairs.org",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096825646102056960/McYLO0f0?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1932511253760512449"
+}

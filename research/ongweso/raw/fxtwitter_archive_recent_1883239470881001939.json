@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/buccocapital/status/1882924752869916856",
+    "id": "1882924752869916856",
+    "text": "Every single day of January as a tech worker knowing you could be sacrificed to juice the full year earnings guidance in the post-ZIRP era",
+    "raw_text": {
+      "text": "Every single day of January as a tech worker knowing you could be sacrificed to juice the full year earnings guidance in the post-ZIRP era https://t.co/BySZhUEtxH",
+      "display_text_range": [
+        0,
+        138
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            139,
+            162
+          ],
+          "id": "1882923670303043584",
+          "display": "pic.x.com/BySZhUEtxH",
+          "original": "https://t.co/BySZhUEtxH",
+          "replacement": "https://x.com/buccocapital/status/1882924752869916856/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "buccocapital",
+      "url": "https://x.com/buccocapital",
+      "id": "1398828682828038146",
+      "followers": 185897,
+      "following": 1214,
+      "likes": 48328,
+      "media_count": 4593,
+      "name": "BuccoCapital Bloke",
+      "description": "Tweeting about tech and gabagool",
+      "raw_description": {
+        "text": "Tweeting about tech and gabagool",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1398828682828038146/1758716202",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2050523387152187392/dR__MJ21_200x200.jpg",
+      "joined": "Sun May 30 02:29:50 +0000 2021",
+      "protected": false,
+      "website": {
+        "url": "https://educatedguesser.substack.com/",
+        "display_url": "educatedguesser.substack.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 11,
+    "likes": 457,
+    "bookmarks": 32,
+    "quotes": 3,
+    "created_at": "Fri Jan 24 22:53:38 +0000 2025",
+    "created_timestamp": 1737759218,
+    "possibly_sensitive": false,
+    "views": 33594,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1882923670303043584",
+          "url": "https://pbs.twimg.com/media/GiF9GhuWcAAtOcF.jpg?name=orig",
+          "width": 944,
+          "height": 525
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1882923670303043584",
+          "url": "https://pbs.twimg.com/media/GiF9GhuWcAAtOcF.jpg?name=orig",
+          "width": 944,
+          "height": 525
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1883239470881001939"
+}

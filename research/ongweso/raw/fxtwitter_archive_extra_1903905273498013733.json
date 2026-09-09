@@ -1,0 +1,114 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DRBoguslaw/status/1903827188849279011",
+    "id": "1903827188849279011",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/TH6PpgLOcU",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1903826762813026304",
+          "display": "pic.x.com/TH6PpgLOcU",
+          "original": "https://t.co/TH6PpgLOcU",
+          "replacement": "https://x.com/DRBoguslaw/status/1903827188849279011/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DRBoguslaw",
+      "url": "https://x.com/DRBoguslaw",
+      "id": "1066777591045111808",
+      "followers": 25337,
+      "following": 2561,
+      "likes": 6421,
+      "media_count": 500,
+      "name": "Daniel Boguslaw",
+      "description": "Investigative Reporter\nVICE+Intercept+WIRED\nUnherd+ The American Conservative\ndanielboguslaw@proton.me\nhttps://danboguslaw.substack.com/\nSignal: 617-922-8830",
+      "raw_description": {
+        "text": "Investigative Reporter\nVICE+Intercept+WIRED\nUnherd+ The American Conservative\ndanielboguslaw@proton.me\nhttps://t.co/wtLpmxn8XN\nSignal: 617-922-8830",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              103,
+              126
+            ],
+            "original": "https://t.co/wtLpmxn8XN",
+            "replacement": "https://danboguslaw.substack.com/",
+            "display": "danboguslaw.substack.com"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1066777591045111808/1786137920",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2085839721763074048/54e3sfWu_200x200.jpg",
+      "joined": "Sun Nov 25 19:36:12 +0000 2018",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 16,
+    "likes": 489,
+    "bookmarks": 28,
+    "quotes": 0,
+    "created_at": "Sun Mar 23 15:12:27 +0000 2025",
+    "created_timestamp": 1742742747,
+    "possibly_sensitive": false,
+    "views": 26981,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1903826762813026304",
+          "url": "https://pbs.twimg.com/media/GmvAWpdaMAAmBmD.jpg?name=orig",
+          "width": 1232,
+          "height": 400
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1903826762813026304",
+          "url": "https://pbs.twimg.com/media/GmvAWpdaMAAmBmD.jpg?name=orig",
+          "width": 1232,
+          "height": 400
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1903905273498013733"
+}

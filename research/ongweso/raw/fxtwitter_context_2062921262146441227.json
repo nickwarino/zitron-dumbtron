@@ -1,0 +1,100 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/PeterBerezinBCA/status/2062921262146441227",
+    "id": "2062921262146441227",
+    "text": "Open AI proposes a Public Wealth Fund. No details on whether such fund would be buying OpenAI shares at a $2 trillion valuation, or whether OpenAI would be magnanimously granting free shares to the public. I have my hunch on which one it is.",
+    "raw_text": {
+      "text": "Open AI proposes a Public Wealth Fund. No details on whether such fund would be buying OpenAI shares at a $2 trillion valuation, or whether OpenAI would be magnanimously granting free shares to the public. I have my hunch on which one it is. https://t.co/HgOYm2yQoy",
+      "display_text_range": [
+        0,
+        241
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            242,
+            265
+          ],
+          "id": "2062921259248197632",
+          "display": "pic.x.com/HgOYm2yQoy",
+          "original": "https://t.co/HgOYm2yQoy",
+          "replacement": "https://x.com/PeterBerezinBCA/status/2062921262146441227/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "PeterBerezinBCA",
+      "url": "https://x.com/PeterBerezinBCA",
+      "id": "845390237308243968",
+      "followers": 54075,
+      "following": 859,
+      "likes": 6966,
+      "media_count": 1201,
+      "name": "Peter Berezin",
+      "description": "Chief Economist @bcaresearch Formerly with Goldman Sachs & IMF. Aside from my trading log @StockcoachPB, this is my only account on X.",
+      "raw_description": {
+        "text": "Chief Economist @bcaresearch Formerly with Goldman Sachs & IMF. Aside from my trading log @StockcoachPB, this is my only account on X.",
+        "facets": []
+      },
+      "location": "Hilbert space",
+      "banner_url": "https://pbs.twimg.com/profile_banners/845390237308243968/1718278382",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1635243673548906496/8lhtDS1B_200x200.jpg",
+      "joined": "Fri Mar 24 21:41:53 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "http://www.bcaresearch.com",
+        "display_url": "bcaresearch.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 13,
+    "retweets": 20,
+    "likes": 129,
+    "bookmarks": 19,
+    "quotes": 11,
+    "created_at": "Fri Jun 05 15:35:30 +0000 2026",
+    "created_timestamp": 1780673730,
+    "possibly_sensitive": false,
+    "views": 47592,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2062921259248197632",
+          "url": "https://pbs.twimg.com/media/HKD39JkXIAA9BpC.jpg?name=orig",
+          "width": 1206,
+          "height": 330
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2062921259248197632",
+          "url": "https://pbs.twimg.com/media/HKD39JkXIAA9BpC.jpg?name=orig",
+          "width": 1206,
+          "height": 330
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2062921262146441227"
+}

@@ -1,0 +1,97 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/leee_harris/status/1801233635007254540",
+    "id": "1801233635007254540",
+    "text": "Below 60th street in Manhattan, the average taxi speed last month was 6.6 mph — about the same as an in-shape jogger.\n\nhttps://nysfocus.com/2024/06/12/manhattan-traffic-record-congestion-pricing",
+    "raw_text": {
+      "text": "Below 60th street in Manhattan, the average taxi speed last month was 6.6 mph — about the same as an in-shape jogger.\n\nhttps://t.co/LEcD2kUkho",
+      "display_text_range": [
+        0,
+        142
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            119,
+            142
+          ],
+          "original": "https://t.co/LEcD2kUkho",
+          "replacement": "https://nysfocus.com/2024/06/12/manhattan-traffic-record-congestion-pricing",
+          "display": "nysfocus.com/2024/06/12/man…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "leee_harris",
+      "url": "https://x.com/leee_harris",
+      "id": "695718710909263873",
+      "followers": 7353,
+      "following": 1036,
+      "likes": 12339,
+      "media_count": 859,
+      "name": "Lee Harris",
+      "description": "Insurance correspondent @FT, co-founded @nysfocus. Reach me at lee.harris@ft.com",
+      "raw_description": {
+        "text": "Insurance correspondent @FT, co-founded @nysfocus. Reach me at lee.harris@ft.com",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/695718710909263873/1784821342",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1481076473930915843/zxdm8-oU_200x200.jpg",
+      "joined": "Fri Feb 05 21:20:41 +0000 2016",
+      "protected": false,
+      "website": {
+        "url": "https://www.ft.com/lee-harris",
+        "display_url": "ft.com/lee-harris"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 8,
+    "retweets": 19,
+    "likes": 108,
+    "bookmarks": 6,
+    "quotes": 5,
+    "created_at": "Thu Jun 13 12:42:18 +0000 2024",
+    "created_timestamp": 1718282538,
+    "possibly_sensitive": false,
+    "views": 20984,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://nysfocus.com/2024/06/12/manhattan-traffic-record-congestion-pricing",
+      "title": "Congestion Pricing at a Halt. So is Your Bus.",
+      "description": "The constant gridlock is a major drag on Manhattan’s businesses, and source of frustration for commuters. And it's never been so bad.",
+      "domain": "nysfocus.com",
+      "image": {
+        "width": 798,
+        "height": 418,
+        "url": "https://pbs.twimg.com/card_img/2094962949920112643/4pFBnjWf?format=jpg&name=800x419",
+        "alt": "Traffic on a Manhattan street"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1801240151458242948"
+}

@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/kunktation/status/1920531362861244555",
+    "id": "1920531362861244555",
+    "text": "Excellent opening statement from the new pope",
+    "raw_text": {
+      "text": "Excellent opening statement from the new pope https://t.co/eB4gPi0VPZ",
+      "display_text_range": [
+        0,
+        45
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            46,
+            69
+          ],
+          "id": "1920531266912301056",
+          "display": "pic.x.com/eB4gPi0VPZ",
+          "original": "https://t.co/eB4gPi0VPZ",
+          "replacement": "https://x.com/kunktation/status/1920531362861244555/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "kunktation",
+      "url": "https://x.com/kunktation",
+      "id": "350908093",
+      "followers": 13017,
+      "following": 1856,
+      "likes": 36374,
+      "media_count": 1004,
+      "name": "Benjamin Kunkel",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "The Great Satan",
+      "banner_url": "https://pbs.twimg.com/profile_banners/350908093/1594848382",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1815101130134716417/b2viz-xc_200x200.jpg",
+      "joined": "Mon Aug 08 14:05:59 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 30,
+    "retweets": 135,
+    "likes": 1235,
+    "bookmarks": 281,
+    "quotes": 26,
+    "created_at": "Thu May 08 17:28:53 +0000 2025",
+    "created_timestamp": 1746725333,
+    "possibly_sensitive": false,
+    "views": 119105,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1920531266912301056",
+          "url": "https://pbs.twimg.com/media/GqcZAwhWsAAWTOR.jpg?name=orig",
+          "width": 1170,
+          "height": 443
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1920531266912301056",
+          "url": "https://pbs.twimg.com/media/GqcZAwhWsAAWTOR.jpg?name=orig",
+          "width": 1170,
+          "height": 443
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1920539796520214609"
+}

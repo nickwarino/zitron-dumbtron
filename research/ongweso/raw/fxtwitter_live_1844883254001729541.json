@@ -1,0 +1,131 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1844883254001729541",
+    "id": "1844883254001729541",
+    "text": "working on a series of notes about various frameworks for thinking about Silicon Valley/AI. \n\ntoday's piece is compromised of two: (1) AI as a vector to revitalize eugenics, (2) AI as a form of shock therapy",
+    "raw_text": {
+      "text": "working on a series of notes about various frameworks for thinking about Silicon Valley/AI. \n\ntoday's piece is compromised of two: (1) AI as a vector to revitalize eugenics, (2) AI as a form of shock therapy https://t.co/xKes6PRlvl",
+      "display_text_range": [
+        0,
+        207
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            208,
+            231
+          ],
+          "id": "1844882866938728462",
+          "display": "pic.x.com/xKes6PRlvl",
+          "original": "https://t.co/xKes6PRlvl",
+          "replacement": "https://x.com/bigblackjacobin/status/1844883254001729541/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            208,
+            231
+          ],
+          "id": "1844882904477749260",
+          "display": "pic.x.com/xKes6PRlvl",
+          "original": "https://t.co/xKes6PRlvl",
+          "replacement": "https://x.com/bigblackjacobin/status/1844883254001729541/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 15,
+    "likes": 128,
+    "bookmarks": 39,
+    "quotes": 1,
+    "created_at": "Fri Oct 11 23:30:18 +0000 2024",
+    "created_timestamp": 1728689418,
+    "possibly_sensitive": false,
+    "views": 41253,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1844882866938728462",
+          "url": "https://pbs.twimg.com/media/GZpXMWAWUA4N0yG.jpg?name=orig",
+          "width": 1072,
+          "height": 768
+        },
+        {
+          "type": "photo",
+          "id": "1844882904477749260",
+          "url": "https://pbs.twimg.com/media/GZpXOh2WUAw1PMG.jpg?name=orig",
+          "width": 1552,
+          "height": 812
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1844882866938728462",
+          "url": "https://pbs.twimg.com/media/GZpXMWAWUA4N0yG.jpg?name=orig",
+          "width": 1072,
+          "height": 768
+        },
+        {
+          "type": "photo",
+          "id": "1844882904477749260",
+          "url": "https://pbs.twimg.com/media/GZpXOh2WUAw1PMG.jpg?name=orig",
+          "width": 1552,
+          "height": 812
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1844883254001729541/GZpXMWAWUA4N0yG/GZpXOh2WUAw1PMG",
+          "webp": "https://mosaic.fxtwitter.com/webp/1844883254001729541/GZpXMWAWUA4N0yG/GZpXOh2WUAw1PMG"
+        }
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200
+}

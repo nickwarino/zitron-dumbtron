@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/paddycosgrave/status/2029832441792258401",
+    "id": "2029832441792258401",
+    "text": "If Anthropic’s Claude suggested the first 1,000 or so targets in Iran for the US to bomb in the opening wave of strikes. And if the New York Times has now concluded the US bombed a girls school that killed 175 young girls in that opening wave. Does that mean maybe Anthropic… 🤯",
+    "raw_text": {
+      "text": "If Anthropic’s Claude suggested the first 1,000 or so targets in Iran for the US to bomb in the opening wave of strikes. And if the New York Times has now concluded the US bombed a girls school that killed 175 young girls in that opening wave. Does that mean maybe Anthropic… 🤯 https://t.co/B840a5jdYk",
+      "display_text_range": [
+        0,
+        277
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            278,
+            301
+          ],
+          "id": "2029832433760149506",
+          "display": "pic.x.com/B840a5jdYk",
+          "original": "https://t.co/B840a5jdYk",
+          "replacement": "https://x.com/paddycosgrave/status/2029832441792258401/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            278,
+            301
+          ],
+          "id": "2029832433755955201",
+          "display": "pic.x.com/B840a5jdYk",
+          "original": "https://t.co/B840a5jdYk",
+          "replacement": "https://x.com/paddycosgrave/status/2029832441792258401/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "paddycosgrave",
+      "url": "https://x.com/paddycosgrave",
+      "id": "8531792",
+      "followers": 101673,
+      "following": 7646,
+      "likes": 23760,
+      "media_count": 4904,
+      "name": "Paddy Cosgrave",
+      "description": "Web Summit | Financial Times: “World's largest tech conference” | Forbes: “Best tech conferences on earth” | Politico: “Olympics of tech” | 🎾",
+      "raw_description": {
+        "text": "Web Summit | Financial Times: “World's largest tech conference” | Forbes: “Best tech conferences on earth” | Politico: “Olympics of tech” | 🎾",
+        "facets": []
+      },
+      "location": "Earth",
+      "banner_url": "https://pbs.twimg.com/profile_banners/8531792/1762809940",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1361631454795546624/7fnmx7Fq_200x200.jpg",
+      "joined": "Thu Aug 30 10:52:39 +0000 2007",
+      "protected": false,
+      "website": {
+        "url": "https://websummit.com/careers",
+        "display_url": "websummit.com/careers"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 10,
+    "retweets": 53,
+    "likes": 288,
+    "bookmarks": 38,
+    "quotes": 3,
+    "created_at": "Fri Mar 06 08:12:21 +0000 2026",
+    "created_timestamp": 1772784741,
+    "possibly_sensitive": false,
+    "views": 28301,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2029832433760149506",
+          "url": "https://pbs.twimg.com/media/HCtp2A_XIAIHRb2.jpg?name=orig",
+          "width": 1243,
+          "height": 1367
+        },
+        {
+          "type": "photo",
+          "id": "2029832433755955201",
+          "url": "https://pbs.twimg.com/media/HCtp2A-XIAEbu3o.jpg?name=orig",
+          "width": 1244,
+          "height": 1451
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2029832433760149506",
+          "url": "https://pbs.twimg.com/media/HCtp2A_XIAIHRb2.jpg?name=orig",
+          "width": 1243,
+          "height": 1367
+        },
+        {
+          "type": "photo",
+          "id": "2029832433755955201",
+          "url": "https://pbs.twimg.com/media/HCtp2A-XIAEbu3o.jpg?name=orig",
+          "width": 1244,
+          "height": 1451
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2029832441792258401/HCtp2A_XIAIHRb2/HCtp2A-XIAEbu3o",
+          "webp": "https://mosaic.fxtwitter.com/webp/2029832441792258401/HCtp2A_XIAIHRb2/HCtp2A-XIAEbu3o"
+        }
+      }
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2029868610982756596"
+}

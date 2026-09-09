@@ -1,0 +1,113 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ddayen/status/1798341044318400959",
+    "id": "1798341044318400959",
+    "text": "Our special issue on pricing continues with @lukewgoldstein on algorithmic price fixing. CEOs colluding directly to raise prices is illegal. So middlemen have arisen to enable indirect collusion through collecting comprehensive market data.\nhttps://prospect.org/economy/2024-06-05-three-algorithms-in-a-room/",
+    "raw_text": {
+      "text": "Our special issue on pricing continues with @lukewgoldstein on algorithmic price fixing. CEOs colluding directly to raise prices is illegal. So middlemen have arisen to enable indirect collusion through collecting comprehensive market data.\nhttps://t.co/xjigbTqiV0",
+      "display_text_range": [
+        0,
+        264
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            44,
+            59
+          ],
+          "original": "lukewgoldstein",
+          "id": "1217257074"
+        },
+        {
+          "type": "url",
+          "indices": [
+            241,
+            264
+          ],
+          "original": "https://t.co/xjigbTqiV0",
+          "replacement": "https://prospect.org/economy/2024-06-05-three-algorithms-in-a-room/",
+          "display": "prospect.org/economy/2024-0…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ddayen",
+      "url": "https://x.com/ddayen",
+      "id": "7864222",
+      "followers": 94392,
+      "following": 1141,
+      "likes": 6326,
+      "media_count": 7647,
+      "name": "David Dayen",
+      "description": "Executive editor, @TheProspect. Author, Chain of Title and Monopolized. Organized Money podcast, http://organizedmoney.fm. Tips/pitches: ddayen at prospect dot org.",
+      "raw_description": {
+        "text": "Executive editor, @TheProspect. Author, Chain of Title and Monopolized. Organized Money podcast, https://t.co/7n78H1Tykt. Tips/pitches: ddayen at prospect dot org.",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              97,
+              120
+            ],
+            "original": "https://t.co/7n78H1Tykt",
+            "replacement": "http://organizedmoney.fm",
+            "display": "organizedmoney.fm"
+          }
+        ]
+      },
+      "location": "Los Angeles",
+      "banner_url": "https://pbs.twimg.com/profile_banners/7864222/1673189319",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1846035257297883136/Jeguuhy0_200x200.jpg",
+      "joined": "Wed Aug 01 01:02:40 +0000 2007",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 69,
+    "likes": 191,
+    "bookmarks": 45,
+    "quotes": 2,
+    "created_at": "Wed Jun 05 13:08:11 +0000 2024",
+    "created_timestamp": 1717592891,
+    "possibly_sensitive": false,
+    "views": 27428,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://prospect.org/economy/2024-06-05-three-algorithms-in-a-room/",
+      "title": "Three Algorithms in a Room - The American Prospect",
+      "description": "A growing number of industries are using software to fix prices. Law enforcers are beginning to fight back.",
+      "domain": "prospect.org",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095718415998545920/4z-OhcKV?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1798369228162257179"
+}

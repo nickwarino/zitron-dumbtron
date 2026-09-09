@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/EverythingOOC/status/1789725226902888827",
+    "id": "1789725226902888827",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/ngu5ieBo0z",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1789669766535184384",
+          "display": "pic.x.com/ngu5ieBo0z",
+          "original": "https://t.co/ngu5ieBo0z",
+          "replacement": "https://x.com/EverythingOOC/status/1789725226902888827/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "EverythingOOC",
+      "url": "https://x.com/EverythingOOC",
+      "id": "1302674142630760450",
+      "followers": 1006222,
+      "following": 2121,
+      "likes": 3084,
+      "media_count": 13143,
+      "name": "Everything Out Of Context",
+      "description": "EOOC 💀/ DM about credit /🔈 No gimmick, random things / funny thoughts. ✧ oomfies:@littleteasers |@whotfisjovana @ahmedo1999_ 🫃",
+      "raw_description": {
+        "text": "EOOC 💀/ DM about credit /🔈 No gimmick, random things / funny thoughts. ✧ oomfies:@littleteasers |@whotfisjovana @ahmedo1999_ 🫃",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1302674142630760450/1754124505",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1871870086488653824/cK_qCV8E_200x200.jpg",
+      "joined": "Sun Sep 06 18:25:01 +0000 2020",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 207,
+    "retweets": 8889,
+    "likes": 119455,
+    "bookmarks": 3251,
+    "quotes": 292,
+    "created_at": "Sun May 12 18:32:00 +0000 2024",
+    "created_timestamp": 1715538720,
+    "possibly_sensitive": false,
+    "views": 5715102,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1789669766535184384",
+          "url": "https://pbs.twimg.com/media/GNYvK6uWAAA217D.png?name=orig",
+          "width": 500,
+          "height": 342
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1789669766535184384",
+          "url": "https://pbs.twimg.com/media/GNYvK6uWAAA217D.png?name=orig",
+          "width": 500,
+          "height": 342
+        }
+      ]
+    },
+    "source": "TweetDeck Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1789837880463929710"
+}

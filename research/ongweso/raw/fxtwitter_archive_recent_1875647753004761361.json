@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1875647753004761361",
+    "id": "1875647753004761361",
+    "text": "working on it",
+    "raw_text": {
+      "text": "working on it",
+      "display_text_range": [
+        0,
+        13
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 0,
+    "likes": 55,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Sat Jan 04 20:57:26 +0000 2025",
+    "created_timestamp": 1736024246,
+    "views": 5601,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/CaitlinPacific/status/1875635986950246760",
+      "id": "1875635986950246760",
+      "text": "You never hear of a radicalized Lutheran causing any trouble.",
+      "raw_text": {
+        "text": "You never hear of a radicalized Lutheran causing any trouble.",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "CaitlinPacific",
+        "url": "https://x.com/CaitlinPacific",
+        "id": "45659218",
+        "followers": 103144,
+        "following": 1420,
+        "likes": 40039,
+        "media_count": 351,
+        "name": "Caitlin Flanagan",
+        "description": "Thought Crimes for All Occasions. No Charge.",
+        "raw_description": {
+          "text": "Thought Crimes for All Occasions. No Charge.",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/45659218/1514434219",
+        "avatar_url": "https://pbs.twimg.com/profile_images/946230732774445057/sOguY1Mn_200x200.jpg",
+        "joined": "Mon Jun 08 20:18:53 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "http://caitlinflanaganessays.com",
+          "display_url": "caitlinflanaganessays.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 304,
+      "retweets": 32,
+      "likes": 768,
+      "bookmarks": 51,
+      "quotes": 362,
+      "created_at": "Sat Jan 04 20:10:41 +0000 2025",
+      "created_timestamp": 1736021441,
+      "views": 1571493,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1875647753004761361"
+}

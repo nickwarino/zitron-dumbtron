@@ -1,0 +1,70 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/wetworkarchive/status/2035684207583023274",
+    "id": "2035684207583023274",
+    "text": "Thomas HUSSEIN Pynchon",
+    "raw_text": {
+      "text": "Thomas HUSSEIN Pynchon",
+      "display_text_range": [
+        0,
+        22
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "wetworkarchive",
+      "url": "https://x.com/wetworkarchive",
+      "id": "487183651",
+      "followers": 665,
+      "following": 683,
+      "likes": 362221,
+      "media_count": 3295,
+      "name": "Joe Standoff",
+      "description": "I'm the best one.",
+      "raw_description": {
+        "text": "I'm the best one.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/487183651/1773819711",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2074447363272556544/3vRWHKIx_200x200.jpg",
+      "joined": "Thu Feb 09 03:01:33 +0000 2012",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 10,
+    "retweets": 239,
+    "likes": 3301,
+    "bookmarks": 102,
+    "quotes": 2,
+    "created_at": "Sun Mar 22 11:45:10 +0000 2026",
+    "created_timestamp": 1774179910,
+    "views": 89084,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "de",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2035953739903992318"
+}

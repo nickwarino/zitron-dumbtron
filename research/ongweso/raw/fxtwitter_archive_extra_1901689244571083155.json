@@ -1,0 +1,89 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/grantdminer/status/1901657622731751625",
+    "id": "1901657622731751625",
+    "text": "Last week, I was expelled from @Columbia for protesting the U.S.-backed genocide in Gaza. As president of @SW_Columbia , Columbia’s student workers union, I was also fired from my job. The Trump administration is pushing their narrative. Here’s the real story. 🧵",
+    "raw_text": {
+      "text": "Last week, I was expelled from @Columbia for protesting the U.S.-backed genocide in Gaza. As president of @SW_Columbia , Columbia’s student workers union, I was also fired from my job. The Trump administration is pushing their narrative. Here’s the real story. 🧵",
+      "display_text_range": [
+        0,
+        262
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            31,
+            40
+          ],
+          "original": "Columbia",
+          "id": "248795646"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            106,
+            118
+          ],
+          "original": "SW_Columbia",
+          "id": "2773692164"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "grantdminer",
+      "url": "https://x.com/grantdminer",
+      "id": "2252526631",
+      "followers": 5875,
+      "following": 388,
+      "likes": 3070,
+      "media_count": 108,
+      "name": "Grant",
+      "description": "President, @SW_Columbia | student worker, English and Comp. Lit. @Columbia | כעץ שתול על פלגי מים",
+      "raw_description": {
+        "text": "President, @SW_Columbia | student worker, English and Comp. Lit. @Columbia | כעץ שתול על פלגי מים",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2252526631/1742166356",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1916941042764394497/OQW7HZu6_200x200.jpg",
+      "joined": "Wed Dec 18 20:45:49 +0000 2013",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 4090,
+    "retweets": 11124,
+    "likes": 47326,
+    "bookmarks": 4233,
+    "quotes": 543,
+    "created_at": "Mon Mar 17 15:31:23 +0000 2025",
+    "created_timestamp": 1742225483,
+    "views": 3428072,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1901689244571083155"
+}

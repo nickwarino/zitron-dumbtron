@@ -1,0 +1,212 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/robbylevy/status/1911498743720853871",
+    "id": "1911498743720853871",
+    "text": "ok... who did this Liberation Week special?  @TheStalwart gets a shout out. RIP El Risitas... greatest laugh of all time. does anyone have the classic fintwit dub from 10 years ago?",
+    "raw_text": {
+      "text": "ok... who did this Liberation Week special?  @TheStalwart gets a shout out. RIP El Risitas... greatest laugh of all time. does anyone have the classic fintwit dub from 10 years ago? https://t.co/omGKdXwB3J",
+      "display_text_range": [
+        0,
+        181
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            45,
+            57
+          ],
+          "original": "TheStalwart",
+          "id": "14096763"
+        },
+        {
+          "type": "media",
+          "indices": [
+            182,
+            205
+          ],
+          "id": "1911498441470910464",
+          "display": "pic.x.com/omGKdXwB3J",
+          "original": "https://t.co/omGKdXwB3J",
+          "replacement": "https://x.com/robbylevy/status/1911498743720853871/video/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "robbylevy",
+      "url": "https://x.com/robbylevy",
+      "id": "18370911",
+      "followers": 10678,
+      "following": 7059,
+      "likes": 14299,
+      "media_count": 843,
+      "name": "Rob Levy",
+      "description": "former CBOE/CME options MM | on-chain settlement for the win | building AMMs @oddsfi | taking event markets from 0 to 💯 @100sEvents | fair, lit markets for all",
+      "raw_description": {
+        "text": "former CBOE/CME options MM | on-chain settlement for the win | building AMMs @oddsfi | taking event markets from 0 to 💯 @100sEvents | fair, lit markets for all",
+        "facets": []
+      },
+      "location": "Chicago",
+      "banner_url": "https://pbs.twimg.com/profile_banners/18370911/1617045386",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1500229719979143170/a145eka1_200x200.jpg",
+      "joined": "Thu Dec 25 05:12:43 +0000 2008",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 14,
+    "retweets": 48,
+    "likes": 326,
+    "bookmarks": 122,
+    "quotes": 12,
+    "created_at": "Sun Apr 13 19:16:29 +0000 2025",
+    "created_timestamp": 1744571789,
+    "possibly_sensitive": false,
+    "views": 177759,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "id": "1911498441470910464",
+          "url": "https://video.twimg.com/amplify_video/1911498441470910464/vid/avc1/874x720/Udtto1rX1wtMrrPe.mp4?tag=14",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/1911498441470910464/img/T2ACUQBX__rtfzBU.jpg",
+          "duration": 220.286,
+          "width": 874,
+          "height": 720,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/pl/GjU4znCZ2cwPNrmI.m3u8?tag=14&v=cfc",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/vid/avc1/326x270/dly3ZN8-Nzskiihk.mp4?tag=14",
+              "bitrate": 288000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/vid/avc1/436x360/I8c7tJBN0dWvoBpE.mp4?tag=14",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/vid/avc1/874x720/Udtto1rX1wtMrrPe.mp4?tag=14",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/pl/GjU4znCZ2cwPNrmI.m3u8?tag=14&v=cfc",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/vid/avc1/326x270/dly3ZN8-Nzskiihk.mp4?tag=14",
+              "bitrate": 288000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/vid/avc1/436x360/I8c7tJBN0dWvoBpE.mp4?tag=14",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/vid/avc1/874x720/Udtto1rX1wtMrrPe.mp4?tag=14",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "1911498441470910464",
+          "url": "https://video.twimg.com/amplify_video/1911498441470910464/vid/avc1/874x720/Udtto1rX1wtMrrPe.mp4?tag=14",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/1911498441470910464/img/T2ACUQBX__rtfzBU.jpg",
+          "duration": 220.286,
+          "width": 874,
+          "height": 720,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/pl/GjU4znCZ2cwPNrmI.m3u8?tag=14&v=cfc",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/vid/avc1/326x270/dly3ZN8-Nzskiihk.mp4?tag=14",
+              "bitrate": 288000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/vid/avc1/436x360/I8c7tJBN0dWvoBpE.mp4?tag=14",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/vid/avc1/874x720/Udtto1rX1wtMrrPe.mp4?tag=14",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/pl/GjU4znCZ2cwPNrmI.m3u8?tag=14&v=cfc",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/vid/avc1/326x270/dly3ZN8-Nzskiihk.mp4?tag=14",
+              "bitrate": 288000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/vid/avc1/436x360/I8c7tJBN0dWvoBpE.mp4?tag=14",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1911498441470910464/vid/avc1/874x720/Udtto1rX1wtMrrPe.mp4?tag=14",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1911511225541796008"
+}

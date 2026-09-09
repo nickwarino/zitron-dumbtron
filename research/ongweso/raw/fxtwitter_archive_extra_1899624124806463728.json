@@ -1,0 +1,105 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TheProspect/status/1899148129204621663",
+    "id": "1899148129204621663",
+    "text": "Americans may think they must rely on big tech or private utilities to decarbonize our infrastructure, but @sandeepvaheesan has a third option: public utilities. \nhttps://trib.al/c0Db4EZ",
+    "raw_text": {
+      "text": "Americans may think they must rely on big tech or private utilities to decarbonize our infrastructure, but @sandeepvaheesan has a third option: public utilities. \nhttps://t.co/RKhLgjKjdO",
+      "display_text_range": [
+        0,
+        186
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            107,
+            123
+          ],
+          "original": "sandeepvaheesan",
+          "id": "2348971722"
+        },
+        {
+          "type": "url",
+          "indices": [
+            163,
+            186
+          ],
+          "original": "https://t.co/RKhLgjKjdO",
+          "replacement": "https://trib.al/c0Db4EZ",
+          "display": "trib.al/c0Db4EZ"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "TheProspect",
+      "url": "https://x.com/TheProspect",
+      "id": "15949696",
+      "followers": 63173,
+      "following": 2611,
+      "likes": 1932,
+      "media_count": 12868,
+      "name": "The American Prospect",
+      "description": "Ideas, Politics & Power: The American Prospect is an independent political magazine. We cover Washington and beyond like no one else does.",
+      "raw_description": {
+        "text": "Ideas, Politics & Power: The American Prospect is an independent political magazine. We cover Washington and beyond like no one else does.",
+        "facets": []
+      },
+      "location": "Washington, D.C.",
+      "banner_url": "https://pbs.twimg.com/profile_banners/15949696/1608658880",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1352377754092761096/XYTAawcl_200x200.jpg",
+      "joined": "Fri Aug 22 20:21:33 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://prospect.org/newsletter",
+        "display_url": "prospect.org/newsletter"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 9,
+    "likes": 13,
+    "bookmarks": 3,
+    "quotes": 2,
+    "created_at": "Mon Mar 10 17:19:33 +0000 2025",
+    "created_timestamp": 1741627173,
+    "possibly_sensitive": false,
+    "views": 3706,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "SocialFlow",
+    "card": {
+      "url": "https://trib.al/c0Db4EZ",
+      "title": "Even Under Trump, Americans Can Fight Climate Change - The American Prospect",
+      "description": "And the most equitable way to do that is through publicly owned utilities.",
+      "domain": "prospect.org",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2093873494794625024/HkH2oNEF?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1899624124806463728"
+}

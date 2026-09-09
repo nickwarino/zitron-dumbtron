@@ -1,0 +1,150 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1792728259643453817",
+    "id": "1792728259643453817",
+    "text": "that’s where it’s stored",
+    "raw_text": {
+      "text": "that’s where it’s stored",
+      "display_text_range": [
+        0,
+        24
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 12,
+    "likes": 298,
+    "bookmarks": 5,
+    "quotes": 0,
+    "created_at": "Tue May 21 01:24:59 +0000 2024",
+    "created_timestamp": 1716254699,
+    "views": 18682,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/guardiannews/status/1792566233084440733",
+      "id": "1792566233084440733",
+      "text": "Microplastics found in every human testicle in study http://dlvr.it/T7842K",
+      "raw_text": {
+        "text": "Microplastics found in every human testicle in study https://t.co/8Ihu6HS8ck",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              53,
+              76
+            ],
+            "original": "https://t.co/8Ihu6HS8ck",
+            "replacement": "http://dlvr.it/T7842K",
+            "display": "dlvr.it/T7842K"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "guardiannews",
+        "url": "https://x.com/guardiannews",
+        "id": "788524",
+        "followers": 3636294,
+        "following": 1137,
+        "likes": 9,
+        "media_count": 10293,
+        "name": "Guardian news",
+        "description": "This account has been archived. Follow us on http://theguardian.com",
+        "raw_description": {
+          "text": "This account has been archived. Follow us on https://t.co/IXCCW0ileV",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                45,
+                68
+              ],
+              "original": "https://t.co/IXCCW0ileV",
+              "replacement": "http://theguardian.com",
+              "display": "theguardian.com"
+            }
+          ]
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/788524/1542015319",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1061915596328263680/EcBjYl5z_200x200.jpg",
+        "joined": "Thu Feb 22 12:32:47 +0000 2007",
+        "protected": false,
+        "website": {
+          "url": "http://www.theguardian.com",
+          "display_url": "theguardian.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 102,
+      "retweets": 331,
+      "likes": 999,
+      "bookmarks": 409,
+      "quotes": 1068,
+      "created_at": "Mon May 20 14:41:08 +0000 2024",
+      "created_timestamp": 1716216068,
+      "possibly_sensitive": false,
+      "views": 2423294,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "dlvr.it",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1792728259643453817"
+}

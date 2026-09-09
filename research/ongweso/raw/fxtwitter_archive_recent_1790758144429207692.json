@@ -1,0 +1,166 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1790758144429207692",
+    "id": "1790758144429207692",
+    "text": "DO IT FOR HIM",
+    "raw_text": {
+      "text": "DO IT FOR HIM",
+      "display_text_range": [
+        0,
+        13
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 11,
+    "likes": 155,
+    "bookmarks": 7,
+    "quotes": 0,
+    "created_at": "Wed May 15 14:56:26 +0000 2024",
+    "created_timestamp": 1715784986,
+    "views": 15989,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/_asmith1/status/1790586018833293541",
+      "id": "1790586018833293541",
+      "text": "cc: @Ugarles",
+      "raw_text": {
+        "text": "cc: @Ugarles https://t.co/R52ojF8DwR",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              4,
+              12
+            ],
+            "original": "Ugarles",
+            "id": "18531766"
+          },
+          {
+            "type": "media",
+            "indices": [
+              13,
+              36
+            ],
+            "id": "1790586015272366080",
+            "display": "pic.x.com/R52ojF8DwR",
+            "original": "https://t.co/R52ojF8DwR",
+            "replacement": "https://x.com/_asmith1/status/1790586018833293541/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "_asmith1",
+        "url": "https://x.com/_asmith1",
+        "id": "2463649894",
+        "followers": 146,
+        "following": 702,
+        "likes": 11286,
+        "media_count": 60,
+        "name": "A. Smith",
+        "description": "",
+        "raw_description": {
+          "text": "",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2463649894/1654166787",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1314023994534891520/WuAEN4x-_200x200.jpg",
+        "joined": "Sun Apr 06 00:44:30 +0000 2014",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 4,
+      "retweets": 37,
+      "likes": 306,
+      "bookmarks": 20,
+      "quotes": 8,
+      "created_at": "Wed May 15 03:32:29 +0000 2024",
+      "created_timestamp": 1715743949,
+      "possibly_sensitive": false,
+      "views": 64197,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": null,
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1790586015272366080",
+            "url": "https://pbs.twimg.com/media/GNlwfnQXcAAy6lZ.jpg?name=orig",
+            "width": 941,
+            "height": 1189
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1790586015272366080",
+            "url": "https://pbs.twimg.com/media/GNlwfnQXcAAy6lZ.jpg?name=orig",
+            "width": 941,
+            "height": 1189
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1790758144429207692"
+}

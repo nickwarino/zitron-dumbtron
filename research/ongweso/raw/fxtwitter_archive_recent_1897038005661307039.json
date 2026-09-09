@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Knibbs/status/1897022765548626284",
+    "id": "1897022765548626284",
+    "text": "SCOOP: Some of the DOGE staffers are drawing salaries from the agencies they are cutting. We got some new details: https://www.wired.com/story/doge-government-salaries-elon-musk/",
+    "raw_text": {
+      "text": "SCOOP: Some of the DOGE staffers are drawing salaries from the agencies they are cutting. We got some new details: https://t.co/VfjNTiNZpS",
+      "display_text_range": [
+        0,
+        138
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            115,
+            138
+          ],
+          "original": "https://t.co/VfjNTiNZpS",
+          "replacement": "https://www.wired.com/story/doge-government-salaries-elon-musk/",
+          "display": "wired.com/story/doge-gov…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Knibbs",
+      "url": "https://x.com/Knibbs",
+      "id": "207579675",
+      "followers": 16373,
+      "following": 3139,
+      "likes": 27134,
+      "media_count": 865,
+      "name": "Kate Knibbs 🏄🏻‍♀️",
+      "description": "senior writer at Wired 🦐 Story tips: kate_knibbs@wired.com (or DM me for Signal/WhatsApp!) extremeknibbs on Insta/Threads and @knibbs.bsky.social",
+      "raw_description": {
+        "text": "senior writer at Wired 🦐 Story tips: kate_knibbs@wired.com (or DM me for Signal/WhatsApp!) extremeknibbs on Insta/Threads and @knibbs.bsky.social",
+        "facets": []
+      },
+      "location": "Chicago, IL",
+      "banner_url": "https://pbs.twimg.com/profile_banners/207579675/1544146127",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1273339027693998080/BehbMApu_200x200.jpg",
+      "joined": "Mon Oct 25 16:14:07 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "http://kateknibbs.blog",
+        "display_url": "kateknibbs.blog"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 349,
+    "retweets": 3812,
+    "likes": 7364,
+    "bookmarks": 1004,
+    "quotes": 295,
+    "created_at": "Tue Mar 04 20:34:06 +0000 2025",
+    "created_timestamp": 1741120446,
+    "possibly_sensitive": false,
+    "views": 716391,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.wired.com/story/doge-government-salaries-elon-musk/",
+      "title": "Some DOGE Staffers Are Drawing Six-Figure Government Salaries",
+      "description": "Engineers and executives at the so-called Department of Government Efficiency are drawing healthy taxpayer-funded salaries—sometimes from the very agencies they are cutting.",
+      "domain": "www.wired.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095062920455454722/jFQmL9WY?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1897038005661307039"
+}

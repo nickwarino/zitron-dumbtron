@@ -1,0 +1,156 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/SamAdlerBell/status/2014421894984831096",
+    "id": "2014421894984831096",
+    "text": "new @togglecoat on Madeline Cash's debut @NewYorker",
+    "raw_text": {
+      "text": "new @togglecoat on Madeline Cash's debut @NewYorker https://t.co/3zEO2qLNSi",
+      "display_text_range": [
+        0,
+        51
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            4,
+            15
+          ],
+          "original": "togglecoat",
+          "id": "628698827"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            41,
+            51
+          ],
+          "original": "NewYorker",
+          "id": "14677919"
+        },
+        {
+          "type": "media",
+          "indices": [
+            52,
+            75
+          ],
+          "id": "2014421816094179328",
+          "display": "pic.x.com/3zEO2qLNSi",
+          "original": "https://t.co/3zEO2qLNSi",
+          "replacement": "https://x.com/SamAdlerBell/status/2014421894984831096/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            52,
+            75
+          ],
+          "id": "2014421881386876928",
+          "display": "pic.x.com/3zEO2qLNSi",
+          "original": "https://t.co/3zEO2qLNSi",
+          "replacement": "https://x.com/SamAdlerBell/status/2014421894984831096/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "SamAdlerBell",
+      "url": "https://x.com/SamAdlerBell",
+      "id": "142386580",
+      "followers": 50870,
+      "following": 2145,
+      "likes": 82676,
+      "media_count": 4240,
+      "name": "Sam Adler-Bell",
+      "description": "cohost of @knowyrenemypod with my pal @matthewsitman // writing @nymag @nytimesbooks @bookworld @newrepublic // literary rep @CarolineMEisen",
+      "raw_description": {
+        "text": "cohost of @knowyrenemypod with my pal @matthewsitman // writing @nymag @nytimesbooks @bookworld @newrepublic // literary rep @CarolineMEisen",
+        "facets": []
+      },
+      "location": "NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/142386580/1641514932",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1933777505543958528/13_a3sPt_200x200.jpg",
+      "joined": "Mon May 10 19:08:44 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://www.patreon.com/knowyourenemy",
+        "display_url": "patreon.com/knowyourenemy"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 11,
+    "likes": 191,
+    "bookmarks": 108,
+    "quotes": 7,
+    "created_at": "Thu Jan 22 19:36:20 +0000 2026",
+    "created_timestamp": 1769110580,
+    "possibly_sensitive": false,
+    "views": 137471,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2014421816094179328",
+          "url": "https://pbs.twimg.com/media/G_Sp-AgXQAAedCm.jpg?name=orig",
+          "width": 1178,
+          "height": 768
+        },
+        {
+          "type": "photo",
+          "id": "2014421881386876928",
+          "url": "https://pbs.twimg.com/media/G_SqBzvWwAALGWl.png?name=orig",
+          "width": 1054,
+          "height": 694
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2014421816094179328",
+          "url": "https://pbs.twimg.com/media/G_Sp-AgXQAAedCm.jpg?name=orig",
+          "width": 1178,
+          "height": 768
+        },
+        {
+          "type": "photo",
+          "id": "2014421881386876928",
+          "url": "https://pbs.twimg.com/media/G_SqBzvWwAALGWl.png?name=orig",
+          "width": 1054,
+          "height": 694
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2014421894984831096/G_Sp-AgXQAAedCm/G_SqBzvWwAALGWl",
+          "webp": "https://mosaic.fxtwitter.com/webp/2014421894984831096/G_Sp-AgXQAAedCm/G_SqBzvWwAALGWl"
+        }
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2014460623678050799"
+}

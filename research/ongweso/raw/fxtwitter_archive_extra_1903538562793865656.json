@@ -1,0 +1,83 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/kathrwn/status/1903538431713767759",
+    "id": "1903538431713767759",
+    "text": "@bigblackjacobin men need to put down the damn draft kings and try drafting, king",
+    "raw_text": {
+      "text": "@bigblackjacobin men need to put down the damn draft kings and try drafting, king",
+      "display_text_range": [
+        17,
+        81
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            16
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "kathrwn",
+      "url": "https://x.com/kathrwn",
+      "id": "716738113616351232",
+      "followers": 4918,
+      "following": 486,
+      "likes": 42953,
+      "media_count": 4425,
+      "name": "unregistered hyperkate 2",
+      "description": "once and future jeopardy champion\n\nprofessional poaster @scientistsorg (and union! @FASUnited1945)",
+      "raw_description": {
+        "text": "once and future jeopardy champion\n\nprofessional poaster @scientistsorg (and union! @FASUnited1945)",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/716738113616351232/1520179806",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1907183899865751552/j-8cBmmi_200x200.jpg",
+      "joined": "Sun Apr 03 21:24:17 +0000 2016",
+      "protected": false,
+      "website": {
+        "url": "https://readunderwire.com/",
+        "display_url": "readunderwire.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 5,
+    "likes": 58,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Sat Mar 22 20:05:02 +0000 2025",
+    "created_timestamp": 1742673902,
+    "views": 2821,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1903510921437171729",
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1903538562793865656"
+}

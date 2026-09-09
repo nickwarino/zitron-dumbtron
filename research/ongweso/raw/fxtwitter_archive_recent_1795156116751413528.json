@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/panasonicyouths/status/1794930193188184190",
+    "id": "1794930193188184190",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/T10Zy9urnu",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1794930186573549568",
+          "display": "pic.x.com/T10Zy9urnu",
+          "original": "https://t.co/T10Zy9urnu",
+          "replacement": "https://x.com/panasonicyouths/status/1794930193188184190/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "panasonicyouths",
+      "url": "https://x.com/panasonicyouths",
+      "id": "428827604",
+      "followers": 358,
+      "following": 587,
+      "likes": 172462,
+      "media_count": 2280,
+      "name": "J",
+      "description": "Joey. keep 'er movin'.",
+      "raw_description": {
+        "text": "Joey. keep 'er movin'.",
+        "facets": []
+      },
+      "location": "Chicago, IL",
+      "banner_url": "https://pbs.twimg.com/profile_banners/428827604/1695794777",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1726703054953619456/c0O_gcUD_200x200.jpg",
+      "joined": "Mon Dec 05 07:00:51 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 806,
+    "likes": 18100,
+    "bookmarks": 1106,
+    "quotes": 14,
+    "created_at": "Mon May 27 03:14:40 +0000 2024",
+    "created_timestamp": 1716779680,
+    "possibly_sensitive": false,
+    "views": 1417779,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1794930186573549568",
+          "url": "https://pbs.twimg.com/media/GOjffqdXkAAhpOk.png?name=orig",
+          "width": 876,
+          "height": 424
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1794930186573549568",
+          "url": "https://pbs.twimg.com/media/GOjffqdXkAAhpOk.png?name=orig",
+          "width": 876,
+          "height": 424
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1795156116751413528"
+}

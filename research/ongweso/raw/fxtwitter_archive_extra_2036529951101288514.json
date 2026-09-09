@@ -1,0 +1,149 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jathansadowski/status/2036523944673681588",
+    "id": "2036523944673681588",
+    "text": "I came across one of the most cursed objects imaginable sitting on the street in San Francisco. The contradictions are monstrous.",
+    "raw_text": {
+      "text": "I came across one of the most cursed objects imaginable sitting on the street in San Francisco. The contradictions are monstrous. https://t.co/19PJShSEUm",
+      "display_text_range": [
+        0,
+        129
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            130,
+            153
+          ],
+          "id": "2036523937778241536",
+          "display": "pic.x.com/19PJShSEUm",
+          "original": "https://t.co/19PJShSEUm",
+          "replacement": "https://x.com/jathansadowski/status/2036523944673681588/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            130,
+            153
+          ],
+          "id": "2036523937778282496",
+          "display": "pic.x.com/19PJShSEUm",
+          "original": "https://t.co/19PJShSEUm",
+          "replacement": "https://x.com/jathansadowski/status/2036523944673681588/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jathansadowski",
+      "url": "https://x.com/jathansadowski",
+      "id": "561722062",
+      "followers": 20972,
+      "following": 339,
+      "likes": 15410,
+      "media_count": 3284,
+      "name": "Jathan Sadowski",
+      "description": "ARC Future Fellow – Monash University // co-host – @machinekillspod // latest book – The Mechanic and The Luddite https://www.ucpress.edu/book/9780520398078/the-mechanic-and-the-luddite",
+      "raw_description": {
+        "text": "ARC Future Fellow – Monash University // co-host – @machinekillspod // latest book – The Mechanic and The Luddite https://t.co/Rgzl9unYdU",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              114,
+              137
+            ],
+            "original": "https://t.co/Rgzl9unYdU",
+            "replacement": "https://www.ucpress.edu/book/9780520398078/the-mechanic-and-the-luddite",
+            "display": "ucpress.edu/book/978052039…"
+          }
+        ]
+      },
+      "location": "Naarm / Melbourne",
+      "banner_url": "https://pbs.twimg.com/profile_banners/561722062/1611093713",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1599631030515744768/xONObiyL_200x200.jpg",
+      "joined": "Tue Apr 24 04:23:52 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://bsky.app/profile/jathansadowski.com",
+        "display_url": "bsky.app/profile/jathan…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 81,
+    "retweets": 169,
+    "likes": 4690,
+    "bookmarks": 231,
+    "quotes": 74,
+    "created_at": "Tue Mar 24 19:21:59 +0000 2026",
+    "created_timestamp": 1774380119,
+    "possibly_sensitive": false,
+    "views": 211597,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2036523937778241536",
+          "url": "https://pbs.twimg.com/media/HEMvuz_aEAAyWOb.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "2036523937778282496",
+          "url": "https://pbs.twimg.com/media/HEMvuz_asAAm6Rj.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2036523937778241536",
+          "url": "https://pbs.twimg.com/media/HEMvuz_aEAAyWOb.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "2036523937778282496",
+          "url": "https://pbs.twimg.com/media/HEMvuz_asAAm6Rj.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2036523944673681588/HEMvuz_aEAAyWOb/HEMvuz_asAAm6Rj",
+          "webp": "https://mosaic.fxtwitter.com/webp/2036523944673681588/HEMvuz_aEAAyWOb/HEMvuz_asAAm6Rj"
+        }
+      }
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2036529951101288514"
+}

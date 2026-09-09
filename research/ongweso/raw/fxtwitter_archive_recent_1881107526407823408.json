@@ -1,0 +1,161 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1881107526407823408",
+    "id": "1881107526407823408",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/0FrRxz8FtE",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1881107523479953409",
+          "display": "pic.x.com/0FrRxz8FtE",
+          "original": "https://t.co/0FrRxz8FtE",
+          "replacement": "https://x.com/bigblackjacobin/status/1881107526407823408/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 14,
+    "likes": 391,
+    "bookmarks": 11,
+    "quotes": 1,
+    "created_at": "Sun Jan 19 22:32:38 +0000 2025",
+    "created_timestamp": 1737325958,
+    "possibly_sensitive": false,
+    "views": 26675,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1881107523479953409",
+          "url": "https://pbs.twimg.com/media/GhsJU3lWYAEYykR.jpg?name=orig",
+          "width": 998,
+          "height": 661
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1881107523479953409",
+          "url": "https://pbs.twimg.com/media/GhsJU3lWYAEYykR.jpg?name=orig",
+          "width": 998,
+          "height": 661
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/spectatorindex/status/1881064920135225793",
+      "id": "1881064920135225793",
+      "text": "JUST IN: Trump's stake in new meme coin is now valued at over $55 billion",
+      "raw_text": {
+        "text": "JUST IN: Trump's stake in new meme coin is now valued at over $55 billion",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "spectatorindex",
+        "url": "https://x.com/spectatorindex",
+        "id": "1626294277",
+        "followers": 3574915,
+        "following": 0,
+        "likes": 11,
+        "media_count": 3427,
+        "name": "The Spectator Index",
+        "description": "News, media and data from around the globe. Covering politics, economics, science, tech and sport.",
+        "raw_description": {
+          "text": "News, media and data from around the globe. Covering politics, economics, science, tech and sport.",
+          "facets": []
+        },
+        "location": "Global",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1626294277/1430626667",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1145865652533547008/XBahoZmX_200x200.png",
+        "joined": "Sat Jul 27 20:42:27 +0000 2013",
+        "protected": false,
+        "website": {
+          "url": "http://indexbriefing.com",
+          "display_url": "indexbriefing.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 101,
+      "retweets": 416,
+      "likes": 3953,
+      "bookmarks": 221,
+      "quotes": 284,
+      "created_at": "Sun Jan 19 19:43:20 +0000 2025",
+      "created_timestamp": 1737315800,
+      "views": 1051715,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "TweetDeck Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1881107526407823408"
+}

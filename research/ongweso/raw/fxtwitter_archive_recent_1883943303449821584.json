@@ -1,0 +1,73 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/growing_daniel/status/1883921896376525269",
+    "id": "1883921896376525269",
+    "text": "Finance guys are like I fucking knew you nerds were full of shit about needing that much money",
+    "raw_text": {
+      "text": "Finance guys are like I fucking knew you nerds were full of shit about needing that much money",
+      "display_text_range": [
+        0,
+        94
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "growing_daniel",
+      "url": "https://x.com/growing_daniel",
+      "id": "1457558434044203013",
+      "followers": 443931,
+      "following": 4915,
+      "likes": 308241,
+      "media_count": 5920,
+      "name": "Daniel",
+      "description": "I’m asking you to do something well",
+      "raw_description": {
+        "text": "I’m asking you to do something well",
+        "facets": []
+      },
+      "location": "San Francisco, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1457558434044203013/1722197308",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2066194369040801793/-nnqhaAb_200x200.jpg",
+      "joined": "Mon Nov 08 03:59:52 +0000 2021",
+      "protected": false,
+      "website": {
+        "url": "https://masstimes.org/",
+        "display_url": "masstimes.org"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 230,
+    "retweets": 2511,
+    "likes": 40704,
+    "bookmarks": 1887,
+    "quotes": 235,
+    "created_at": "Mon Jan 27 16:55:56 +0000 2025",
+    "created_timestamp": 1737996956,
+    "views": 1552769,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1883943303449821584"
+}

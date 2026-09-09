@@ -1,0 +1,157 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1901721618457440615",
+    "id": "1901721618457440615",
+    "text": "first line of an RPG lore note you find laying around in the lair of a scientist who created immortality for billionaires",
+    "raw_text": {
+      "text": "first line of an RPG lore note you find laying around in the lair of a scientist who created immortality for billionaires",
+      "display_text_range": [
+        0,
+        121
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 44,
+    "likes": 696,
+    "bookmarks": 12,
+    "quotes": 0,
+    "created_at": "Mon Mar 17 19:45:40 +0000 2025",
+    "created_timestamp": 1742240740,
+    "views": 26491,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/Jiankui_He/status/1901432955358343448",
+      "id": "1901432955358343448",
+      "text": "I will not do life extension or immortality research secretly for billionaires.",
+      "raw_text": {
+        "text": "I will not do life extension or immortality research secretly for billionaires. https://t.co/L7Mlp8Ouca",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              80,
+              103
+            ],
+            "id": "1901432796809404417",
+            "display": "pic.x.com/L7Mlp8Ouca",
+            "original": "https://t.co/L7Mlp8Ouca",
+            "replacement": "https://x.com/Jiankui_He/status/1901432955358343448/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "Jiankui_He",
+        "url": "https://x.com/Jiankui_He",
+        "id": "1567847595162091522",
+        "followers": 143271,
+        "following": 1,
+        "likes": 123,
+        "media_count": 389,
+        "name": "Jiankui He",
+        "description": "Affordable gene therapy.",
+        "raw_description": {
+          "text": "Affordable gene therapy.",
+          "facets": []
+        },
+        "location": "Beijing, China",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1567847595162091522/1735010696",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1832081770487115776/UCUf8wdC_200x200.jpg",
+        "joined": "Thu Sep 08 12:09:56 +0000 2022",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 785,
+      "retweets": 3921,
+      "likes": 75924,
+      "bookmarks": 3191,
+      "quotes": 1081,
+      "created_at": "Mon Mar 17 00:38:38 +0000 2025",
+      "created_timestamp": 1742171918,
+      "possibly_sensitive": false,
+      "views": 3175865,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1901432796809404417",
+            "url": "https://pbs.twimg.com/media/GmM_DfIaIAEHdvj.jpg?name=orig",
+            "width": 4064,
+            "height": 3048
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1901432796809404417",
+            "url": "https://pbs.twimg.com/media/GmM_DfIaIAEHdvj.jpg?name=orig",
+            "width": 4064,
+            "height": 3048
+          }
+        ]
+      },
+      "source": "Twitter Web App",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1901721618457440615"
+}

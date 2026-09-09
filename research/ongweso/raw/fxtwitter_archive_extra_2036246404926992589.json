@@ -1,0 +1,157 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2036246404926992589",
+    "id": "2036246404926992589",
+    "text": "😉",
+    "raw_text": {
+      "text": "😉",
+      "display_text_range": [
+        0,
+        1
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 3,
+    "likes": 49,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Tue Mar 24 00:59:09 +0000 2026",
+    "created_timestamp": 1774313949,
+    "views": 3701,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "art",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/AndrewCurran_/status/2036043793968083192",
+      "id": "2036043793968083192",
+      "text": "OpenAl is offering private-equity firms a guaranteed minimum return of 17.5%, as well as early access to models not yet in public release.",
+      "raw_text": {
+        "text": "OpenAl is offering private-equity firms a guaranteed minimum return of 17.5%, as well as early access to models not yet in public release. https://t.co/pms8AOR4GK",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              139,
+              162
+            ],
+            "id": "2036043791317250048",
+            "display": "pic.x.com/pms8AOR4GK",
+            "original": "https://t.co/pms8AOR4GK",
+            "replacement": "https://x.com/AndrewCurran_/status/2036043793968083192/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "AndrewCurran_",
+        "url": "https://x.com/AndrewCurran_",
+        "id": "1538525334781370368",
+        "followers": 93224,
+        "following": 19354,
+        "likes": 392891,
+        "media_count": 8909,
+        "name": "Andrew Curran",
+        "description": "🏰 - I write about AI, mostly. Expect some strange sights.",
+        "raw_description": {
+          "text": "🏰 - I write about AI, mostly. Expect some strange sights.",
+          "facets": []
+        },
+        "location": "West coast",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1538525334781370368/1706056547",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1596945208058744833/_X3LT7fb_200x200.jpg",
+        "joined": "Sun Jun 19 14:15:01 +0000 2022",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 317,
+      "retweets": 258,
+      "likes": 3058,
+      "bookmarks": 946,
+      "quotes": 604,
+      "created_at": "Mon Mar 23 11:34:03 +0000 2026",
+      "created_timestamp": 1774265643,
+      "possibly_sensitive": false,
+      "views": 4340149,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2036043791317250048",
+            "url": "https://pbs.twimg.com/media/HEF7CnCasAAJJam.jpg?name=orig",
+            "width": 1080,
+            "height": 794
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2036043791317250048",
+            "url": "https://pbs.twimg.com/media/HEF7CnCasAAJJam.jpg?name=orig",
+            "width": 1080,
+            "height": 794
+          }
+        ]
+      },
+      "source": "Twitter for Android",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2036246404926992589"
+}

@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DavidKlion/status/1794883400689733861",
+    "id": "1794883400689733861",
+    "text": "I feel like a legacy magazine with an editor in chief other than Jeffrey Goldberg wouldn’t have let this clause through, but that’s the Atlantic difference",
+    "raw_text": {
+      "text": "I feel like a legacy magazine with an editor in chief other than Jeffrey Goldberg wouldn’t have let this clause through, but that’s the Atlantic difference https://t.co/vf7tKBCTPg",
+      "display_text_range": [
+        0,
+        155
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            156,
+            179
+          ],
+          "id": "1794883396449050624",
+          "display": "pic.x.com/vf7tKBCTPg",
+          "original": "https://t.co/vf7tKBCTPg",
+          "replacement": "https://x.com/DavidKlion/status/1794883400689733861/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DavidKlion",
+      "url": "https://x.com/DavidKlion",
+      "id": "25466022",
+      "followers": 69106,
+      "following": 6316,
+      "likes": 120362,
+      "media_count": 1161,
+      "name": "David Klion",
+      "description": "Working on a book about the legacy of neoconservatism. Columnist @thenation, contributing editor @jewishcurrents, writer for many lefty mags. KLEE-on",
+      "raw_description": {
+        "text": "Working on a book about the legacy of neoconservatism. Columnist @thenation, contributing editor @jewishcurrents, writer for many lefty mags. KLEE-on",
+        "facets": []
+      },
+      "location": "Brooklyn",
+      "banner_url": "https://pbs.twimg.com/profile_banners/25466022/1446855776",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1705439788138971136/fEhj0ynm_200x200.jpg",
+      "joined": "Fri Mar 20 05:23:13 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 14,
+    "retweets": 136,
+    "likes": 796,
+    "bookmarks": 35,
+    "quotes": 8,
+    "created_at": "Mon May 27 00:08:44 +0000 2024",
+    "created_timestamp": 1716768524,
+    "possibly_sensitive": false,
+    "views": 59269,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1794883396449050624",
+          "url": "https://pbs.twimg.com/media/GOi08HqXoAASEHL.jpg?name=orig",
+          "width": 990,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1794883396449050624",
+          "url": "https://pbs.twimg.com/media/GOi08HqXoAASEHL.jpg?name=orig",
+          "width": 990,
+          "height": 2048
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1794885590787514429"
+}

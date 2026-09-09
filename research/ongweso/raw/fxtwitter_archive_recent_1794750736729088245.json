@@ -1,0 +1,160 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1794750736729088245",
+    "id": "1794750736729088245",
+    "text": "evil idea",
+    "raw_text": {
+      "text": "evil idea",
+      "display_text_range": [
+        0,
+        9
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 3,
+    "likes": 168,
+    "bookmarks": 3,
+    "quotes": 0,
+    "created_at": "Sun May 26 15:21:35 +0000 2024",
+    "created_timestamp": 1716736895,
+    "views": 12123,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/soren_iverson/status/1794740150012182552",
+      "id": "1794740150012182552",
+      "text": "iMessage banner ads inside the message that dynamically update based on message content",
+      "raw_text": {
+        "text": "iMessage banner ads inside the message that dynamically update based on message content https://t.co/CUxnnctzHS",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              88,
+              111
+            ],
+            "id": "1794740143976513536",
+            "display": "pic.x.com/CUxnnctzHS",
+            "original": "https://t.co/CUxnnctzHS",
+            "replacement": "https://x.com/soren_iverson/status/1794740150012182552/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "soren_iverson",
+        "url": "https://x.com/soren_iverson",
+        "id": "4688151132",
+        "followers": 287886,
+        "following": 129,
+        "likes": 3003,
+        "media_count": 1415,
+        "name": "Soren Iverson",
+        "description": "Idea guy. Building @iverson and @stompersapp",
+        "raw_description": {
+          "text": "Idea guy. Building @iverson and @stompersapp",
+          "facets": []
+        },
+        "location": "Los Angeles, CA",
+        "banner_url": "https://pbs.twimg.com/profile_banners/4688151132/1601657565",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1285407502033547269/nT4flMLG_200x200.jpg",
+        "joined": "Fri Jan 01 08:48:25 +0000 2016",
+        "protected": false,
+        "website": {
+          "url": "https://linktr.ee/soreniverson",
+          "display_url": "linktr.ee/soreniverson"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 51,
+      "retweets": 37,
+      "likes": 1676,
+      "bookmarks": 41,
+      "quotes": 26,
+      "created_at": "Sun May 26 14:39:31 +0000 2024",
+      "created_timestamp": 1716734371,
+      "possibly_sensitive": false,
+      "views": 183991,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1794740143976513536",
+            "url": "https://pbs.twimg.com/media/GOgypunagAADQw_.jpg?name=orig",
+            "width": 1292,
+            "height": 1292
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1794740143976513536",
+            "url": "https://pbs.twimg.com/media/GOgypunagAADQw_.jpg?name=orig",
+            "width": 1292,
+            "height": 1292
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1794750736729088245"
+}

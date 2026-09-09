@@ -1,0 +1,90 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sidhubaba/status/2051026923694748107",
+    "id": "2051026923694748107",
+    "text": "“Stargate has now had three or four permutations, I don’t know what it is right now. I can’t tell you. Maybe it never really existed in the first place\" https://www.ft.com/content/664a57e2-dffa-401e-81ad-55129ffb0e89?syn-25a6b1a6=1",
+    "raw_text": {
+      "text": "“Stargate has now had three or four permutations, I don’t know what it is right now. I can’t tell you. Maybe it never really existed in the first place\" https://t.co/9qXes0xdPB",
+      "display_text_range": [
+        0,
+        176
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            153,
+            176
+          ],
+          "original": "https://t.co/9qXes0xdPB",
+          "replacement": "https://www.ft.com/content/664a57e2-dffa-401e-81ad-55129ffb0e89?syn-25a6b1a6=1",
+          "display": "ft.com/content/664a57…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sidhubaba",
+      "url": "https://x.com/sidhubaba",
+      "id": "65639777",
+      "followers": 9888,
+      "following": 990,
+      "likes": 67804,
+      "media_count": 1578,
+      "name": "Siddhartha Mahanta",
+      "description": "senior editor @cjr // \"there is life on Europa\"",
+      "raw_description": {
+        "text": "senior editor @cjr // \"there is life on Europa\"",
+        "facets": []
+      },
+      "location": "Brooklyn",
+      "banner_url": "https://pbs.twimg.com/profile_banners/65639777/1606268645",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1513620589910675457/3PzUyox1_200x200.jpg",
+      "joined": "Fri Aug 14 13:54:57 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://sidmahanta.com",
+        "display_url": "sidmahanta.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 10,
+    "likes": 140,
+    "bookmarks": 53,
+    "quotes": 4,
+    "created_at": "Sun May 03 19:51:39 +0000 2026",
+    "created_timestamp": 1777837899,
+    "possibly_sensitive": false,
+    "views": 79971,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.ft.com/content/664a57e2-dffa-401e-81ad-55129ffb0e89?syn-25a6b1a6=1",
+      "title": "How OpenAI’s $500bn data centre venture Stargate has shifted shape",
+      "description": "Chief executive Sam Altman’s flexible approach to infrastructure projects is unsettling partners but boosting computing lead",
+      "domain": "www.ft.com",
+      "image": {
+        "width": 700,
+        "height": 367,
+        "url": "https://pbs.twimg.com/card_img/2095303048855949312/wlT-gQJL?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2051026923694748107"
+}

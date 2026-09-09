@@ -1,0 +1,161 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2035953587495518555",
+    "id": "2035953587495518555",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/PK2CMWTfwB",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2035953584312086528",
+          "display": "pic.x.com/PK2CMWTfwB",
+          "original": "https://t.co/PK2CMWTfwB",
+          "replacement": "https://x.com/bigblackjacobin/status/2035953587495518555/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 12,
+    "bookmarks": 15,
+    "quotes": 0,
+    "created_at": "Mon Mar 23 05:35:36 +0000 2026",
+    "created_timestamp": 1774244136,
+    "possibly_sensitive": false,
+    "views": 3632,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2035953584312086528",
+          "url": "https://pbs.twimg.com/media/HEEo_3wa8AA3mQd.jpg?name=orig",
+          "width": 232,
+          "height": 348
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2035953584312086528",
+          "url": "https://pbs.twimg.com/media/HEEo_3wa8AA3mQd.jpg?name=orig",
+          "width": 232,
+          "height": 348
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/boycereads/status/2035858847558996048",
+      "id": "2035858847558996048",
+      "text": "What’s the best sci-fi you’ve ever read not named Dune, Red Rising or Sun Eater?",
+      "raw_text": {
+        "text": "What’s the best sci-fi you’ve ever read not named Dune, Red Rising or Sun Eater?",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "boycereads",
+        "url": "https://x.com/boycereads",
+        "id": "308669882",
+        "followers": 2076,
+        "following": 769,
+        "likes": 39496,
+        "media_count": 13118,
+        "name": "Shane Boyce",
+        "description": "Product Designer | SFF reader | 📚 Reviews & interviews | ARC enthusiast. @boycereads on X and IG.",
+        "raw_description": {
+          "text": "Product Designer | SFF reader | 📚 Reviews & interviews | ARC enthusiast. @boycereads on X and IG.",
+          "facets": []
+        },
+        "location": "Dallas, TX",
+        "banner_url": "https://pbs.twimg.com/profile_banners/308669882/1786335949",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1503131758207905795/XFDLb8yW_200x200.jpg",
+        "joined": "Tue May 31 20:07:41 +0000 2011",
+        "protected": false,
+        "website": {
+          "url": "https://patreon.com/boycereads",
+          "display_url": "patreon.com/boycereads"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 594,
+      "retweets": 18,
+      "likes": 357,
+      "bookmarks": 378,
+      "quotes": 386,
+      "created_at": "Sun Mar 22 23:19:08 +0000 2026",
+      "created_timestamp": 1774221548,
+      "views": 769845,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2035953587495518555"
+}

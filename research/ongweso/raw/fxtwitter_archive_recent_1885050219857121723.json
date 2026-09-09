@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/KindaHagi/status/1885048489836765191",
+    "id": "1885048489836765191",
+    "text": "my work here is done. you’re welcome demi moore",
+    "raw_text": {
+      "text": "my work here is done. you’re welcome demi moore https://t.co/DNfdhv0iDm",
+      "display_text_range": [
+        0,
+        47
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            48,
+            71
+          ],
+          "id": "1885048482916163584",
+          "display": "pic.x.com/DNfdhv0iDm",
+          "original": "https://t.co/DNfdhv0iDm",
+          "replacement": "https://x.com/KindaHagi/status/1885048489836765191/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "KindaHagi",
+      "url": "https://x.com/KindaHagi",
+      "id": "1335766234328129539",
+      "followers": 52278,
+      "following": 900,
+      "likes": 32527,
+      "media_count": 1454,
+      "name": "sarah hagi",
+      "description": "i write and talk and write and talk",
+      "raw_description": {
+        "text": "i write and talk and write and talk",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1335766234328129539/1720287353",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2077817447319490560/B7sPLf-M_200x200.jpg",
+      "joined": "Mon Dec 07 02:01:11 +0000 2020",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 295,
+    "likes": 6424,
+    "bookmarks": 156,
+    "quotes": 66,
+    "created_at": "Thu Jan 30 19:32:37 +0000 2025",
+    "created_timestamp": 1738265557,
+    "possibly_sensitive": false,
+    "views": 208738,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1885048482916163584",
+          "url": "https://pbs.twimg.com/media/GikJm5ibYAACcPA.jpg?name=orig",
+          "width": 1125,
+          "height": 616
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1885048482916163584",
+          "url": "https://pbs.twimg.com/media/GikJm5ibYAACcPA.jpg?name=orig",
+          "width": 1125,
+          "height": 616
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1885050219857121723"
+}

@@ -1,0 +1,86 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2009726276056023240",
+    "id": "2009726276056023240",
+    "text": "@k_lonesome @RobieArt I’m not saying Danzo was right—obviously not—but wasn’t part of his self-rationalization: 1) i think theyre dangerous AND 2) I want their power + only I can be trusted with it",
+    "raw_text": {
+      "text": "@k_lonesome @RobieArt I’m not saying Danzo was right—obviously not—but wasn’t part of his self-rationalization: 1) i think theyre dangerous AND 2) I want their power + only I can be trusted with it",
+      "display_text_range": [
+        22,
+        197
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            11
+          ],
+          "original": "k_lonesome",
+          "id": "2604694445"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            12,
+            21
+          ],
+          "original": "RobieArt",
+          "id": "1089345768685797377"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 1,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Fri Jan 09 20:37:37 +0000 2026",
+    "created_timestamp": 1767991057,
+    "views": 592,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "k_lonesome",
+    "replying_to_status": "2009722830720467377",
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2009726276056023240"
+}

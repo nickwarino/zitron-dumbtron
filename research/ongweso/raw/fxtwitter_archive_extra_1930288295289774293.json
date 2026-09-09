@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/halsinger/status/1930275389215055925",
+    "id": "1930275389215055925",
+    "text": "New rule: Utility customers should be shielded from any rate increase caused by the addition of a local data center to support AI.\n\nThe data center owner will pay for its incremental costs plus a new tax equal to the added costs it would otherwise impose on other ratepayers.",
+    "raw_text": {
+      "text": "New rule: Utility customers should be shielded from any rate increase caused by the addition of a local data center to support AI.\n\nThe data center owner will pay for its incremental costs plus a new tax equal to the added costs it would otherwise impose on other ratepayers. https://t.co/9BKUaMKU6R",
+      "display_text_range": [
+        0,
+        275
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            276,
+            299
+          ],
+          "id": "1930275383582015488",
+          "display": "pic.x.com/9BKUaMKU6R",
+          "original": "https://t.co/9BKUaMKU6R",
+          "replacement": "https://x.com/HalSinger/status/1930275389215055925/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            276,
+            299
+          ],
+          "id": "1930275383619751936",
+          "display": "pic.x.com/9BKUaMKU6R",
+          "original": "https://t.co/9BKUaMKU6R",
+          "replacement": "https://x.com/HalSinger/status/1930275389215055925/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "halsinger",
+      "url": "https://x.com/halsinger",
+      "id": "431728429",
+      "followers": 17306,
+      "following": 2967,
+      "likes": 45010,
+      "media_count": 1734,
+      "name": "Hal Singer",
+      "description": "MD @ EconOne | Prof @EconUofU | ED @ UtahProject | NYTimes: \"one expert for the plaintiffs\" | Prospect:\"preeminent watchdog of The Economist's most wrong takes\"",
+      "raw_description": {
+        "text": "MD @ EconOne | Prof @EconUofU | ED @ UtahProject | NYTimes: \"one expert for the plaintiffs\" | Prospect:\"preeminent watchdog of The Economist's most wrong takes\"",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/431728429/1781513433",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2066275988405673985/dUQMK9GU_200x200.jpg",
+      "joined": "Thu Dec 08 16:33:37 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://www.thesling.org/author/hsinger/",
+        "display_url": "thesling.org/author/hsinger/"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 41,
+    "likes": 138,
+    "bookmarks": 17,
+    "quotes": 1,
+    "created_at": "Wed Jun 04 14:48:10 +0000 2025",
+    "created_timestamp": 1749048490,
+    "possibly_sensitive": false,
+    "views": 5316,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1930275383582015488",
+          "url": "https://pbs.twimg.com/media/Gsm3O_0WQAA4ClW.jpg?name=orig",
+          "width": 1178,
+          "height": 541
+        },
+        {
+          "type": "photo",
+          "id": "1930275383619751936",
+          "url": "https://pbs.twimg.com/media/Gsm3O_9WEAAL_XZ.jpg?name=orig",
+          "width": 1179,
+          "height": 541
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1930275383582015488",
+          "url": "https://pbs.twimg.com/media/Gsm3O_0WQAA4ClW.jpg?name=orig",
+          "width": 1178,
+          "height": 541
+        },
+        {
+          "type": "photo",
+          "id": "1930275383619751936",
+          "url": "https://pbs.twimg.com/media/Gsm3O_9WEAAL_XZ.jpg?name=orig",
+          "width": 1179,
+          "height": 541
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1930275389215055925/Gsm3O_0WQAA4ClW/Gsm3O_9WEAAL_XZ",
+          "webp": "https://mosaic.fxtwitter.com/webp/1930275389215055925/Gsm3O_0WQAA4ClW/Gsm3O_9WEAAL_XZ"
+        }
+      }
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1930288295289774293"
+}

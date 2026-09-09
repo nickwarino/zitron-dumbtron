@@ -1,0 +1,125 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/halsinger/status/1927153639044358380",
+    "id": "1927153639044358380",
+    "text": "Such a great point from @matthewstoller about what we gave up when we stopped enforcing Robinson-Patman Act—the only way to compete was to combine or sell to a roll-up vehicle to acquire countervailing buying power over suppliers. It’s RPA or monopolies. \n\nhttps://open.substack.com/pub/mattstoller/p/monopoly-round-up-trump-antitrust?r=r7zi0&utm_medium=ios",
+    "raw_text": {
+      "text": "Such a great point from @matthewstoller about what we gave up when we stopped enforcing Robinson-Patman Act—the only way to compete was to combine or sell to a roll-up vehicle to acquire countervailing buying power over suppliers. It’s RPA or monopolies. \n\nhttps://t.co/Zqs4K9TZ8M https://t.co/PQyrbvqemn",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            24,
+            39
+          ],
+          "original": "matthewstoller",
+          "id": "2030711"
+        },
+        {
+          "type": "url",
+          "indices": [
+            257,
+            280
+          ],
+          "original": "https://t.co/Zqs4K9TZ8M",
+          "replacement": "https://open.substack.com/pub/mattstoller/p/monopoly-round-up-trump-antitrust?r=r7zi0&utm_medium=ios",
+          "display": "open.substack.com/pub/mattstolle…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            281,
+            304
+          ],
+          "id": "1927153636209029120",
+          "display": "pic.x.com/PQyrbvqemn",
+          "original": "https://t.co/PQyrbvqemn",
+          "replacement": "https://x.com/HalSinger/status/1927153639044358380/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "halsinger",
+      "url": "https://x.com/halsinger",
+      "id": "431728429",
+      "followers": 17306,
+      "following": 2967,
+      "likes": 45010,
+      "media_count": 1734,
+      "name": "Hal Singer",
+      "description": "MD @ EconOne | Prof @EconUofU | ED @ UtahProject | NYTimes: \"one expert for the plaintiffs\" | Prospect:\"preeminent watchdog of The Economist's most wrong takes\"",
+      "raw_description": {
+        "text": "MD @ EconOne | Prof @EconUofU | ED @ UtahProject | NYTimes: \"one expert for the plaintiffs\" | Prospect:\"preeminent watchdog of The Economist's most wrong takes\"",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/431728429/1781513433",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2066275988405673985/dUQMK9GU_200x200.jpg",
+      "joined": "Thu Dec 08 16:33:37 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://www.thesling.org/author/hsinger/",
+        "display_url": "thesling.org/author/hsinger/"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 34,
+    "likes": 85,
+    "bookmarks": 14,
+    "quotes": 0,
+    "created_at": "Tue May 27 00:03:26 +0000 2025",
+    "created_timestamp": 1748304206,
+    "possibly_sensitive": false,
+    "views": 5912,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1927153636209029120",
+          "url": "https://pbs.twimg.com/media/Gr6gBYnXcAADUBv.jpg?name=orig",
+          "width": 1178,
+          "height": 1568
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1927153636209029120",
+          "url": "https://pbs.twimg.com/media/Gr6gBYnXcAADUBv.jpg?name=orig",
+          "width": 1178,
+          "height": 1568
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1927163707995341186"
+}

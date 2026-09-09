@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2007491128099254444",
+    "id": "2007491128099254444",
+    "text": "Feels like you’re an idiot.",
+    "raw_text": {
+      "text": "Feels like you’re an idiot.",
+      "display_text_range": [
+        0,
+        27
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 6,
+    "retweets": 87,
+    "likes": 3355,
+    "bookmarks": 12,
+    "quotes": 0,
+    "created_at": "Sat Jan 03 16:35:56 +0000 2026",
+    "created_timestamp": 1767458156,
+    "views": 47696,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/AndrewYang/status/2007435601050484934",
+      "id": "2007435601050484934",
+      "text": "Bringing Maduro to stand trial feels like a win for the region and the world.",
+      "raw_text": {
+        "text": "Bringing Maduro to stand trial feels like a win for the region and the world.",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "AndrewYang",
+        "url": "https://x.com/AndrewYang",
+        "id": "2228878592",
+        "followers": 1755932,
+        "following": 9868,
+        "likes": 12373,
+        "media_count": 5592,
+        "name": "Andrew Yang🧢⬆️🇺🇸",
+        "description": "Entrepreneur, Anti-Poverty, UBI, Human-Centered Economy, founder @fwd_party @humanityforward CEO @joinnoblemobile get paid to use your phone less #math#yanggang",
+        "raw_description": {
+          "text": "Entrepreneur, Anti-Poverty, UBI, Human-Centered Economy, founder @fwd_party @humanityforward CEO @joinnoblemobile get paid to use your phone less #math#yanggang",
+          "facets": []
+        },
+        "location": "United States",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2228878592/1758016805",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1974998523805421568/0K2jK_mC_200x200.jpg",
+        "joined": "Tue Dec 03 21:31:03 +0000 2013",
+        "protected": false,
+        "website": {
+          "url": "http://andrewyang.com",
+          "display_url": "andrewyang.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 2778,
+      "retweets": 834,
+      "likes": 16649,
+      "bookmarks": 498,
+      "quotes": 564,
+      "created_at": "Sat Jan 03 12:55:18 +0000 2026",
+      "created_timestamp": 1767444918,
+      "views": 1616310,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2007491128099254444"
+}

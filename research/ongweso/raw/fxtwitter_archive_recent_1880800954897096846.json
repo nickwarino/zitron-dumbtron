@@ -1,0 +1,163 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/lvndurrr/status/1880301686587265127",
+    "id": "1880301686587265127",
+    "text": "beyoncé in that elevator",
+    "raw_text": {
+      "text": "beyoncé in that elevator",
+      "display_text_range": [
+        0,
+        24
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "lvndurrr",
+      "url": "https://x.com/lvndurrr",
+      "id": "1380391445677412353",
+      "followers": 1533,
+      "following": 963,
+      "likes": 4192,
+      "media_count": 1977,
+      "name": "𓃵",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "44. .݁˖ ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1380391445677412353/1787975289",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2051468054568009730/e55MmXiL_200x200.jpg",
+      "joined": "Fri Apr 09 05:25:58 +0000 2021",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 157,
+    "retweets": 5415,
+    "likes": 75376,
+    "bookmarks": 1245,
+    "quotes": 129,
+    "created_at": "Fri Jan 17 17:10:31 +0000 2025",
+    "created_timestamp": 1737133831,
+    "views": 2645736,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/FilmUpdates/status/1879940191957447070",
+      "id": "1879940191957447070",
+      "text": "Nicole Kidman in new ‘BABYGIRL’ poster.\n\nNow playing in theaters.",
+      "raw_text": {
+        "text": "Nicole Kidman in new ‘BABYGIRL’ poster.\n\nNow playing in theaters. https://t.co/utu6Pw8mjg",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              66,
+              89
+            ],
+            "id": "1879940188262264832",
+            "display": "pic.x.com/utu6Pw8mjg",
+            "original": "https://t.co/utu6Pw8mjg",
+            "replacement": "https://x.com/FilmUpdates/status/1879940191957447070/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "FilmUpdates",
+        "url": "https://x.com/FilmUpdates",
+        "id": "1339619325578240000",
+        "followers": 1550728,
+        "following": 187,
+        "likes": 1220,
+        "media_count": 64819,
+        "name": "Film Updates",
+        "description": "All the latest news, reviews and interviews on films, actors and TV shows.",
+        "raw_description": {
+          "text": "All the latest news, reviews and interviews on films, actors and TV shows.",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1339619325578240000/1608309069",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1339620577523462147/8Sb_cCzd_200x200.jpg",
+        "joined": "Thu Dec 17 17:12:06 +0000 2020",
+        "protected": false,
+        "website": {
+          "url": "http://filmupdates.net",
+          "display_url": "filmupdates.net"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 156,
+      "retweets": 1285,
+      "likes": 30385,
+      "bookmarks": 950,
+      "quotes": 1174,
+      "created_at": "Thu Jan 16 17:14:04 +0000 2025",
+      "created_timestamp": 1737047644,
+      "possibly_sensitive": false,
+      "views": 6031047,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1879940188262264832",
+            "url": "https://pbs.twimg.com/media/GhbjpBBacAAoEo0.jpg?name=orig",
+            "width": 964,
+            "height": 1500
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1879940188262264832",
+            "url": "https://pbs.twimg.com/media/GhbjpBBacAAoEo0.jpg?name=orig",
+            "width": 964,
+            "height": 1500
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1880800954897096846"
+}

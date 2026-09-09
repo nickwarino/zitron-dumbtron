@@ -1,0 +1,145 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1794502827487952995",
+    "id": "1794502827487952995",
+    "text": "please 😭",
+    "raw_text": {
+      "text": "please 😭",
+      "display_text_range": [
+        0,
+        8
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 17,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Sat May 25 22:56:28 +0000 2024",
+    "created_timestamp": 1716677788,
+    "views": 4468,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1794494649073008896",
+    "quote": {
+      "url": "https://x.com/Sean_Fernyhough/status/1794498375490158996",
+      "id": "1794498375490158996",
+      "text": "@bigblackjacobin This will be in Labour's manifesto in 2029.",
+      "raw_text": {
+        "text": "@bigblackjacobin This will be in Labour's manifesto in 2029.",
+        "display_text_range": [
+          17,
+          60
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              16
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "Sean_Fernyhough",
+        "url": "https://x.com/Sean_Fernyhough",
+        "id": "47787199",
+        "followers": 676,
+        "following": 985,
+        "likes": 25325,
+        "media_count": 956,
+        "name": "Minister for Good Sense",
+        "description": "Parent & grandparent. Woke. Shrewsbury Town supporter. SAAB 900 owner. Novice gardener and cook. BDS\nhttp://bsky.app/profile/seanfe…",
+        "raw_description": {
+          "text": "Parent & grandparent. Woke. Shrewsbury Town supporter. SAAB 900 owner. Novice gardener and cook. BDS\nhttps://t.co/mw1Y5qanC6…",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                101,
+                124
+              ],
+              "original": "https://t.co/mw1Y5qanC6",
+              "replacement": "http://bsky.app/profile/seanfe",
+              "display": "bsky.app/profile/seanfe"
+            }
+          ]
+        },
+        "location": "Sutton Weaver, England",
+        "banner_url": "https://pbs.twimg.com/profile_banners/47787199/1730153079",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1724146170874785793/yPUaJR2m_200x200.jpg",
+        "joined": "Wed Jun 17 00:16:33 +0000 2009",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 0,
+      "retweets": 0,
+      "likes": 4,
+      "bookmarks": 0,
+      "quotes": 1,
+      "created_at": "Sat May 25 22:38:47 +0000 2024",
+      "created_timestamp": 1716676727,
+      "views": 4650,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1794502827487952995"
+}

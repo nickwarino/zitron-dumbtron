@@ -1,0 +1,90 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1886970875158905308",
+    "id": "1886970875158905308",
+    "text": "If you can get away with murder, you can get away with making your clients hold bags of unicorn shit. Welcome to the American Dynamism team. https://www.bloomberg.com/news/articles/2025-02-04/andreessen-horowitz-hires-daniel-penny-after-subway-chokehold-acquittal",
+    "raw_text": {
+      "text": "If you can get away with murder, you can get away with making your clients hold bags of unicorn shit. Welcome to the American Dynamism team. https://t.co/h2sklmsPpP",
+      "display_text_range": [
+        0,
+        164
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            141,
+            164
+          ],
+          "original": "https://t.co/h2sklmsPpP",
+          "replacement": "https://www.bloomberg.com/news/articles/2025-02-04/andreessen-horowitz-hires-daniel-penny-after-subway-chokehold-acquittal",
+          "display": "bloomberg.com/news/articles/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 12,
+    "likes": 128,
+    "bookmarks": 8,
+    "quotes": 0,
+    "created_at": "Wed Feb 05 02:51:29 +0000 2025",
+    "created_timestamp": 1738723889,
+    "possibly_sensitive": false,
+    "views": 4671,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.bloomberg.com/news/articles/2025-02-04/andreessen-horowitz-hires-daniel-penny-after-subway-chokehold-acquittal",
+      "title": "Andreessen Horowitz Hires Daniel Penny After Subway Chokehold Acquittal",
+      "description": "Venture capital giant Andreessen Horowitz has hired Daniel Penny, a Marine veteran who became a national figure after he used a chokehold on an agitated subway rider.",
+      "domain": "www.bloomberg.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096700504373911552/sk6Em_ty?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1886970875158905308"
+}

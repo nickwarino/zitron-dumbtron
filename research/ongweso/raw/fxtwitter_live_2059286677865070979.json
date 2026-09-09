@@ -1,0 +1,94 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2059286677865070979",
+    "id": "2059286677865070979",
+    "text": "@seedmole @EricLevitz @TheStalwart you ever track the orality of AI-generated writing over time (GPT-2 onwards?)",
+    "raw_text": {
+      "text": "@seedmole @EricLevitz @TheStalwart you ever track the orality of AI-generated writing over time (GPT-2 onwards?)",
+      "display_text_range": [
+        22,
+        112
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            9
+          ],
+          "original": "seedmole",
+          "id": "3223965967"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            10,
+            21
+          ],
+          "original": "EricLevitz",
+          "id": "825713234"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            22,
+            34
+          ],
+          "original": "TheStalwart",
+          "id": "14096763"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 1,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Tue May 26 14:52:58 +0000 2026",
+    "created_timestamp": 1779807178,
+    "views": 149,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "seedmole",
+    "replying_to_status": "2059061598338285868",
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200
+}

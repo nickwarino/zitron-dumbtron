@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/shortmagsmle/status/1895568289428013096",
+    "id": "1895568289428013096",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/pUN2qNdq1J",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1895568284738617344",
+          "display": "pic.x.com/pUN2qNdq1J",
+          "original": "https://t.co/pUN2qNdq1J",
+          "replacement": "https://x.com/shortmagsmle/status/1895568289428013096/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "shortmagsmle",
+      "url": "https://x.com/shortmagsmle",
+      "id": "1671035306580099074",
+      "followers": 35690,
+      "following": 991,
+      "likes": 289815,
+      "media_count": 95,
+      "name": "Lee (Greater)",
+      "description": "COGWAR Secretary",
+      "raw_description": {
+        "text": "COGWAR Secretary",
+        "facets": []
+      },
+      "location": "Martha’s Vineyard",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1671035306580099074/1701896731",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2006901307332866049/7TNMUlrF_200x200.jpg",
+      "joined": "Tue Jun 20 06:01:12 +0000 2023",
+      "protected": false,
+      "website": {
+        "url": "http://cogwarjournal.com",
+        "display_url": "cogwarjournal.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 109,
+    "retweets": 9596,
+    "likes": 171990,
+    "bookmarks": 5822,
+    "quotes": 142,
+    "created_at": "Fri Feb 28 20:14:32 +0000 2025",
+    "created_timestamp": 1740773672,
+    "possibly_sensitive": false,
+    "views": 5025336,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1895568284738617344",
+          "url": "https://pbs.twimg.com/media/Gk5pT9NXgAA150Y.jpg?name=orig",
+          "width": 1594,
+          "height": 988
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1895568284738617344",
+          "url": "https://pbs.twimg.com/media/Gk5pT9NXgAA150Y.jpg?name=orig",
+          "width": 1594,
+          "height": 988
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1895618792639848867"
+}

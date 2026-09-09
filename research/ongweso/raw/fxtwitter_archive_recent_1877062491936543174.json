@@ -1,0 +1,160 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Tyler_A_Harper/status/1877060808284270900",
+    "id": "1877060808284270900",
+    "text": "The gamblification of everything is Evil in fullest sense of the word. Capital-E Evil.",
+    "raw_text": {
+      "text": "The gamblification of everything is Evil in fullest sense of the word. Capital-E Evil.",
+      "display_text_range": [
+        0,
+        86
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "Tyler_A_Harper",
+      "url": "https://x.com/Tyler_A_Harper",
+      "id": "1589263790830505990",
+      "followers": 54320,
+      "following": 2852,
+      "likes": 82257,
+      "media_count": 1071,
+      "name": "Tyler Austin Harper",
+      "description": "Staff writer @TheAtlantic. Co-host of the Time To Say Goodbye podcast (@ttsgpod). Gone fishing.",
+      "raw_description": {
+        "text": "Staff writer @TheAtlantic. Co-host of the Time To Say Goodbye podcast (@ttsgpod). Gone fishing.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1589263790830505990/1766257047",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1965850091916324864/yxTMol0z_200x200.jpg",
+      "joined": "Sun Nov 06 14:30:13 +0000 2022",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 30,
+    "retweets": 89,
+    "likes": 733,
+    "bookmarks": 26,
+    "quotes": 4,
+    "created_at": "Wed Jan 08 18:32:25 +0000 2025",
+    "created_timestamp": 1736361145,
+    "views": 44289,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/NewsWire_US/status/1877038716121747765",
+      "id": "1877038716121747765",
+      "text": "There is only a 7% chance the Palisades fire is contained by Friday according to Polymarket.",
+      "raw_text": {
+        "text": "There is only a 7% chance the Palisades fire is contained by Friday according to Polymarket. https://t.co/HeEGkqpZxW",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              93,
+              116
+            ],
+            "id": "1877038676837859328",
+            "display": "pic.x.com/HeEGkqpZxW",
+            "original": "https://t.co/HeEGkqpZxW",
+            "replacement": "https://x.com/NewsWire_US/status/1877038716121747765/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "NewsWire_US",
+        "url": "https://x.com/NewsWire_US",
+        "id": "1178773799287885825",
+        "followers": 156662,
+        "following": 208,
+        "likes": 1563,
+        "media_count": 2924,
+        "name": "NewsWire",
+        "description": "U.S. and world news. Turn on notifications 🔔",
+        "raw_description": {
+          "text": "U.S. and world news. Turn on notifications 🔔",
+          "facets": []
+        },
+        "location": "Washington, D.C.",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1178773799287885825/1779917648",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1820825737982517248/yDHyolRX_200x200.jpg",
+        "joined": "Mon Sep 30 20:49:40 +0000 2019",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "organization"
+        },
+        "avatar_color": null
+      },
+      "replies": 107,
+      "retweets": 47,
+      "likes": 605,
+      "bookmarks": 137,
+      "quotes": 564,
+      "created_at": "Wed Jan 08 17:04:38 +0000 2025",
+      "created_timestamp": 1736355878,
+      "possibly_sensitive": false,
+      "views": 6985978,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1877038676837859328",
+            "url": "https://pbs.twimg.com/media/GgyUu0qXAAAkS6m.jpg?name=orig",
+            "width": 1246,
+            "height": 664
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1877038676837859328",
+            "url": "https://pbs.twimg.com/media/GgyUu0qXAAAkS6m.jpg?name=orig",
+            "width": 1246,
+            "height": 664
+          }
+        ]
+      },
+      "source": "Twitter Web App",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1877062491936543174"
+}

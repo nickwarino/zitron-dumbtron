@@ -1,0 +1,105 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sunraysunray/status/1928438642571092234",
+    "id": "1928438642571092234",
+    "text": "At ⁦@thenation⁩, we’re urging New Yorkers to rank Zohran Mamdani as their first choice in next month’s mayoral primary.  https://www.thenation.com/article/politics/nation-endorsement-nyc-mayor-zohran-mamdani-brad-lander/",
+    "raw_text": {
+      "text": "At ⁦@thenation⁩, we’re urging New Yorkers to rank Zohran Mamdani as their first choice in next month’s mayoral primary.  https://t.co/Z9yImIKB7E",
+      "display_text_range": [
+        0,
+        144
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            4,
+            14
+          ],
+          "original": "thenation",
+          "id": "1947301"
+        },
+        {
+          "type": "url",
+          "indices": [
+            121,
+            144
+          ],
+          "original": "https://t.co/Z9yImIKB7E",
+          "replacement": "https://www.thenation.com/article/politics/nation-endorsement-nyc-mayor-zohran-mamdani-brad-lander/",
+          "display": "thenation.com/article/politi…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sunraysunray",
+      "url": "https://x.com/sunraysunray",
+      "id": "33805522",
+      "followers": 91005,
+      "following": 3169,
+      "likes": 20436,
+      "media_count": 1183,
+      "name": "Bhaskar Sunkara",
+      "description": "President @thenation, founding editor @jacobin, member @demsocialists",
+      "raw_description": {
+        "text": "President @thenation, founding editor @jacobin, member @demsocialists",
+        "facets": []
+      },
+      "location": "🇺🇸",
+      "banner_url": "https://pbs.twimg.com/profile_banners/33805522/1585860147",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1234158332920958979/lPVLto2k_200x200.jpg",
+      "joined": "Tue Apr 21 04:07:04 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://www.basicbooks.com/titles/bhaskar-sunkara/the-socialist-manifesto/9781541674004/",
+        "display_url": "basicbooks.com/titles/bhaskar…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 98,
+    "retweets": 443,
+    "likes": 4013,
+    "bookmarks": 71,
+    "quotes": 25,
+    "created_at": "Fri May 30 13:09:35 +0000 2025",
+    "created_timestamp": 1748610575,
+    "possibly_sensitive": false,
+    "views": 195917,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.thenation.com/article/politics/nation-endorsement-nyc-mayor-zohran-mamdani-brad-lander/",
+      "title": "“The Nation” Endorses Zohran Mamdani and Brad Lander in the New York City Democratic Primary",
+      "description": "New Yorkers deserve better than Andrew Cuomo.",
+      "domain": "www.thenation.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096279071101468675/2KkaLdad?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1928470580048662823"
+}

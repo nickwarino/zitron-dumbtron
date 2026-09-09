@@ -1,0 +1,124 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/BevansAdvocate/status/1912847069213053089",
+    "id": "1912847069213053089",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/QSDzMd3GEM",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1912847014779617280",
+          "display": "pic.x.com/QSDzMd3GEM",
+          "original": "https://t.co/QSDzMd3GEM",
+          "replacement": "https://x.com/BevansAdvocate/status/1912847069213053089/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "BevansAdvocate",
+      "url": "https://x.com/BevansAdvocate",
+      "id": "1221214199654887425",
+      "followers": 30577,
+      "following": 769,
+      "likes": 4185,
+      "media_count": 3026,
+      "name": "Michael Thrower Chowdhury",
+      "description": "he/him | Australian economist living in Sydney | \nViews expressed are my own | http://www.bevansadvocate.com | https://bsky.app/profile/bevansadvocate.bsky.social",
+      "raw_description": {
+        "text": "he/him | Australian economist living in Sydney | \nViews expressed are my own | https://t.co/BNSDfrTpvz | https://t.co/DxkGSmolRp",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              79,
+              102
+            ],
+            "original": "https://t.co/BNSDfrTpvz",
+            "replacement": "http://www.bevansadvocate.com",
+            "display": "bevansadvocate.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              105,
+              128
+            ],
+            "original": "https://t.co/DxkGSmolRp",
+            "replacement": "https://bsky.app/profile/bevansadvocate.bsky.social",
+            "display": "bsky.app/profile/bevans…"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1221214199654887425/1669865048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1787600398037213184/iqzBkpCr_200x200.jpg",
+      "joined": "Sat Jan 25 23:32:15 +0000 2020",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 66,
+    "likes": 554,
+    "bookmarks": 419,
+    "quotes": 0,
+    "created_at": "Thu Apr 17 12:34:14 +0000 2025",
+    "created_timestamp": 1744893254,
+    "possibly_sensitive": false,
+    "views": 28320,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1912847014779617280",
+          "url": "https://pbs.twimg.com/media/GovMOambAAAJPo8.jpg?name=orig",
+          "width": 1152,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1912847014779617280",
+          "url": "https://pbs.twimg.com/media/GovMOambAAAJPo8.jpg?name=orig",
+          "width": 1152,
+          "height": 2048
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1912881126621794744"
+}

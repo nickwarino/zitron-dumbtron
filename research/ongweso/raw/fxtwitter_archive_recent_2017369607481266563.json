@@ -1,0 +1,105 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/daithaigilbert/status/2017168093223502257",
+    "id": "2017168093223502257",
+    "text": "Amazon paid $40M to acquire Brett Ratner's Melania documentary and another $35M to market it\n\n@WIRED  scraped data from over 1,400 locations showing the movie today, and found a total of two that were sold out.\n\nBoth showings are before 3pm....\n\nhttps://www.wired.com/story/we-found-2-theaters-with-sold-out-melania-opening-day-screenings/",
+    "raw_text": {
+      "text": "Amazon paid $40M to acquire Brett Ratner's Melania documentary and another $35M to market it\n\n@WIRED  scraped data from over 1,400 locations showing the movie today, and found a total of two that were sold out.\n\nBoth showings are before 3pm....\n\nhttps://t.co/C31WpPDV2p",
+      "display_text_range": [
+        0,
+        269
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            94,
+            100
+          ],
+          "original": "WIRED",
+          "id": "1344951"
+        },
+        {
+          "type": "url",
+          "indices": [
+            246,
+            269
+          ],
+          "original": "https://t.co/C31WpPDV2p",
+          "replacement": "https://www.wired.com/story/we-found-2-theaters-with-sold-out-melania-opening-day-screenings/",
+          "display": "wired.com/story/we-found…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "daithaigilbert",
+      "url": "https://x.com/daithaigilbert",
+      "id": "21331804",
+      "followers": 29870,
+      "following": 3733,
+      "likes": 4102,
+      "media_count": 3493,
+      "name": "David Gilbert",
+      "description": "Reporter @WIRED covering disinformation, online extremism, and election hucksters. Got a tip? DMs open. Signal: @DavidGilbert.01",
+      "raw_description": {
+        "text": "Reporter @WIRED covering disinformation, online extremism, and election hucksters. Got a tip? DMs open. Signal: @DavidGilbert.01",
+        "facets": []
+      },
+      "location": "Ireland",
+      "banner_url": "https://pbs.twimg.com/profile_banners/21331804/1348780574",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1791416966084722688/gf3TRtrE_200x200.jpg",
+      "joined": "Thu Feb 19 19:48:16 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://www.wired.com",
+        "display_url": "wired.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 61,
+    "retweets": 215,
+    "likes": 1236,
+    "bookmarks": 132,
+    "quotes": 22,
+    "created_at": "Fri Jan 30 09:28:45 +0000 2026",
+    "created_timestamp": 1769765325,
+    "possibly_sensitive": false,
+    "views": 185714,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.wired.com/story/we-found-2-theaters-with-sold-out-melania-opening-day-screenings/",
+      "title": "We Found Two Theaters With Sold-Out ‘Melania’ Opening Day Screenings",
+      "description": "A WIRED analysis of nearly 1,400 Friday showtimes of Melania found only two with no tickets available. Both are before 3 pm.",
+      "domain": "www.wired.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096930075304214529/9fsgjTOO?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2017369607481266563"
+}

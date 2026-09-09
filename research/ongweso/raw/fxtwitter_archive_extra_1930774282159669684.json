@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/zackvoell/status/1930721026737868923",
+    "id": "1930721026737868923",
+    "text": "My brother is not enjoying this",
+    "raw_text": {
+      "text": "My brother is not enjoying this https://t.co/9ynFlwaOyp",
+      "display_text_range": [
+        0,
+        31
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            32,
+            55
+          ],
+          "id": "1930721023256563712",
+          "display": "pic.x.com/9ynFlwaOyp",
+          "original": "https://t.co/9ynFlwaOyp",
+          "replacement": "https://x.com/zackvoell/status/1930721026737868923/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "zackvoell",
+      "url": "https://x.com/zackvoell",
+      "id": "2373682811",
+      "followers": 82457,
+      "following": 1409,
+      "likes": 678282,
+      "media_count": 6792,
+      "name": "Zack Voell",
+      "description": "✞",
+      "raw_description": {
+        "text": "✞",
+        "facets": []
+      },
+      "location": "atx",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2373682811/1785311253",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2082372439258832896/ukw0nSO8_200x200.jpg",
+      "joined": "Sat Mar 01 18:53:16 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "http://zackvoell.com",
+        "display_url": "zackvoell.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 334,
+    "retweets": 12469,
+    "likes": 297296,
+    "bookmarks": 7874,
+    "quotes": 611,
+    "created_at": "Thu Jun 05 20:18:58 +0000 2025",
+    "created_timestamp": 1749154738,
+    "possibly_sensitive": false,
+    "views": 7393536,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1930721023256563712",
+          "url": "https://pbs.twimg.com/media/GstMio-WEAAu1QK.jpg?name=orig",
+          "width": 1284,
+          "height": 804
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1930721023256563712",
+          "url": "https://pbs.twimg.com/media/GstMio-WEAAu1QK.jpg?name=orig",
+          "width": 1284,
+          "height": 804
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1930774282159669684"
+}

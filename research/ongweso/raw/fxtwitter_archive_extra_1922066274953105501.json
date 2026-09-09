@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bcmerchant/status/1922062623241113907",
+    "id": "1922062623241113907",
+    "text": "This is wild. Republicans have inserted language into the budget reconciliation bill that would ban states from regulating AI in any capacity for 10 years.  \n\nfrom @404media",
+    "raw_text": {
+      "text": "This is wild. Republicans have inserted language into the budget reconciliation bill that would ban states from regulating AI in any capacity for 10 years.  \n\nfrom @404media https://t.co/1KDsnlndnF",
+      "display_text_range": [
+        0,
+        173
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            164,
+            173
+          ],
+          "original": "404media",
+          "id": "571013151"
+        },
+        {
+          "type": "media",
+          "indices": [
+            174,
+            197
+          ],
+          "id": "1922062566978904064",
+          "display": "pic.x.com/1KDsnlndnF",
+          "original": "https://t.co/1KDsnlndnF",
+          "replacement": "https://x.com/bcmerchant/status/1922062623241113907/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bcmerchant",
+      "url": "https://x.com/bcmerchant",
+      "id": "15934978",
+      "followers": 28823,
+      "following": 3505,
+      "likes": 24805,
+      "media_count": 650,
+      "name": "Brian Merchant",
+      "description": "author: BLOOD IN THE MACHINE and THE ONE DEVICE editor: TERRAFORM formerly: LA Times tech columnist, Motherboard, etc \n\nNEWSLETTER ----------v",
+      "raw_description": {
+        "text": "author: BLOOD IN THE MACHINE and THE ONE DEVICE editor: TERRAFORM formerly: LA Times tech columnist, Motherboard, etc \n\nNEWSLETTER ----------v",
+        "facets": []
+      },
+      "location": "Los Angeles, CA",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1887619397356789760/ykUMJHe7_200x200.jpg",
+      "joined": "Thu Aug 21 18:41:04 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://www.bloodinthemachine.com/",
+        "display_url": "bloodinthemachine.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 95,
+    "retweets": 1523,
+    "likes": 3718,
+    "bookmarks": 522,
+    "quotes": 201,
+    "created_at": "Mon May 12 22:53:34 +0000 2025",
+    "created_timestamp": 1747090414,
+    "possibly_sensitive": false,
+    "views": 271765,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1922062566978904064",
+          "url": "https://pbs.twimg.com/media/GqyJuJzaYAAXj7T.png?name=orig",
+          "width": 868,
+          "height": 500
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1922062566978904064",
+          "url": "https://pbs.twimg.com/media/GqyJuJzaYAAXj7T.png?name=orig",
+          "width": 868,
+          "height": 500
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1922066274953105501"
+}

@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/nick_garber/status/2024862885571330077",
+    "id": "2024862885571330077",
+    "text": "Mamdani deputy mayor for housing Leila Bozorg is announcing a new affordable housing project in the Bronx that'll be the first-ever use of the Expedited Land-Use Review Procedure, a sped-up, 90-day review created by the housing ballot questions\nhttps://www.youtube.com/live/07xQmR7L63A",
+    "raw_text": {
+      "text": "Mamdani deputy mayor for housing Leila Bozorg is announcing a new affordable housing project in the Bronx that'll be the first-ever use of the Expedited Land-Use Review Procedure, a sped-up, 90-day review created by the housing ballot questions\nhttps://t.co/BVcxldf0EV https://t.co/Iq4vSL8cGw",
+      "display_text_range": [
+        0,
+        268
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            245,
+            268
+          ],
+          "original": "https://t.co/BVcxldf0EV",
+          "replacement": "https://www.youtube.com/live/07xQmR7L63A",
+          "display": "youtube.com/live/07xQmR7L6…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            269,
+            292
+          ],
+          "id": "2024862680968843265",
+          "display": "pic.x.com/Iq4vSL8cGw",
+          "original": "https://t.co/Iq4vSL8cGw",
+          "replacement": "https://x.com/nick_garber/status/2024862885571330077/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "nick_garber",
+      "url": "https://x.com/nick_garber",
+      "id": "777560267777531904",
+      "followers": 7830,
+      "following": 2757,
+      "likes": 17290,
+      "media_count": 1480,
+      "name": "Nick Garber",
+      "description": "Politics reporter at @nysfocus | Formerly @CrainsNewYork, @NYC_Patch\n\nTips: nick(at)http://nysfocus.com, or on Signal: garber.01.",
+      "raw_description": {
+        "text": "Politics reporter at @nysfocus | Formerly @CrainsNewYork, @NYC_Patch\n\nTips: nick(at)https://t.co/FeLx5nMRgC, or on Signal: garber.01.",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              84,
+              107
+            ],
+            "original": "https://t.co/FeLx5nMRgC",
+            "replacement": "http://nysfocus.com",
+            "display": "nysfocus.com"
+          }
+        ]
+      },
+      "location": "Queens",
+      "banner_url": "https://pbs.twimg.com/profile_banners/777560267777531904/1649435607",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1998833142635929600/bk_Skeok_200x200.jpg",
+      "joined": "Sun Sep 18 17:29:49 +0000 2016",
+      "protected": false,
+      "website": {
+        "url": "https://www.nysfocus.com",
+        "display_url": "nysfocus.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 16,
+    "retweets": 49,
+    "likes": 309,
+    "bookmarks": 19,
+    "quotes": 13,
+    "created_at": "Fri Feb 20 15:05:06 +0000 2026",
+    "created_timestamp": 1771599906,
+    "possibly_sensitive": false,
+    "views": 89036,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2024862680968843265",
+          "url": "https://pbs.twimg.com/media/HBnB4VIX0AE7wVm.jpg?name=orig",
+          "width": 620,
+          "height": 1088
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2024862680968843265",
+          "url": "https://pbs.twimg.com/media/HBnB4VIX0AE7wVm.jpg?name=orig",
+          "width": 620,
+          "height": 1088
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2024914038069542926"
+}

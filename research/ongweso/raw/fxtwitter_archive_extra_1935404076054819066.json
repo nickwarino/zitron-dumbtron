@@ -1,0 +1,160 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1935404076054819066",
+    "id": "1935404076054819066",
+    "text": "Somehow Ted Cruz is even more illiterate than Luke in the original trilogy",
+    "raw_text": {
+      "text": "Somehow Ted Cruz is even more illiterate than Luke in the original trilogy",
+      "display_text_range": [
+        0,
+        74
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 2,
+    "likes": 130,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Wed Jun 18 18:27:44 +0000 2025",
+    "created_timestamp": 1750271264,
+    "views": 5223,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/tedcruz/status/1935380503949090933",
+      "id": "1935380503949090933",
+      "text": "",
+      "raw_text": {
+        "text": "https://t.co/SNgRWAunOJ",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              0,
+              23
+            ],
+            "id": "1935380500257849344",
+            "display": "pic.x.com/SNgRWAunOJ",
+            "original": "https://t.co/SNgRWAunOJ",
+            "replacement": "https://x.com/tedcruz/status/1935380503949090933/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "tedcruz",
+        "url": "https://x.com/tedcruz",
+        "id": "23022687",
+        "followers": 7084082,
+        "following": 5420,
+        "likes": 1569,
+        "media_count": 9794,
+        "name": "Ted Cruz",
+        "description": "Father of two, @heidiscruz's husband, fighter for liberty. Representing the great state of Texas in the U.S. Senate.\n\nGOING FURTHER out now.",
+        "raw_description": {
+          "text": "Father of two, @heidiscruz's husband, fighter for liberty. Representing the great state of Texas in the U.S. Senate.\n\nGOING FURTHER out now.",
+          "facets": []
+        },
+        "location": "Houston, Texas",
+        "banner_url": "https://pbs.twimg.com/profile_banners/23022687/1757610880",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1798342969218510849/JaIsGsam_200x200.jpg",
+        "joined": "Fri Mar 06 03:20:20 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "http://Tedcruz.org",
+          "display_url": "Tedcruz.org"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "government"
+        },
+        "avatar_color": null
+      },
+      "replies": 21732,
+      "retweets": 6365,
+      "likes": 97832,
+      "bookmarks": 5186,
+      "quotes": 4858,
+      "created_at": "Wed Jun 18 16:54:04 +0000 2025",
+      "created_timestamp": 1750265644,
+      "possibly_sensitive": false,
+      "views": 25237561,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": null,
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1935380500257849344",
+            "url": "https://pbs.twimg.com/media/GtvaT5cWQAAwuN0.jpg?name=orig",
+            "width": 1070,
+            "height": 714
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1935380500257849344",
+            "url": "https://pbs.twimg.com/media/GtvaT5cWQAAwuN0.jpg?name=orig",
+            "width": 1070,
+            "height": 714
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1935404076054819066"
+}

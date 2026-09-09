@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2009037604621307944",
+    "id": "2009037604621307944",
+    "text": "?",
+    "raw_text": {
+      "text": "?",
+      "display_text_range": [
+        0,
+        1
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 4,
+    "likes": 47,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Wed Jan 07 23:01:05 +0000 2026",
+    "created_timestamp": 1767826865,
+    "views": 5387,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/LisaDNews/status/2008998959235407904",
+      "id": "2008998959235407904",
+      "text": "BREAKING: The Trump administration plans to put money raised from seizure of Venezuelan oil into bank accounts *outside* the U.S. Treasury -- they told lawmakers today per multiple sources familiar.\n\nSources said they understood these as similar or decidedly \"off-shore\" accounts.  \n\nAsking the WH for clarification.",
+      "raw_text": {
+        "text": "BREAKING: The Trump administration plans to put money raised from seizure of Venezuelan oil into bank accounts *outside* the U.S. Treasury -- they told lawmakers today per multiple sources familiar.\n\nSources said they understood these as similar or decidedly \"off-shore\" accounts.  \n\nAsking the WH for clarification.",
+        "display_text_range": [
+          0,
+          316
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "LisaDNews",
+        "url": "https://x.com/LisaDNews",
+        "id": "114050808",
+        "followers": 134660,
+        "following": 1550,
+        "likes": 17132,
+        "media_count": 1536,
+        "name": "Lisa Desjardins",
+        "description": "I'm a Correspondent, PBS NewsHour. Happy, grateful nerd. Remains a faithful Chester Arthur fan.  On BlueSky as http://lisad.bsky.social",
+        "raw_description": {
+          "text": "I'm a Correspondent, PBS NewsHour. Happy, grateful nerd. Remains a faithful Chester Arthur fan.  On BlueSky as https://t.co/Qk8bpQLoEQ",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                111,
+                134
+              ],
+              "original": "https://t.co/Qk8bpQLoEQ",
+              "replacement": "http://lisad.bsky.social",
+              "display": "lisad.bsky.social"
+            }
+          ]
+        },
+        "location": "Washington, DC",
+        "banner_url": "https://pbs.twimg.com/profile_banners/114050808/1738430807",
+        "avatar_url": "https://pbs.twimg.com/profile_images/916320515668799491/Uul0dSfk_200x200.jpg",
+        "joined": "Sat Feb 13 23:28:22 +0000 2010",
+        "protected": false,
+        "website": {
+          "url": "http://Newshour.PBS.Org",
+          "display_url": "Newshour.PBS.Org"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 873,
+      "retweets": 3247,
+      "likes": 8831,
+      "bookmarks": 1747,
+      "quotes": 983,
+      "created_at": "Wed Jan 07 20:27:31 +0000 2026",
+      "created_timestamp": 1767817651,
+      "views": 2537871,
+      "is_note_tweet": true,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2009037604621307944"
+}

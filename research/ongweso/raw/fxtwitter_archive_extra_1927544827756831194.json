@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/_pem_pem/status/1927357494038257800",
+    "id": "1927357494038257800",
+    "text": "wrote about the Fascism of Feelings ! \n\nhttps://mentalhellth.xyz/p/we-are-all-tenderqueers-now",
+    "raw_text": {
+      "text": "wrote about the Fascism of Feelings ! \n\nhttps://t.co/6ZwthCJdyQ",
+      "display_text_range": [
+        0,
+        63
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            40,
+            63
+          ],
+          "original": "https://t.co/6ZwthCJdyQ",
+          "replacement": "https://mentalhellth.xyz/p/we-are-all-tenderqueers-now",
+          "display": "mentalhellth.xyz/p/we-are-all-t…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "_pem_pem",
+      "url": "https://x.com/_pem_pem",
+      "id": "102417993",
+      "followers": 40133,
+      "following": 1902,
+      "likes": 95182,
+      "media_count": 5576,
+      "name": "P.E. Moskowitz",
+      "description": "http://MentalHellth.xyz is a newsletter about why your brain feels bad. Breaking Awake is my new book about drugs and surviving america. order it now 😇",
+      "raw_description": {
+        "text": "https://t.co/zOTZuKD3Sc is a newsletter about why your brain feels bad. Breaking Awake is my new book about drugs and surviving america. order it now 😇",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              0,
+              23
+            ],
+            "original": "https://t.co/zOTZuKD3Sc",
+            "replacement": "http://MentalHellth.xyz",
+            "display": "MentalHellth.xyz"
+          }
+        ]
+      },
+      "location": "nyc // they/them",
+      "banner_url": "https://pbs.twimg.com/profile_banners/102417993/1709267477",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2026386577186865152/J7vt8DeO_200x200.jpg",
+      "joined": "Wed Jan 06 16:46:04 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://linktr.ee/pemoskowitz",
+        "display_url": "linktr.ee/pemoskowitz"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 5,
+    "likes": 84,
+    "bookmarks": 56,
+    "quotes": 2,
+    "created_at": "Tue May 27 13:33:29 +0000 2025",
+    "created_timestamp": 1748352809,
+    "possibly_sensitive": false,
+    "views": 9142,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1927544827756831194"
+}

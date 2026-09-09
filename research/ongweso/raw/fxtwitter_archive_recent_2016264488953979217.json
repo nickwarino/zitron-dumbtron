@@ -1,0 +1,126 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thenerve_news/status/2016165386220183915",
+    "id": "2016165386220183915",
+    "text": "NEW Nerve investigation reveals extent of Palantir's enmeshment in UK state operations\n\nPeter Thiel's surveillance co. has deals with government bodies totalling at least £670m – inc. £15m contract with nuclear weapons agency\n\nBy @carolecadwalla @charlienotold + Max Colbert 🔗⏬",
+    "raw_text": {
+      "text": "NEW Nerve investigation reveals extent of Palantir's enmeshment in UK state operations\n\nPeter Thiel's surveillance co. has deals with government bodies totalling at least £670m – inc. £15m contract with nuclear weapons agency\n\nBy @carolecadwalla @charlienotold + Max Colbert 🔗⏬ https://t.co/NtUgHMaGlG",
+      "display_text_range": [
+        0,
+        277
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            230,
+            245
+          ],
+          "original": "carolecadwalla",
+          "id": "722242009"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            246,
+            260
+          ],
+          "original": "CharlieNotOld",
+          "id": "48323745"
+        },
+        {
+          "type": "media",
+          "indices": [
+            278,
+            301
+          ],
+          "id": "2016164522520625153",
+          "display": "pic.x.com/NtUgHMaGlG",
+          "original": "https://t.co/NtUgHMaGlG",
+          "replacement": "https://x.com/thenerve_news/status/2016165386220183915/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thenerve_news",
+      "url": "https://x.com/thenerve_news",
+      "id": "1926077010071162880",
+      "followers": 39521,
+      "following": 491,
+      "likes": 913,
+      "media_count": 515,
+      "name": "THE NERVE",
+      "description": "Fearless, independent reporting on culture, politics & tech founded by five ex-Guardian journos inc @carolecadwalla Paywall free. Sign up to our newsletter⤵️🙏",
+      "raw_description": {
+        "text": "Fearless, independent reporting on culture, politics & tech founded by five ex-Guardian journos inc @carolecadwalla Paywall free. Sign up to our newsletter⤵️🙏",
+        "facets": []
+      },
+      "location": "LDN",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1926077010071162880/1758841825",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1971351566192943104/mo09oJ82_200x200.jpg",
+      "joined": "Sat May 24 00:45:56 +0000 2025",
+      "protected": false,
+      "website": {
+        "url": "http://thenerve.news/subscribe",
+        "display_url": "thenerve.news/subscribe"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 103,
+    "retweets": 2540,
+    "likes": 3533,
+    "bookmarks": 819,
+    "quotes": 137,
+    "created_at": "Tue Jan 27 15:04:21 +0000 2026",
+    "created_timestamp": 1769526261,
+    "possibly_sensitive": false,
+    "views": 116345,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2016164522520625153",
+          "url": "https://pbs.twimg.com/media/G_ra832WQAEzlhr.jpg?name=orig",
+          "width": 1200,
+          "height": 1600,
+          "altText": "Infographic: Peter Thiel and detail of Palantir’s contracts with UK government departments, agencies and authorities. Where the amount is unknown, the contract has not been included in the overall £672m+ spend. The bulk of the contracts are post 2018, the Olympics contract dates back to 2012 and some work with unreleased dates could be earlier. Design: Lynsey Irvine"
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2016164522520625153",
+          "url": "https://pbs.twimg.com/media/G_ra832WQAEzlhr.jpg?name=orig",
+          "width": 1200,
+          "height": 1600,
+          "altText": "Infographic: Peter Thiel and detail of Palantir’s contracts with UK government departments, agencies and authorities. Where the amount is unknown, the contract has not been included in the overall £672m+ spend. The bulk of the contracts are post 2018, the Olympics contract dates back to 2012 and some work with unreleased dates could be earlier. Design: Lynsey Irvine"
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2016264488953979217"
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MattZeitlin/status/1914777051745100029",
+    "id": "1914777051745100029",
+    "text": "green industrial policy is keeping the company run by the biggest republican donor in history profitable",
+    "raw_text": {
+      "text": "green industrial policy is keeping the company run by the biggest republican donor in history profitable https://t.co/8G4gm3XIB1",
+      "display_text_range": [
+        0,
+        104
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            105,
+            128
+          ],
+          "id": "1914776908773965824",
+          "display": "pic.x.com/8G4gm3XIB1",
+          "original": "https://t.co/8G4gm3XIB1",
+          "replacement": "https://x.com/MattZeitlin/status/1914777051745100029/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "MattZeitlin",
+      "url": "https://x.com/MattZeitlin",
+      "id": "12263542",
+      "followers": 77605,
+      "following": 3846,
+      "likes": 42274,
+      "media_count": 16010,
+      "name": "Matthew Zeitlin",
+      "description": "correspondent @heatmap_news matthew at heatmap dot news",
+      "raw_description": {
+        "text": "correspondent @heatmap_news matthew at heatmap dot news",
+        "facets": []
+      },
+      "location": "New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/12263542/1586530402",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1710414226064314368/5AhSWZHk_200x200.jpg",
+      "joined": "Tue Jan 15 09:57:55 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://matthewzeitlin.com",
+        "display_url": "matthewzeitlin.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 10,
+    "retweets": 83,
+    "likes": 502,
+    "bookmarks": 52,
+    "quotes": 12,
+    "created_at": "Tue Apr 22 20:23:18 +0000 2025",
+    "created_timestamp": 1745353398,
+    "possibly_sensitive": false,
+    "views": 131824,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1914776908773965824",
+          "url": "https://pbs.twimg.com/media/GpKndB-XwAAeGRv.jpg?name=orig",
+          "width": 1052,
+          "height": 874
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1914776908773965824",
+          "url": "https://pbs.twimg.com/media/GpKndB-XwAAeGRv.jpg?name=orig",
+          "width": 1052,
+          "height": 874
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1914789041645437037"
+}

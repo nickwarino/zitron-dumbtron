@@ -1,0 +1,163 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/normal_jake_/status/2035412041314308587",
+    "id": "2035412041314308587",
+    "text": "this is how the book is written and people are really arguing with this tweet lmao",
+    "raw_text": {
+      "text": "this is how the book is written and people are really arguing with this tweet lmao https://t.co/WS50F0Q9R7",
+      "display_text_range": [
+        0,
+        82
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            83,
+            106
+          ],
+          "id": "2035412034934992896",
+          "display": "pic.x.com/WS50F0Q9R7",
+          "original": "https://t.co/WS50F0Q9R7",
+          "replacement": "https://x.com/normal_jake_/status/2035412041314308587/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "normal_jake_",
+      "url": "https://x.com/normal_jake_",
+      "id": "372576948",
+      "followers": 12164,
+      "following": 7117,
+      "likes": 493971,
+      "media_count": 30465,
+      "name": "Immortan Joe Mazzulla",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "Phil’s Tire Town Challenger ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/372576948/1719082516",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1935189891199156225/x3PAeJ9s_200x200.jpg",
+      "joined": "Tue Sep 13 01:08:31 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 215,
+    "likes": 6514,
+    "bookmarks": 627,
+    "quotes": 104,
+    "created_at": "Sat Mar 21 17:43:41 +0000 2026",
+    "created_timestamp": 1774115021,
+    "possibly_sensitive": false,
+    "views": 689986,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2035412034934992896",
+          "url": "https://pbs.twimg.com/media/HD88djHa8AAQvTB.jpg?name=orig",
+          "width": 1178,
+          "height": 782
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2035412034934992896",
+          "url": "https://pbs.twimg.com/media/HD88djHa8AAQvTB.jpg?name=orig",
+          "width": 1178,
+          "height": 782
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/ohiojesustwink/status/2035324579359674565",
+      "id": "2035324579359674565",
+      "text": "Project Hail Mary. Heartwarming: millennial reddit chungus directors still serve American exceptionalist slop the old-fashioned way",
+      "raw_text": {
+        "text": "Project Hail Mary. Heartwarming: millennial reddit chungus directors still serve American exceptionalist slop the old-fashioned way",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "ohiojesustwink",
+        "url": "https://x.com/ohiojesustwink",
+        "id": "1239803271469879298",
+        "followers": 4978,
+        "following": 5550,
+        "likes": 317107,
+        "media_count": 3154,
+        "name": "griffin🎃",
+        "description": "movie watcher. worlds foremost brian de palma and madonna scholar. marx fan",
+        "raw_description": {
+          "text": "movie watcher. worlds foremost brian de palma and madonna scholar. marx fan",
+          "facets": []
+        },
+        "location": "melbourne//naarm",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1239803271469879298/1734518301",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1743181269037395969/j5un9uQL_200x200.jpg",
+        "joined": "Tue Mar 17 06:38:39 +0000 2020",
+        "protected": false,
+        "website": {
+          "url": "https://boxd.it/1jzyl",
+          "display_url": "boxd.it/1jzyl"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 78,
+      "retweets": 164,
+      "likes": 4392,
+      "bookmarks": 396,
+      "quotes": 201,
+      "created_at": "Sat Mar 21 11:56:08 +0000 2026",
+      "created_timestamp": 1774094168,
+      "views": 949738,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2035463738040766769"
+}

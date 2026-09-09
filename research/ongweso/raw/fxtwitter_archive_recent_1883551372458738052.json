@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/matthewstoller/status/1883533289069420835",
+    "id": "1883533289069420835",
+    "text": "American big tech firms are bad at building things because their focus is not on building things, it’s on monopolization and political power. No different than Boeing. This has been obvious for years. https://www.thebignewsletter.com/p/national-champs-or-national-chumps",
+    "raw_text": {
+      "text": "American big tech firms are bad at building things because their focus is not on building things, it’s on monopolization and political power. No different than Boeing. This has been obvious for years. https://t.co/Y7ordlHdHq",
+      "display_text_range": [
+        0,
+        224
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            201,
+            224
+          ],
+          "original": "https://t.co/Y7ordlHdHq",
+          "replacement": "https://www.thebignewsletter.com/p/national-champs-or-national-chumps",
+          "display": "thebignewsletter.com/p/national-cha…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "matthewstoller",
+      "url": "https://x.com/matthewstoller",
+      "id": "2030711",
+      "followers": 163824,
+      "following": 2596,
+      "likes": 9777,
+      "media_count": 7432,
+      "name": "Matt Stoller",
+      "description": "Opinions my own\n\nWriter for BIG: https://www.thebignewsletter.com/\nCo-host, Organized Money: https://www.organizedmoney.fm/\nResearcher at AELP",
+      "raw_description": {
+        "text": "Opinions my own\n\nWriter for BIG: https://t.co/8QDW3bGtIv\nCo-host, Organized Money: https://t.co/nyRbG31qns\nResearcher at AELP",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              33,
+              56
+            ],
+            "original": "https://t.co/8QDW3bGtIv",
+            "replacement": "https://www.thebignewsletter.com/",
+            "display": "thebignewsletter.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              83,
+              106
+            ],
+            "original": "https://t.co/nyRbG31qns",
+            "replacement": "https://www.organizedmoney.fm/",
+            "display": "organizedmoney.fm"
+          }
+        ]
+      },
+      "location": "Washington, DC",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1274443690480631809/tphZ0U99_200x200.jpg",
+      "joined": "Fri Mar 23 17:05:29 +0000 2007",
+      "protected": false,
+      "website": {
+        "url": "https://mattstoller.com",
+        "display_url": "mattstoller.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 22,
+    "retweets": 1047,
+    "likes": 9908,
+    "bookmarks": 1147,
+    "quotes": 76,
+    "created_at": "Sun Jan 26 15:11:45 +0000 2025",
+    "created_timestamp": 1737904305,
+    "possibly_sensitive": false,
+    "views": 310520,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "matthewstoller",
+    "replying_to_status": "1883515776369659973",
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.thebignewsletter.com/p/national-champs-or-national-chumps",
+      "title": "National Champs or National Chumps: US Big Business vs China",
+      "description": "How important are 'economies of scale' in production and innovation?",
+      "domain": "www.thebignewsletter.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095001871501144064/DQ7aCnyX?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1883551372458738052"
+}

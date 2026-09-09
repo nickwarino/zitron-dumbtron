@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/nikhil_palsingh/status/2015824041257349306",
+    "id": "2015824041257349306",
+    "text": "According to Palantir bros, Will Stancil is General Giap.",
+    "raw_text": {
+      "text": "According to Palantir bros, Will Stancil is General Giap. https://t.co/lZFYzvkQoo",
+      "display_text_range": [
+        0,
+        57
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            58,
+            81
+          ],
+          "id": "2015823550146293767",
+          "display": "pic.x.com/lZFYzvkQoo",
+          "original": "https://t.co/lZFYzvkQoo",
+          "replacement": "https://x.com/nikhil_palsingh/status/2015824041257349306/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "nikhil_palsingh",
+      "url": "https://x.com/nikhil_palsingh",
+      "id": "395283583",
+      "followers": 25247,
+      "following": 4628,
+      "likes": 99237,
+      "media_count": 1430,
+      "name": "Nikhil Pal Singh",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/395283583/1624640650",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1930686191952629760/RjjMP1Zn_200x200.jpg",
+      "joined": "Fri Oct 21 12:38:54 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 34,
+    "retweets": 165,
+    "likes": 1925,
+    "bookmarks": 130,
+    "quotes": 58,
+    "created_at": "Mon Jan 26 16:27:58 +0000 2026",
+    "created_timestamp": 1769444878,
+    "possibly_sensitive": false,
+    "views": 377327,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2015823550146293767",
+          "url": "https://pbs.twimg.com/media/G_mk1qxWMAc6RUG.jpg?name=orig",
+          "width": 1238,
+          "height": 616
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2015823550146293767",
+          "url": "https://pbs.twimg.com/media/G_mk1qxWMAc6RUG.jpg?name=orig",
+          "width": 1238,
+          "height": 616
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2015911748877090995"
+}

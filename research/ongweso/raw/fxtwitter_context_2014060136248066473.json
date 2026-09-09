@@ -1,0 +1,110 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2014060136248066473",
+    "id": "2014060136248066473",
+    "text": "Thursday at 3 PM ET, I'm doing a Data & Society panel discussing the first year of Trump's AI Agenda. Event is digital (streamable), register here https://datasociety.net/events/one-year-later-what-weve-learned-about-trumps-ai-agenda/",
+    "raw_text": {
+      "text": "Thursday at 3 PM ET, I'm doing a Data &amp; Society panel discussing the first year of Trump's AI Agenda. Event is digital (streamable), register here https://t.co/2yev2sxeGk https://t.co/gYrQsBMpQV",
+      "display_text_range": [
+        0,
+        174
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            151,
+            174
+          ],
+          "original": "https://t.co/2yev2sxeGk",
+          "replacement": "https://datasociety.net/events/one-year-later-what-weve-learned-about-trumps-ai-agenda/",
+          "display": "datasociety.net/events/one-yea…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            175,
+            198
+          ],
+          "id": "2014059717425868800",
+          "display": "pic.x.com/gYrQsBMpQV",
+          "original": "https://t.co/gYrQsBMpQV",
+          "replacement": "https://x.com/bigblackjacobin/status/2014060136248066473/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220242,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 6,
+    "likes": 24,
+    "bookmarks": 4,
+    "quotes": 1,
+    "created_at": "Wed Jan 21 19:38:50 +0000 2026",
+    "created_timestamp": 1769024330,
+    "possibly_sensitive": false,
+    "views": 4297,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2014059717425868800",
+          "url": "https://pbs.twimg.com/media/G_NgpF2XsAAA6UR.jpg?name=orig",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2014059717425868800",
+          "url": "https://pbs.twimg.com/media/G_NgpF2XsAAA6UR.jpg?name=orig",
+          "width": 1600,
+          "height": 900
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2014060136248066473"
+}

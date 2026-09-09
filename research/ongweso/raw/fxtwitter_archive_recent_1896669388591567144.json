@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/missfalsteenia/status/1895883343625142389",
+    "id": "1895883343625142389",
+    "text": "The first Ramadan Iftar in Gaza 🤍",
+    "raw_text": {
+      "text": "The first Ramadan Iftar in Gaza 🤍 https://t.co/igtzDi9mve",
+      "display_text_range": [
+        0,
+        33
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            34,
+            57
+          ],
+          "id": "1895883199726669824",
+          "display": "pic.x.com/igtzDi9mve",
+          "original": "https://t.co/igtzDi9mve",
+          "replacement": "https://x.com/missfalsteenia/status/1895883343625142389/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "missfalsteenia",
+      "url": "https://x.com/missfalsteenia",
+      "id": "950539834464010240",
+      "followers": 89544,
+      "following": 802,
+      "likes": 11705,
+      "media_count": 2249,
+      "name": "missfalasteenia",
+      "description": "All eyes on 🇵🇸",
+      "raw_description": {
+        "text": "All eyes on 🇵🇸",
+        "facets": []
+      },
+      "location": "‏فلسطين",
+      "banner_url": "https://pbs.twimg.com/profile_banners/950539834464010240/1702961215",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1725240974694039552/txecwzrO_200x200.jpg",
+      "joined": "Tue Jan 09 01:28:51 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "https://healpalestine.app.neoncrm.com/np/clients/healpalestine/donation.jsp?campaign=1&test=true",
+        "display_url": "healpalestine.app.neoncrm.com/np/clients/hea…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 218,
+    "retweets": 6965,
+    "likes": 39219,
+    "bookmarks": 989,
+    "quotes": 240,
+    "created_at": "Sat Mar 01 17:06:27 +0000 2025",
+    "created_timestamp": 1740848787,
+    "possibly_sensitive": false,
+    "views": 1706855,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1895883199726669824",
+          "url": "https://pbs.twimg.com/media/Gk-Hua9W0AAKOJ8.jpg?name=orig",
+          "width": 1179,
+          "height": 1783
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1895883199726669824",
+          "url": "https://pbs.twimg.com/media/Gk-Hua9W0AAKOJ8.jpg?name=orig",
+          "width": 1179,
+          "height": 1783
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1896669388591567144"
+}

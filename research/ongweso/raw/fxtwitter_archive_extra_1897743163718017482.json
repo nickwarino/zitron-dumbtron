@@ -1,0 +1,164 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/irl_neil/status/1897709456554967232",
+    "id": "1897709456554967232",
+    "text": "It's real folks",
+    "raw_text": {
+      "text": "It's real folks https://t.co/UapLrmKTSX",
+      "display_text_range": [
+        0,
+        15
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            16,
+            39
+          ],
+          "id": "1897709454235246592",
+          "display": "pic.x.com/UapLrmKTSX",
+          "original": "https://t.co/UapLrmKTSX",
+          "replacement": "https://x.com/irl_neil/status/1897709456554967232/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "irl_neil",
+      "url": "https://x.com/irl_neil",
+      "id": "2950753980",
+      "followers": 3790,
+      "following": 1009,
+      "likes": 149664,
+      "media_count": 1545,
+      "name": "Neil",
+      "description": "just another guy on the lost highway",
+      "raw_description": {
+        "text": "just another guy on the lost highway",
+        "facets": []
+      },
+      "location": "weimar on the pacific",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2950753980/1618394106",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1335724753550655490/Ib-cK3uo_200x200.jpg",
+      "joined": "Mon Dec 29 19:04:02 +0000 2014",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 95,
+    "likes": 1511,
+    "bookmarks": 88,
+    "quotes": 2,
+    "created_at": "Thu Mar 06 18:02:46 +0000 2025",
+    "created_timestamp": 1741284166,
+    "possibly_sensitive": false,
+    "views": 80754,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1897709454235246592",
+          "url": "https://pbs.twimg.com/media/GlYEsbKXoAAfd1S.jpg?name=orig",
+          "width": 1143,
+          "height": 1200
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1897709454235246592",
+          "url": "https://pbs.twimg.com/media/GlYEsbKXoAAfd1S.jpg?name=orig",
+          "width": 1143,
+          "height": 1200
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/jstein_notus/status/1897697918456332478",
+      "id": "1897697918456332478",
+      "text": "Trump Treasury Secretary Scott Bessent today in NYC: “Access to cheap goods is not the essence of the American Dream”",
+      "raw_text": {
+        "text": "Trump Treasury Secretary Scott Bessent today in NYC: “Access to cheap goods is not the essence of the American Dream”",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "jstein_notus",
+        "url": "https://x.com/jstein_notus",
+        "id": "334385278",
+        "followers": 162695,
+        "following": 2715,
+        "likes": 71112,
+        "media_count": 3627,
+        "name": "Jeff Stein",
+        "description": "NOTUS. Writing a Bernie Sanders biography. Former chief economics correspondent @washingtonpost. 2026 Pulitzer Prize. Founder @ithacavoice. 9178872891",
+        "raw_description": {
+          "text": "NOTUS. Writing a Bernie Sanders biography. Former chief economics correspondent @washingtonpost. 2026 Pulitzer Prize. Founder @ithacavoice. 9178872891",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/334385278/1786714068",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1937945743907557376/8f39uxgw_200x200.jpg",
+        "joined": "Wed Jul 13 00:54:04 +0000 2011",
+        "protected": false,
+        "website": {
+          "url": "https://www.washingtonpost.com/people/jeff-stein/",
+          "display_url": "washingtonpost.com/people/jeff-st…"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 331,
+      "retweets": 374,
+      "likes": 1540,
+      "bookmarks": 316,
+      "quotes": 1020,
+      "created_at": "Thu Mar 06 17:16:55 +0000 2025",
+      "created_timestamp": 1741281415,
+      "views": 2381219,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1897743163718017482"
+}

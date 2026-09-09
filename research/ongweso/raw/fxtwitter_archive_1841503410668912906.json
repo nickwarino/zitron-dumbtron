@@ -1,0 +1,139 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1841503410668912906",
+    "id": "1841503410668912906",
+    "text": "What the hell is this",
+    "raw_text": {
+      "text": "What the hell is this",
+      "display_text_range": [
+        0,
+        21
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220242,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 21,
+    "retweets": 27,
+    "likes": 941,
+    "bookmarks": 56,
+    "quotes": 0,
+    "created_at": "Wed Oct 02 15:40:01 +0000 2024",
+    "created_timestamp": 1727883601,
+    "views": 86595,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/ByYourLogic/status/1841320537064374452",
+      "id": "1841320537064374452",
+      "text": "a few days ago when Jake Tapper was being heavily discussed, it surprised me that nobody posted the greatest article of all time and the seminal work of Jake's career. young people just don't know about the classics I guess https://www.salon.com/2003/02/01/purple_raines/",
+      "raw_text": {
+        "text": "a few days ago when Jake Tapper was being heavily discussed, it surprised me that nobody posted the greatest article of all time and the seminal work of Jake's career. young people just don't know about the classics I guess https://t.co/0cwtwB3YOT",
+        "display_text_range": [
+          0,
+          247
+        ],
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              224,
+              247
+            ],
+            "original": "https://t.co/0cwtwB3YOT",
+            "replacement": "https://www.salon.com/2003/02/01/purple_raines/",
+            "display": "salon.com/2003/02/01/pur…"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "ByYourLogic",
+        "url": "https://x.com/ByYourLogic",
+        "id": "4726207589",
+        "followers": 277974,
+        "following": 2461,
+        "likes": 315050,
+        "media_count": 6325,
+        "name": "GoliathFan1952",
+        "description": "Currently: Professor of Contemporary American Stupids Studies at the Lifetime Fitness College of Stupids Sciences, NYU. Former: PLAAF, US Navy, ADX Florence",
+        "raw_description": {
+          "text": "Currently: Professor of Contemporary American Stupids Studies at the Lifetime Fitness College of Stupids Sciences, NYU. Former: PLAAF, US Navy, ADX Florence",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/4726207589/1634238713",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1998973827443761152/hwoMy6RR_200x200.jpg",
+        "joined": "Wed Jan 06 16:24:05 +0000 2016",
+        "protected": false,
+        "website": {
+          "url": "http://chapotraphouse.com",
+          "display_url": "chapotraphouse.com"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 114,
+      "retweets": 421,
+      "likes": 4400,
+      "bookmarks": 964,
+      "quotes": 88,
+      "created_at": "Wed Oct 02 03:33:20 +0000 2024",
+      "created_timestamp": 1727840000,
+      "possibly_sensitive": false,
+      "views": 636903,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1841503410668912906"
+}

@@ -1,0 +1,102 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MacherM/status/2009723100699427054",
+    "id": "2009723100699427054",
+    "text": "I wrote about the longstanding dynamics that produced our terrifying present for @phenomenalworld.\n\nhttps://www.phenomenalworld.org/analysis/enforcement-regime",
+    "raw_text": {
+      "text": "I wrote about the longstanding dynamics that produced our terrifying present for @phenomenalworld.\n\nhttps://t.co/RFFFnWFEHp",
+      "display_text_range": [
+        0,
+        123
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            81,
+            97
+          ],
+          "original": "phenomenalworld",
+          "id": "1105873070450008067"
+        },
+        {
+          "type": "url",
+          "indices": [
+            100,
+            123
+          ],
+          "original": "https://t.co/RFFFnWFEHp",
+          "replacement": "https://www.phenomenalworld.org/analysis/enforcement-regime",
+          "display": "phenomenalworld.org/analysis/enfor…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "MacherM",
+      "url": "https://x.com/MacherM",
+      "id": "95778610",
+      "followers": 846,
+      "following": 1054,
+      "likes": 3213,
+      "media_count": 67,
+      "name": "Michael Macher",
+      "description": "🙀",
+      "raw_description": {
+        "text": "🙀",
+        "facets": []
+      },
+      "location": "NYC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/95778610/1525997748",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1803986515946598401/evx_bHym_200x200.jpg",
+      "joined": "Thu Dec 10 00:49:18 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 75,
+    "likes": 255,
+    "bookmarks": 213,
+    "quotes": 10,
+    "created_at": "Fri Jan 09 20:25:00 +0000 2026",
+    "created_timestamp": 1767990300,
+    "possibly_sensitive": false,
+    "views": 54052,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.phenomenalworld.org/analysis/enforcement-regime",
+      "title": "Enforcement Regime | Michael Macher",
+      "description": "Trump's immigration crackdown marks a dramatic change in the domestic security apparatus, yet its origins lie in a longstanding bipartisan consensus.",
+      "domain": "phenomenalworld.org",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096202136858275840/VpuCLM-g?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2010062746604425398"
+}

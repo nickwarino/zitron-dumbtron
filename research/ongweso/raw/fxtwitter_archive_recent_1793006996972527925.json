@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/messedupfoods/status/1792987975980294528",
+    "id": "1792987975980294528",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/iELBHJ5TyT",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1792791901248380928",
+          "display": "pic.x.com/iELBHJ5TyT",
+          "original": "https://t.co/iELBHJ5TyT",
+          "replacement": "https://x.com/messedupfoods/status/1792987975980294528/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "messedupfoods",
+      "url": "https://x.com/messedupfoods",
+      "id": "1546497037117579264",
+      "followers": 1177512,
+      "following": 177,
+      "likes": 21948,
+      "media_count": 32126,
+      "name": "i like food",
+      "description": "food enjoyer",
+      "raw_description": {
+        "text": "food enjoyer",
+        "facets": []
+      },
+      "location": "flavortown",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1546497037117579264/1674871723",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1585611313107066880/Q3VEf0bc_200x200.jpg",
+      "joined": "Mon Jul 11 14:10:13 +0000 2022",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 143,
+    "retweets": 12293,
+    "likes": 153488,
+    "bookmarks": 2710,
+    "quotes": 503,
+    "created_at": "Tue May 21 18:37:00 +0000 2024",
+    "created_timestamp": 1716316620,
+    "possibly_sensitive": false,
+    "views": 6675901,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1792791901248380928",
+          "url": "https://pbs.twimg.com/media/GOFGvE4bYAAyiuy.jpg?name=orig",
+          "width": 1170,
+          "height": 1100
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1792791901248380928",
+          "url": "https://pbs.twimg.com/media/GOFGvE4bYAAyiuy.jpg?name=orig",
+          "width": 1170,
+          "height": 1100
+        }
+      ]
+    },
+    "source": "TweetDeck Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1793006996972527925"
+}

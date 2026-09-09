@@ -1,0 +1,121 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/business/status/2014105460354273377",
+    "id": "2014105460354273377",
+    "text": "OpenAI CEO Sam Altman has been meeting with top investors in the Middle East to line up funding for a new investment round that could total at least $50 billion, according to sources https://www.bloomberg.com/news/articles/2026-01-21/openai-s-altman-meets-mideast-investors-for-50-billion-round?taid=697155807707d00001120fab&utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=twitter",
+    "raw_text": {
+      "text": "OpenAI CEO Sam Altman has been meeting with top investors in the Middle East to line up funding for a new investment round that could total at least $50 billion, according to sources https://t.co/khv9VCUbwW",
+      "display_text_range": [
+        0,
+        206
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            183,
+            206
+          ],
+          "original": "https://t.co/khv9VCUbwW",
+          "replacement": "https://www.bloomberg.com/news/articles/2026-01-21/openai-s-altman-meets-mideast-investors-for-50-billion-round?taid=697155807707d00001120fab&utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=twitter",
+          "display": "bloomberg.com/news/articles/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "business",
+      "url": "https://x.com/business",
+      "id": "34713362",
+      "followers": 10440877,
+      "following": 107,
+      "likes": 5611,
+      "media_count": 325848,
+      "name": "Bloomberg",
+      "description": "The first word in business news | Watch Live: https://bloom.bg/videos | Newsletters: http://bloom.bg/newsletters | Podcasts: http://bloom.bg/podcasts",
+      "raw_description": {
+        "text": "The first word in business news | Watch Live: https://t.co/nHEpHOAfg3 | Newsletters: https://t.co/nWaCxHTiks | Podcasts: https://t.co/096e9xMJF7",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              46,
+              69
+            ],
+            "original": "https://t.co/nHEpHOAfg3",
+            "replacement": "https://bloom.bg/videos",
+            "display": "bloom.bg/videos"
+          },
+          {
+            "type": "url",
+            "indices": [
+              85,
+              108
+            ],
+            "original": "https://t.co/nWaCxHTiks",
+            "replacement": "http://bloom.bg/newsletters",
+            "display": "bloom.bg/newsletters"
+          },
+          {
+            "type": "url",
+            "indices": [
+              121,
+              144
+            ],
+            "original": "https://t.co/096e9xMJF7",
+            "replacement": "http://bloom.bg/podcasts",
+            "display": "bloom.bg/podcasts"
+          }
+        ]
+      },
+      "location": "New York and the World",
+      "banner_url": "https://pbs.twimg.com/profile_banners/34713362/1759167039",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1631723279676317709/-fjgaR2p_200x200.jpg",
+      "joined": "Thu Apr 23 20:05:17 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://bloom.bg/alphadots",
+        "display_url": "bloom.bg/alphadots"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "organization"
+      },
+      "avatar_color": null
+    },
+    "replies": 26,
+    "retweets": 33,
+    "likes": 230,
+    "bookmarks": 35,
+    "quotes": 31,
+    "created_at": "Wed Jan 21 22:38:56 +0000 2026",
+    "created_timestamp": 1769035136,
+    "possibly_sensitive": false,
+    "views": 145735,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "trueanthem_pro2",
+    "card": {
+      "url": "https://www.bloomberg.com/news/articles/2026-01-21/openai-s-altman-meets-mideast-investors-for-50-billion-round?taid=697155807707d00001120fab&utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=twitter",
+      "title": "OpenAI’s Altman Meets Mideast Investors for $50 Billion Round",
+      "description": "OpenAI Chief Executive Officer Sam Altman has been meeting with top investors in the Middle East to line up funding for a new investment round that could total at least $50 billion, according to...",
+      "domain": "www.bloomberg.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095682232585216003/RiktJJth?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2014105460354273377"
+}

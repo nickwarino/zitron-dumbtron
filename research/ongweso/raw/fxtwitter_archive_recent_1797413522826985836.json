@@ -1,0 +1,157 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1797413522826985836",
+    "id": "1797413522826985836",
+    "text": "💀💀💀💀",
+    "raw_text": {
+      "text": "💀💀💀💀",
+      "display_text_range": [
+        0,
+        4
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 3,
+    "likes": 34,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Sun Jun 02 23:42:32 +0000 2024",
+    "created_timestamp": 1717371752,
+    "views": 11162,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "art",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/dnjmz/status/1788245230115811432",
+      "id": "1788245230115811432",
+      "text": "Drake on Family Matters",
+      "raw_text": {
+        "text": "Drake on Family Matters https://t.co/vVoUhwm6Fr",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              24,
+              47
+            ],
+            "id": "1788245225355227139",
+            "display": "pic.x.com/vVoUhwm6Fr",
+            "original": "https://t.co/vVoUhwm6Fr",
+            "replacement": "https://x.com/dnjmz/status/1788245230115811432/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "dnjmz",
+        "url": "https://x.com/dnjmz",
+        "id": "362788525",
+        "followers": 833,
+        "following": 392,
+        "likes": 7845,
+        "media_count": 790,
+        "name": "D",
+        "description": "stuff init 🇯🇲",
+        "raw_description": {
+          "text": "stuff init 🇯🇲",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/362788525/1786481282",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2088323623421431810/2c0TL12q_200x200.jpg",
+        "joined": "Sat Aug 27 00:17:55 +0000 2011",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 2,
+      "retweets": 26,
+      "likes": 288,
+      "bookmarks": 31,
+      "quotes": 7,
+      "created_at": "Wed May 08 16:31:01 +0000 2024",
+      "created_timestamp": 1715185861,
+      "possibly_sensitive": false,
+      "views": 110270,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1788245225355227139",
+            "url": "https://pbs.twimg.com/media/GNEfjtSWMAM5TsX.jpg?name=orig",
+            "width": 1280,
+            "height": 720
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1788245225355227139",
+            "url": "https://pbs.twimg.com/media/GNEfjtSWMAM5TsX.jpg?name=orig",
+            "width": 1280,
+            "height": 720
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1797413522826985836"
+}

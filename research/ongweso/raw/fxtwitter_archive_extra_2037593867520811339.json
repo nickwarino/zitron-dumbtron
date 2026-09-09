@@ -1,0 +1,125 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Oliver_Eagleton/status/2037442228218446053",
+    "id": "2037442228218446053",
+    "text": "Lula has reduced unemployment, inflation and poverty to their lowest ever levels, and increased social spending to the highest rate in history—while balancing the books by taxing the rich. \n\nHow did he do it? @rodrigo_toneto explains:\n\nhttps://www.phenomenalworld.org/analysis/fiscal-democracy/",
+    "raw_text": {
+      "text": "Lula has reduced unemployment, inflation and poverty to their lowest ever levels, and increased social spending to the highest rate in history—while balancing the books by taxing the rich. \n\nHow did he do it? @rodrigo_toneto explains:\n\nhttps://t.co/Y8iCr8OETg https://t.co/Zz8g9eMPWP",
+      "display_text_range": [
+        0,
+        259
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            209,
+            224
+          ],
+          "original": "rodrigo_toneto",
+          "id": "1182821185161220096"
+        },
+        {
+          "type": "url",
+          "indices": [
+            236,
+            259
+          ],
+          "original": "https://t.co/Y8iCr8OETg",
+          "replacement": "https://www.phenomenalworld.org/analysis/fiscal-democracy/",
+          "display": "phenomenalworld.org/analysis/fisca…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            260,
+            283
+          ],
+          "id": "2037440673180192768",
+          "display": "pic.x.com/Zz8g9eMPWP",
+          "original": "https://t.co/Zz8g9eMPWP",
+          "replacement": "https://x.com/Oliver_Eagleton/status/2037442228218446053/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Oliver_Eagleton",
+      "url": "https://x.com/Oliver_Eagleton",
+      "id": "1039887299192995841",
+      "followers": 10448,
+      "following": 1837,
+      "likes": 899,
+      "media_count": 95,
+      "name": "Oliver Eagleton",
+      "description": "Editor of @tribunemagazine. Contributing Editor at @phenomenalworld.",
+      "raw_description": {
+        "text": "Editor of @tribunemagazine. Contributing Editor at @phenomenalworld.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1839278430363463680/VzRuesiv_200x200.jpg",
+      "joined": "Wed Sep 12 14:43:47 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "https://www.olivereagleton.co.uk/",
+        "display_url": "olivereagleton.co.uk"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 15,
+    "retweets": 340,
+    "likes": 1370,
+    "bookmarks": 408,
+    "quotes": 32,
+    "created_at": "Fri Mar 27 08:10:55 +0000 2026",
+    "created_timestamp": 1774599055,
+    "possibly_sensitive": false,
+    "views": 57632,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2037440673180192768",
+          "url": "https://pbs.twimg.com/media/HEZxf1fWkAA5G8H.png?name=orig",
+          "width": 688,
+          "height": 317
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2037440673180192768",
+          "url": "https://pbs.twimg.com/media/HEZxf1fWkAA5G8H.png?name=orig",
+          "width": 688,
+          "height": 317
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2037593867520811339"
+}

@@ -1,0 +1,91 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2022026664939844041",
+    "id": "2022026664939844041",
+    "text": "this is really cool, this is really nice https://abcnews.com/US/epa-rescind-landmark-2009-endangerment-finding-greenhouse-gases/story?id=130060744",
+    "raw_text": {
+      "text": "this is really cool, this is really nice https://t.co/MQZmDxhpPS",
+      "display_text_range": [
+        0,
+        64
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            41,
+            64
+          ],
+          "original": "https://t.co/MQZmDxhpPS",
+          "replacement": "https://abcnews.com/US/epa-rescind-landmark-2009-endangerment-finding-greenhouse-gases/story?id=130060744",
+          "display": "abcnews.com/US/epa-rescind…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 3,
+    "likes": 17,
+    "bookmarks": 2,
+    "quotes": 0,
+    "created_at": "Thu Feb 12 19:14:59 +0000 2026",
+    "created_timestamp": 1770923699,
+    "possibly_sensitive": false,
+    "views": 2492,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://abcnews.com/US/epa-rescind-landmark-2009-endangerment-finding-greenhouse-gases/story?id=130060744",
+      "title": "EPA rescinds landmark 2009 'endangerment finding' on greenhouse gases' harmful effect on climate",
+      "description": "The Trump administration is rescinding the Environmental Protection Agency's 2009 'endangerment finding' on greenhouse gases' environmental harm.",
+      "domain": "abcnews.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095120816933339138/nlodM77H?format=jpg&name=800x419",
+        "alt": ""
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2022026664939844041"
+}

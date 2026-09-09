@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sandeepvaheesan/status/1925588074328732160",
+    "id": "1925588074328732160",
+    "text": "In @BostonReview, I review Abundance. Reviving a \"liberalism that builds\" is a worthy goal but the book's proposed program is unlikely to deliver that and would perpetuate oligarchy.",
+    "raw_text": {
+      "text": "In @BostonReview, I review Abundance. Reviving a \"liberalism that builds\" is a worthy goal but the book's proposed program is unlikely to deliver that and would perpetuate oligarchy. https://t.co/ExvXhOiQQA",
+      "display_text_range": [
+        0,
+        182
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            3,
+            16
+          ],
+          "original": "BostonReview",
+          "id": "36969470"
+        },
+        {
+          "type": "media",
+          "indices": [
+            183,
+            206
+          ],
+          "id": "1925588070889402379",
+          "display": "pic.x.com/ExvXhOiQQA",
+          "original": "https://t.co/ExvXhOiQQA",
+          "replacement": "https://x.com/sandeepvaheesan/status/1925588074328732160/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sandeepvaheesan",
+      "url": "https://x.com/sandeepvaheesan",
+      "id": "2348971722",
+      "followers": 11503,
+      "following": 2492,
+      "likes": 122479,
+      "media_count": 779,
+      "name": "Sandeep Vaheesan",
+      "description": "Legal director @openmarkets. Fellow @cplusci. Advisory council @PeoplesParity. Former @CFPB. All opinions are my own.",
+      "raw_description": {
+        "text": "Legal director @openmarkets. Fellow @cplusci. Advisory council @PeoplesParity. Former @CFPB. All opinions are my own.",
+        "facets": []
+      },
+      "location": "Washington, DC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2348971722/1733167358",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1866932337201618944/cMLcIotA_200x200.jpg",
+      "joined": "Mon Feb 17 19:38:05 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://www.sandeepvaheesan.com/",
+        "display_url": "sandeepvaheesan.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 22,
+    "retweets": 167,
+    "likes": 656,
+    "bookmarks": 234,
+    "quotes": 46,
+    "created_at": "Thu May 22 16:22:27 +0000 2025",
+    "created_timestamp": 1747930947,
+    "possibly_sensitive": false,
+    "views": 210634,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1925588070889402379",
+          "url": "https://pbs.twimg.com/media/GrkQJfUXsAs5Mbe.jpg?name=orig",
+          "width": 1200,
+          "height": 581
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1925588070889402379",
+          "url": "https://pbs.twimg.com/media/GrkQJfUXsAs5Mbe.jpg?name=orig",
+          "width": 1200,
+          "height": 581
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1925650087994110092"
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/buccocapital/status/1913275030634459602",
+    "id": "1913275030634459602",
+    "text": "Scott Bessent pitched Trump on isolating China FOUR DAYS AFTER LIBERATION DAY \n\nIf it seems like there’s no plan, well…it’s because there isn’t one",
+    "raw_text": {
+      "text": "Scott Bessent pitched Trump on isolating China FOUR DAYS AFTER LIBERATION DAY \n\nIf it seems like there’s no plan, well…it’s because there isn’t one https://t.co/1TQ5JoX8aI",
+      "display_text_range": [
+        0,
+        147
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            148,
+            171
+          ],
+          "id": "1913274826799595522",
+          "display": "pic.x.com/1TQ5JoX8aI",
+          "original": "https://t.co/1TQ5JoX8aI",
+          "replacement": "https://x.com/buccocapital/status/1913275030634459602/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "buccocapital",
+      "url": "https://x.com/buccocapital",
+      "id": "1398828682828038146",
+      "followers": 185897,
+      "following": 1214,
+      "likes": 48328,
+      "media_count": 4593,
+      "name": "BuccoCapital Bloke",
+      "description": "Tweeting about tech and gabagool",
+      "raw_description": {
+        "text": "Tweeting about tech and gabagool",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1398828682828038146/1758716202",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2050523387152187392/dR__MJ21_200x200.jpg",
+      "joined": "Sun May 30 02:29:50 +0000 2021",
+      "protected": false,
+      "website": {
+        "url": "https://educatedguesser.substack.com/",
+        "display_url": "educatedguesser.substack.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 63,
+    "retweets": 105,
+    "likes": 1382,
+    "bookmarks": 168,
+    "quotes": 18,
+    "created_at": "Fri Apr 18 16:54:48 +0000 2025",
+    "created_timestamp": 1744995288,
+    "possibly_sensitive": false,
+    "views": 117163,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1913274826799595522",
+          "url": "https://pbs.twimg.com/media/Go1RUWkWQAI8rd-.jpg?name=orig",
+          "width": 1284,
+          "height": 1222
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1913274826799595522",
+          "url": "https://pbs.twimg.com/media/Go1RUWkWQAI8rd-.jpg?name=orig",
+          "width": 1284,
+          "height": 1222
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1913312057937838585"
+}

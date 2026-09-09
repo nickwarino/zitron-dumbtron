@@ -1,0 +1,133 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MattZeitlin/status/1923203928935501887",
+    "id": "1923203928935501887",
+    "text": "running for mayor and saying your favorite movie is taxi driver at a candidate forum is an amazing bit",
+    "raw_text": {
+      "text": "running for mayor and saying your favorite movie is taxi driver at a candidate forum is an amazing bit",
+      "display_text_range": [
+        0,
+        102
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "MattZeitlin",
+      "url": "https://x.com/MattZeitlin",
+      "id": "12263542",
+      "followers": 77605,
+      "following": 3846,
+      "likes": 42274,
+      "media_count": 16010,
+      "name": "Matthew Zeitlin",
+      "description": "correspondent @heatmap_news matthew at heatmap dot news",
+      "raw_description": {
+        "text": "correspondent @heatmap_news matthew at heatmap dot news",
+        "facets": []
+      },
+      "location": "New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/12263542/1586530402",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1710414226064314368/5AhSWZHk_200x200.jpg",
+      "joined": "Tue Jan 15 09:57:55 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://matthewzeitlin.com",
+        "display_url": "matthewzeitlin.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 20,
+    "retweets": 50,
+    "likes": 1374,
+    "bookmarks": 47,
+    "quotes": 3,
+    "created_at": "Fri May 16 02:28:42 +0000 2025",
+    "created_timestamp": 1747362522,
+    "views": 102023,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/JCColtin/status/1923181163297874036",
+      "id": "1923181163297874036",
+      "text": "Favorite New York City movie?\nMamdani jokes Mississippi Masala (his mom's movie), then says Do the Right Thing.\nLander says Anora.\nStringer says Taxi Driver.",
+      "raw_text": {
+        "text": "Favorite New York City movie?\nMamdani jokes Mississippi Masala (his mom's movie), then says Do the Right Thing.\nLander says Anora.\nStringer says Taxi Driver.",
+        "display_text_range": [
+          0,
+          157
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "JCColtin",
+        "url": "https://x.com/JCColtin",
+        "id": "637321201",
+        "followers": 59198,
+        "following": 3401,
+        "likes": 45242,
+        "media_count": 8246,
+        "name": "Jeff Coltin",
+        "description": "Editor-in-chief of @CityandStateNY, covering New York politics. 🌵➡️🗽 Used to be at Politico.",
+        "raw_description": {
+          "text": "Editor-in-chief of @CityandStateNY, covering New York politics. 🌵➡️🗽 Used to be at Politico.",
+          "facets": []
+        },
+        "location": "New York City",
+        "banner_url": "https://pbs.twimg.com/profile_banners/637321201/1657933755",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1573695024000270343/IW3_2Wo5_200x200.jpg",
+        "joined": "Mon Jul 16 22:00:40 +0000 2012",
+        "protected": false,
+        "website": {
+          "url": "http://JeffColtin.Wordpress.com",
+          "display_url": "JeffColtin.Wordpress.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 4,
+      "retweets": 3,
+      "likes": 228,
+      "bookmarks": 20,
+      "quotes": 31,
+      "created_at": "Fri May 16 00:58:14 +0000 2025",
+      "created_timestamp": 1747357094,
+      "views": 133159,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "JCColtin",
+      "replying_to_status": "1923180763123511398",
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1923228359053513163"
+}

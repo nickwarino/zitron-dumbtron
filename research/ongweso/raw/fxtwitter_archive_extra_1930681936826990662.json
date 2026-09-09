@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/brndxix/status/1930668545358127273",
+    "id": "1930668545358127273",
+    "text": "it’s gonna be a great day on this app LMFAOOOOO",
+    "raw_text": {
+      "text": "it’s gonna be a great day on this app LMFAOOOOO https://t.co/5bVpweOw0a",
+      "display_text_range": [
+        0,
+        47
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            48,
+            71
+          ],
+          "id": "1930668540425564160",
+          "display": "pic.x.com/5bVpweOw0a",
+          "original": "https://t.co/5bVpweOw0a",
+          "replacement": "https://x.com/brndxix/status/1930668545358127273/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "brndxix",
+      "url": "https://x.com/brndxix",
+      "id": "1432196878620315649",
+      "followers": 237961,
+      "following": 3401,
+      "likes": 16854,
+      "media_count": 5507,
+      "name": "brandon*",
+      "description": "thought archive",
+      "raw_description": {
+        "text": "thought archive",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1432196878620315649/1750282337",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1493271989238308865/biY5ktzd_200x200.jpg",
+      "joined": "Mon Aug 30 04:22:07 +0000 2021",
+      "protected": false,
+      "website": {
+        "url": "https://boxd.it/3NNS3",
+        "display_url": "boxd.it/3NNS3"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1113,
+    "retweets": 23331,
+    "likes": 378749,
+    "bookmarks": 19047,
+    "quotes": 3718,
+    "created_at": "Thu Jun 05 16:50:25 +0000 2025",
+    "created_timestamp": 1749142225,
+    "possibly_sensitive": false,
+    "views": 12110705,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1930668540425564160",
+          "url": "https://pbs.twimg.com/media/GssczvMWcAAT4O_.jpg?name=orig",
+          "width": 1179,
+          "height": 710
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1930668540425564160",
+          "url": "https://pbs.twimg.com/media/GssczvMWcAAT4O_.jpg?name=orig",
+          "width": 1179,
+          "height": 710
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1930681936826990662"
+}

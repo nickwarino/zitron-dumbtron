@@ -1,0 +1,147 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/David_Kasten/status/2028662270251651352",
+    "id": "2028662270251651352",
+    "text": "A really important and wonderful acknowledgement from @natseckatrina here that we should all see contract language from AI companies so that we can oversee them.  \n\nI'm curious when we can expect to see OpenAI's full proposed contract, given this statement?",
+    "raw_text": {
+      "text": "A really important and wonderful acknowledgement from @natseckatrina here that we should all see contract language from AI companies so that we can oversee them.  \n\nI'm curious when we can expect to see OpenAI's full proposed contract, given this statement?",
+      "display_text_range": [
+        0,
+        257
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            54,
+            68
+          ],
+          "original": "natseckatrina",
+          "id": "2027900281619628032"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "David_Kasten",
+      "url": "https://x.com/David_Kasten",
+      "id": "266564506",
+      "followers": 2752,
+      "following": 2996,
+      "likes": 59205,
+      "media_count": 389,
+      "name": "dave kasten",
+      "description": "AI security hawk.\n\n\"Do what seems cool next.\" Formerly: McKinsey, VaccinateCA, Activision Blizzard.",
+      "raw_description": {
+        "text": "AI security hawk.\n\n\"Do what seems cool next.\" Formerly: McKinsey, VaccinateCA, Activision Blizzard.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1589811166670381057/Hckp4GJt_200x200.jpg",
+      "joined": "Tue Mar 15 12:49:11 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 3,
+    "likes": 55,
+    "bookmarks": 5,
+    "quotes": 0,
+    "created_at": "Tue Mar 03 02:42:30 +0000 2026",
+    "created_timestamp": 1772505750,
+    "views": 5160,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/natseckatrina/status/2028661282354721184",
+      "id": "2028661282354721184",
+      "text": "@David_Kasten i'm looking forward to seeing the contract language.",
+      "raw_text": {
+        "text": "@David_Kasten i'm looking forward to seeing the contract language.",
+        "display_text_range": [
+          14,
+          66
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              13
+            ],
+            "original": "David_Kasten",
+            "id": "266564506"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "natseckatrina",
+        "url": "https://x.com/natseckatrina",
+        "id": "2027900281619628032",
+        "followers": 3523,
+        "following": 15,
+        "likes": 7,
+        "media_count": 0,
+        "name": "NatSecKatrina",
+        "description": "Head of National Security Partnerships, OpenAI for Government. Formerly DOD, NSC, DOJ, and IC. Total Swiftie.",
+        "raw_description": {
+          "text": "Head of National Security Partnerships, OpenAI for Government. Formerly DOD, NSC, DOJ, and IC. Total Swiftie.",
+          "facets": []
+        },
+        "location": "Washington, DC",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2027900378566598656/TfCm-S4-_200x200.jpg",
+        "joined": "Sun Mar 01 00:14:48 +0000 2026",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 6,
+      "retweets": 0,
+      "likes": 17,
+      "bookmarks": 0,
+      "quotes": 1,
+      "created_at": "Tue Mar 03 02:38:35 +0000 2026",
+      "created_timestamp": 1772505515,
+      "views": 6205,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "David_Kasten",
+      "replying_to_status": "2028552626682388542",
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2028687448562135426"
+}

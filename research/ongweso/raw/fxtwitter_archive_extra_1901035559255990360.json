@@ -1,0 +1,161 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1901035559255990360",
+    "id": "1901035559255990360",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/z9AtYXPjkf",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1901035553010917376",
+          "display": "pic.x.com/z9AtYXPjkf",
+          "original": "https://t.co/z9AtYXPjkf",
+          "replacement": "https://x.com/bigblackjacobin/status/1901035559255990360/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 136,
+    "retweets": 3988,
+    "likes": 24948,
+    "bookmarks": 3254,
+    "quotes": 94,
+    "created_at": "Sat Mar 15 22:19:31 +0000 2025",
+    "created_timestamp": 1742077171,
+    "possibly_sensitive": false,
+    "views": 886409,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1901035553010917376",
+          "url": "https://pbs.twimg.com/media/GmHVw2qaoAAJmhW.jpg?name=orig",
+          "width": 789,
+          "height": 1945
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1901035553010917376",
+          "url": "https://pbs.twimg.com/media/GmHVw2qaoAAJmhW.jpg?name=orig",
+          "width": 789,
+          "height": 1945
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/halcyon_hazel/status/1900542632830398697",
+      "id": "1900542632830398697",
+      "text": "i do not understand the popular leftist turn against space colonization",
+      "raw_text": {
+        "text": "i do not understand the popular leftist turn against space colonization",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "halcyon_hazel",
+        "url": "https://x.com/halcyon_hazel",
+        "id": "1281428760970108931",
+        "followers": 1285,
+        "following": 653,
+        "likes": 32250,
+        "media_count": 1550,
+        "name": "❤️‍🔥 hazel ❤️‍🔥",
+        "description": "Ecclesiastes 1:2",
+        "raw_description": {
+          "text": "Ecclesiastes 1:2",
+          "facets": []
+        },
+        "location": "harlem nyc",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1281428760970108931/1699893601",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2060511391262363652/MeaZzfJI_200x200.jpg",
+        "joined": "Fri Jul 10 03:23:24 +0000 2020",
+        "protected": false,
+        "website": {
+          "url": "http://hjelfman.com",
+          "display_url": "hjelfman.com"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 1962,
+      "retweets": 143,
+      "likes": 5107,
+      "bookmarks": 663,
+      "quotes": 3262,
+      "created_at": "Fri Mar 14 13:40:48 +0000 2025",
+      "created_timestamp": 1741959648,
+      "views": 14449157,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1901035559255990360"
+}

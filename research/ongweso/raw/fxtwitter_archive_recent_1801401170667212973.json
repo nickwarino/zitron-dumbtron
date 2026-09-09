@@ -1,0 +1,123 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sandeepvaheesan/status/1800899753456414760",
+    "id": "1800899753456414760",
+    "text": "Delighted by, and grateful for, three generous reviews of my forthcoming book Democracy in Power from @johannabozuwa, @rauchway, and @RrjohnR https://press.uchicago.edu/ucp/books/book/chicago/D/bo238463843.html",
+    "raw_text": {
+      "text": "Delighted by, and grateful for, three generous reviews of my forthcoming book Democracy in Power from @johannabozuwa, @rauchway, and @RrjohnR https://t.co/lJYKBvCRh9",
+      "display_text_range": [
+        0,
+        165
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            102,
+            116
+          ],
+          "original": "johannabozuwa",
+          "id": "596567128"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            118,
+            127
+          ],
+          "original": "rauchway",
+          "id": "1856014552938491907"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            133,
+            141
+          ],
+          "original": "RrjohnR",
+          "id": "2872177583"
+        },
+        {
+          "type": "url",
+          "indices": [
+            142,
+            165
+          ],
+          "original": "https://t.co/lJYKBvCRh9",
+          "replacement": "https://press.uchicago.edu/ucp/books/book/chicago/D/bo238463843.html",
+          "display": "press.uchicago.edu/ucp/books/book…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sandeepvaheesan",
+      "url": "https://x.com/sandeepvaheesan",
+      "id": "2348971722",
+      "followers": 11503,
+      "following": 2492,
+      "likes": 122479,
+      "media_count": 779,
+      "name": "Sandeep Vaheesan",
+      "description": "Legal director @openmarkets. Fellow @cplusci. Advisory council @PeoplesParity. Former @CFPB. All opinions are my own.",
+      "raw_description": {
+        "text": "Legal director @openmarkets. Fellow @cplusci. Advisory council @PeoplesParity. Former @CFPB. All opinions are my own.",
+        "facets": []
+      },
+      "location": "Washington, DC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2348971722/1733167358",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1866932337201618944/cMLcIotA_200x200.jpg",
+      "joined": "Mon Feb 17 19:38:05 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://www.sandeepvaheesan.com/",
+        "display_url": "sandeepvaheesan.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 23,
+    "likes": 68,
+    "bookmarks": 13,
+    "quotes": 4,
+    "created_at": "Wed Jun 12 14:35:34 +0000 2024",
+    "created_timestamp": 1718202934,
+    "possibly_sensitive": false,
+    "views": 20423,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/D/bo238463843.html",
+      "title": "Democracy in Power",
+      "description": "Private money, public good, and the original fight for control of America’s energy industry.Until the 1930s, financial interests dominated electrical power in the United States. That changed with...",
+      "domain": "press.uchicago.edu",
+      "image": {
+        "width": 420,
+        "height": 420,
+        "url": "https://pbs.twimg.com/card_img/2097193650719510528/5KsxdOZr?format=jpg&name=420x420_2"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1801401170667212973"
+}

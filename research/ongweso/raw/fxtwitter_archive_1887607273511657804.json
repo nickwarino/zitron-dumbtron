@@ -1,0 +1,160 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1887607273511657804",
+    "id": "1887607273511657804",
+    "text": "Skull. Measuring. Freaks.",
+    "raw_text": {
+      "text": "Skull. Measuring. Freaks.",
+      "display_text_range": [
+        0,
+        25
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220242,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 15,
+    "retweets": 238,
+    "likes": 1774,
+    "bookmarks": 63,
+    "quotes": 1,
+    "created_at": "Thu Feb 06 21:00:18 +0000 2025",
+    "created_timestamp": 1738875618,
+    "views": 56539,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/jstein_notus/status/1887605731744239906",
+      "id": "1887605731744239906",
+      "text": "Via the Wall Street Journal",
+      "raw_text": {
+        "text": "Via the Wall Street Journal https://t.co/JOZrBHqUHy",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              28,
+              51
+            ],
+            "id": "1887605728753405952",
+            "display": "pic.x.com/JOZrBHqUHy",
+            "original": "https://t.co/JOZrBHqUHy",
+            "replacement": "https://x.com/JStein_WaPo/status/1887605731744239906/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "jstein_notus",
+        "url": "https://x.com/jstein_notus",
+        "id": "334385278",
+        "followers": 162695,
+        "following": 2715,
+        "likes": 71112,
+        "media_count": 3627,
+        "name": "Jeff Stein",
+        "description": "NOTUS. Writing a Bernie Sanders biography. Former chief economics correspondent @washingtonpost. 2026 Pulitzer Prize. Founder @ithacavoice. 9178872891",
+        "raw_description": {
+          "text": "NOTUS. Writing a Bernie Sanders biography. Former chief economics correspondent @washingtonpost. 2026 Pulitzer Prize. Founder @ithacavoice. 9178872891",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/334385278/1786714068",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1937945743907557376/8f39uxgw_200x200.jpg",
+        "joined": "Wed Jul 13 00:54:04 +0000 2011",
+        "protected": false,
+        "website": {
+          "url": "https://www.washingtonpost.com/people/jeff-stein/",
+          "display_url": "washingtonpost.com/people/jeff-st…"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 199,
+      "retweets": 1389,
+      "likes": 5526,
+      "bookmarks": 684,
+      "quotes": 354,
+      "created_at": "Thu Feb 06 20:54:11 +0000 2025",
+      "created_timestamp": 1738875251,
+      "possibly_sensitive": false,
+      "views": 2003721,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1887605728753405952",
+            "url": "https://pbs.twimg.com/media/GjIfaMpW0AA_o2C.jpg?name=orig",
+            "width": 946,
+            "height": 2048
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1887605728753405952",
+            "url": "https://pbs.twimg.com/media/GjIfaMpW0AA_o2C.jpg?name=orig",
+            "width": 946,
+            "height": 2048
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1887607273511657804"
+}

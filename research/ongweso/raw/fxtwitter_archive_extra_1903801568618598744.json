@@ -1,0 +1,133 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/triofrancos/status/1903522074800295988",
+    "id": "1903522074800295988",
+    "text": "With the usual caveat about my bias, there’s no podcast out there like @thedigradio, as shown by this fantastic episode featuring two of the best thinkers on global political economy @IliasAlami @70sBachchan Appreciated the points of debate, esp on structure vs agency. Link below",
+    "raw_text": {
+      "text": "With the usual caveat about my bias, there’s no podcast out there like @thedigradio, as shown by this fantastic episode featuring two of the best thinkers on global political economy @IliasAlami @70sBachchan Appreciated the points of debate, esp on structure vs agency. Link below https://t.co/cyXogEPSyw",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            71,
+            83
+          ],
+          "original": "thedigradio",
+          "id": "2878407731"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            183,
+            194
+          ],
+          "original": "IliasAlami",
+          "id": "45522641"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            195,
+            207
+          ],
+          "original": "70sBachchan",
+          "id": "2563372862"
+        },
+        {
+          "type": "media",
+          "indices": [
+            281,
+            304
+          ],
+          "id": "1903522070379528192",
+          "display": "pic.x.com/cyXogEPSyw",
+          "original": "https://t.co/cyXogEPSyw",
+          "replacement": "https://x.com/triofrancos/status/1903522074800295988/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "triofrancos",
+      "url": "https://x.com/triofrancos",
+      "id": "1112903145838071808",
+      "followers": 31258,
+      "following": 1845,
+      "likes": 133901,
+      "media_count": 673,
+      "name": "Thea Riofrancos",
+      "description": "Prof @providencecol & @cplusci Strategic Co-Director ✍️ EXTRACTION @wwnorton📚Resource Radicals @DukePress & A Planet to Win @VersoBooks @jvplive @DemSocialists",
+      "raw_description": {
+        "text": "Prof @providencecol & @cplusci Strategic Co-Director ✍️ EXTRACTION @wwnorton📚Resource Radicals @DukePress & A Planet to Win @VersoBooks @jvplive @DemSocialists",
+        "facets": []
+      },
+      "location": "Providence, RI",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1112903145838071808/1569279813",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1505613175307345927/5pZS4FSf_200x200.jpg",
+      "joined": "Tue Apr 02 02:22:41 +0000 2019",
+      "protected": false,
+      "website": {
+        "url": "http://www.theariofrancos.com",
+        "display_url": "theariofrancos.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 12,
+    "likes": 80,
+    "bookmarks": 21,
+    "quotes": 2,
+    "created_at": "Sat Mar 22 19:00:03 +0000 2025",
+    "created_timestamp": 1742670003,
+    "possibly_sensitive": false,
+    "views": 12501,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1903522070379528192",
+          "url": "https://pbs.twimg.com/media/GmqrPNsWgAAZlhy.jpg?name=orig",
+          "width": 1170,
+          "height": 514
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1903522070379528192",
+          "url": "https://pbs.twimg.com/media/GmqrPNsWgAAZlhy.jpg?name=orig",
+          "width": 1170,
+          "height": 514
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1903801568618598744"
+}

@@ -1,0 +1,164 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/GalaxyPeaBrain/status/1925237003626365115",
+    "id": "1925237003626365115",
+    "text": "David Hogg: \"We need younger members in-\"\n\nThe DNC:",
+    "raw_text": {
+      "text": "David Hogg: \"We need younger members in-\"\n\nThe DNC: https://t.co/yYOB1PNvNO",
+      "display_text_range": [
+        0,
+        51
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            52,
+            75
+          ],
+          "id": "1925237001415954432",
+          "display": "pic.x.com/yYOB1PNvNO",
+          "original": "https://t.co/yYOB1PNvNO",
+          "replacement": "https://x.com/GalaxyPeaBrain/status/1925237003626365115/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "GalaxyPeaBrain",
+      "url": "https://x.com/GalaxyPeaBrain",
+      "id": "826218007957471232",
+      "followers": 34478,
+      "following": 969,
+      "likes": 113567,
+      "media_count": 555,
+      "name": "Isaac",
+      "description": "Harvard Law '19 / Reddit Admin / IGN Freelance Writer",
+      "raw_description": {
+        "text": "Harvard Law '19 / Reddit Admin / IGN Freelance Writer",
+        "facets": []
+      },
+      "location": "Limassol, Cyprus ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/826218007957471232/1592976816",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2003653433341902848/gpAn--ia_200x200.png",
+      "joined": "Mon Jan 30 23:58:18 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://galaxypeabrain.wordpress.com/",
+        "display_url": "galaxypeabrain.wordpress.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 31,
+    "retweets": 1798,
+    "likes": 30919,
+    "bookmarks": 1366,
+    "quotes": 8,
+    "created_at": "Wed May 21 17:07:25 +0000 2025",
+    "created_timestamp": 1747847245,
+    "possibly_sensitive": false,
+    "views": 923635,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1925237001415954432",
+          "url": "https://pbs.twimg.com/media/GrfQ2jnWEAAZe8D.jpg?name=orig",
+          "width": 1024,
+          "height": 698
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1925237001415954432",
+          "url": "https://pbs.twimg.com/media/GrfQ2jnWEAAZe8D.jpg?name=orig",
+          "width": 1024,
+          "height": 698
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/NewsWire_US/status/1925167811300917535",
+      "id": "1925167811300917535",
+      "text": "U.S. Rep. Gerry Connolly (D-VA) has died.",
+      "raw_text": {
+        "text": "U.S. Rep. Gerry Connolly (D-VA) has died.",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "NewsWire_US",
+        "url": "https://x.com/NewsWire_US",
+        "id": "1178773799287885825",
+        "followers": 156662,
+        "following": 208,
+        "likes": 1563,
+        "media_count": 2924,
+        "name": "NewsWire",
+        "description": "U.S. and world news. Turn on notifications 🔔",
+        "raw_description": {
+          "text": "U.S. and world news. Turn on notifications 🔔",
+          "facets": []
+        },
+        "location": "Washington, D.C.",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1178773799287885825/1779917648",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1820825737982517248/yDHyolRX_200x200.jpg",
+        "joined": "Mon Sep 30 20:49:40 +0000 2019",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "organization"
+        },
+        "avatar_color": null
+      },
+      "replies": 96,
+      "retweets": 118,
+      "likes": 1733,
+      "bookmarks": 109,
+      "quotes": 172,
+      "created_at": "Wed May 21 12:32:28 +0000 2025",
+      "created_timestamp": 1747830748,
+      "views": 1076184,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1925297368045441121"
+}

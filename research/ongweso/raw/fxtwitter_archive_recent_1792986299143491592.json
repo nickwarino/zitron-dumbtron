@@ -1,0 +1,94 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/kyliebytes/status/1792960903748657316",
+    "id": "1792960903748657316",
+    "text": "mama i made it (in @edzitron’s lede)\n\nthis blog is great and i cant stop thinking about what a fucking blow this is to openai for really no reason other than hubris? https://www.wheresyoured.at/sam-altman-is-full-of-shit/",
+    "raw_text": {
+      "text": "mama i made it (in @edzitron’s lede)\n\nthis blog is great and i cant stop thinking about what a fucking blow this is to openai for really no reason other than hubris? https://t.co/AteaetcReg",
+      "display_text_range": [
+        0,
+        189
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            19,
+            28
+          ],
+          "original": "edzitron",
+          "id": "18359716"
+        },
+        {
+          "type": "url",
+          "indices": [
+            166,
+            189
+          ],
+          "original": "https://t.co/AteaetcReg",
+          "replacement": "https://www.wheresyoured.at/sam-altman-is-full-of-shit/",
+          "display": "wheresyoured.at/sam-altman-is-…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "kyliebytes",
+      "url": "https://x.com/kyliebytes",
+      "id": "253350725",
+      "followers": 52052,
+      "following": 1511,
+      "likes": 259545,
+      "media_count": 2077,
+      "name": "Kylie Robison",
+      "description": "take it easy dude, but take it • writing @corememory • robison (rah-beh-son) not robinson • signal @ kylie.111",
+      "raw_description": {
+        "text": "take it easy dude, but take it • writing @corememory • robison (rah-beh-son) not robinson • signal @ kylie.111",
+        "facets": []
+      },
+      "location": "SF",
+      "banner_url": "https://pbs.twimg.com/profile_banners/253350725/1765559604",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2068558732695662592/6WiGbhGk_200x200.jpg",
+      "joined": "Thu Feb 17 02:10:05 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "http://kylierobison.com",
+        "display_url": "kylierobison.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 4,
+    "likes": 52,
+    "bookmarks": 10,
+    "quotes": 1,
+    "created_at": "Tue May 21 16:49:25 +0000 2024",
+    "created_timestamp": 1716310165,
+    "possibly_sensitive": false,
+    "views": 9287,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1792986299143491592"
+}

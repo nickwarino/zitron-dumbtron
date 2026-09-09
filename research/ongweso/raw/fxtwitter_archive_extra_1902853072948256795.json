@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/HeerJeet/status/1902754568561099011",
+    "id": "1902754568561099011",
+    "text": "Trying to avoid the Abundance discourse but this is super-sharp.",
+    "raw_text": {
+      "text": "Trying to avoid the Abundance discourse but this is super-sharp. https://t.co/d8jrBd5Dzb",
+      "display_text_range": [
+        0,
+        64
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            65,
+            88
+          ],
+          "id": "1902754531748032512",
+          "display": "pic.x.com/d8jrBd5Dzb",
+          "original": "https://t.co/d8jrBd5Dzb",
+          "replacement": "https://x.com/HeerJeet/status/1902754568561099011/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "HeerJeet",
+      "url": "https://x.com/HeerJeet",
+      "id": "604940737",
+      "followers": 212571,
+      "following": 1083,
+      "likes": 5749,
+      "media_count": 5619,
+      "name": "Jeet Heer",
+      "description": "1. Writer, The Nation http://thenation.com/authors/jeet-h… 2.  email: jeetheer1967 at gmail dot com 3. Twitter essayist 4. Drawn by Joe Ollmann *e4dccb3d",
+      "raw_description": {
+        "text": "1. Writer, The Nation https://t.co/jXzkyM3ou3… 2.  email: jeetheer1967 at gmail dot com 3. Twitter essayist 4. Drawn by Joe Ollmann *e4dccb3d",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              22,
+              45
+            ],
+            "original": "https://t.co/jXzkyM3ou3",
+            "replacement": "http://thenation.com/authors/jeet-h",
+            "display": "thenation.com/authors/jeet-h"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/604940737/1583202668",
+      "avatar_url": "https://pbs.twimg.com/profile_images/771802394195668992/sdiSWCGC_200x200.jpg",
+      "joined": "Sun Jun 10 23:41:23 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://www.thenation.com/",
+        "display_url": "thenation.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 23,
+    "retweets": 57,
+    "likes": 522,
+    "bookmarks": 109,
+    "quotes": 6,
+    "created_at": "Thu Mar 20 16:10:15 +0000 2025",
+    "created_timestamp": 1742487015,
+    "possibly_sensitive": false,
+    "views": 54606,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1902754531748032512",
+          "url": "https://pbs.twimg.com/media/GmfxKlebMAAB60-.png?name=orig",
+          "width": 571,
+          "height": 396
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1902754531748032512",
+          "url": "https://pbs.twimg.com/media/GmfxKlebMAAB60-.png?name=orig",
+          "width": 571,
+          "height": 396
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1902853072948256795"
+}

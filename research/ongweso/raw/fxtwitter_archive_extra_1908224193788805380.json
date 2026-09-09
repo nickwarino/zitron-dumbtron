@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ohcrapohno/status/1908192425031413919",
+    "id": "1908192425031413919",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/8nFA76vtto",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1908192423194292224",
+          "display": "pic.x.com/8nFA76vtto",
+          "original": "https://t.co/8nFA76vtto",
+          "replacement": "https://x.com/ohcrapohno/status/1908192425031413919/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ohcrapohno",
+      "url": "https://x.com/ohcrapohno",
+      "id": "2927289769",
+      "followers": 2104,
+      "following": 4942,
+      "likes": 205733,
+      "media_count": 1771,
+      "name": "Cardi",
+      "description": "You may think you're hot shit but I own three Quiznos franchises and make 68 thousand dollars a year so who's really living?",
+      "raw_description": {
+        "text": "You may think you're hot shit but I own three Quiznos franchises and make 68 thousand dollars a year so who's really living?",
+        "facets": []
+      },
+      "location": "all of the midwest at once",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2927289769/1785513850",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2019054509322915840/LJBbO4Ce_200x200.jpg",
+      "joined": "Fri Dec 12 01:59:30 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://www.trickedbythelight.com/",
+        "display_url": "trickedbythelight.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 52,
+    "retweets": 2470,
+    "likes": 22029,
+    "bookmarks": 1453,
+    "quotes": 57,
+    "created_at": "Fri Apr 04 16:18:21 +0000 2025",
+    "created_timestamp": 1743783501,
+    "possibly_sensitive": false,
+    "views": 644549,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1908192423194292224",
+          "url": "https://pbs.twimg.com/media/GntC5huWcAAltO4.jpg?name=orig",
+          "width": 864,
+          "height": 488
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1908192423194292224",
+          "url": "https://pbs.twimg.com/media/GntC5huWcAAltO4.jpg?name=orig",
+          "width": 864,
+          "height": 488
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1908224193788805380"
+}

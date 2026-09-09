@@ -1,0 +1,167 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/alexandrascaggs/status/1932149331748127194",
+    "id": "1932149331748127194",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/mgGXQVnpac",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1932149327616479232",
+          "display": "pic.x.com/mgGXQVnpac",
+          "original": "https://t.co/mgGXQVnpac",
+          "replacement": "https://x.com/alexandrascaggs/status/1932149331748127194/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "alexandrascaggs",
+      "url": "https://x.com/alexandrascaggs",
+      "id": "80881866",
+      "followers": 26421,
+      "following": 5119,
+      "likes": 177718,
+      "media_count": 2279,
+      "name": "alexandra scaggs",
+      "description": "@TheeHedge & @FTAlphaville (care work hiatus) / Rider-Waite financial analyst / @NYRFinance",
+      "raw_description": {
+        "text": "@TheeHedge & @FTAlphaville (care work hiatus) / Rider-Waite financial analyst / @NYRFinance",
+        "facets": []
+      },
+      "location": "Mid-Hudson Valley, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/80881866/1694139739",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2092806462573555712/MsUo0U24_200x200.jpg",
+      "joined": "Thu Oct 08 16:12:39 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://adage.com/images/random/0209/pepsi-arnell021109.pdf",
+        "display_url": "adage.com/images/random/…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 7,
+    "likes": 96,
+    "bookmarks": 4,
+    "quotes": 0,
+    "created_at": "Mon Jun 09 18:54:32 +0000 2025",
+    "created_timestamp": 1749495272,
+    "possibly_sensitive": false,
+    "views": 9887,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1932149327616479232",
+          "url": "https://pbs.twimg.com/media/GtBfk5WXEAAnvln.jpg?name=orig",
+          "width": 1170,
+          "height": 1149
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1932149327616479232",
+          "url": "https://pbs.twimg.com/media/GtBfk5WXEAAnvln.jpg?name=orig",
+          "width": 1170,
+          "height": 1149
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/brian_callaci/status/1932147519653581052",
+      "id": "1932147519653581052",
+      "text": "Yes, can we please stop anthropromorphizing matrix multiplication?",
+      "raw_text": {
+        "text": "Yes, can we please stop anthropromorphizing matrix multiplication?",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "brian_callaci",
+        "url": "https://x.com/brian_callaci",
+        "id": "3396094085",
+        "followers": 6140,
+        "following": 989,
+        "likes": 45822,
+        "media_count": 1061,
+        "name": "Brian Callaci",
+        "description": "Economist | Union guy | Personal account | he/him",
+        "raw_description": {
+          "text": "Economist | Union guy | Personal account | he/him",
+          "facets": []
+        },
+        "location": "Peekskill, NY",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3396094085/1763845183",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1721916478104956928/TIHuyRDL_200x200.jpg",
+        "joined": "Thu Jul 30 20:45:34 +0000 2015",
+        "protected": false,
+        "website": {
+          "url": "http://www.briancallaci.com",
+          "display_url": "briancallaci.com"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 0,
+      "retweets": 1,
+      "likes": 29,
+      "bookmarks": 0,
+      "quotes": 1,
+      "created_at": "Mon Jun 09 18:47:20 +0000 2025",
+      "created_timestamp": 1749494840,
+      "views": 11206,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1932160641428770947"
+}

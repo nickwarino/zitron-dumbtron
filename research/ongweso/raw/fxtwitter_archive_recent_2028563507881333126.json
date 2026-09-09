@@ -1,0 +1,73 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/cher/status/1082481250944741376",
+    "id": "1082481250944741376",
+    "text": "I Need To Shoot My Phone",
+    "raw_text": {
+      "text": "I Need To Shoot My Phone",
+      "display_text_range": [
+        0,
+        24
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "cher",
+      "url": "https://x.com/cher",
+      "id": "124003770",
+      "followers": 3269037,
+      "following": 172,
+      "likes": 1783,
+      "media_count": 2264,
+      "name": "Cher",
+      "description": "Stand & B Counted or Sit & B Nothing. Don't Litter,Chew Gum,Walk Past Homeless PPL w/out Smile.DOESNT MATTER in 5 yrs IT DOESNT MATTER THERE'S ONLY LOVE&FEAR",
+      "raw_description": {
+        "text": "Stand & B Counted or Sit & B Nothing. Don't Litter,Chew Gum,Walk Past Homeless PPL w/out Smile.DOESNT MATTER in 5 yrs IT DOESNT MATTER THERE'S ONLY LOVE&FEAR",
+        "facets": []
+      },
+      "location": "Malibu, California",
+      "banner_url": "https://pbs.twimg.com/profile_banners/124003770/1697807422",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1710170486720573440/9xJUi3tz_200x200.jpg",
+      "joined": "Wed Mar 17 23:05:55 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "http://cher.com",
+        "display_url": "cher.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1343,
+    "retweets": 51925,
+    "likes": 140432,
+    "bookmarks": 4458,
+    "quotes": 2653,
+    "created_at": "Tue Jan 08 03:36:56 +0000 2019",
+    "created_timestamp": 1546918616,
+    "views": null,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Tweetbot for iΟS",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2028563507881333126"
+}

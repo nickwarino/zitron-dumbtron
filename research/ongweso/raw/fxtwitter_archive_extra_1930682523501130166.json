@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/taragolshan/status/1930649676308422993",
+    "id": "1930649676308422993",
+    "text": "Extremely excited for @JStein_WaPo, who is the best economics reporter in the biz and has a truly deep understanding of the populist movement.  \n\nCan't wait to read this one.",
+    "raw_text": {
+      "text": "Extremely excited for @JStein_WaPo, who is the best economics reporter in the biz and has a truly deep understanding of the populist movement.  \n\nCan't wait to read this one. https://t.co/sXBA8TNscO",
+      "display_text_range": [
+        0,
+        174
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            175,
+            198
+          ],
+          "id": "1930648790718885888",
+          "display": "pic.x.com/sXBA8TNscO",
+          "original": "https://t.co/sXBA8TNscO",
+          "replacement": "https://x.com/taragolshan/status/1930649676308422993/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "taragolshan",
+      "url": "https://x.com/taragolshan",
+      "id": "77347110",
+      "followers": 12925,
+      "following": 3187,
+      "likes": 4952,
+      "media_count": 1194,
+      "name": "Tara Golshan",
+      "description": "senior editor @NOTUSreports past: Vanity Fair, @HuffPostPol, @voxdotcom. always: @BadgerHerald alum. Elaine Benes groupie.",
+      "raw_description": {
+        "text": "senior editor @NOTUSreports past: Vanity Fair, @HuffPostPol, @voxdotcom. always: @BadgerHerald alum. Elaine Benes groupie.",
+        "facets": []
+      },
+      "location": "DC via WI via CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/77347110/1635081426",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1972690838992896000/6ReTVsMC_200x200.jpg",
+      "joined": "Sat Sep 26 00:07:49 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 22,
+    "likes": 345,
+    "bookmarks": 29,
+    "quotes": 2,
+    "created_at": "Thu Jun 05 15:35:27 +0000 2025",
+    "created_timestamp": 1749137727,
+    "possibly_sensitive": false,
+    "views": 23752,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1930648790718885888",
+          "url": "https://pbs.twimg.com/media/GssK2JzWMAAuQjZ.png?name=orig",
+          "width": 652,
+          "height": 246
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1930648790718885888",
+          "url": "https://pbs.twimg.com/media/GssK2JzWMAAuQjZ.png?name=orig",
+          "width": 652,
+          "height": 246
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1930682523501130166"
+}

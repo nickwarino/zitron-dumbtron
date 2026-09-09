@@ -1,0 +1,90 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1921730217581670644",
+    "id": "1921730217581670644",
+    "text": "Butlerian Jihad declared by a Pope named LEO. I hear you loud and clear, I’m thumping my orange catholic bible.\n\nhttps://www.cnn.com/2025/05/10/europe/pope-leo-prevost-cardinals-artificial-intelligence-intl",
+    "raw_text": {
+      "text": "Butlerian Jihad declared by a Pope named LEO. I hear you loud and clear, I’m thumping my orange catholic bible.\n\nhttps://t.co/VURKKvrcq1",
+      "display_text_range": [
+        0,
+        136
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            113,
+            136
+          ],
+          "original": "https://t.co/VURKKvrcq1",
+          "replacement": "https://www.cnn.com/2025/05/10/europe/pope-leo-prevost-cardinals-artificial-intelligence-intl",
+          "display": "cnn.com/2025/05/10/eur…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 10,
+    "retweets": 153,
+    "likes": 2106,
+    "bookmarks": 155,
+    "quotes": 3,
+    "created_at": "Mon May 12 00:52:42 +0000 2025",
+    "created_timestamp": 1747011162,
+    "possibly_sensitive": false,
+    "views": 62878,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.cnn.com/2025/05/10/europe/pope-leo-prevost-cardinals-artificial-intelligence-intl",
+      "title": "Pope Leo signals he will closely follow Francis and says AI represents challenge for humanity | CNN",
+      "description": "Pope Leo XIV indicated on Saturday that his papacy will follow closely in the footsteps of the late Pope Francis, telling church cardinals that they should take up that “precious legacy” and identi...",
+      "domain": "www.cnn.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095291148549894146/wWFwbooj?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1921730217581670644"
+}

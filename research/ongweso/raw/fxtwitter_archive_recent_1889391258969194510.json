@@ -1,0 +1,160 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1889391258969194510",
+    "id": "1889391258969194510",
+    "text": "yeah, I think public school teachers should get discounts but charter school teachers should pay more",
+    "raw_text": {
+      "text": "yeah, I think public school teachers should get discounts but charter school teachers should pay more",
+      "display_text_range": [
+        0,
+        101
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 11,
+    "likes": 183,
+    "bookmarks": 5,
+    "quotes": 0,
+    "created_at": "Tue Feb 11 19:09:13 +0000 2025",
+    "created_timestamp": 1739300953,
+    "views": 8229,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/LizWolfeReason/status/1889302629882191881",
+      "id": "1889302629882191881",
+      "text": "wild that one of the benefits of being a teacher in nyc is getting... a sex club discount\n\nwhat the actual fuck is wrong with our society",
+      "raw_text": {
+        "text": "wild that one of the benefits of being a teacher in nyc is getting... a sex club discount\n\nwhat the actual fuck is wrong with our society https://t.co/OgASf7Cwa9",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              138,
+              161
+            ],
+            "id": "1889302312457297920",
+            "display": "pic.x.com/OgASf7Cwa9",
+            "original": "https://t.co/OgASf7Cwa9",
+            "replacement": "https://x.com/LizWolfeReason/status/1889302629882191881/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "LizWolfeReason",
+        "url": "https://x.com/LizWolfeReason",
+        "id": "3380357519",
+        "followers": 43775,
+        "following": 3041,
+        "likes": 40643,
+        "media_count": 1374,
+        "name": "Liz Wolfe",
+        "description": "reason | mom of two",
+        "raw_description": {
+          "text": "reason | mom of two",
+          "facets": []
+        },
+        "location": "nyc (a beach town)",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3380357519/1626956174",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1495607450958897154/-LOhHKzj_200x200.jpg",
+        "joined": "Fri Jul 17 13:52:23 +0000 2015",
+        "protected": false,
+        "website": {
+          "url": "https://reason.com/newsletters/reason-roundup/",
+          "display_url": "reason.com/newsletters/re…"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 108,
+      "retweets": 61,
+      "likes": 1185,
+      "bookmarks": 172,
+      "quotes": 94,
+      "created_at": "Tue Feb 11 13:17:03 +0000 2025",
+      "created_timestamp": 1739279823,
+      "possibly_sensitive": false,
+      "views": 240471,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1889302312457297920",
+            "url": "https://pbs.twimg.com/media/GjgmcXdXYAAjwyM.png?name=orig",
+            "width": 1604,
+            "height": 1168
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1889302312457297920",
+            "url": "https://pbs.twimg.com/media/GjgmcXdXYAAjwyM.png?name=orig",
+            "width": 1604,
+            "height": 1168
+          }
+        ]
+      },
+      "source": "Twitter Web App",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1889391258969194510"
+}

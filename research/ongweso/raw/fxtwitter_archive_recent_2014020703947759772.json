@@ -1,0 +1,70 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/mrnastynodrama/status/2013796433502105720",
+    "id": "2013796433502105720",
+    "text": "Carney at Davos: every citizen in Prince Edward County will start forging pig iron in their backyards",
+    "raw_text": {
+      "text": "Carney at Davos: every citizen in Prince Edward County will start forging pig iron in their backyards",
+      "display_text_range": [
+        0,
+        101
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "mrnastynodrama",
+      "url": "https://x.com/mrnastynodrama",
+      "id": "3098115791",
+      "followers": 8380,
+      "following": 2679,
+      "likes": 120209,
+      "media_count": 10788,
+      "name": "andrew 2.0",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "mr nasty no drama",
+      "banner_url": "https://pbs.twimg.com/profile_banners/3098115791/1767754542",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2085570716611629056/eWYlDAus_200x200.jpg",
+      "joined": "Fri Mar 20 01:12:17 +0000 2015",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 75,
+    "likes": 1259,
+    "bookmarks": 37,
+    "quotes": 2,
+    "created_at": "Wed Jan 21 02:10:58 +0000 2026",
+    "created_timestamp": 1768961458,
+    "views": 31745,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2014020703947759772"
+}

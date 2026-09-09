@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Tyler_A_Harper/status/1916864137172324774",
+    "id": "1916864137172324774",
+    "text": "I struggle to put into words how offensive this New Yorker article about ChatGPT is. This man, a tenured professor at Princeton, is like a carpenter out of a fable, so enraptured by the fine qualities of the wood he’s working with that he can’t see he’s building his own coffin.",
+    "raw_text": {
+      "text": "I struggle to put into words how offensive this New Yorker article about ChatGPT is. This man, a tenured professor at Princeton, is like a carpenter out of a fable, so enraptured by the fine qualities of the wood he’s working with that he can’t see he’s building his own coffin. https://t.co/E2FKcqgJcV",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            279,
+            302
+          ],
+          "id": "1916863897182584832",
+          "display": "pic.x.com/E2FKcqgJcV",
+          "original": "https://t.co/E2FKcqgJcV",
+          "replacement": "https://x.com/Tyler_A_Harper/status/1916864137172324774/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Tyler_A_Harper",
+      "url": "https://x.com/Tyler_A_Harper",
+      "id": "1589263790830505990",
+      "followers": 54320,
+      "following": 2852,
+      "likes": 82257,
+      "media_count": 1071,
+      "name": "Tyler Austin Harper",
+      "description": "Staff writer @TheAtlantic. Co-host of the Time To Say Goodbye podcast (@ttsgpod). Gone fishing.",
+      "raw_description": {
+        "text": "Staff writer @TheAtlantic. Co-host of the Time To Say Goodbye podcast (@ttsgpod). Gone fishing.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1589263790830505990/1766257047",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1965850091916324864/yxTMol0z_200x200.jpg",
+      "joined": "Sun Nov 06 14:30:13 +0000 2022",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 43,
+    "retweets": 201,
+    "likes": 2412,
+    "bookmarks": 415,
+    "quotes": 19,
+    "created_at": "Mon Apr 28 14:36:38 +0000 2025",
+    "created_timestamp": 1745850998,
+    "possibly_sensitive": false,
+    "views": 105501,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1916863897182584832",
+          "url": "https://pbs.twimg.com/media/GpoRjvpWwAA4vSi.jpg?name=orig",
+          "width": 1179,
+          "height": 1463
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1916863897182584832",
+          "url": "https://pbs.twimg.com/media/GpoRjvpWwAA4vSi.jpg?name=orig",
+          "width": 1179,
+          "height": 1463
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1916906935229517975"
+}

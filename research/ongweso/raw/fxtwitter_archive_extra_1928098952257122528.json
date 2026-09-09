@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jason_koebler/status/1928096849908379708",
+    "id": "1928096849908379708",
+    "text": "proliferation of nudify apps and the app store / social media complicity in promoting and platforming them is an absolute nightmare: https://www.404media.co/no-one-knows-how-to-deal-with-student-on-student-ai-csam/",
+    "raw_text": {
+      "text": "proliferation of nudify apps and the app store / social media complicity in promoting and platforming them is an absolute nightmare: https://t.co/3WLqfIyiKq",
+      "display_text_range": [
+        0,
+        156
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            133,
+            156
+          ],
+          "original": "https://t.co/3WLqfIyiKq",
+          "replacement": "https://www.404media.co/no-one-knows-how-to-deal-with-student-on-student-ai-csam/",
+          "display": "404media.co/no-one-knows-h…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jason_koebler",
+      "url": "https://x.com/jason_koebler",
+      "id": "16714347",
+      "followers": 39201,
+      "following": 2419,
+      "likes": 9954,
+      "media_count": 1838,
+      "name": "Jason Koebler",
+      "description": "Journalist @404mediaco, former EIC @motherboard \n\nSignal: jason.404 // email: jason@404media.co",
+      "raw_description": {
+        "text": "Journalist @404mediaco, former EIC @motherboard \n\nSignal: jason.404 // email: jason@404media.co",
+        "facets": []
+      },
+      "location": "ESR",
+      "banner_url": "https://pbs.twimg.com/profile_banners/16714347/1426769115",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1279164101453910018/ucEvBBuW_200x200.jpg",
+      "joined": "Mon Oct 13 01:03:28 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.404media.co/",
+        "display_url": "404media.co"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 43,
+    "likes": 161,
+    "bookmarks": 42,
+    "quotes": 4,
+    "created_at": "Thu May 29 14:31:25 +0000 2025",
+    "created_timestamp": 1748529085,
+    "possibly_sensitive": false,
+    "views": 12307,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.404media.co/no-one-knows-how-to-deal-with-student-on-student-ai-csam/",
+      "title": "No One Knows How to Deal With 'Student-on-Student' AI CSAM",
+      "description": "A new report from Stanford finds that schools, parents, police, and our legal system are not prepared to deal with the growing problem of minors using AI to generate CSAM of other minors.",
+      "domain": "www.404media.co",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095523127082012672/mxdp5lBy?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1928098952257122528"
+}

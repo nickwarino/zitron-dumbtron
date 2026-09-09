@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jonahweiner/status/2032857378396450842",
+    "id": "2032857378396450842",
+    "text": "Sinner's vampires are not \"a metaphor for the commodification of black culture.\" They play beautiful Irish folk songs and advocate for collectivism, then at the end they're a swag '90s interracial couple rocking Coogi while the old bluesman is playing to a small bar.",
+    "raw_text": {
+      "text": "Sinner's vampires are not \"a metaphor for the commodification of black culture.\" They play beautiful Irish folk songs and advocate for collectivism, then at the end they're a swag '90s interracial couple rocking Coogi while the old bluesman is playing to a small bar. https://t.co/INaCvu3QSl",
+      "display_text_range": [
+        0,
+        267
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            268,
+            291
+          ],
+          "id": "2032855070417756160",
+          "display": "pic.x.com/INaCvu3QSl",
+          "original": "https://t.co/INaCvu3QSl",
+          "replacement": "https://x.com/jonahweiner/status/2032857378396450842/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            268,
+            291
+          ],
+          "id": "2032856720758984704",
+          "display": "pic.x.com/INaCvu3QSl",
+          "original": "https://t.co/INaCvu3QSl",
+          "replacement": "https://x.com/jonahweiner/status/2032857378396450842/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jonahweiner",
+      "url": "https://x.com/jonahweiner",
+      "id": "38313257",
+      "followers": 14589,
+      "following": 821,
+      "likes": 21085,
+      "media_count": 39,
+      "name": "Jonah Weiner",
+      "description": "New York Times Magazine contributing writer. Also Rolling Stone, The New Yorker, New York, WSJ, and WIRED",
+      "raw_description": {
+        "text": "New York Times Magazine contributing writer. Also Rolling Stone, The New Yorker, New York, WSJ, and WIRED",
+        "facets": []
+      },
+      "location": "Oakland, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/38313257/1671382427",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1888665405805187072/TzSfQHbz_200x200.jpg",
+      "joined": "Wed May 06 23:57:36 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://www.jonahweiner.com",
+        "display_url": "jonahweiner.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 47,
+    "retweets": 36,
+    "likes": 1932,
+    "bookmarks": 546,
+    "quotes": 35,
+    "created_at": "Sat Mar 14 16:32:22 +0000 2026",
+    "created_timestamp": 1773505942,
+    "possibly_sensitive": false,
+    "views": 242186,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2032855070417756160",
+          "url": "https://pbs.twimg.com/media/HDYm6oAaIAAmEW3.jpg?name=orig",
+          "width": 1296,
+          "height": 258
+        },
+        {
+          "type": "photo",
+          "id": "2032856720758984704",
+          "url": "https://pbs.twimg.com/media/HDYoasAa0AAZVyl.png?name=orig",
+          "width": 598,
+          "height": 440
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2032855070417756160",
+          "url": "https://pbs.twimg.com/media/HDYm6oAaIAAmEW3.jpg?name=orig",
+          "width": 1296,
+          "height": 258
+        },
+        {
+          "type": "photo",
+          "id": "2032856720758984704",
+          "url": "https://pbs.twimg.com/media/HDYoasAa0AAZVyl.png?name=orig",
+          "width": 598,
+          "height": 440
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2032857378396450842/HDYm6oAaIAAmEW3/HDYoasAa0AAZVyl",
+          "webp": "https://mosaic.fxtwitter.com/webp/2032857378396450842/HDYm6oAaIAAmEW3/HDYoasAa0AAZVyl"
+        }
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2032879243756216665"
+}

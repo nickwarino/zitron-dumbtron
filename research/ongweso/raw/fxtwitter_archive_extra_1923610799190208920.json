@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TaylorLorenz/status/1923584041258975431",
+    "id": "1923584041258975431",
+    "text": "Politico hit piece on @ZohranKMamdani claims that supporting Israel is an “American value.” Absolutely the fuck not. Israel has zero “right to exist” and neither does the U.S. for that matter",
+    "raw_text": {
+      "text": "Politico hit piece on @ZohranKMamdani claims that supporting Israel is an “American value.” Absolutely the fuck not. Israel has zero “right to exist” and neither does the U.S. for that matter https://t.co/RzM6gxRzTF",
+      "display_text_range": [
+        0,
+        191
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            22,
+            37
+          ],
+          "original": "ZohranKMamdani",
+          "id": "266980765"
+        },
+        {
+          "type": "media",
+          "indices": [
+            192,
+            215
+          ],
+          "id": "1923584037022507008",
+          "display": "pic.x.com/RzM6gxRzTF",
+          "original": "https://t.co/RzM6gxRzTF",
+          "replacement": "https://x.com/TaylorLorenz/status/1923584041258975431/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "TaylorLorenz",
+      "url": "https://x.com/TaylorLorenz",
+      "id": "208725869",
+      "followers": 358733,
+      "following": 12991,
+      "likes": 666265,
+      "media_count": 1800,
+      "name": "Taylor Lorenz",
+      "description": "Technology journalist and content creator. Subscribe to my newsletter @usermagazine. FREE SPEECH ENTHUSIAST 📢",
+      "raw_description": {
+        "text": "Technology journalist and content creator. Subscribe to my newsletter @usermagazine. FREE SPEECH ENTHUSIAST 📢",
+        "facets": []
+      },
+      "location": "Los Angeles, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/208725869/1734632738",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1653562547147243522/omMhX57a_200x200.jpg",
+      "joined": "Wed Oct 27 20:40:40 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "http://usermag.co",
+        "display_url": "usermag.co"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 10,
+    "retweets": 970,
+    "likes": 11290,
+    "bookmarks": 350,
+    "quotes": 107,
+    "created_at": "Sat May 17 03:39:08 +0000 2025",
+    "created_timestamp": 1747453148,
+    "possibly_sensitive": false,
+    "views": 400209,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1923584037022507008",
+          "url": "https://pbs.twimg.com/media/GrHxfXZWoAAW5zb.jpg?name=orig",
+          "width": 1178,
+          "height": 275,
+          "altText": "Supporting Israel’s right to exist is a fundamental American value"
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1923584037022507008",
+          "url": "https://pbs.twimg.com/media/GrHxfXZWoAAW5zb.jpg?name=orig",
+          "width": 1178,
+          "height": 275,
+          "altText": "Supporting Israel’s right to exist is a fundamental American value"
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1923610799190208920"
+}

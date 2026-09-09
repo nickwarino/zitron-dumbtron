@@ -1,0 +1,160 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2023074117583597795",
+    "id": "2023074117583597795",
+    "text": "nice",
+    "raw_text": {
+      "text": "nice",
+      "display_text_range": [
+        0,
+        4
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 8,
+    "retweets": 62,
+    "likes": 1605,
+    "bookmarks": 38,
+    "quotes": 0,
+    "created_at": "Sun Feb 15 16:37:11 +0000 2026",
+    "created_timestamp": 1771173431,
+    "views": 79630,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/clashreport/status/2023035781837676582",
+      "id": "2023035781837676582",
+      "text": "A Brooklyn drone manufacturer that supplies Israel was forced out of the city-owned Brooklyn Navy Yard six weeks after Mayor Zohran Mamdani took office.\n\nThe Brooklyn Navy Yard Development Corp., whose board is appointed by the Mayor, declined to renew Easy Aerial’s lease.\n\nSource: New York Post",
+      "raw_text": {
+        "text": "A Brooklyn drone manufacturer that supplies Israel was forced out of the city-owned Brooklyn Navy Yard six weeks after Mayor Zohran Mamdani took office.\n\nThe Brooklyn Navy Yard Development Corp., whose board is appointed by the Mayor, declined to renew Easy Aerial’s lease.\n\nSource: New York Post",
+        "display_text_range": [
+          0,
+          296
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              274,
+              297
+            ],
+            "id": "2023035715307601920",
+            "display": "pic.x.com/dd03t6taea",
+            "original": "https://t.co/dd03t6taea",
+            "replacement": "https://x.com/clashreport/status/2023035781837676582/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "clashreport",
+        "url": "https://x.com/clashreport",
+        "id": "3247652319",
+        "followers": 885329,
+        "following": 1,
+        "likes": 2072,
+        "media_count": 67130,
+        "name": "Clash Report",
+        "description": "Breaking news, reports, and opinions from ongoing clashes of the world.",
+        "raw_description": {
+          "text": "Breaking news, reports, and opinions from ongoing clashes of the world.",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3247652319/1710871366",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1942576646457868288/gOMYVVRf_200x200.jpg",
+        "joined": "Tue May 12 11:23:40 +0000 2015",
+        "protected": false,
+        "website": {
+          "url": "https://clashreport.com/",
+          "display_url": "clashreport.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 219,
+      "retweets": 1079,
+      "likes": 17558,
+      "bookmarks": 701,
+      "quotes": 193,
+      "created_at": "Sun Feb 15 14:04:51 +0000 2026",
+      "created_timestamp": 1771164291,
+      "possibly_sensitive": false,
+      "views": 1585292,
+      "is_note_tweet": true,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2023035715307601920",
+            "url": "https://pbs.twimg.com/media/HBNEQ7rWgAA-vwy.jpg?name=orig",
+            "width": 1200,
+            "height": 1200
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2023035715307601920",
+            "url": "https://pbs.twimg.com/media/HBNEQ7rWgAA-vwy.jpg?name=orig",
+            "width": 1200,
+            "height": 1200
+          }
+        ]
+      },
+      "source": "Twitter Web App",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2023074117583597795"
+}

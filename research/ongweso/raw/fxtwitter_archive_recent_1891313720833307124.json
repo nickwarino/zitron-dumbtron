@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/BedoyaUSA/status/1891303303457161407",
+    "id": "1891303303457161407",
+    "text": "1/ Dear everyone who just went to the grocery store and saw this, \n\nThere’s a person in the government who could flick his pen and start an investigation into what the hell is going on with eggs. His name is Andrew Ferguson. He’s the new head of the @FTC. Has he done it? No",
+    "raw_text": {
+      "text": "1/ Dear everyone who just went to the grocery store and saw this, \n\nThere’s a person in the government who could flick his pen and start an investigation into what the hell is going on with eggs. His name is Andrew Ferguson. He’s the new head of the @FTC. Has he done it? No https://t.co/oGrqEyybM6",
+      "display_text_range": [
+        0,
+        274
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            250,
+            254
+          ],
+          "original": "FTC",
+          "id": "187993109"
+        },
+        {
+          "type": "media",
+          "indices": [
+            275,
+            298
+          ],
+          "id": "1891302582284341248",
+          "display": "pic.x.com/oGrqEyybM6",
+          "original": "https://t.co/oGrqEyybM6",
+          "replacement": "https://x.com/BedoyaFTC/status/1891303303457161407/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "BedoyaUSA",
+      "url": "https://x.com/BedoyaUSA",
+      "id": "1527667673668239364",
+      "followers": 16911,
+      "following": 1421,
+      "likes": 1489,
+      "media_count": 478,
+      "name": "Alvaro Bedoya",
+      "description": "For the little guy. Former FTC commissioner. Sr. Advisor @econliberties. Co-host @thefairfightpod.",
+      "raw_description": {
+        "text": "For the little guy. Former FTC commissioner. Sr. Advisor @econliberties. Co-host @thefairfightpod.",
+        "facets": []
+      },
+      "location": "Rockville, MD",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1527667673668239364/1749652317",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2048040268256235520/7bU29_9E_200x200.jpg",
+      "joined": "Fri May 20 15:09:43 +0000 2022",
+      "protected": false,
+      "website": {
+        "url": "https://newrepublic.com/article/201171/alvaro-bedoya-ftc-became-populist",
+        "display_url": "newrepublic.com/article/201171…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 641,
+    "retweets": 218,
+    "likes": 814,
+    "bookmarks": 136,
+    "quotes": 98,
+    "created_at": "Mon Feb 17 01:47:00 +0000 2025",
+    "created_timestamp": 1739756820,
+    "possibly_sensitive": false,
+    "views": 928662,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1891302582284341248",
+          "url": "https://pbs.twimg.com/media/Gj9BrZPWUAAxWVE.jpg?name=orig",
+          "width": 1200,
+          "height": 1600
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1891302582284341248",
+          "url": "https://pbs.twimg.com/media/Gj9BrZPWUAAxWVE.jpg?name=orig",
+          "width": 1200,
+          "height": 1600
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1891313720833307124"
+}

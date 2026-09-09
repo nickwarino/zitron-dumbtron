@@ -1,0 +1,83 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/macgreb/status/2093410471487385867",
+    "id": "2093410471487385867",
+    "text": "@bigblackjacobin @insolventXBT you, I don't like the fact that you are dabbling in pro-AI",
+    "raw_text": {
+      "text": "@bigblackjacobin @insolventXBT you, I don't like the fact that you are dabbling in pro-AI",
+      "display_text_range": [
+        31,
+        89
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            16
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            17,
+            30
+          ],
+          "original": "insolventXBT",
+          "id": "985335516789850112"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "macgreb",
+      "url": "https://x.com/macgreb",
+      "id": "1847020770557677571",
+      "followers": 543,
+      "following": 1159,
+      "likes": 162809,
+      "media_count": 90,
+      "name": "macgreb",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1847020947301109760/BlQkE_1K_200x200.jpg",
+      "joined": "Thu Oct 17 21:04:11 +0000 2024",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 0,
+    "likes": 0,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Fri Aug 28 18:48:44 +0000 2026",
+    "created_timestamp": 1787942924,
+    "views": 386,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "2093410150778327135",
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2093410471487385867"
+}

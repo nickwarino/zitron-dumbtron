@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/realJaredGilman/status/1791915423409250482",
+    "id": "1791915423409250482",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/iGZ9MGsLnr",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1791915420582359040",
+          "display": "pic.x.com/iGZ9MGsLnr",
+          "original": "https://t.co/iGZ9MGsLnr",
+          "replacement": "https://x.com/realJaredGilman/status/1791915423409250482/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "realJaredGilman",
+      "url": "https://x.com/realJaredGilman",
+      "id": "877252304596086784",
+      "followers": 43223,
+      "following": 1642,
+      "likes": 269242,
+      "media_count": 7855,
+      "name": "Jared Gilman",
+      "description": "Actor, SAG-AFTRA. maybe u saw me in moonrise kingdom, paterson, it takes three, etc. you’ll soon see me in The Falls!! Cameo: https://v.cameo.com/e/9SpWAUtWTLb",
+      "raw_description": {
+        "text": "Actor, SAG-AFTRA. maybe u saw me in moonrise kingdom, paterson, it takes three, etc. you’ll soon see me in The Falls!! Cameo: https://t.co/b0ZJz3N0dy",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              126,
+              149
+            ],
+            "original": "https://t.co/b0ZJz3N0dy",
+            "replacement": "https://v.cameo.com/e/9SpWAUtWTLb",
+            "display": "v.cameo.com/e/9SpWAUtWTLb"
+          }
+        ]
+      },
+      "location": "Add my location",
+      "banner_url": "https://pbs.twimg.com/profile_banners/877252304596086784/1757882687",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1719782810943193089/9iwR1VkP_200x200.jpg",
+      "joined": "Tue Jun 20 19:50:22 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://www.imdb.com/name/nm4442068/?ref_=ext_shr_lnk",
+        "display_url": "imdb.com/name/nm4442068…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 8,
+    "retweets": 191,
+    "likes": 2594,
+    "bookmarks": 75,
+    "quotes": 9,
+    "created_at": "Sat May 18 19:35:03 +0000 2024",
+    "created_timestamp": 1716060903,
+    "possibly_sensitive": false,
+    "views": 188418,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1791915420582359040",
+          "url": "https://pbs.twimg.com/media/GN4plL9bMAAH4ZM.jpg?name=orig",
+          "width": 1283,
+          "height": 671
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1791915420582359040",
+          "url": "https://pbs.twimg.com/media/GN4plL9bMAAH4ZM.jpg?name=orig",
+          "width": 1283,
+          "height": 671
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1792382707328233890"
+}

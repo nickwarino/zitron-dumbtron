@@ -1,0 +1,93 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ChrisBurkeShay/status/1934610445169471586",
+    "id": "1934610445169471586",
+    "text": "Do you need a palate cleanser after reading that NYT editorial? Then read this: https://www.thenation.com/article/politics/when-socialists-govern/ It's our first piece on Zohran Mamdani from 2022, and it reveals is a practical politician—one focused on a type of constituent services that builds power for the long run.",
+    "raw_text": {
+      "text": "Do you need a palate cleanser after reading that NYT editorial? Then read this: https://t.co/utywqBVSJU It's our first piece on Zohran Mamdani from 2022, and it reveals is a practical politician—one focused on a type of constituent services that builds power for the long run.",
+      "display_text_range": [
+        0,
+        276
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            80,
+            103
+          ],
+          "original": "https://t.co/utywqBVSJU",
+          "replacement": "https://www.thenation.com/article/politics/when-socialists-govern/",
+          "display": "thenation.com/article/politi…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ChrisBurkeShay",
+      "url": "https://x.com/ChrisBurkeShay",
+      "id": "75726609",
+      "followers": 6894,
+      "following": 4255,
+      "likes": 69974,
+      "media_count": 540,
+      "name": "Christopher Shay",
+      "description": "Deputy editor @thenation. Formerly @worldpolicy, @ajam.",
+      "raw_description": {
+        "text": "Deputy editor @thenation. Formerly @worldpolicy, @ajam.",
+        "facets": []
+      },
+      "location": "New York",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1276503667546501126/ZQK7Fwhb_200x200.jpg",
+      "joined": "Sun Sep 20 05:21:18 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 182,
+    "likes": 1034,
+    "bookmarks": 124,
+    "quotes": 2,
+    "created_at": "Mon Jun 16 13:54:08 +0000 2025",
+    "created_timestamp": 1750082048,
+    "possibly_sensitive": false,
+    "views": 48854,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.thenation.com/article/politics/when-socialists-govern/",
+      "title": "When Socialists Govern",
+      "description": "New York State Assemblymember Zohran Mamdani is building power in Queens.",
+      "domain": "www.thenation.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096016417556414468/csMQUALQ?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1934677423871627491"
+}

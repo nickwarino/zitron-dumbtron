@@ -1,0 +1,124 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ddayen/status/1801598664281829555",
+    "id": "1801598664281829555",
+    "text": "Finally, we talked to @linakhanFTC about trends in pricing, the technologies that enable such tactics, and how government can play a role in protecting the public. This explanation of the monopoly extraction cycle is a good corrective to critics:\nhttps://prospect.org/economy/2024-06-14-lina-khan-extraction-exterminator/",
+    "raw_text": {
+      "text": "Finally, we talked to @linakhanFTC about trends in pricing, the technologies that enable such tactics, and how government can play a role in protecting the public. This explanation of the monopoly extraction cycle is a good corrective to critics:\nhttps://t.co/fbnqTUntVZ https://t.co/fSAPo8mXnV",
+      "display_text_range": [
+        0,
+        270
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            247,
+            270
+          ],
+          "original": "https://t.co/fbnqTUntVZ",
+          "replacement": "https://prospect.org/economy/2024-06-14-lina-khan-extraction-exterminator/",
+          "display": "prospect.org/economy/2024-0…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            271,
+            294
+          ],
+          "id": "1801598614415757312",
+          "display": "pic.x.com/fSAPo8mXnV",
+          "original": "https://t.co/fSAPo8mXnV",
+          "replacement": "https://x.com/ddayen/status/1801598664281829555/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ddayen",
+      "url": "https://x.com/ddayen",
+      "id": "7864222",
+      "followers": 94392,
+      "following": 1141,
+      "likes": 6326,
+      "media_count": 7647,
+      "name": "David Dayen",
+      "description": "Executive editor, @TheProspect. Author, Chain of Title and Monopolized. Organized Money podcast, http://organizedmoney.fm. Tips/pitches: ddayen at prospect dot org.",
+      "raw_description": {
+        "text": "Executive editor, @TheProspect. Author, Chain of Title and Monopolized. Organized Money podcast, https://t.co/7n78H1Tykt. Tips/pitches: ddayen at prospect dot org.",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              97,
+              120
+            ],
+            "original": "https://t.co/7n78H1Tykt",
+            "replacement": "http://organizedmoney.fm",
+            "display": "organizedmoney.fm"
+          }
+        ]
+      },
+      "location": "Los Angeles",
+      "banner_url": "https://pbs.twimg.com/profile_banners/7864222/1673189319",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1846035257297883136/Jeguuhy0_200x200.jpg",
+      "joined": "Wed Aug 01 01:02:40 +0000 2007",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 44,
+    "likes": 110,
+    "bookmarks": 19,
+    "quotes": 2,
+    "created_at": "Fri Jun 14 12:52:48 +0000 2024",
+    "created_timestamp": 1718369568,
+    "possibly_sensitive": false,
+    "views": 27998,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1801598614415757312",
+          "url": "https://pbs.twimg.com/media/GQCQZQAWUAAiuYA.jpg?name=orig",
+          "width": 1460,
+          "height": 672
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1801598614415757312",
+          "url": "https://pbs.twimg.com/media/GQCQZQAWUAAiuYA.jpg?name=orig",
+          "width": 1460,
+          "height": 672
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1801625904621170705"
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/NicolasDVillar1/status/1910516540815913462",
+    "id": "1910516540815913462",
+    "text": "What did I say",
+    "raw_text": {
+      "text": "What did I say https://t.co/QAmb2KNSjq",
+      "display_text_range": [
+        0,
+        14
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            15,
+            38
+          ],
+          "id": "1910516536856453120",
+          "display": "pic.x.com/QAmb2KNSjq",
+          "original": "https://t.co/QAmb2KNSjq",
+          "replacement": "https://x.com/NicolasDVillar1/status/1910516540815913462/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "NicolasDVillar1",
+      "url": "https://x.com/NicolasDVillar1",
+      "id": "1227684155493928960",
+      "followers": 3537,
+      "following": 1766,
+      "likes": 295261,
+      "media_count": 3023,
+      "name": "Nicolas D Villarreal",
+      "description": "Writer, analyst, econ & political theory.",
+      "raw_description": {
+        "text": "Writer, analyst, econ & political theory.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1227684155493928960/1581541608",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1675293838112354305/b2_PShF7_200x200.jpg",
+      "joined": "Wed Feb 12 20:01:37 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "http://nicolasdvillarreal.substack.com",
+        "display_url": "nicolasdvillarreal.substack.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 10,
+    "retweets": 48,
+    "likes": 271,
+    "bookmarks": 197,
+    "quotes": 1,
+    "created_at": "Fri Apr 11 02:13:33 +0000 2025",
+    "created_timestamp": 1744337613,
+    "possibly_sensitive": false,
+    "views": 22305,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1910516536856453120",
+          "url": "https://pbs.twimg.com/media/GoOEqvzWoAAvb4i.jpg?name=orig",
+          "width": 1080,
+          "height": 1976
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1910516536856453120",
+          "url": "https://pbs.twimg.com/media/GoOEqvzWoAAvb4i.jpg?name=orig",
+          "width": 1080,
+          "height": 1976
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1911173117466063192"
+}

@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/daithaigilbert/status/2016216023419035732",
+    "id": "2016216023419035732",
+    "text": "SCOOP\n\nMeta has started blocking links to ICE List on Facebook, Instagram and Threads\n\nhttps://www.wired.com/story/meta-is-blocking-links-to-ice-list-on-facebook-instagram-and-threads/",
+    "raw_text": {
+      "text": "SCOOP\n\nMeta has started blocking links to ICE List on Facebook, Instagram and Threads\n\nhttps://t.co/fTYZGPuNre",
+      "display_text_range": [
+        0,
+        110
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            87,
+            110
+          ],
+          "original": "https://t.co/fTYZGPuNre",
+          "replacement": "https://www.wired.com/story/meta-is-blocking-links-to-ice-list-on-facebook-instagram-and-threads/",
+          "display": "wired.com/story/meta-is-…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "daithaigilbert",
+      "url": "https://x.com/daithaigilbert",
+      "id": "21331804",
+      "followers": 29870,
+      "following": 3733,
+      "likes": 4102,
+      "media_count": 3493,
+      "name": "David Gilbert",
+      "description": "Reporter @WIRED covering disinformation, online extremism, and election hucksters. Got a tip? DMs open. Signal: @DavidGilbert.01",
+      "raw_description": {
+        "text": "Reporter @WIRED covering disinformation, online extremism, and election hucksters. Got a tip? DMs open. Signal: @DavidGilbert.01",
+        "facets": []
+      },
+      "location": "Ireland",
+      "banner_url": "https://pbs.twimg.com/profile_banners/21331804/1348780574",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1791416966084722688/gf3TRtrE_200x200.jpg",
+      "joined": "Thu Feb 19 19:48:16 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://www.wired.com",
+        "display_url": "wired.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 213,
+    "retweets": 3265,
+    "likes": 7357,
+    "bookmarks": 943,
+    "quotes": 235,
+    "created_at": "Tue Jan 27 18:25:34 +0000 2026",
+    "created_timestamp": 1769538334,
+    "possibly_sensitive": false,
+    "views": 1166333,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for Android",
+    "card": {
+      "url": "https://www.wired.com/story/meta-is-blocking-links-to-ice-list-on-facebook-instagram-and-threads/",
+      "title": "Meta Is Blocking Links to ICE List on Facebook, Instagram, and Threads",
+      "description": "Users of Meta’s social platforms can no longer share links to ICE List, a website listing what it claims are the names of thousands of DHS employees.",
+      "domain": "www.wired.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095375181858455559/GYFk2o_M?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2016253353915740490"
+}

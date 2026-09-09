@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bobgoochman/status/1911497292168700346",
+    "id": "1911497292168700346",
+    "text": "explaining to strangers I just met how you make your money back with an AMC A-List subscription by just seeing two movies a month",
+    "raw_text": {
+      "text": "explaining to strangers I just met how you make your money back with an AMC A-List subscription by just seeing two movies a month https://t.co/Dajwf3wXGW",
+      "display_text_range": [
+        0,
+        129
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            130,
+            153
+          ],
+          "id": "1911497288284790785",
+          "display": "pic.x.com/Dajwf3wXGW",
+          "original": "https://t.co/Dajwf3wXGW",
+          "replacement": "https://x.com/bobgoochman/status/1911497292168700346/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bobgoochman",
+      "url": "https://x.com/bobgoochman",
+      "id": "31575431",
+      "followers": 12157,
+      "following": 897,
+      "likes": 34824,
+      "media_count": 6467,
+      "name": "The Goochyssey",
+      "description": "| @ProjBigScreen | @thedozentrivia | #WhoDey | IG: bobby.docx | Tok: @thecowbob",
+      "raw_description": {
+        "text": "| @ProjBigScreen | @thedozentrivia | #WhoDey | IG: bobby.docx | Tok: @thecowbob",
+        "facets": []
+      },
+      "location": "nyc/kentucky",
+      "banner_url": "https://pbs.twimg.com/profile_banners/31575431/1747659673",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2027041567274414081/t6chMeKc_200x200.jpg",
+      "joined": "Thu Apr 16 00:32:29 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://letterboxd.com/bobgoochman/",
+        "display_url": "letterboxd.com/bobgoochman/"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 31,
+    "retweets": 732,
+    "likes": 7423,
+    "bookmarks": 527,
+    "quotes": 67,
+    "created_at": "Sun Apr 13 19:10:43 +0000 2025",
+    "created_timestamp": 1744571443,
+    "possibly_sensitive": false,
+    "views": 317182,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1911497288284790785",
+          "url": "https://pbs.twimg.com/media/GocAp_lWYAEufUA.jpg?name=orig",
+          "width": 1080,
+          "height": 595
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1911497288284790785",
+          "url": "https://pbs.twimg.com/media/GocAp_lWYAEufUA.jpg?name=orig",
+          "width": 1080,
+          "height": 595
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1911935848955666622"
+}

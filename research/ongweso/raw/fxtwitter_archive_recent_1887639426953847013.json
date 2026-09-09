@@ -1,0 +1,84 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Bob_Janke/status/1887327673548234823",
+    "id": "1887327673548234823",
+    "text": "Think they'll get rid of the IRS before April or should I file",
+    "raw_text": {
+      "text": "Think they'll get rid of the IRS before April or should I file",
+      "display_text_range": [
+        0,
+        62
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "Bob_Janke",
+      "url": "https://x.com/Bob_Janke",
+      "id": "221919949",
+      "followers": 44986,
+      "following": 8220,
+      "likes": 378006,
+      "media_count": 11799,
+      "name": "Bö Jänke: Hönkÿ",
+      "description": "Fancy Pants\n\n raconteur \n\nI write this for fun \nhttp://deceiverjr.blogspot.com  \n\nI know who DB Cooper is",
+      "raw_description": {
+        "text": "Fancy Pants\n\n raconteur \n\nI write this for fun \nhttps://t.co/heH4IlIEWZ  \n\nI know who DB Cooper is",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              48,
+              71
+            ],
+            "original": "https://t.co/heH4IlIEWZ",
+            "replacement": "http://deceiverjr.blogspot.com",
+            "display": "deceiverjr.blogspot.com"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/221919949/1776370797",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1874463387083554816/gy9UsNUk_200x200.jpg",
+      "joined": "Thu Dec 02 00:03:16 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://x.com/search?q=from%3A%40bob_janke%28Exclude%3Areplies%29&s=09",
+        "display_url": "x.com/search?q=from%…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 370,
+    "retweets": 3984,
+    "likes": 56642,
+    "bookmarks": 766,
+    "quotes": 187,
+    "created_at": "Thu Feb 06 02:29:16 +0000 2025",
+    "created_timestamp": 1738808956,
+    "views": 1483986,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for Android",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1887639426953847013"
+}

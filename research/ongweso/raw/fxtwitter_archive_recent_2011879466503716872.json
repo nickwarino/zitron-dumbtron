@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/lakeeater/status/2011810909040103797",
+    "id": "2011810909040103797",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/inA95Q8hj3",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2011810893533728768",
+          "display": "pic.x.com/inA95Q8hj3",
+          "original": "https://t.co/inA95Q8hj3",
+          "replacement": "https://x.com/lakeeater/status/2011810909040103797/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "lakeeater",
+      "url": "https://x.com/lakeeater",
+      "id": "1166178275347111936",
+      "followers": 15670,
+      "following": 5109,
+      "likes": 208148,
+      "media_count": 6155,
+      "name": "Lake Eater",
+      "description": "\"master of equivocation\"\n\"vibes based foolishness\"\n\"trying to categorize smoke and vapors\"\nunemployed allergist",
+      "raw_description": {
+        "text": "\"master of equivocation\"\n\"vibes based foolishness\"\n\"trying to categorize smoke and vapors\"\nunemployed allergist",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1166178275347111936/1674418500",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1878637083259985920/etQbu2RE_200x200.jpg",
+      "joined": "Tue Aug 27 02:39:13 +0000 2019",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 8,
+    "retweets": 77,
+    "likes": 1017,
+    "bookmarks": 235,
+    "quotes": 4,
+    "created_at": "Thu Jan 15 14:41:13 +0000 2026",
+    "created_timestamp": 1768488073,
+    "possibly_sensitive": false,
+    "views": 48340,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2011810893533728768",
+          "url": "https://pbs.twimg.com/media/G-tjWUBW0AAmCvr.jpg?name=orig",
+          "width": 1484,
+          "height": 1920
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2011810893533728768",
+          "url": "https://pbs.twimg.com/media/G-tjWUBW0AAmCvr.jpg?name=orig",
+          "width": 1484,
+          "height": 1920
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2011879466503716872"
+}

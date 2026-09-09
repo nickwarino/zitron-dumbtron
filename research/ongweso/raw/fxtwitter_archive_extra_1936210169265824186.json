@@ -1,0 +1,225 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ZohranKMamdani/status/1936205751673831877",
+    "id": "1936205751673831877",
+    "text": "Good evening from Inwood Hill Park, the very top of Manhattan. \n\nFor the first time in a long time, I’m wearing my sneakers because tonight we’re walking the whole island.\n\nSee you in the streets.",
+    "raw_text": {
+      "text": "Good evening from Inwood Hill Park, the very top of Manhattan. \n\nFor the first time in a long time, I’m wearing my sneakers because tonight we’re walking the whole island.\n\nSee you in the streets. https://t.co/Dmnelze4c4",
+      "display_text_range": [
+        0,
+        196
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            197,
+            220
+          ],
+          "id": "1936205686934745088",
+          "display": "pic.x.com/Dmnelze4c4",
+          "original": "https://t.co/Dmnelze4c4",
+          "replacement": "https://x.com/ZohranKMamdani/status/1936205751673831877/video/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ZohranKMamdani",
+      "url": "https://x.com/ZohranKMamdani",
+      "id": "266980765",
+      "followers": 1291363,
+      "following": 1001,
+      "likes": 47582,
+      "media_count": 3631,
+      "name": "Zohran Kwame Mamdani",
+      "description": "Mayor of New York City",
+      "raw_description": {
+        "text": "Mayor of New York City",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/266980765/1762364581",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1986127121501032448/oefzvYhS_200x200.jpg",
+      "joined": "Wed Mar 16 03:57:57 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 259,
+    "retweets": 1099,
+    "likes": 20783,
+    "bookmarks": 433,
+    "quotes": 285,
+    "created_at": "Fri Jun 20 23:33:18 +0000 2025",
+    "created_timestamp": 1750462398,
+    "possibly_sensitive": false,
+    "views": 2421100,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "id": "1936205686934745088",
+          "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/1080x1920/a4dcXAxF1WfJmemW.mp4?tag=21",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/1936205686934745088/img/exFSAM6y2yfkNcHr.jpg",
+          "duration": 11.98,
+          "width": 1080,
+          "height": 1920,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/pl/lwj1q9ZWMM1yZHzu.m3u8?tag=21&v=b62",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/320x568/WlQ2YdK0MArYc3UV.mp4?tag=21",
+              "bitrate": 632000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/480x852/vEOx2OjZKoEEjHdt.mp4?tag=21",
+              "bitrate": 950000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/720x1280/2UarVPbLXThyKbIN.mp4?tag=21",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/1080x1920/a4dcXAxF1WfJmemW.mp4?tag=21",
+              "bitrate": 10368000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/pl/lwj1q9ZWMM1yZHzu.m3u8?tag=21&v=b62",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/320x568/WlQ2YdK0MArYc3UV.mp4?tag=21",
+              "bitrate": 632000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/480x852/vEOx2OjZKoEEjHdt.mp4?tag=21",
+              "bitrate": 950000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/720x1280/2UarVPbLXThyKbIN.mp4?tag=21",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/1080x1920/a4dcXAxF1WfJmemW.mp4?tag=21",
+              "bitrate": 10368000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "1936205686934745088",
+          "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/1080x1920/a4dcXAxF1WfJmemW.mp4?tag=21",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/1936205686934745088/img/exFSAM6y2yfkNcHr.jpg",
+          "duration": 11.98,
+          "width": 1080,
+          "height": 1920,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/pl/lwj1q9ZWMM1yZHzu.m3u8?tag=21&v=b62",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/320x568/WlQ2YdK0MArYc3UV.mp4?tag=21",
+              "bitrate": 632000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/480x852/vEOx2OjZKoEEjHdt.mp4?tag=21",
+              "bitrate": 950000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/720x1280/2UarVPbLXThyKbIN.mp4?tag=21",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/1080x1920/a4dcXAxF1WfJmemW.mp4?tag=21",
+              "bitrate": 10368000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/pl/lwj1q9ZWMM1yZHzu.m3u8?tag=21&v=b62",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/320x568/WlQ2YdK0MArYc3UV.mp4?tag=21",
+              "bitrate": 632000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/480x852/vEOx2OjZKoEEjHdt.mp4?tag=21",
+              "bitrate": 950000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/720x1280/2UarVPbLXThyKbIN.mp4?tag=21",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/amplify_video/1936205686934745088/vid/avc1/1080x1920/a4dcXAxF1WfJmemW.mp4?tag=21",
+              "bitrate": 10368000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1936210169265824186"
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/JapaneseProShop/status/1794813253043826767",
+    "id": "1794813253043826767",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/pUQgEysqvh",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1794809502757236736",
+          "display": "pic.x.com/pUQgEysqvh",
+          "original": "https://t.co/pUQgEysqvh",
+          "replacement": "https://x.com/JapaneseProShop/status/1794813253043826767/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "JapaneseProShop",
+      "url": "https://x.com/JapaneseProShop",
+      "id": "1713636894712483840",
+      "followers": 2856,
+      "following": 77,
+      "likes": 604,
+      "media_count": 310,
+      "name": "JapaneseProShop",
+      "description": "Welcome to the JapaneseProShop!\nNew wares daily! Ran by an editor/artist who is the curator..\nPlease stay awhile and enjoy your stay!\nYouTube channel 📌👇",
+      "raw_description": {
+        "text": "Welcome to the JapaneseProShop!\nNew wares daily! Ran by an editor/artist who is the curator..\nPlease stay awhile and enjoy your stay!\nYouTube channel 📌👇",
+        "facets": []
+      },
+      "location": "Tokyo, Japan",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1713636894712483840/1777576727",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1778633140359106560/2oZX0gUc_200x200.jpg",
+      "joined": "Sun Oct 15 19:24:14 +0000 2023",
+      "protected": false,
+      "website": {
+        "url": "https://www.youtube.com/@JapaneseProShop",
+        "display_url": "youtube.com/@JapaneseProSh…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 121,
+    "retweets": 3379,
+    "likes": 40080,
+    "bookmarks": 2286,
+    "quotes": 238,
+    "created_at": "Sun May 26 19:30:00 +0000 2024",
+    "created_timestamp": 1716751800,
+    "possibly_sensitive": false,
+    "views": 1926554,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1794809502757236736",
+          "url": "https://pbs.twimg.com/media/GOhxu8NXMAAnHKG.jpg?name=orig",
+          "width": 826,
+          "height": 993
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1794809502757236736",
+          "url": "https://pbs.twimg.com/media/GOhxu8NXMAAnHKG.jpg?name=orig",
+          "width": 826,
+          "height": 993
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1795520393870250023"
+}

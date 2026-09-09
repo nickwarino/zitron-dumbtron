@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/evgenymorozov/status/1801949442637021559",
+    "id": "1801949442637021559",
+    "text": "In 2014, a chance visit to a Parisian bookstore led me to the most fascinating character you've never heard of. A decade later - after hundreds of interviews, dozens of archival visits, and a PhD - I'm finally telling his story. My podcast is finally out! https://www.sense-of-rebellion.com/",
+    "raw_text": {
+      "text": "In 2014, a chance visit to a Parisian bookstore led me to the most fascinating character you've never heard of. A decade later - after hundreds of interviews, dozens of archival visits, and a PhD - I'm finally telling his story. My podcast is finally out! https://t.co/My8zfklnaX",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            256,
+            279
+          ],
+          "original": "https://t.co/My8zfklnaX",
+          "replacement": "https://www.sense-of-rebellion.com/",
+          "display": "sense-of-rebellion.com"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "evgenymorozov",
+      "url": "https://x.com/evgenymorozov",
+      "id": "30331417",
+      "followers": 86090,
+      "following": 8051,
+      "likes": 598,
+      "media_count": 2247,
+      "name": "Evgeny Morozov",
+      "description": "Founder and publisher @syllabus_tweets; author; A SENSE OF REBELLION podcast coming out in June 2024",
+      "raw_description": {
+        "text": "Founder and publisher @syllabus_tweets; author; A SENSE OF REBELLION podcast coming out in June 2024",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/30331417/1706191034",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1339141856345600000/R2J48kha_200x200.jpg",
+      "joined": "Fri Apr 10 22:39:27 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://sense-of-rebellion.com/",
+        "display_url": "sense-of-rebellion.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 15,
+    "retweets": 121,
+    "likes": 470,
+    "bookmarks": 282,
+    "quotes": 30,
+    "created_at": "Sat Jun 15 12:06:40 +0000 2024",
+    "created_timestamp": 1718453200,
+    "possibly_sensitive": false,
+    "views": 113523,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.sense-of-rebellion.com/",
+      "title": "These mavericks crave responsive tech. And a more humane AI. But are they humane & responsive...",
+      "description": "These mavericks crave responsive tech. And a more humane AI. But are they humane & responsive enough to deliver? A Podcast Series by Evgeny Morozov. Original music by Brian Eno.",
+      "domain": "www.sense-of-rebellion.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096067663176880130/_Of96dJe?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1802860291945812067"
+}

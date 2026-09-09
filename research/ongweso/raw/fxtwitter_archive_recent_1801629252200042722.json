@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/antievictionmap/status/1801388653404688590",
+    "id": "1801388653404688590",
+    "text": "Does your landlord make you use online portals to pay rent or file maintenance requests? Are there cameras or electronic locks and key fobs in your building? We are crowdsourcing information about how landlords are surveilling tenants here! http://tinyurl.com/tech-watch",
+    "raw_text": {
+      "text": "Does your landlord make you use online portals to pay rent or file maintenance requests? Are there cameras or electronic locks and key fobs in your building? We are crowdsourcing information about how landlords are surveilling tenants here! https://t.co/r8SLhk5yR4 https://t.co/5uPe8mOLQR",
+      "display_text_range": [
+        0,
+        264
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            241,
+            264
+          ],
+          "original": "https://t.co/r8SLhk5yR4",
+          "replacement": "http://tinyurl.com/tech-watch",
+          "display": "tinyurl.com/tech-watch"
+        },
+        {
+          "type": "media",
+          "indices": [
+            265,
+            288
+          ],
+          "id": "1801388649143320576",
+          "display": "pic.x.com/5uPe8mOLQR",
+          "original": "https://t.co/5uPe8mOLQR",
+          "replacement": "https://x.com/antievictionmap/status/1801388653404688590/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "antievictionmap",
+      "url": "https://x.com/antievictionmap",
+      "id": "1963519538",
+      "followers": 8812,
+      "following": 4424,
+      "likes": 9342,
+      "media_count": 805,
+      "name": "Anti-Eviction Mapping Project",
+      "description": "Digital cartography and storytelling collective creating maps, tools, and stories against displacement and gentrification. Anticapitalist, antiracist, always",
+      "raw_description": {
+        "text": "Digital cartography and storytelling collective creating maps, tools, and stories against displacement and gentrification. Anticapitalist, antiracist, always",
+        "facets": []
+      },
+      "location": "SF Bay Area, LA, NYC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1963519538/1433982129",
+      "avatar_url": "https://pbs.twimg.com/profile_images/609858964554039296/u2YJ3jBQ_200x200.jpg",
+      "joined": "Tue Oct 15 22:30:02 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://antievictionmap.com/",
+        "display_url": "antievictionmap.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 9,
+    "retweets": 188,
+    "likes": 306,
+    "bookmarks": 93,
+    "quotes": 4,
+    "created_at": "Thu Jun 13 22:58:17 +0000 2024",
+    "created_timestamp": 1718319497,
+    "possibly_sensitive": false,
+    "views": 82145,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1801388649143320576",
+          "url": "https://pbs.twimg.com/media/GP_RbqabwAAvAf0.jpg?name=orig",
+          "width": 1200,
+          "height": 1200,
+          "altText": "Image of building with key fobs, electronic lock, surveillance cameras, and phone app\n"
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1801388649143320576",
+          "url": "https://pbs.twimg.com/media/GP_RbqabwAAvAf0.jpg?name=orig",
+          "width": 1200,
+          "height": 1200,
+          "altText": "Image of building with key fobs, electronic lock, surveillance cameras, and phone app\n"
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1801629252200042722"
+}

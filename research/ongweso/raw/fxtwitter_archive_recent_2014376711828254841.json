@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/KeyJay115/status/2014337678494306385",
+    "id": "2014337678494306385",
+    "text": "I WILL AVENGE YOU 28 YEARS LATER, I WILL SAVE YOU CHAINSAW MAN, I WILL KILL YOU F1: THE MOVIE",
+    "raw_text": {
+      "text": "I WILL AVENGE YOU 28 YEARS LATER, I WILL SAVE YOU CHAINSAW MAN, I WILL KILL YOU F1: THE MOVIE https://t.co/EbsDdTMbQb",
+      "display_text_range": [
+        0,
+        93
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            94,
+            117
+          ],
+          "id": "2014337673884786689",
+          "display": "pic.x.com/EbsDdTMbQb",
+          "original": "https://t.co/EbsDdTMbQb",
+          "replacement": "https://x.com/KeyJay115/status/2014337678494306385/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "KeyJay115",
+      "url": "https://x.com/KeyJay115",
+      "id": "1706798960189247488",
+      "followers": 1445,
+      "following": 325,
+      "likes": 172016,
+      "media_count": 7001,
+      "name": "Jakey",
+      "description": "Informal critic. Bylines: DiscussingFish | they/them | 22 | UK",
+      "raw_description": {
+        "text": "Informal critic. Bylines: DiscussingFish | they/them | 22 | UK",
+        "facets": []
+      },
+      "location": "London, UK",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1706798960189247488/1786055213",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2090814422692360192/q9OjhRdb_200x200.jpg",
+      "joined": "Tue Sep 26 22:32:46 +0000 2023",
+      "protected": false,
+      "website": {
+        "url": "https://linktr.ee/fragilejacob",
+        "display_url": "linktr.ee/fragilejacob"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 28,
+    "retweets": 1444,
+    "likes": 18866,
+    "bookmarks": 768,
+    "quotes": 44,
+    "created_at": "Thu Jan 22 14:01:41 +0000 2026",
+    "created_timestamp": 1769090501,
+    "possibly_sensitive": false,
+    "views": 326914,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2014337673884786689",
+          "url": "https://pbs.twimg.com/media/G_RdcSWW4AELmyy.jpg?name=orig",
+          "width": 632,
+          "height": 316
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2014337673884786689",
+          "url": "https://pbs.twimg.com/media/G_RdcSWW4AELmyy.jpg?name=orig",
+          "width": 632,
+          "height": 316
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2014376711828254841"
+}

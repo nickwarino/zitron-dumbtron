@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/_kxdyn/status/1927971081094123655",
+    "id": "1927971081094123655",
+    "text": "am i just really dumb and not getting it or is this guy just way, way less impressive than everybody seems to think he is",
+    "raw_text": {
+      "text": "am i just really dumb and not getting it or is this guy just way, way less impressive than everybody seems to think he is https://t.co/Tf7QIvddM9",
+      "display_text_range": [
+        0,
+        121
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            122,
+            145
+          ],
+          "id": "1927971076866461696",
+          "display": "pic.x.com/Tf7QIvddM9",
+          "original": "https://t.co/Tf7QIvddM9",
+          "replacement": "https://x.com/_kxdyn/status/1927971081094123655/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "_kxdyn",
+      "url": "https://x.com/_kxdyn",
+      "id": "2482627712",
+      "followers": 4810,
+      "following": 2631,
+      "likes": 289445,
+      "media_count": 3708,
+      "name": "🌿",
+      "description": "geckos, prosecco, art deco ↙️↙️↙️",
+      "raw_description": {
+        "text": "geckos, prosecco, art deco ↙️↙️↙️",
+        "facets": []
+      },
+      "location": "sf / slc",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2482627712/1725732484",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1799318132382941184/NVoMugUD_200x200.jpg",
+      "joined": "Wed May 07 19:08:33 +0000 2014",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 209,
+    "retweets": 120,
+    "likes": 3327,
+    "bookmarks": 290,
+    "quotes": 71,
+    "created_at": "Thu May 29 06:11:40 +0000 2025",
+    "created_timestamp": 1748499100,
+    "possibly_sensitive": false,
+    "views": 304247,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1927971076866461696",
+          "url": "https://pbs.twimg.com/media/GsGHesXaUAAlXR1.jpg?name=orig",
+          "width": 1170,
+          "height": 1098
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1927971076866461696",
+          "url": "https://pbs.twimg.com/media/GsGHesXaUAAlXR1.jpg?name=orig",
+          "width": 1170,
+          "height": 1098
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1928095211676172748"
+}

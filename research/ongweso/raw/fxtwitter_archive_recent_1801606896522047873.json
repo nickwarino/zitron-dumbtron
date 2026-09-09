@@ -1,0 +1,109 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DCPowerAndLight/status/1800215134968909978",
+    "id": "1800215134968909978",
+    "text": "\"At the Potomac River Where the National Capital and the Shadow Capital, Analog and Digital, Coal and Servers, Meet\" #energy #abundance #AI \n\nLink: https://hackernoon.com/at-the-potomac-where-dc-the-analog-political-national-capital-and-vc-the-digital-capital-meet",
+    "raw_text": {
+      "text": "\"At the Potomac River Where the National Capital and the Shadow Capital, Analog and Digital, Coal and Servers, Meet\" #energy #abundance #AI \n\nLink: https://t.co/5h2o4av27J",
+      "display_text_range": [
+        0,
+        171
+      ],
+      "facets": [
+        {
+          "type": "hashtag",
+          "indices": [
+            117,
+            124
+          ],
+          "original": "energy"
+        },
+        {
+          "type": "hashtag",
+          "indices": [
+            125,
+            135
+          ],
+          "original": "abundance"
+        },
+        {
+          "type": "hashtag",
+          "indices": [
+            136,
+            139
+          ],
+          "original": "AI"
+        },
+        {
+          "type": "url",
+          "indices": [
+            148,
+            171
+          ],
+          "original": "https://t.co/5h2o4av27J",
+          "replacement": "https://hackernoon.com/at-the-potomac-where-dc-the-analog-political-national-capital-and-vc-the-digital-capital-meet",
+          "display": "hackernoon.com/at-the-potomac…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DCPowerAndLight",
+      "url": "https://x.com/DCPowerAndLight",
+      "id": "1633576486861955073",
+      "followers": 294,
+      "following": 27,
+      "likes": 54,
+      "media_count": 0,
+      "name": "Washington Power & Light",
+      "description": "Promoting public health and world peace through pragmatic energy abundance strategies.",
+      "raw_description": {
+        "text": "Promoting public health and world peace through pragmatic energy abundance strategies.",
+        "facets": []
+      },
+      "location": "Washington, DC, USA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1633576486861955073/1678310829",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1633580136413929476/QWJVXyZN_200x200.jpg",
+      "joined": "Wed Mar 08 21:12:51 +0000 2023",
+      "protected": false,
+      "website": {
+        "url": "https://washingtonpowerandlight.org/",
+        "display_url": "washingtonpowerandlight.org"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 19,
+    "likes": 184,
+    "bookmarks": 20,
+    "quotes": 1,
+    "created_at": "Mon Jun 10 17:15:09 +0000 2024",
+    "created_timestamp": 1718039709,
+    "possibly_sensitive": false,
+    "views": 170893,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1801606896522047873"
+}

@@ -1,0 +1,85 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/anabrandusescu/status/1909265067989745858",
+    "id": "1909265067989745858",
+    "text": "\"Ton-That, who obsessed over race, IQ, and hierarchy, solicited input from eugenicists and right-wing extremists while building Clearview, and from the outset, they discussed deploying the tech against immigrants, people of color, and the political left.\"\nhttps://www.motherjones.com/politics/2025/04/clearview-ai-immigration-ice-fbi-surveillance-facial-recognition-hoan-ton-that-hal-lambert-trump/",
+    "raw_text": {
+      "text": "\"Ton-That, who obsessed over race, IQ, and hierarchy, solicited input from eugenicists and right-wing extremists while building Clearview, and from the outset, they discussed deploying the tech against immigrants, people of color, and the political left.\"\nhttps://t.co/XNJPOduBgM",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            256,
+            279
+          ],
+          "original": "https://t.co/XNJPOduBgM",
+          "replacement": "https://www.motherjones.com/politics/2025/04/clearview-ai-immigration-ice-fbi-surveillance-facial-recognition-hoan-ton-that-hal-lambert-trump/",
+          "display": "motherjones.com/politics/2025/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "anabrandusescu",
+      "url": "https://x.com/anabrandusescu",
+      "id": "369038524",
+      "followers": 5352,
+      "following": 1420,
+      "likes": 17700,
+      "media_count": 554,
+      "name": "Ana Brandusescu",
+      "description": "Researcher, policy analyst, social scientist. PhD-ing on political power and privatization in the scale of AI governance",
+      "raw_description": {
+        "text": "Researcher, policy analyst, social scientist. PhD-ing on political power and privatization in the scale of AI governance",
+        "facets": []
+      },
+      "location": "Montreal",
+      "banner_url": "https://pbs.twimg.com/profile_banners/369038524/1646328927",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1950721212583194626/20tCXN8D_200x200.jpg",
+      "joined": "Tue Sep 06 17:16:02 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "http://anabrandusescu.com",
+        "display_url": "anabrandusescu.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 39,
+    "likes": 57,
+    "bookmarks": 20,
+    "quotes": 3,
+    "created_at": "Mon Apr 07 15:20:39 +0000 2025",
+    "created_timestamp": 1744039239,
+    "possibly_sensitive": false,
+    "views": 7012,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1909308602990440627"
+}

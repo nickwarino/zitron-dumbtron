@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1921612434688672171",
+    "id": "1921612434688672171",
+    "text": "@JeremiahDJohns @besttrousers We’ve all read the book, it does NOT call for labor reform and collective ownership of AI as a central part of its vision—it doesn’t even do so in that passage!",
+    "raw_text": {
+      "text": "@JeremiahDJohns @besttrousers We’ve all read the book, it does NOT call for labor reform and collective ownership of AI as a central part of its vision—it doesn’t even do so in that passage! https://t.co/2uWduSGTtx",
+      "display_text_range": [
+        30,
+        190
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            15
+          ],
+          "original": "JeremiahDJohns",
+          "id": "1297187352129961991"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            16,
+            29
+          ],
+          "original": "besttrousers",
+          "id": "14202698"
+        },
+        {
+          "type": "media",
+          "indices": [
+            191,
+            214
+          ],
+          "id": "1921612430892736512",
+          "display": "pic.x.com/2uWduSGTtx",
+          "original": "https://t.co/2uWduSGTtx",
+          "replacement": "https://x.com/bigblackjacobin/status/1921612434688672171/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 1,
+    "likes": 0,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Sun May 11 17:04:40 +0000 2025",
+    "created_timestamp": 1746983080,
+    "possibly_sensitive": false,
+    "views": 292,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1921611645169607068",
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1921612430892736512",
+          "url": "https://pbs.twimg.com/media/GqrwUyNWIAAqFGo.jpg?name=orig",
+          "width": 1170,
+          "height": 1671
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1921612430892736512",
+          "url": "https://pbs.twimg.com/media/GqrwUyNWIAAqFGo.jpg?name=orig",
+          "width": 1170,
+          "height": 1671
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1921612434688672171"
+}

@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sbodrojan/status/1880282781747749126",
+    "id": "1880282781747749126",
+    "text": "wrote a little something for David Lynch, everybody’s favorite director.\n\nlink in bio",
+    "raw_text": {
+      "text": "wrote a little something for David Lynch, everybody’s favorite director.\n\nlink in bio https://t.co/A9ehFwDmTN",
+      "display_text_range": [
+        0,
+        85
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            86,
+            109
+          ],
+          "id": "1880282777804754945",
+          "display": "pic.x.com/A9ehFwDmTN",
+          "original": "https://t.co/A9ehFwDmTN",
+          "replacement": "https://x.com/sbodrojan/status/1880282781747749126/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sbodrojan",
+      "url": "https://x.com/sbodrojan",
+      "id": "1003365912609738753",
+      "followers": 50653,
+      "following": 2658,
+      "likes": 138586,
+      "media_count": 6311,
+      "name": "helmet girl is @ TIFF 09/09-09/14",
+      "description": "writer and woman of loser experience // my newsletter: http://cchelmetgirl.substack.com // bedtime 11PM Central // alt @jockrivette",
+      "raw_description": {
+        "text": "writer and woman of loser experience // my newsletter: https://t.co/oqad8T7dPO // bedtime 11PM Central // alt @jockrivette",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              55,
+              78
+            ],
+            "original": "https://t.co/oqad8T7dPO",
+            "replacement": "http://cchelmetgirl.substack.com",
+            "display": "cchelmetgirl.substack.com"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1003365912609738753/1696695026",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1841851242592505856/ucAMvF6M_200x200.jpg",
+      "joined": "Sun Jun 03 20:00:49 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "http://sambodrojan.com",
+        "display_url": "sambodrojan.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 6,
+    "retweets": 44,
+    "likes": 653,
+    "bookmarks": 194,
+    "quotes": 2,
+    "created_at": "Fri Jan 17 15:55:23 +0000 2025",
+    "created_timestamp": 1737129323,
+    "possibly_sensitive": false,
+    "views": 110311,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1880282777804754945",
+          "url": "https://pbs.twimg.com/media/GhgbOWhWUAE7LDJ.jpg?name=orig",
+          "width": 800,
+          "height": 800
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1880282777804754945",
+          "url": "https://pbs.twimg.com/media/GhgbOWhWUAE7LDJ.jpg?name=orig",
+          "width": 800,
+          "height": 800
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1880291043452797077"
+}

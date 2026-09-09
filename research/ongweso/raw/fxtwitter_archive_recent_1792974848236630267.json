@@ -1,0 +1,144 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/IndigoOlivier/status/1792937159311151574",
+    "id": "1792937159311151574",
+    "text": "i wrote about war profiteering for the June print issue of @newrepublic",
+    "raw_text": {
+      "text": "i wrote about war profiteering for the June print issue of @newrepublic https://t.co/lmqXCoEa2b",
+      "display_text_range": [
+        0,
+        71
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            59,
+            71
+          ],
+          "original": "newrepublic",
+          "id": "82689705"
+        },
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "1792937155284590592",
+          "display": "pic.x.com/lmqXCoEa2b",
+          "original": "https://t.co/lmqXCoEa2b",
+          "replacement": "https://x.com/IndigoOlivier/status/1792937159311151574/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "1792937155293065216",
+          "display": "pic.x.com/lmqXCoEa2b",
+          "original": "https://t.co/lmqXCoEa2b",
+          "replacement": "https://x.com/IndigoOlivier/status/1792937159311151574/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "IndigoOlivier",
+      "url": "https://x.com/IndigoOlivier",
+      "id": "801286905438621697",
+      "followers": 3079,
+      "following": 4324,
+      "likes": 26894,
+      "media_count": 117,
+      "name": "Indigo Olivier",
+      "description": "reporter-researcher @newrepublic | indigoolivier@gmail.com",
+      "raw_description": {
+        "text": "reporter-researcher @newrepublic | indigoolivier@gmail.com",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/801286905438621697/1746015572",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2059287146477846528/P1EIb2a2_200x200.jpg",
+      "joined": "Wed Nov 23 04:51:00 +0000 2016",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 14,
+    "likes": 77,
+    "bookmarks": 10,
+    "quotes": 2,
+    "created_at": "Tue May 21 15:15:04 +0000 2024",
+    "created_timestamp": 1716304504,
+    "possibly_sensitive": false,
+    "views": 12737,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1792937155284590592",
+          "url": "https://pbs.twimg.com/media/GOHK1-VWYAAG_RC.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "1792937155293065216",
+          "url": "https://pbs.twimg.com/media/GOHK1-XXsAA81eG.jpg?name=orig",
+          "width": 1778,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1792937155284590592",
+          "url": "https://pbs.twimg.com/media/GOHK1-VWYAAG_RC.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "1792937155293065216",
+          "url": "https://pbs.twimg.com/media/GOHK1-XXsAA81eG.jpg?name=orig",
+          "width": 1778,
+          "height": 2048
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1792937159311151574/GOHK1-VWYAAG_RC/GOHK1-XXsAA81eG",
+          "webp": "https://mosaic.fxtwitter.com/webp/1792937159311151574/GOHK1-VWYAAG_RC/GOHK1-XXsAA81eG"
+        }
+      }
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1792974848236630267"
+}

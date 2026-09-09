@@ -1,0 +1,107 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/kenklippenstein/status/1926018657324273734",
+    "id": "1926018657324273734",
+    "text": "The FBI just visited me for publishing the Elias Rodriguez manifesto. \nhttps://www.kenklippenstein.com/p/fbi-visits-me-over-manifesto",
+    "raw_text": {
+      "text": "The FBI just visited me for publishing the Elias Rodriguez manifesto. \nhttps://t.co/opVFC1QzVC",
+      "display_text_range": [
+        0,
+        94
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            71,
+            94
+          ],
+          "original": "https://t.co/opVFC1QzVC",
+          "replacement": "https://www.kenklippenstein.com/p/fbi-visits-me-over-manifesto",
+          "display": "kenklippenstein.com/p/fbi-visits-m…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "kenklippenstein",
+      "url": "https://x.com/kenklippenstein",
+      "id": "1634248890",
+      "followers": 568644,
+      "following": 3651,
+      "likes": 134813,
+      "media_count": 10669,
+      "name": "Ken Klippenstein",
+      "description": "Independent journalist. Join my newsletter: http://kenklippenstein.com👈 Signal: 202-510-1268",
+      "raw_description": {
+        "text": "Independent journalist. Join my newsletter: https://t.co/NnMpNEOP2K👈 Signal: 202-510-1268",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              44,
+              67
+            ],
+            "original": "https://t.co/NnMpNEOP2K",
+            "replacement": "http://kenklippenstein.com",
+            "display": "kenklippenstein.com"
+          }
+        ]
+      },
+      "location": "Madison, Wisconsin",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1634248890/1724185061",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1807166962604326913/ETuPXAKl_200x200.jpg",
+      "joined": "Wed Jul 31 01:41:01 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "http://kenklippenstein.com",
+        "display_url": "kenklippenstein.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 353,
+    "retweets": 1955,
+    "likes": 14356,
+    "bookmarks": 1303,
+    "quotes": 204,
+    "created_at": "Fri May 23 20:53:26 +0000 2025",
+    "created_timestamp": 1748033606,
+    "possibly_sensitive": false,
+    "views": 1770117,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.kenklippenstein.com/p/fbi-visits-me-over-manifesto",
+      "title": "FBI Visits Me Over Manifesto",
+      "description": "Here's the 11 questions they asked",
+      "domain": "www.kenklippenstein.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2097191401377112065/LTYOH9Jj?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1926022938454614031"
+}

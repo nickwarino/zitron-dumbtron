@@ -1,0 +1,112 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ZohranKMamdani/status/1935034216116347013",
+    "id": "1935034216116347013",
+    "text": "Outside Federal Plaza to demand the immediate release of @bradlander. \n\nShame on ICE—and our disgraced Mayor for his collaboration and silence.",
+    "raw_text": {
+      "text": "Outside Federal Plaza to demand the immediate release of @bradlander. \n\nShame on ICE—and our disgraced Mayor for his collaboration and silence. https://t.co/3GpIowi6Tj",
+      "display_text_range": [
+        0,
+        143
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            57,
+            68
+          ],
+          "original": "bradlander",
+          "id": "19170880"
+        },
+        {
+          "type": "media",
+          "indices": [
+            144,
+            167
+          ],
+          "id": "1935034198126886912",
+          "display": "pic.x.com/3GpIowi6Tj",
+          "original": "https://t.co/3GpIowi6Tj",
+          "replacement": "https://x.com/ZohranKMamdani/status/1935034216116347013/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ZohranKMamdani",
+      "url": "https://x.com/ZohranKMamdani",
+      "id": "266980765",
+      "followers": 1291363,
+      "following": 1001,
+      "likes": 47582,
+      "media_count": 3631,
+      "name": "Zohran Kwame Mamdani",
+      "description": "Mayor of New York City",
+      "raw_description": {
+        "text": "Mayor of New York City",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/266980765/1762364581",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1986127121501032448/oefzvYhS_200x200.jpg",
+      "joined": "Wed Mar 16 03:57:57 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 998,
+    "retweets": 3506,
+    "likes": 35570,
+    "bookmarks": 415,
+    "quotes": 116,
+    "created_at": "Tue Jun 17 17:58:02 +0000 2025",
+    "created_timestamp": 1750183082,
+    "possibly_sensitive": false,
+    "views": 857438,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1935034198126886912",
+          "url": "https://pbs.twimg.com/media/GtqfWdeWAAA9Wq-.jpg?name=orig",
+          "width": 2048,
+          "height": 1536
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1935034198126886912",
+          "url": "https://pbs.twimg.com/media/GtqfWdeWAAA9Wq-.jpg?name=orig",
+          "width": 2048,
+          "height": 1536
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1935049682566136153"
+}

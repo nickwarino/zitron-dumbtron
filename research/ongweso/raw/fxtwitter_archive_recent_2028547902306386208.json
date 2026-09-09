@@ -1,0 +1,112 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jonathanweisman/status/2028202450541592792",
+    "id": "2028202450541592792",
+    "text": "In 2019, the State of New Mexico launched an investigation of Jeffrey Epstein’s Zorro Ranch, then the Trump 1 Justice Department demanded the state stop and turn it over to the feds. The probe then fizzled. Awesome reporting from @ReisThebault https://www.nytimes.com/2026/03/01/us/jeffrey-epstein-new-mexico-zorro-ranch.html?unlocked_article_code=1.P1A.AIRM.m8B3HGl44aPo&smid=nytcore-ios-share via @NYTimes",
+    "raw_text": {
+      "text": "In 2019, the State of New Mexico launched an investigation of Jeffrey Epstein’s Zorro Ranch, then the Trump 1 Justice Department demanded the state stop and turn it over to the feds. The probe then fizzled. Awesome reporting from @ReisThebault https://t.co/CGQeZh3olo via @NYTimes",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            230,
+            243
+          ],
+          "original": "ReisThebault",
+          "id": "257092272"
+        },
+        {
+          "type": "url",
+          "indices": [
+            244,
+            267
+          ],
+          "original": "https://t.co/CGQeZh3olo",
+          "replacement": "https://www.nytimes.com/2026/03/01/us/jeffrey-epstein-new-mexico-zorro-ranch.html?unlocked_article_code=1.P1A.AIRM.m8B3HGl44aPo&smid=nytcore-ios-share",
+          "display": "nytimes.com/2026/03/01/us/…"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            272,
+            280
+          ],
+          "original": "nytimes",
+          "id": "807095"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jonathanweisman",
+      "url": "https://x.com/jonathanweisman",
+      "id": "21768766",
+      "followers": 58825,
+      "following": 1513,
+      "likes": 465,
+      "media_count": 571,
+      "name": "Jonathan Weisman",
+      "description": "Chicago-based national editor for The New York Times, author, (((Semitism))) - Being Jewish in the Age of Trump, and the novel No. 4 Imperial Lane",
+      "raw_description": {
+        "text": "Chicago-based national editor for The New York Times, author, (((Semitism))) - Being Jewish in the Age of Trump, and the novel No. 4 Imperial Lane",
+        "facets": []
+      },
+      "location": "Chicago, IL",
+      "banner_url": "https://pbs.twimg.com/profile_banners/21768766/1506435908",
+      "avatar_url": "https://pbs.twimg.com/profile_images/565619487878045696/dBv26sjg_200x200.jpeg",
+      "joined": "Tue Feb 24 16:34:48 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 271,
+    "retweets": 6705,
+    "likes": 20317,
+    "bookmarks": 4073,
+    "quotes": 334,
+    "created_at": "Sun Mar 01 20:15:21 +0000 2026",
+    "created_timestamp": 1772396121,
+    "possibly_sensitive": false,
+    "views": 3511359,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.nytimes.com/2026/03/01/us/jeffrey-epstein-new-mexico-zorro-ranch.html?unlocked_article_code=1.P1A.AIRM.m8B3HGl44aPo&smid=nytcore-ios-share",
+      "title": "Epstein’s New Mexico Ranch Gets Scrutiny at Last. It May Be Too Late. (Gift Article)",
+      "description": "Heinous allegations have prompted state officials to restart an inquiry, which went cold in 2019, into the convicted sex offender’s lesser-known property.",
+      "domain": "www.nytimes.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095888604736172033/zqhnl6Xp?format=jpg&name=800x419",
+        "alt": ""
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2028547902306386208"
+}

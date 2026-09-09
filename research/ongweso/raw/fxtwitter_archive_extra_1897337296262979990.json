@@ -1,0 +1,100 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1897337296262979990",
+    "id": "1897337296262979990",
+    "text": "love digital galleys but I NEED the physical I really do",
+    "raw_text": {
+      "text": "love digital galleys but I NEED the physical I really do https://t.co/e4BBBjusKB",
+      "display_text_range": [
+        0,
+        56
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            57,
+            80
+          ],
+          "id": "1897337290520715264",
+          "display": "pic.x.com/e4BBBjusKB",
+          "original": "https://t.co/e4BBBjusKB",
+          "replacement": "https://x.com/bigblackjacobin/status/1897337296262979990/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 1,
+    "likes": 76,
+    "bookmarks": 7,
+    "quotes": 0,
+    "created_at": "Wed Mar 05 17:23:56 +0000 2025",
+    "created_timestamp": 1741195436,
+    "possibly_sensitive": false,
+    "views": 3342,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1897337290520715264",
+          "url": "https://pbs.twimg.com/media/GlSyNpSW4AAqPPK.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1897337290520715264",
+          "url": "https://pbs.twimg.com/media/GlSyNpSW4AAqPPK.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1897337296262979990"
+}

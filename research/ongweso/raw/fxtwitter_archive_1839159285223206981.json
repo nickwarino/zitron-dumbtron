@@ -1,0 +1,132 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1839159285223206981",
+    "id": "1839159285223206981",
+    "text": "There’s more floating around!!",
+    "raw_text": {
+      "text": "There’s more floating around!! https://t.co/M6SUJfLzjI",
+      "display_text_range": [
+        0,
+        30
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            31,
+            54
+          ],
+          "id": "1839159281779687424",
+          "display": "pic.x.com/M6SUJfLzjI",
+          "original": "https://t.co/M6SUJfLzjI",
+          "replacement": "https://x.com/bigblackjacobin/status/1839159285223206981/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            31,
+            54
+          ],
+          "id": "1839159281783828480",
+          "display": "pic.x.com/M6SUJfLzjI",
+          "original": "https://t.co/M6SUJfLzjI",
+          "replacement": "https://x.com/bigblackjacobin/status/1839159285223206981/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220242,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 21,
+    "bookmarks": 2,
+    "quotes": 0,
+    "created_at": "Thu Sep 26 04:25:18 +0000 2024",
+    "created_timestamp": 1727324718,
+    "possibly_sensitive": false,
+    "views": 2646,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1839127889863659596",
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1839159281779687424",
+          "url": "https://pbs.twimg.com/media/GYYBn1vXQAAWoem.jpg?name=orig",
+          "width": 474,
+          "height": 658
+        },
+        {
+          "type": "photo",
+          "id": "1839159281783828480",
+          "url": "https://pbs.twimg.com/media/GYYBn1wWcAA93dY.jpg?name=orig",
+          "width": 474,
+          "height": 713
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1839159281779687424",
+          "url": "https://pbs.twimg.com/media/GYYBn1vXQAAWoem.jpg?name=orig",
+          "width": 474,
+          "height": 658
+        },
+        {
+          "type": "photo",
+          "id": "1839159281783828480",
+          "url": "https://pbs.twimg.com/media/GYYBn1wWcAA93dY.jpg?name=orig",
+          "width": 474,
+          "height": 713
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1839159285223206981/GYYBn1vXQAAWoem/GYYBn1wWcAA93dY",
+          "webp": "https://mosaic.fxtwitter.com/webp/1839159285223206981/GYYBn1vXQAAWoem/GYYBn1wWcAA93dY"
+        }
+      }
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1839159285223206981"
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sweetseaslug/status/1880965350894055592",
+    "id": "1880965350894055592",
+    "text": "The guy who released the article exposing that the brutalist used AI for adrian brody’s performance rn",
+    "raw_text": {
+      "text": "The guy who released the article exposing that the brutalist used AI for adrian brody’s performance rn https://t.co/rAK4HqvZHZ",
+      "display_text_range": [
+        0,
+        102
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            103,
+            126
+          ],
+          "id": "1880965348347781120",
+          "display": "pic.x.com/rAK4HqvZHZ",
+          "original": "https://t.co/rAK4HqvZHZ",
+          "replacement": "https://x.com/sweetseaslug/status/1880965350894055592/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sweetseaslug",
+      "url": "https://x.com/sweetseaslug",
+      "id": "2813762052",
+      "followers": 4274,
+      "following": 1507,
+      "likes": 95970,
+      "media_count": 15565,
+      "name": "tonsured pussy",
+      "description": "hi im mir. 27. i like media a normal amount. well-read carnie. but show him that tonsured pussy…",
+      "raw_description": {
+        "text": "hi im mir. 27. i like media a normal amount. well-read carnie. but show him that tonsured pussy…",
+        "facets": []
+      },
+      "location": "The Omelas Basement ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2813762052/1694998779",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1613608878301745152/58WTqsLl_200x200.jpg",
+      "joined": "Tue Sep 16 22:44:40 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://mirpage.straw.page/",
+        "display_url": "mirpage.straw.page"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 70,
+    "retweets": 4723,
+    "likes": 77776,
+    "bookmarks": 4144,
+    "quotes": 366,
+    "created_at": "Sun Jan 19 13:07:40 +0000 2025",
+    "created_timestamp": 1737292060,
+    "possibly_sensitive": false,
+    "views": 2408152,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1880965348347781120",
+          "url": "https://pbs.twimg.com/media/GhqIBL8WoAAVDSo.jpg?name=orig",
+          "width": 2048,
+          "height": 941
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1880965348347781120",
+          "url": "https://pbs.twimg.com/media/GhqIBL8WoAAVDSo.jpg?name=orig",
+          "width": 2048,
+          "height": 941
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1881008712426631315"
+}

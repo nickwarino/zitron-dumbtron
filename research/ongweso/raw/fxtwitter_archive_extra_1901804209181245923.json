@@ -1,0 +1,124 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jason_paladino/status/1901717158528528521",
+    "id": "1901717158528528521",
+    "text": "lol Will Chamberlain, the guy calling for @dieworkwear and @mehdirhasan to be deported because he disagrees with them, is a trust fund kid who \"assumed control over a significant amount of money\" at 25, failed to fulfil his dream as a financier and now works the most shameful culture war factory slop job.",
+    "raw_text": {
+      "text": "lol Will Chamberlain, the guy calling for @dieworkwear and @mehdirhasan to be deported because he disagrees with them, is a trust fund kid who \"assumed control over a significant amount of money\" at 25, failed to fulfil his dream as a financier and now works the most shameful culture war factory slop job.",
+      "display_text_range": [
+        0,
+        306
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            42,
+            54
+          ],
+          "original": "dieworkwear",
+          "id": "250259063"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            59,
+            71
+          ],
+          "original": "mehdirhasan",
+          "id": "130557513"
+        },
+        {
+          "type": "media",
+          "indices": [
+            277,
+            300
+          ],
+          "id": "1901716811315662848",
+          "display": "pic.x.com/L7MjXrqBMR",
+          "original": "https://t.co/L7MjXrqBMR",
+          "replacement": "https://x.com/jason_paladino/status/1901717158528528521/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jason_paladino",
+      "url": "https://x.com/jason_paladino",
+      "id": "512653687",
+      "followers": 13860,
+      "following": 5971,
+      "likes": 36471,
+      "media_count": 2539,
+      "name": "Jason Paladino",
+      "description": "investigator & farmer \\\\ 📱 signal: jpal.01 \\\\ Tips? jpaladino@proton.me \\\\",
+      "raw_description": {
+        "text": "investigator & farmer \\\\ 📱 signal: jpal.01 \\\\ Tips? jpaladino@proton.me \\\\",
+        "facets": []
+      },
+      "location": "PNW",
+      "banner_url": "https://pbs.twimg.com/profile_banners/512653687/1772043838",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2005155910659043328/rAJEPPx2_200x200.jpg",
+      "joined": "Sat Mar 03 01:34:09 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "http://jpaladino.substack.com",
+        "display_url": "jpaladino.substack.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 77,
+    "retweets": 528,
+    "likes": 5628,
+    "bookmarks": 330,
+    "quotes": 31,
+    "created_at": "Mon Mar 17 19:27:57 +0000 2025",
+    "created_timestamp": 1742239677,
+    "possibly_sensitive": false,
+    "views": 582354,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1901716811315662848",
+          "url": "https://pbs.twimg.com/media/GmRBXTnb0AAsBUY.png?name=orig",
+          "width": 824,
+          "height": 313
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1901716811315662848",
+          "url": "https://pbs.twimg.com/media/GmRBXTnb0AAsBUY.png?name=orig",
+          "width": 824,
+          "height": 313
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1901804209181245923"
+}

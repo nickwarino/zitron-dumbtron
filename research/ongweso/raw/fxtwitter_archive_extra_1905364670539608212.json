@@ -1,0 +1,85 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/BruceRobbins6/status/1905310847804616870",
+    "id": "1905310847804616870",
+    "text": "An absolute must-read. https://www.thenation.com/article/activism/grant-miner-columbia-expelled-palestine/",
+    "raw_text": {
+      "text": "An absolute must-read. https://t.co/45UfBbcauo",
+      "display_text_range": [
+        0,
+        46
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            23,
+            46
+          ],
+          "original": "https://t.co/45UfBbcauo",
+          "replacement": "https://www.thenation.com/article/activism/grant-miner-columbia-expelled-palestine/",
+          "display": "thenation.com/article/activi…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "BruceRobbins6",
+      "url": "https://x.com/BruceRobbins6",
+      "id": "1683250802",
+      "followers": 3805,
+      "following": 474,
+      "likes": 1075,
+      "media_count": 66,
+      "name": "Bruce Robbins",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/475316228731310080/HwzrfmFD_200x200.jpeg",
+      "joined": "Mon Aug 19 13:16:13 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "http://www.columbia.edu/~bwr2001/",
+        "display_url": "columbia.edu/~bwr2001/"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 13,
+    "retweets": 175,
+    "likes": 542,
+    "bookmarks": 143,
+    "quotes": 2,
+    "created_at": "Thu Mar 27 17:27:59 +0000 2025",
+    "created_timestamp": 1743096479,
+    "possibly_sensitive": false,
+    "views": 33264,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1905364670539608212"
+}

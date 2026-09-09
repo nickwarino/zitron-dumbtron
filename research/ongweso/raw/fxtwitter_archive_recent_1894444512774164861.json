@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/davidwengrow/status/1894442338841219245",
+    "id": "1894442338841219245",
+    "text": "Just stumbled on this tribute to David Graeber by colleagues in anthropology - and the book they’ve put together (“As if Already Free”) is great too:\nhttps://www.sapiens.org/culture/david-graeber-as-if-already-free-anthropology-activism/",
+    "raw_text": {
+      "text": "Just stumbled on this tribute to David Graeber by colleagues in anthropology - and the book they’ve put together (“As if Already Free”) is great too:\nhttps://t.co/U6JabHyIe1",
+      "display_text_range": [
+        0,
+        173
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            150,
+            173
+          ],
+          "original": "https://t.co/U6JabHyIe1",
+          "replacement": "https://www.sapiens.org/culture/david-graeber-as-if-already-free-anthropology-activism/",
+          "display": "sapiens.org/culture/david-…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "davidwengrow",
+      "url": "https://x.com/davidwengrow",
+      "id": "969588605755805696",
+      "followers": 33057,
+      "following": 686,
+      "likes": 31213,
+      "media_count": 383,
+      "name": "David Wengrow",
+      "description": "Professor of Comparative Archaeology at UCL | co-author, NYT bestseller #TheDawnOfEverything | working on a sequel #TheThirdFreedom | rep: MFlashman@janklow.com",
+      "raw_description": {
+        "text": "Professor of Comparative Archaeology at UCL | co-author, NYT bestseller #TheDawnOfEverything | working on a sequel #TheThirdFreedom | rep: MFlashman@janklow.com",
+        "facets": []
+      },
+      "location": "London, England",
+      "banner_url": "https://pbs.twimg.com/profile_banners/969588605755805696/1783958168",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1706772699622637568/D6naXvn3_200x200.jpg",
+      "joined": "Fri Mar 02 15:01:52 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "https://profiles.ucl.ac.uk/140-david-wengrow",
+        "display_url": "profiles.ucl.ac.uk/140-david-weng…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 60,
+    "likes": 263,
+    "bookmarks": 92,
+    "quotes": 3,
+    "created_at": "Tue Feb 25 17:40:25 +0000 2025",
+    "created_timestamp": 1740505225,
+    "possibly_sensitive": false,
+    "views": 15272,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.sapiens.org/culture/david-graeber-as-if-already-free-anthropology-activism/",
+      "title": "David Graeber’s Lasting Influence on Anthropology and Activism",
+      "description": "When activist and anthropologist Graeber died unexpectedly in 2020, scholars gathered to mourn and reflect on his legacy.",
+      "domain": "www.sapiens.org",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096547430875455498/bq3sIyj0?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1894444512774164861"
+}

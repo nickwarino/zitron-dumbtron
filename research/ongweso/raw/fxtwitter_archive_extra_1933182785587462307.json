@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/0CEANICAIRLINES/status/1932908370916229351",
+    "id": "1932908370916229351",
+    "text": "“I asked chatgpt” \n“I asked grok”\ni've looked into the eye of this island and what i saw was beautiful",
+    "raw_text": {
+      "text": "“I asked chatgpt” \n“I asked grok”\ni've looked into the eye of this island and what i saw was beautiful https://t.co/mqwNwq4Bst",
+      "display_text_range": [
+        0,
+        102
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            103,
+            126
+          ],
+          "id": "1932908368504528896",
+          "display": "pic.x.com/mqwNwq4Bst",
+          "original": "https://t.co/mqwNwq4Bst",
+          "replacement": "https://x.com/0CEANICAIRLINES/status/1932908370916229351/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "0CEANICAIRLINES",
+      "url": "https://x.com/0CEANICAIRLINES",
+      "id": "1175860838202318848",
+      "followers": 1341,
+      "following": 103,
+      "likes": 3283,
+      "media_count": 352,
+      "name": "HB🏝️",
+      "description": "LOST shitposting into the void // @cronenbabe",
+      "raw_description": {
+        "text": "LOST shitposting into the void // @cronenbabe",
+        "facets": []
+      },
+      "location": "the island",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1175860838202318848/1650804920",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1376578662288482309/T_uNl4y8_200x200.jpg",
+      "joined": "Sun Sep 22 19:54:15 +0000 2019",
+      "protected": false,
+      "website": {
+        "url": "https://open.spotify.com/playlist/4t2IKdmqIoBcCejIdqP0Za?si=e4a4ba4646364c6e",
+        "display_url": "open.spotify.com/playlist/4t2IK…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 16,
+    "retweets": 1175,
+    "likes": 6574,
+    "bookmarks": 241,
+    "quotes": 15,
+    "created_at": "Wed Jun 11 21:10:41 +0000 2025",
+    "created_timestamp": 1749676241,
+    "possibly_sensitive": false,
+    "views": 227013,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1932908368504528896",
+          "url": "https://pbs.twimg.com/media/GtMR65AXoAAfDJI.jpg?name=orig",
+          "width": 1024,
+          "height": 576
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1932908368504528896",
+          "url": "https://pbs.twimg.com/media/GtMR65AXoAAfDJI.jpg?name=orig",
+          "width": 1024,
+          "height": 576
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1933182785587462307"
+}

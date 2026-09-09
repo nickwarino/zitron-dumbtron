@@ -1,0 +1,148 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/NYMagUnion/status/1885010167424602609",
+    "id": "1885010167424602609",
+    "text": "If you love @NYMag and the work that @NYMagUnion does to make it, join our friends like Julia Fox, @theannadelvey & @bejohnce and add your name to our pledge to support us in the event of a walkout: https://nymagunion.org/reader-pledge",
+    "raw_text": {
+      "text": "If you love @NYMag and the work that @NYMagUnion does to make it, join our friends like Julia Fox, @theannadelvey &amp; @bejohnce and add your name to our pledge to support us in the event of a walkout: https://t.co/jqD9zCrqIF https://t.co/atq1wRNGHv",
+      "display_text_range": [
+        0,
+        226
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            12,
+            18
+          ],
+          "original": "NYMag",
+          "id": "45564482"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            37,
+            48
+          ],
+          "original": "NYMagUnion",
+          "id": "1072678578779770880"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            99,
+            113
+          ],
+          "original": "theannadelvey",
+          "id": "1359940197488742400"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            120,
+            129
+          ],
+          "original": "bejohnce",
+          "id": "170897911"
+        },
+        {
+          "type": "url",
+          "indices": [
+            203,
+            226
+          ],
+          "original": "https://t.co/jqD9zCrqIF",
+          "replacement": "https://nymagunion.org/reader-pledge",
+          "display": "nymagunion.org/reader-pledge"
+        },
+        {
+          "type": "media",
+          "indices": [
+            227,
+            250
+          ],
+          "id": "1885008163734274048",
+          "display": "pic.x.com/atq1wRNGHv",
+          "original": "https://t.co/atq1wRNGHv",
+          "replacement": "https://x.com/NYMagUnion/status/1885010167424602609/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "NYMagUnion",
+      "url": "https://x.com/NYMagUnion",
+      "id": "1072678578779770880",
+      "followers": 3425,
+      "following": 194,
+      "likes": 900,
+      "media_count": 103,
+      "name": "New York Mag Union",
+      "description": "Another reason to love New York.",
+      "raw_description": {
+        "text": "Another reason to love New York.",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1072678578779770880/1603121411",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1337064640266850305/nVA7k222_200x200.jpg",
+      "joined": "Wed Dec 12 02:24:37 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "http://NYMagUnion.org",
+        "display_url": "NYMagUnion.org"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 68,
+    "likes": 118,
+    "bookmarks": 7,
+    "quotes": 19,
+    "created_at": "Thu Jan 30 17:00:20 +0000 2025",
+    "created_timestamp": 1738256420,
+    "possibly_sensitive": false,
+    "views": 90832,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "NYMagUnion",
+    "replying_to_status": "1885010165683921355",
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1885008163734274048",
+          "url": "https://pbs.twimg.com/media/Gijk8A4XwAAPdxd.jpg?name=orig",
+          "width": 4096,
+          "height": 4096,
+          "altText": "Don't be lowbrow despicable. Stand with the New York Union by refusing to cross the digital picket line. "
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1885008163734274048",
+          "url": "https://pbs.twimg.com/media/Gijk8A4XwAAPdxd.jpg?name=orig",
+          "width": 4096,
+          "height": 4096,
+          "altText": "Don't be lowbrow despicable. Stand with the New York Union by refusing to cross the digital picket line. "
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1885010167424602609"
+}

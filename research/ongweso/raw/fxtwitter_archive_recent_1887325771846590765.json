@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/shaabiranks/status/1887312037669446117",
+    "id": "1887312037669446117",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/Z1IE6uEUnC",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1887312033508696067",
+          "display": "pic.x.com/Z1IE6uEUnC",
+          "original": "https://t.co/Z1IE6uEUnC",
+          "replacement": "https://x.com/shaabiranks/status/1887312037669446117/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "shaabiranks",
+      "url": "https://x.com/shaabiranks",
+      "id": "1238525394418098178",
+      "followers": 27424,
+      "following": 637,
+      "likes": 34830,
+      "media_count": 1416,
+      "name": "dylan saba",
+      "description": "‘a net whose fibres pass imperceptibly beneath the world’ // lawyer, writer, third worldist // host @turbulence_pod // views my own",
+      "raw_description": {
+        "text": "‘a net whose fibres pass imperceptibly beneath the world’ // lawyer, writer, third worldist // host @turbulence_pod // views my own",
+        "facets": []
+      },
+      "location": "nyc",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1238525394418098178/1652119397",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1911122944144572416/VxQXma1q_200x200.jpg",
+      "joined": "Fri Mar 13 18:00:56 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "https://authory.com/DylanSaba",
+        "display_url": "authory.com/DylanSaba"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 45,
+    "likes": 839,
+    "bookmarks": 11,
+    "quotes": 1,
+    "created_at": "Thu Feb 06 01:27:08 +0000 2025",
+    "created_timestamp": 1738805228,
+    "possibly_sensitive": false,
+    "views": 29566,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1887312033508696067",
+          "url": "https://pbs.twimg.com/media/GjEUS4mbIAMcHKS.jpg?name=orig",
+          "width": 1170,
+          "height": 665
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1887312033508696067",
+          "url": "https://pbs.twimg.com/media/GjEUS4mbIAMcHKS.jpg?name=orig",
+          "width": 1170,
+          "height": 665
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1887325771846590765"
+}

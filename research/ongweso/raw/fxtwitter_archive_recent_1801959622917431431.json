@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/noetic_emetic/status/1801269213669003583",
+    "id": "1801269213669003583",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/IrLUox1Jmw",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1801269208405151744",
+          "display": "pic.x.com/IrLUox1Jmw",
+          "original": "https://t.co/IrLUox1Jmw",
+          "replacement": "https://x.com/noetic_emetic/status/1801269213669003583/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "noetic_emetic",
+      "url": "https://x.com/noetic_emetic",
+      "id": "1270448339679686656",
+      "followers": 24122,
+      "following": 426,
+      "likes": 229390,
+      "media_count": 7155,
+      "name": "matty matt",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1270448339679686656/1597788336",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1343992596377468930/e2uDWKzB_200x200.jpg",
+      "joined": "Tue Jun 09 20:11:17 +0000 2020",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 52,
+    "likes": 740,
+    "bookmarks": 73,
+    "quotes": 6,
+    "created_at": "Thu Jun 13 15:03:41 +0000 2024",
+    "created_timestamp": 1718291021,
+    "possibly_sensitive": false,
+    "views": 39715,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1801269208405151744",
+          "url": "https://pbs.twimg.com/media/GP9kzS_WkAAQNQc.jpg?name=orig",
+          "width": 615,
+          "height": 545
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1801269208405151744",
+          "url": "https://pbs.twimg.com/media/GP9kzS_WkAAQNQc.jpg?name=orig",
+          "width": 615,
+          "height": 545
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1801959622917431431"
+}

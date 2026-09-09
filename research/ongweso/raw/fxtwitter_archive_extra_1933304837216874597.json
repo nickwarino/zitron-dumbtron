@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1933304837216874597",
+    "id": "1933304837216874597",
+    "text": "A genuine idiot.",
+    "raw_text": {
+      "text": "A genuine idiot.",
+      "display_text_range": [
+        0,
+        16
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 19,
+    "likes": 543,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Thu Jun 12 23:26:06 +0000 2025",
+    "created_timestamp": 1749770766,
+    "views": 13061,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "fr",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/ChrisCillizza/status/1933257612805476862",
+      "id": "1933257612805476862",
+      "text": "Both sides were wrong in this.\n\n1) Sen. Padilla was clearly aiming to create a scene\n\n2) He was handled too roughly by the security there\n\nWhy can't we agree on this? Not everything is one side acting utterly benevolently while the other side acts evilly.",
+      "raw_text": {
+        "text": "Both sides were wrong in this.\n\n1) Sen. Padilla was clearly aiming to create a scene\n\n2) He was handled too roughly by the security there\n\nWhy can't we agree on this? Not everything is one side acting utterly benevolently while the other side acts evilly.",
+        "display_text_range": [
+          0,
+          255
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "ChrisCillizza",
+        "url": "https://x.com/ChrisCillizza",
+        "id": "14412533",
+        "followers": 562957,
+        "following": 5474,
+        "likes": 304,
+        "media_count": 4158,
+        "name": "Chris Cillizza",
+        "description": "Independent News Creator on Substack, YouTube and Noosphere. NewsNation contributor. Support me: https://buymeacoffee.com/chriscillizza",
+        "raw_description": {
+          "text": "Independent News Creator on Substack, YouTube and Noosphere. NewsNation contributor. Support me: https://t.co/0hUV98Vtc8",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                97,
+                120
+              ],
+              "original": "https://t.co/0hUV98Vtc8",
+              "replacement": "https://buymeacoffee.com/chriscillizza",
+              "display": "buymeacoffee.com/chriscillizza"
+            }
+          ]
+        },
+        "location": "Washington, DC",
+        "banner_url": "https://pbs.twimg.com/profile_banners/14412533/1741277999",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1897683585185775616/HaI416K5_200x200.jpg",
+        "joined": "Wed Apr 16 20:34:24 +0000 2008",
+        "protected": false,
+        "website": {
+          "url": "https://chriscillizza.substack.com/",
+          "display_url": "chriscillizza.substack.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 3282,
+      "retweets": 228,
+      "likes": 2533,
+      "bookmarks": 159,
+      "quotes": 678,
+      "created_at": "Thu Jun 12 20:18:27 +0000 2025",
+      "created_timestamp": 1749759507,
+      "views": 2073961,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1933304837216874597"
+}

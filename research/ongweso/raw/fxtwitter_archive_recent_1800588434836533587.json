@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jason_koebler/status/1800584079756365900",
+    "id": "1800584079756365900",
+    "text": "If we want journalism to survive we need to move away from the model where dozens of humans write the same exact blog about an errant Elon Musk tweet in hopes of appeasing an algorithm that is actively changing to kill this exact business model\n\nhttps://www.404media.co/elon-musk-tweeted-a-thing/",
+    "raw_text": {
+      "text": "If we want journalism to survive we need to move away from the model where dozens of humans write the same exact blog about an errant Elon Musk tweet in hopes of appeasing an algorithm that is actively changing to kill this exact business model\n\nhttps://t.co/RbylW3mnHC https://t.co/WMmhxdfYCy",
+      "display_text_range": [
+        0,
+        269
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            246,
+            269
+          ],
+          "original": "https://t.co/RbylW3mnHC",
+          "replacement": "https://www.404media.co/elon-musk-tweeted-a-thing/",
+          "display": "404media.co/elon-musk-twee…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            270,
+            293
+          ],
+          "id": "1800583970217938945",
+          "display": "pic.x.com/WMmhxdfYCy",
+          "original": "https://t.co/WMmhxdfYCy",
+          "replacement": "https://x.com/jason_koebler/status/1800584079756365900/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jason_koebler",
+      "url": "https://x.com/jason_koebler",
+      "id": "16714347",
+      "followers": 39201,
+      "following": 2419,
+      "likes": 9954,
+      "media_count": 1838,
+      "name": "Jason Koebler",
+      "description": "Journalist @404mediaco, former EIC @motherboard \n\nSignal: jason.404 // email: jason@404media.co",
+      "raw_description": {
+        "text": "Journalist @404mediaco, former EIC @motherboard \n\nSignal: jason.404 // email: jason@404media.co",
+        "facets": []
+      },
+      "location": "ESR",
+      "banner_url": "https://pbs.twimg.com/profile_banners/16714347/1426769115",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1279164101453910018/ucEvBBuW_200x200.jpg",
+      "joined": "Mon Oct 13 01:03:28 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.404media.co/",
+        "display_url": "404media.co"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 95,
+    "likes": 321,
+    "bookmarks": 37,
+    "quotes": 7,
+    "created_at": "Tue Jun 11 17:41:12 +0000 2024",
+    "created_timestamp": 1718127672,
+    "possibly_sensitive": false,
+    "views": 36926,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1800583970217938945",
+          "url": "https://pbs.twimg.com/media/GPz1lL0aUAEFXSj.png?name=orig",
+          "width": 1314,
+          "height": 1350
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1800583970217938945",
+          "url": "https://pbs.twimg.com/media/GPz1lL0aUAEFXSj.png?name=orig",
+          "width": 1314,
+          "height": 1350
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1800588434836533587"
+}

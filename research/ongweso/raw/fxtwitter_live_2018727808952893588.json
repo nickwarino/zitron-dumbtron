@@ -1,0 +1,109 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2018727808952893588",
+    "id": "2018727808952893588",
+    "text": "Prolonged exposure to generative AI chatbots is clearly eroding critical faculties—both in that people are giving these programs root access to their daily lives despite security concerns & believing something like Moltbook prove AGI has arrived.\n\nhttps://www.washingtonpost.com/technology/2026/02/03/moltbook-ai-bots/",
+    "raw_text": {
+      "text": "Prolonged exposure to generative AI chatbots is clearly eroding critical faculties—both in that people are giving these programs root access to their daily lives despite security concerns &amp; believing something like Moltbook prove AGI has arrived.\n\nhttps://t.co/CMAUNnt23p https://t.co/XhOTOkJAIO",
+      "display_text_range": [
+        0,
+        275
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            252,
+            275
+          ],
+          "original": "https://t.co/CMAUNnt23p",
+          "replacement": "https://www.washingtonpost.com/technology/2026/02/03/moltbook-ai-bots/",
+          "display": "washingtonpost.com/technology/202…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            276,
+            299
+          ],
+          "id": "2018726002457718784",
+          "display": "pic.x.com/XhOTOkJAIO",
+          "original": "https://t.co/XhOTOkJAIO",
+          "replacement": "https://x.com/bigblackjacobin/status/2018727808952893588/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 65,
+    "likes": 353,
+    "bookmarks": 63,
+    "quotes": 0,
+    "created_at": "Tue Feb 03 16:46:30 +0000 2026",
+    "created_timestamp": 1770137190,
+    "possibly_sensitive": false,
+    "views": 12975,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2018726002457718784",
+          "url": "https://pbs.twimg.com/media/HAP0moNWMAAMtp3.png?name=orig",
+          "width": 1200,
+          "height": 762
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2018726002457718784",
+          "url": "https://pbs.twimg.com/media/HAP0moNWMAAMtp3.png?name=orig",
+          "width": 1200,
+          "height": 762
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200
+}

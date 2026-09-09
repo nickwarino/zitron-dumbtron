@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TomCruise/status/1916575372889792965",
+    "id": "1916575372889792965",
+    "text": "Congratulations Ryan, Michael, and to the entire cast and crew. Must see in a cinema and stay through the end credits!",
+    "raw_text": {
+      "text": "Congratulations Ryan, Michael, and to the entire cast and crew. Must see in a cinema and stay through the end credits! https://t.co/rQ54y74j2e",
+      "display_text_range": [
+        0,
+        118
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            119,
+            142
+          ],
+          "id": "1916570008936980480",
+          "display": "pic.x.com/rQ54y74j2e",
+          "original": "https://t.co/rQ54y74j2e",
+          "replacement": "https://x.com/TomCruise/status/1916575372889792965/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "TomCruise",
+      "url": "https://x.com/TomCruise",
+      "id": "48410093",
+      "followers": 6428924,
+      "following": 45827,
+      "likes": 2926,
+      "media_count": 1595,
+      "name": "Tom Cruise",
+      "description": "Actor. Producer. Running in movies since 1981.",
+      "raw_description": {
+        "text": "Actor. Producer. Running in movies since 1981.",
+        "facets": []
+      },
+      "location": "Worldwide",
+      "banner_url": "https://pbs.twimg.com/profile_banners/48410093/1766075358",
+      "avatar_url": "https://pbs.twimg.com/profile_images/603269306026106880/42CwEF4n_200x200.jpg",
+      "joined": "Thu Jun 18 16:50:46 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1633,
+    "retweets": 21337,
+    "likes": 244941,
+    "bookmarks": 6256,
+    "quotes": 3843,
+    "created_at": "Sun Apr 27 19:29:11 +0000 2025",
+    "created_timestamp": 1745782151,
+    "possibly_sensitive": false,
+    "views": 22301353,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1916570008936980480",
+          "url": "https://pbs.twimg.com/media/GpkGRMnbIAAZzw3.jpg?name=orig",
+          "width": 3109,
+          "height": 4096
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1916570008936980480",
+          "url": "https://pbs.twimg.com/media/GpkGRMnbIAAZzw3.jpg?name=orig",
+          "width": 3109,
+          "height": 4096
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1916617852787839439"
+}

@@ -1,0 +1,110 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Variety/status/1983651048884728032",
+    "id": "1983651048884728032",
+    "text": "Paul Schrader says \"people will pay\" to watch AI actors: \n\n\"I think you can create an AI star. Use a little bit of Brando, a little bit of Kevin Costner and make an exciting movie, and I think people will pay to see that movie.\"\n\nRead the full interview here: https://variety.com/2025/film/festivals/paul-schrader-mishima-tokyo-film-festival-ai-1236565000/",
+    "raw_text": {
+      "text": "Paul Schrader says \"people will pay\" to watch AI actors: \n\n\"I think you can create an AI star. Use a little bit of Brando, a little bit of Kevin Costner and make an exciting movie, and I think people will pay to see that movie.\"\n\nRead the full interview here: https://t.co/LFPG0TlFQ0",
+      "display_text_range": [
+        0,
+        283
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            260,
+            283
+          ],
+          "original": "https://t.co/LFPG0TlFQ0",
+          "replacement": "https://variety.com/2025/film/festivals/paul-schrader-mishima-tokyo-film-festival-ai-1236565000/",
+          "display": "variety.com/2025/film/fest…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            260,
+            283
+          ],
+          "id": "1983650991959580672",
+          "display": "pic.x.com/dhiYUhKdmg",
+          "original": "https://t.co/dhiYUhKdmg",
+          "replacement": "https://x.com/Variety/status/1983651048884728032/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Variety",
+      "url": "https://x.com/Variety",
+      "id": "17525171",
+      "followers": 3776214,
+      "following": 203986,
+      "likes": 1748,
+      "media_count": 176842,
+      "name": "Variety",
+      "description": "The business of entertainment.",
+      "raw_description": {
+        "text": "The business of entertainment.",
+        "facets": []
+      },
+      "location": "Los Angeles, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/17525171/1708531459",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1610752949550186496/X5zYP9oV_200x200.jpg",
+      "joined": "Thu Nov 20 23:02:29 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://www.variety.com",
+        "display_url": "variety.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "organization"
+      },
+      "avatar_color": null
+    },
+    "replies": 266,
+    "retweets": 53,
+    "likes": 308,
+    "bookmarks": 107,
+    "quotes": 397,
+    "created_at": "Wed Oct 29 21:43:59 +0000 2025",
+    "created_timestamp": 1761774239,
+    "possibly_sensitive": false,
+    "views": 1245889,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1983650991959580672",
+          "url": "https://pbs.twimg.com/media/G4dYET4aIAAfvMU.jpg?name=orig",
+          "width": 681,
+          "height": 383
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1983650991959580672",
+          "url": "https://pbs.twimg.com/media/G4dYET4aIAAfvMU.jpg?name=orig",
+          "width": 681,
+          "height": 383
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1983651048884728032"
+}

@@ -1,0 +1,102 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/mariachong/status/1929601651280588883",
+    "id": "1929601651280588883",
+    "text": "The chaser to the New Yorker profile of a grandiose weirdo—who sees himself as brilliant and fascinating and promulgates strategies to destroy civil society with sheer stupidity and malice—is @lionel_trolling’s essay on fascist Jocks/Creeps.\n\nhttps://www.unpopularfront.news/p/the-jockcreep-theory-of-fascism",
+    "raw_text": {
+      "text": "The chaser to the New Yorker profile of a grandiose weirdo—who sees himself as brilliant and fascinating and promulgates strategies to destroy civil society with sheer stupidity and malice—is @lionel_trolling’s essay on fascist Jocks/Creeps.\n\nhttps://t.co/1lp85fZ1SY",
+      "display_text_range": [
+        0,
+        266
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            192,
+            208
+          ],
+          "original": "lionel_trolling",
+          "id": "3441357856"
+        },
+        {
+          "type": "url",
+          "indices": [
+            243,
+            266
+          ],
+          "original": "https://t.co/1lp85fZ1SY",
+          "replacement": "https://www.unpopularfront.news/p/the-jockcreep-theory-of-fascism",
+          "display": "unpopularfront.news/p/the-jockcree…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "mariachong",
+      "url": "https://x.com/mariachong",
+      "id": "14367761",
+      "followers": 9954,
+      "following": 4244,
+      "likes": 71768,
+      "media_count": 10682,
+      "name": "Maria Chong",
+      "description": "Whoever is winning at the moment will always seem to be invincible. Orwell /Inveterate em-dasher / Dwelling in a garden / Sola gratia",
+      "raw_description": {
+        "text": "Whoever is winning at the moment will always seem to be invincible. Orwell /Inveterate em-dasher / Dwelling in a garden / Sola gratia",
+        "facets": []
+      },
+      "location": "Narnia",
+      "banner_url": "https://pbs.twimg.com/profile_banners/14367761/1398217044",
+      "avatar_url": "https://pbs.twimg.com/profile_images/458781953462767617/Ha1L3RsA_200x200.jpeg",
+      "joined": "Sat Apr 12 08:20:17 +0000 2008",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 25,
+    "likes": 260,
+    "bookmarks": 148,
+    "quotes": 2,
+    "created_at": "Mon Jun 02 18:10:58 +0000 2025",
+    "created_timestamp": 1748887858,
+    "possibly_sensitive": false,
+    "views": 26611,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.unpopularfront.news/p/the-jockcreep-theory-of-fascism",
+      "title": "The Jock/Creep Theory of Fascism",
+      "description": "It's Real and It Works",
+      "domain": "www.unpopularfront.news",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095783959250563078/ASr2r1vm?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1929618501679174108"
+}

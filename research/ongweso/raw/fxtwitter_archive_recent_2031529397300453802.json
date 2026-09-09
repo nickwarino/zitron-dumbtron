@@ -1,0 +1,146 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2031529397300453802",
+    "id": "2031529397300453802",
+    "text": "Excited to write a God Emperor of Dune script for @Legendary at some point (soon!) — can someone do a warm intro for me? ongwesojr at gmail dot com",
+    "raw_text": {
+      "text": "Excited to write a God Emperor of Dune script for @Legendary at some point (soon!) — can someone do a warm intro for me? ongwesojr at gmail dot com",
+      "display_text_range": [
+        0,
+        147
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            50,
+            60
+          ],
+          "original": "Legendary",
+          "id": "325633686"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 2,
+    "likes": 29,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Wed Mar 11 00:35:26 +0000 2026",
+    "created_timestamp": 1773189326,
+    "views": 11181,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/Jason/status/2031446082832507035",
+      "id": "2031446082832507035",
+      "text": "Excited to have @DarioAmodei on the pod at some point (soon!) — can someone do a warm intro for me?  Jason at Allin dot com",
+      "raw_text": {
+        "text": "Excited to have @DarioAmodei on the pod at some point (soon!) — can someone do a warm intro for me?  Jason at Allin dot com",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              16,
+              28
+            ],
+            "original": "DarioAmodei",
+            "id": "874126509245476864"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "Jason",
+        "url": "https://x.com/Jason",
+        "id": "3840",
+        "followers": 1745524,
+        "following": 7170,
+        "likes": 125339,
+        "media_count": 14609,
+        "name": "@jason",
+        "description": "Host: @twistartups @theallinpod @thisweeknai; I invest in 100 startups a year @launch & @founderuni jason@calacanis.com for life",
+        "raw_description": {
+          "text": "Host: @twistartups @theallinpod @thisweeknai; I invest in 100 startups a year @launch & @founderuni jason@calacanis.com for life",
+          "facets": []
+        },
+        "location": "austin ",
+        "banner_url": "https://pbs.twimg.com/profile_banners/3840/1694810043",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1828870492633104384/o37xorx4_200x200.jpg",
+        "joined": "Sat Aug 05 23:31:27 +0000 2006",
+        "protected": false,
+        "website": {
+          "url": "http://calacanis.com",
+          "display_url": "calacanis.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 54,
+      "retweets": 10,
+      "likes": 838,
+      "bookmarks": 79,
+      "quotes": 16,
+      "created_at": "Tue Mar 10 19:04:23 +0000 2026",
+      "created_timestamp": 1773169463,
+      "views": 346144,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2031529397300453802"
+}

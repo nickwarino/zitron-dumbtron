@@ -1,0 +1,134 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1921253288038510952",
+    "id": "1921253288038510952",
+    "text": "I’m on my hands and knees begging.",
+    "raw_text": {
+      "text": "I’m on my hands and knees begging.",
+      "display_text_range": [
+        0,
+        34
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 10,
+    "likes": 337,
+    "bookmarks": 6,
+    "quotes": 0,
+    "created_at": "Sat May 10 17:17:33 +0000 2025",
+    "created_timestamp": 1746897453,
+    "views": 30298,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1921251504230404253",
+    "quote": {
+      "url": "https://x.com/MarkinAngles/status/1921252519377772882",
+      "id": "1921252519377772882",
+      "text": "@bigblackjacobin Everyone wants to criticize Abundance critics for not being rigorous enough, but no one wants to have Malcolm Harris on their podcast. Strange!",
+      "raw_text": {
+        "text": "@bigblackjacobin Everyone wants to criticize Abundance critics for not being rigorous enough, but no one wants to have Malcolm Harris on their podcast. Strange!",
+        "display_text_range": [
+          17,
+          160
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              16
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "MarkinAngles",
+        "url": "https://x.com/MarkinAngles",
+        "id": "15348037",
+        "followers": 145,
+        "following": 377,
+        "likes": 152444,
+        "media_count": 548,
+        "name": "a completely fake account",
+        "description": "left of bernie he/him black lives matter\ntrans rights are human rights\nvideo games are cool I cook food sometimes I make a lot of meta-arguments about arguments",
+        "raw_description": {
+          "text": "left of bernie he/him black lives matter\ntrans rights are human rights\nvideo games are cool I cook food sometimes I make a lot of meta-arguments about arguments",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/15348037/1605054244",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1660315772386783232/bXpklHXl_200x200.jpg",
+        "joined": "Tue Jul 08 00:02:35 +0000 2008",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 2,
+      "retweets": 4,
+      "likes": 121,
+      "bookmarks": 5,
+      "quotes": 3,
+      "created_at": "Sat May 10 17:14:30 +0000 2025",
+      "created_timestamp": 1746897270,
+      "views": 33945,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "bigblackjacobin",
+      "replying_to_status": "1921251504230404253",
+      "source": "Twitter for Android",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1921253288038510952"
+}

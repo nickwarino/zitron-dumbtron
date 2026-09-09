@@ -1,0 +1,139 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jathansadowski/status/1930063292615274870",
+    "id": "1930063292615274870",
+    "text": "We got another one! It's wild I wrote an essay about Potemkin AI in 2018 and since then the tech sector has been spending billions of dollars just to prove me right. \n• https://reallifemag.com/potemkin-ai/\n• https://www.techspot.com/news/108173-builderai-collapses-after-revelation-ai-hundreds-engineers.html",
+    "raw_text": {
+      "text": "We got another one! It's wild I wrote an essay about Potemkin AI in 2018 and since then the tech sector has been spending billions of dollars just to prove me right. \n• https://t.co/hzubvCTZHh\n• https://t.co/FhJLTOXdRj https://t.co/wBhWOQmbHf",
+      "display_text_range": [
+        0,
+        218
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            169,
+            192
+          ],
+          "original": "https://t.co/hzubvCTZHh",
+          "replacement": "https://reallifemag.com/potemkin-ai/",
+          "display": "reallifemag.com/potemkin-ai/"
+        },
+        {
+          "type": "url",
+          "indices": [
+            195,
+            218
+          ],
+          "original": "https://t.co/FhJLTOXdRj",
+          "replacement": "https://www.techspot.com/news/108173-builderai-collapses-after-revelation-ai-hundreds-engineers.html",
+          "display": "techspot.com/news/108173-bu…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            219,
+            242
+          ],
+          "id": "1930063201686958081",
+          "display": "pic.x.com/wBhWOQmbHf",
+          "original": "https://t.co/wBhWOQmbHf",
+          "replacement": "https://x.com/jathansadowski/status/1930063292615274870/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jathansadowski",
+      "url": "https://x.com/jathansadowski",
+      "id": "561722062",
+      "followers": 20972,
+      "following": 339,
+      "likes": 15410,
+      "media_count": 3284,
+      "name": "Jathan Sadowski",
+      "description": "ARC Future Fellow – Monash University // co-host – @machinekillspod // latest book – The Mechanic and The Luddite https://www.ucpress.edu/book/9780520398078/the-mechanic-and-the-luddite",
+      "raw_description": {
+        "text": "ARC Future Fellow – Monash University // co-host – @machinekillspod // latest book – The Mechanic and The Luddite https://t.co/Rgzl9unYdU",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              114,
+              137
+            ],
+            "original": "https://t.co/Rgzl9unYdU",
+            "replacement": "https://www.ucpress.edu/book/9780520398078/the-mechanic-and-the-luddite",
+            "display": "ucpress.edu/book/978052039…"
+          }
+        ]
+      },
+      "location": "Naarm / Melbourne",
+      "banner_url": "https://pbs.twimg.com/profile_banners/561722062/1611093713",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1599631030515744768/xONObiyL_200x200.jpg",
+      "joined": "Tue Apr 24 04:23:52 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://bsky.app/profile/jathansadowski.com",
+        "display_url": "bsky.app/profile/jathan…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 39,
+    "likes": 142,
+    "bookmarks": 16,
+    "quotes": 4,
+    "created_at": "Wed Jun 04 00:45:22 +0000 2025",
+    "created_timestamp": 1748997922,
+    "possibly_sensitive": false,
+    "views": 7104,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1930063201686958081",
+          "url": "https://pbs.twimg.com/media/Gsj2QYqasAErVQM.png?name=orig",
+          "width": 690,
+          "height": 308,
+          "altText": "Builder.ai collapses after revelation that its \"AI\" was hundreds of engineers\nBillion-dollar implosion exposes the perils of AI hype\n"
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1930063201686958081",
+          "url": "https://pbs.twimg.com/media/Gsj2QYqasAErVQM.png?name=orig",
+          "width": 690,
+          "height": 308,
+          "altText": "Builder.ai collapses after revelation that its \"AI\" was hundreds of engineers\nBillion-dollar implosion exposes the perils of AI hype\n"
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1930353715996963266"
+}

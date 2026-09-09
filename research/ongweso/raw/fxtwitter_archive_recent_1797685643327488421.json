@@ -1,0 +1,132 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/TheStalwart/status/1797542843470508220",
+    "id": "1797542843470508220",
+    "text": "NEW ODD LOTS:\n\nHow Corporations Learned The Maximum Amount They Can Charge For A Product\n\n@tracyalloway and spoke with @ddayen and @owenslindsay1, who have published a special new edition of @TheProspect entirely about the new world of pricing strategies https://www.bloomberg.com/news/articles/2024-06-03/corporations-learned-the-maximum-amount-they-can-charge-for-a-product?srnd=oddlots&sref=vuYGislZ",
+    "raw_text": {
+      "text": "NEW ODD LOTS:\n\nHow Corporations Learned The Maximum Amount They Can Charge For A Product\n\n@tracyalloway and spoke with @ddayen and @owenslindsay1, who have published a special new edition of @TheProspect entirely about the new world of pricing strategies https://t.co/k9IRiWrQ7i",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            90,
+            103
+          ],
+          "original": "tracyalloway",
+          "id": "20169416"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            119,
+            126
+          ],
+          "original": "ddayen",
+          "id": "7864222"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            131,
+            145
+          ],
+          "original": "owenslindsay1",
+          "id": "2815373552"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            191,
+            203
+          ],
+          "original": "TheProspect",
+          "id": "15949696"
+        },
+        {
+          "type": "url",
+          "indices": [
+            255,
+            278
+          ],
+          "original": "https://t.co/k9IRiWrQ7i",
+          "replacement": "https://www.bloomberg.com/news/articles/2024-06-03/corporations-learned-the-maximum-amount-they-can-charge-for-a-product?srnd=oddlots&sref=vuYGislZ",
+          "display": "bloomberg.com/news/articles/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "TheStalwart",
+      "url": "https://x.com/TheStalwart",
+      "id": "14096763",
+      "followers": 448287,
+      "following": 7120,
+      "likes": 324796,
+      "media_count": 34712,
+      "name": "Joe Weisenthal",
+      "description": "One half of Bloomberg's Odd Lots Podcast. One quarter of Light Sweet Crude.",
+      "raw_description": {
+        "text": "One half of Bloomberg's Odd Lots Podcast. One quarter of Light Sweet Crude.",
+        "facets": []
+      },
+      "location": "New York City",
+      "banner_url": "https://pbs.twimg.com/profile_banners/14096763/1495849810",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2066048089908199424/0iHOXOcE_200x200.jpg",
+      "joined": "Fri Mar 07 19:37:09 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.bloomberg.com/account/newsletters/odd-lots",
+        "display_url": "bloomberg.com/account/newsle…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 30,
+    "retweets": 311,
+    "likes": 1524,
+    "bookmarks": 1862,
+    "quotes": 62,
+    "created_at": "Mon Jun 03 08:16:25 +0000 2024",
+    "created_timestamp": 1717402585,
+    "possibly_sensitive": false,
+    "views": 2642188,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.bloomberg.com/news/articles/2024-06-03/corporations-learned-the-maximum-amount-they-can-charge-for-a-product?srnd=oddlots&sref=vuYGislZ",
+      "title": "Corporations Learned the Maximum Amount They Can Charge for a Product",
+      "description": "What the entire economy learned from the airline industry.",
+      "domain": "www.bloomberg.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095455945203568646/9myhxSwh?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1797685643327488421"
+}

@@ -1,0 +1,137 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1902925606334922800",
+    "id": "1902925606334922800",
+    "text": "?",
+    "raw_text": {
+      "text": "?",
+      "display_text_range": [
+        0,
+        1
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 10,
+    "retweets": 16,
+    "likes": 355,
+    "bookmarks": 11,
+    "quotes": 0,
+    "created_at": "Fri Mar 21 03:29:53 +0000 2025",
+    "created_timestamp": 1742527793,
+    "views": 32098,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/TahraHoops/status/1902872595424309263",
+      "id": "1902872595424309263",
+      "text": ".@DKThomp on the antitrust movement: “If you want to understand why Texas builds homes while California does not, ask yourself: what is oligarchy doing for you? The tool they have used to explain the world fails to do so. At times, it offers a beautiful account of history, but it does a terrible job of describing today’s problems.”\n\nHe goes on to explain that if you want progressive outcomes, you must recognize that companies will probably be the ones to build them. \n\nCannot agree more.",
+      "raw_text": {
+        "text": ".@DKThomp on the antitrust movement: “If you want to understand why Texas builds homes while California does not, ask yourself: what is oligarchy doing for you? The tool they have used to explain the world fails to do so. At times, it offers a beautiful account of history, but it does a terrible job of describing today’s problems.”\n\nHe goes on to explain that if you want progressive outcomes, you must recognize that companies will probably be the ones to build them. \n\nCannot agree more.",
+        "display_text_range": [
+          0,
+          491
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              1,
+              9
+            ],
+            "original": "DKThomp",
+            "id": "37723353"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "TahraHoops",
+        "url": "https://x.com/TahraHoops",
+        "id": "1288593334420811777",
+        "followers": 11613,
+        "following": 1317,
+        "likes": 46467,
+        "media_count": 3562,
+        "name": "Tahra Hoops",
+        "description": "Dir. Econ Analysis @progresschamber. Fmr @bullpenstrat @niskanencenter. MPP @ScharSchool, @Hunter_College Co-writer of The Rebuild ✉️Tahra@progresschamber.org",
+        "raw_description": {
+          "text": "Dir. Econ Analysis @progresschamber. Fmr @bullpenstrat @niskanencenter. MPP @ScharSchool, @Hunter_College Co-writer of The Rebuild ✉️Tahra@progresschamber.org",
+          "facets": []
+        },
+        "location": "nyc → dc",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1288593334420811777/1656456773",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2040610961162407937/zwgzkzfE_200x200.jpg",
+        "joined": "Wed Jul 29 21:53:01 +0000 2020",
+        "protected": false,
+        "website": {
+          "url": "https://www.therebuild.pub/",
+          "display_url": "therebuild.pub"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 43,
+      "retweets": 22,
+      "likes": 456,
+      "bookmarks": 104,
+      "quotes": 54,
+      "created_at": "Thu Mar 20 23:59:15 +0000 2025",
+      "created_timestamp": 1742515155,
+      "views": 380911,
+      "is_note_tweet": true,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1902925606334922800"
+}

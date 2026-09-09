@@ -1,0 +1,160 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1912875426562597216",
+    "id": "1912875426562597216",
+    "text": "Let them do JoJolands",
+    "raw_text": {
+      "text": "Let them do JoJolands",
+      "display_text_range": [
+        0,
+        21
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 1,
+    "likes": 62,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Thu Apr 17 14:26:55 +0000 2025",
+    "created_timestamp": 1744900015,
+    "views": 4828,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/FilmUpdates/status/1912512688854343750",
+      "id": "1912512688854343750",
+      "text": "Janelle Monáe, Teyana Taylor and Ryan Destiny stun for Vogue and GQ\n\n📸: Tyler Mitchell",
+      "raw_text": {
+        "text": "Janelle Monáe, Teyana Taylor and Ryan Destiny stun for Vogue and GQ\n\n📸: Tyler Mitchell https://t.co/Y1IJfJcsNY",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              87,
+              110
+            ],
+            "id": "1912512682852331520",
+            "display": "pic.x.com/Y1IJfJcsNY",
+            "original": "https://t.co/Y1IJfJcsNY",
+            "replacement": "https://x.com/FilmUpdates/status/1912512688854343750/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "FilmUpdates",
+        "url": "https://x.com/FilmUpdates",
+        "id": "1339619325578240000",
+        "followers": 1550733,
+        "following": 187,
+        "likes": 1220,
+        "media_count": 64819,
+        "name": "Film Updates",
+        "description": "All the latest news, reviews and interviews on films, actors and TV shows.",
+        "raw_description": {
+          "text": "All the latest news, reviews and interviews on films, actors and TV shows.",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1339619325578240000/1608309069",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1339620577523462147/8Sb_cCzd_200x200.jpg",
+        "joined": "Thu Dec 17 17:12:06 +0000 2020",
+        "protected": false,
+        "website": {
+          "url": "http://filmupdates.net",
+          "display_url": "filmupdates.net"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 720,
+      "retweets": 6606,
+      "likes": 64112,
+      "bookmarks": 4046,
+      "quotes": 2657,
+      "created_at": "Wed Apr 16 14:25:32 +0000 2025",
+      "created_timestamp": 1744813532,
+      "possibly_sensitive": false,
+      "views": 12234875,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "ro",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1912512682852331520",
+            "url": "https://pbs.twimg.com/media/GoqcJvHXsAAHqNB.jpg?name=orig",
+            "width": 1280,
+            "height": 1028
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1912512682852331520",
+            "url": "https://pbs.twimg.com/media/GoqcJvHXsAAHqNB.jpg?name=orig",
+            "width": 1280,
+            "height": 1028
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1912875426562597216"
+}

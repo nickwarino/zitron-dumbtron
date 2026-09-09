@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/florianederer/status/1875336601741729927",
+    "id": "1875336601741729927",
+    "text": "The H-1B labor market is 40% more concentrated than the broader US labor market.\n\nThis employer concentration decreases wages by 12.2% (median salary loss of $10.5k) and is primarily borne by first-time H-1B applicants whose visa status is tied to their specific employer.",
+    "raw_text": {
+      "text": "The H-1B labor market is 40% more concentrated than the broader US labor market.\n\nThis employer concentration decreases wages by 12.2% (median salary loss of $10.5k) and is primarily borne by first-time H-1B applicants whose visa status is tied to their specific employer. https://t.co/tIxzBqjhUK",
+      "display_text_range": [
+        0,
+        272
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            273,
+            296
+          ],
+          "id": "1875336483864772608",
+          "display": "pic.x.com/tIxzBqjhUK",
+          "original": "https://t.co/tIxzBqjhUK",
+          "replacement": "https://x.com/florianederer/status/1875336601741729927/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "florianederer",
+      "url": "https://x.com/florianederer",
+      "id": "1262082343",
+      "followers": 55364,
+      "following": 2334,
+      "likes": 116315,
+      "media_count": 4707,
+      "name": "Florian Ederer",
+      "description": "Austrian 🇦🇹(&🇺🇸)\nEconomist 📈\nBut definitely not an Austrian economist!\n@nberpubs | @ecgiorg | @cepr_org | @BUQuestrom",
+      "raw_description": {
+        "text": "Austrian 🇦🇹(&🇺🇸)\nEconomist 📈\nBut definitely not an Austrian economist!\n@nberpubs | @ecgiorg | @cepr_org | @BUQuestrom",
+        "facets": []
+      },
+      "location": "🇦🇹 & 🇪🇺 & 🇺🇸",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1262082343/1536025245",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1806334512353193985/EPMTtbD2_200x200.jpg",
+      "joined": "Tue Mar 12 14:12:34 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://florianederer.github.io",
+        "display_url": "florianederer.github.io"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 105,
+    "likes": 442,
+    "bookmarks": 130,
+    "quotes": 10,
+    "created_at": "Sat Jan 04 00:21:02 +0000 2025",
+    "created_timestamp": 1735950062,
+    "possibly_sensitive": false,
+    "views": 56673,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1875336483864772608",
+          "url": "https://pbs.twimg.com/media/GgaImJsXAAAP8Ji.jpg?name=orig",
+          "width": 747,
+          "height": 640
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1875336483864772608",
+          "url": "https://pbs.twimg.com/media/GgaImJsXAAAP8Ji.jpg?name=orig",
+          "width": 747,
+          "height": 640
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1875359807399718919"
+}

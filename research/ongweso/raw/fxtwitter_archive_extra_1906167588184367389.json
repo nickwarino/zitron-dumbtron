@@ -1,0 +1,137 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bennpeifert/status/1906143521406697883",
+    "id": "1906143521406697883",
+    "text": "First Law of @matt_levine: the funniest thing is the thing that will happen",
+    "raw_text": {
+      "text": "First Law of @matt_levine: the funniest thing is the thing that will happen",
+      "display_text_range": [
+        0,
+        75
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            13,
+            25
+          ],
+          "original": "matt_levine",
+          "id": "14230772"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bennpeifert",
+      "url": "https://x.com/bennpeifert",
+      "id": "272696832",
+      "followers": 120337,
+      "following": 1469,
+      "likes": 198083,
+      "media_count": 5090,
+      "name": "Benn Eifert 🥷🏴‍☠️",
+      "description": "Hedge fund manager (volatility/derivatives), QVR. Personal account. Oathbreaker paladin and Nightreign princess bodyguard. Chief Investment Officer of Antifa.",
+      "raw_description": {
+        "text": "Hedge fund manager (volatility/derivatives), QVR. Personal account. Oathbreaker paladin and Nightreign princess bodyguard. Chief Investment Officer of Antifa.",
+        "facets": []
+      },
+      "location": "San Francisco, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/272696832/1664939945",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1885912587684237312/uW7ydjkb_200x200.jpg",
+      "joined": "Sun Mar 27 00:50:22 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 12,
+    "likes": 197,
+    "bookmarks": 8,
+    "quotes": 0,
+    "created_at": "Sun Mar 30 00:36:44 +0000 2025",
+    "created_timestamp": 1743295004,
+    "views": 22206,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/bennpeifert/status/1906116703991599360",
+      "id": "1906116703991599360",
+      "text": "DOGE trying to vibe-refactor COBOL code with AI tools would be the funniest way for the complete collapse of the global economy to happen",
+      "raw_text": {
+        "text": "DOGE trying to vibe-refactor COBOL code with AI tools would be the funniest way for the complete collapse of the global economy to happen",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "bennpeifert",
+        "url": "https://x.com/bennpeifert",
+        "id": "272696832",
+        "followers": 120337,
+        "following": 1469,
+        "likes": 198083,
+        "media_count": 5090,
+        "name": "Benn Eifert 🥷🏴‍☠️",
+        "description": "Hedge fund manager (volatility/derivatives), QVR. Personal account. Oathbreaker paladin and Nightreign princess bodyguard. Chief Investment Officer of Antifa.",
+        "raw_description": {
+          "text": "Hedge fund manager (volatility/derivatives), QVR. Personal account. Oathbreaker paladin and Nightreign princess bodyguard. Chief Investment Officer of Antifa.",
+          "facets": []
+        },
+        "location": "San Francisco, CA",
+        "banner_url": "https://pbs.twimg.com/profile_banners/272696832/1664939945",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1885912587684237312/uW7ydjkb_200x200.jpg",
+        "joined": "Sun Mar 27 00:50:22 +0000 2011",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 20,
+      "retweets": 66,
+      "likes": 931,
+      "bookmarks": 41,
+      "quotes": 9,
+      "created_at": "Sat Mar 29 22:50:10 +0000 2025",
+      "created_timestamp": 1743288610,
+      "views": 77486,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1906167588184367389"
+}

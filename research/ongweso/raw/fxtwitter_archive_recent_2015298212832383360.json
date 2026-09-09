@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DougHenwood/status/2015095287438623017",
+    "id": "2015095287438623017",
+    "text": "Speaks for all of us. \n\nhttps://www.ft.com/content/726fd41e-a9d9-43ac-afaf-cc7257b1a387",
+    "raw_text": {
+      "text": "Speaks for all of us. \n\nhttps://t.co/eB22f0j9II https://t.co/6xMOeduQUf",
+      "display_text_range": [
+        0,
+        47
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            24,
+            47
+          ],
+          "original": "https://t.co/eB22f0j9II",
+          "replacement": "https://www.ft.com/content/726fd41e-a9d9-43ac-afaf-cc7257b1a387",
+          "display": "ft.com/content/726fd4…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            48,
+            71
+          ],
+          "id": "2015095284016001026",
+          "display": "pic.x.com/6xMOeduQUf",
+          "original": "https://t.co/6xMOeduQUf",
+          "replacement": "https://x.com/DougHenwood/status/2015095287438623017/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DougHenwood",
+      "url": "https://x.com/DougHenwood",
+      "id": "18706257",
+      "followers": 35499,
+      "following": 4357,
+      "likes": 33854,
+      "media_count": 6433,
+      "name": "Doug Henwood",
+      "description": "Journalist/radio host. “Effete ‘sound money’ Marxist.\" “Risible footsoldier for the ownership class.” “Utter zero.” “Stalinist schoolyard bully!”",
+      "raw_description": {
+        "text": "Journalist/radio host. “Effete ‘sound money’ Marxist.\" “Risible footsoldier for the ownership class.” “Utter zero.” “Stalinist schoolyard bully!”",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/18706257/1365813674",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1481729614389157903/TV92Fner_200x200.jpg",
+      "joined": "Wed Jan 07 02:07:11 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://lbo-news.com",
+        "display_url": "lbo-news.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 263,
+    "likes": 2027,
+    "bookmarks": 91,
+    "quotes": 4,
+    "created_at": "Sat Jan 24 16:12:09 +0000 2026",
+    "created_timestamp": 1769271129,
+    "possibly_sensitive": false,
+    "views": 53732,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2015095284016001026",
+          "url": "https://pbs.twimg.com/media/G_cOfABWsAIM5wn.jpg?name=orig",
+          "width": 1179,
+          "height": 1119
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2015095284016001026",
+          "url": "https://pbs.twimg.com/media/G_cOfABWsAIM5wn.jpg?name=orig",
+          "width": 1179,
+          "height": 1119
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2015298212832383360"
+}

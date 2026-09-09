@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DanielGorman20/status/1915759127105589456",
+    "id": "1915759127105589456",
+    "text": "feels like one of the key images of the century to me:",
+    "raw_text": {
+      "text": "feels like one of the key images of the century to me: https://t.co/m93YGQyE6H",
+      "display_text_range": [
+        0,
+        54
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            55,
+            78
+          ],
+          "id": "1915759087607791617",
+          "display": "pic.x.com/m93YGQyE6H",
+          "original": "https://t.co/m93YGQyE6H",
+          "replacement": "https://x.com/DanielGorman20/status/1915759127105589456/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DanielGorman20",
+      "url": "https://x.com/DanielGorman20",
+      "id": "2355513206",
+      "followers": 6796,
+      "following": 1681,
+      "likes": 280480,
+      "media_count": 6455,
+      "name": "Daniel Gorman",
+      "description": "frequent bylines at http://inreviewonline.com\nmember CFCA",
+      "raw_description": {
+        "text": "frequent bylines at https://t.co/IkSoWqtdQj\nmember CFCA",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              20,
+              43
+            ],
+            "original": "https://t.co/IkSoWqtdQj",
+            "replacement": "http://inreviewonline.com",
+            "display": "inreviewonline.com"
+          }
+        ]
+      },
+      "location": "Chicago, IL",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2355513206/1748634197",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1627832329526804482/FTmojSQG_200x200.jpg",
+      "joined": "Sat Feb 22 00:22:15 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://inreviewonline.com/the-writers/daniel-gorman/",
+        "display_url": "inreviewonline.com/the-writers/da…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 18,
+    "retweets": 59,
+    "likes": 998,
+    "bookmarks": 153,
+    "quotes": 13,
+    "created_at": "Fri Apr 25 13:25:43 +0000 2025",
+    "created_timestamp": 1745587543,
+    "possibly_sensitive": false,
+    "views": 97640,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1915759087607791617",
+          "url": "https://pbs.twimg.com/media/GpYkvXQWwAEahfK.jpg?name=orig",
+          "width": 1500,
+          "height": 844
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1915759087607791617",
+          "url": "https://pbs.twimg.com/media/GpYkvXQWwAEahfK.jpg?name=orig",
+          "width": 1500,
+          "height": 844
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1915829780357796032"
+}

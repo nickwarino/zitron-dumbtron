@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/dramaticirony/status/1900657801526952315",
+    "id": "1900657801526952315",
+    "text": "quinn slobodian pausing his lecture to recap the entire plot of neon genesis evangelion",
+    "raw_text": {
+      "text": "quinn slobodian pausing his lecture to recap the entire plot of neon genesis evangelion https://t.co/yytUcsejEi",
+      "display_text_range": [
+        0,
+        87
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            88,
+            111
+          ],
+          "id": "1900657792534372352",
+          "display": "pic.x.com/yytUcsejEi",
+          "original": "https://t.co/yytUcsejEi",
+          "replacement": "https://x.com/dramaticirony/status/1900657801526952315/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "dramaticirony",
+      "url": "https://x.com/dramaticirony",
+      "id": "2321682661",
+      "followers": 1933,
+      "following": 703,
+      "likes": 57742,
+      "media_count": 1281,
+      "name": "Patrick",
+      "description": "le dernier soldat du wokisme",
+      "raw_description": {
+        "text": "le dernier soldat du wokisme",
+        "facets": []
+      },
+      "location": "NATO Occupied Montréal",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2321682661/1639155376",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1333238606152888324/frtcr_XS_200x200.jpg",
+      "joined": "Sat Feb 01 03:05:05 +0000 2014",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 16,
+    "retweets": 73,
+    "likes": 989,
+    "bookmarks": 114,
+    "quotes": 17,
+    "created_at": "Fri Mar 14 21:18:27 +0000 2025",
+    "created_timestamp": 1741987107,
+    "possibly_sensitive": false,
+    "views": 85766,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1900657792534372352",
+          "url": "https://pbs.twimg.com/media/GmB-MTOW4AAcqzl.jpg?name=orig",
+          "width": 1369,
+          "height": 1369
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1900657792534372352",
+          "url": "https://pbs.twimg.com/media/GmB-MTOW4AAcqzl.jpg?name=orig",
+          "width": 1369,
+          "height": 1369
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1900697186452525192"
+}

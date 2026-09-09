@@ -1,0 +1,85 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Miles_Brundage/status/1888000643392225761",
+    "id": "1888000643392225761",
+    "text": "Few remember this but this is what language models sounded like a few years ago like 10% of the time, before RLHF https://x.com/kanyewest/status/1887823943186448631",
+    "raw_text": {
+      "text": "Few remember this but this is what language models sounded like a few years ago like 10% of the time, before RLHF https://t.co/KJGMXFCS4t",
+      "display_text_range": [
+        0,
+        137
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            114,
+            137
+          ],
+          "original": "https://t.co/KJGMXFCS4t",
+          "replacement": "https://x.com/kanyewest/status/1887823943186448631",
+          "display": "x.com/kanyewest/stat…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Miles_Brundage",
+      "url": "https://x.com/Miles_Brundage",
+      "id": "1214528593",
+      "followers": 76444,
+      "following": 13650,
+      "likes": 74825,
+      "media_count": 3230,
+      "name": "Miles Brundage",
+      "description": "AI policy researcher, @lfschiavo wife guy, Executive Director of @AVERIorg, Substacker, fan of animals and sci-fi, views my own",
+      "raw_description": {
+        "text": "AI policy researcher, @lfschiavo wife guy, Executive Director of @AVERIorg, Substacker, fan of animals and sci-fi, views my own",
+        "facets": []
+      },
+      "location": "San Francisco, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1214528593/1770921607",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2089462134828871680/cW8--1eS_200x200.jpg",
+      "joined": "Sun Feb 24 05:00:12 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "http://www.milesbrundage.com",
+        "display_url": "milesbrundage.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 48,
+    "retweets": 39,
+    "likes": 2495,
+    "bookmarks": 174,
+    "quotes": 11,
+    "created_at": "Fri Feb 07 23:03:25 +0000 2025",
+    "created_timestamp": 1738969405,
+    "possibly_sensitive": false,
+    "views": 282339,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1888021707467931660"
+}

@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigcontentguy/status/1802068581531914717",
+    "id": "1802068581531914717",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/5wyaqTgsUs",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1802068577681358848",
+          "display": "pic.x.com/5wyaqTgsUs",
+          "original": "https://t.co/5wyaqTgsUs",
+          "replacement": "https://x.com/bigcontentguy/status/1802068581531914717/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigcontentguy",
+      "url": "https://x.com/bigcontentguy",
+      "id": "259286899",
+      "followers": 81563,
+      "following": 1312,
+      "likes": 458483,
+      "media_count": 14198,
+      "name": "big content guy",
+      "description": "just very online. yao ming fan account. no. 1 arkansas baseball fan. cleveland born, arkansas bred. planet coaster. intamin and RMC stan.",
+      "raw_description": {
+        "text": "just very online. yao ming fan account. no. 1 arkansas baseball fan. cleveland born, arkansas bred. planet coaster. intamin and RMC stan.",
+        "facets": []
+      },
+      "location": "Online ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/259286899/1612806334",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2063028122967285761/FppUrQ7Q_200x200.jpg",
+      "joined": "Tue Mar 01 15:07:53 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 49,
+    "retweets": 4935,
+    "likes": 28102,
+    "bookmarks": 1939,
+    "quotes": 169,
+    "created_at": "Sat Jun 15 20:00:05 +0000 2024",
+    "created_timestamp": 1718481605,
+    "possibly_sensitive": false,
+    "views": 1828747,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1802068577681358848",
+          "url": "https://pbs.twimg.com/media/GQI70tmXQAA18qA.jpg?name=orig",
+          "width": 1296,
+          "height": 1300
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1802068577681358848",
+          "url": "https://pbs.twimg.com/media/GQI70tmXQAA18qA.jpg?name=orig",
+          "width": 1296,
+          "height": 1300
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1802147165713658275"
+}

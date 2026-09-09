@@ -1,0 +1,84 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/mehdirhasan/status/2007440123781149033",
+    "id": "2007440123781149033",
+    "text": "If Xi Jinping invaded Taiwan right now, and toppled the president there, on what grounds would the United States object? Or have any credibility to say anything?",
+    "raw_text": {
+      "text": "If Xi Jinping invaded Taiwan right now, and toppled the president there, on what grounds would the United States object? Or have any credibility to say anything?",
+      "display_text_range": [
+        0,
+        161
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "mehdirhasan",
+      "url": "https://x.com/mehdirhasan",
+      "id": "130557513",
+      "followers": 2323753,
+      "following": 4923,
+      "likes": 5425,
+      "media_count": 7171,
+      "name": "Mehdi Hasan",
+      "description": "British-American journalist. Editor-in-chief and CEO of new media company @zeteo_news. Subscribe here: http://zeteo.com/subscribe.",
+      "raw_description": {
+        "text": "British-American journalist. Editor-in-chief and CEO of new media company @zeteo_news. Subscribe here: https://t.co/sEC1ETzeiV.",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              103,
+              126
+            ],
+            "original": "https://t.co/sEC1ETzeiV",
+            "replacement": "http://zeteo.com/subscribe",
+            "display": "zeteo.com/subscribe"
+          }
+        ]
+      },
+      "location": "Washington DC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/130557513/1783313919",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1946967919188996096/RX142lgr_200x200.jpg",
+      "joined": "Wed Apr 07 16:57:33 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "http://zeteo.com",
+        "display_url": "zeteo.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 6,
+    "retweets": 16095,
+    "likes": 107078,
+    "bookmarks": 2239,
+    "quotes": 1583,
+    "created_at": "Sat Jan 03 13:13:16 +0000 2026",
+    "created_timestamp": 1767445996,
+    "views": 4378901,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2007479018157679033"
+}

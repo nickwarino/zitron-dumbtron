@@ -1,0 +1,149 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1931831806531371439",
+    "id": "1931831806531371439",
+    "text": "I’m not convinced that’s true either! It seems like adoption is inflated & obscuring how difficult it will be even in the best case scenario!! https://www.wheresyoured.at/wheres-the-money/",
+    "raw_text": {
+      "text": "I’m not convinced that’s true either! It seems like adoption is inflated &amp; obscuring how difficult it will be even in the best case scenario!! https://t.co/oaOPK4umlv",
+      "display_text_range": [
+        0,
+        170
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            147,
+            170
+          ],
+          "original": "https://t.co/oaOPK4umlv",
+          "replacement": "https://www.wheresyoured.at/wheres-the-money/",
+          "display": "wheresyoured.at/wheres-the-mon…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 0,
+    "likes": 33,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Sun Jun 08 21:52:49 +0000 2025",
+    "created_timestamp": 1749419569,
+    "possibly_sensitive": false,
+    "views": 3997,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1931816974700642649",
+    "quote": {
+      "url": "https://x.com/LionelBarrow/status/1931817860114137381",
+      "id": "1931817860114137381",
+      "text": "@bigblackjacobin All this research, development, finance etc happens with the goal of eventually selling to consumers (or end user businesses) though. \n\nIf nobody used ChatGPT, it wouldn’t be a big deal! But it turns out the people who bet on this tech were right about ppl choosing to use it.",
+      "raw_text": {
+        "text": "@bigblackjacobin All this research, development, finance etc happens with the goal of eventually selling to consumers (or end user businesses) though. \n\nIf nobody used ChatGPT, it wouldn’t be a big deal! But it turns out the people who bet on this tech were right about ppl choosing to use it.",
+        "display_text_range": [
+          17,
+          293
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              16
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "LionelBarrow",
+        "url": "https://x.com/LionelBarrow",
+        "id": "342258879",
+        "followers": 405,
+        "following": 565,
+        "likes": 18158,
+        "media_count": 96,
+        "name": "lionel",
+        "description": "Engineering at Carefeed, lecturer @UChicago. Previously @TegusHQ @braintree",
+        "raw_description": {
+          "text": "Engineering at Carefeed, lecturer @UChicago. Previously @TegusHQ @braintree",
+          "facets": []
+        },
+        "location": "Chicago, IL",
+        "banner_url": "https://pbs.twimg.com/profile_banners/342258879/1388807254",
+        "avatar_url": "https://pbs.twimg.com/profile_images/3487489414/5cf2876283be592f80566d8e63e07021_200x200.jpeg",
+        "joined": "Mon Jul 25 18:40:31 +0000 2011",
+        "protected": false,
+        "website": {
+          "url": "http://lionelbarrow.com",
+          "display_url": "lionelbarrow.com"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 0,
+      "retweets": 0,
+      "likes": 3,
+      "bookmarks": 0,
+      "quotes": 1,
+      "created_at": "Sun Jun 08 20:57:23 +0000 2025",
+      "created_timestamp": 1749416243,
+      "views": 4281,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "bigblackjacobin",
+      "replying_to_status": "1931789502407917947",
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1931831806531371439"
+}

@@ -1,0 +1,173 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/EmmaVigeland/status/1897809349591933016",
+    "id": "1897809349591933016",
+    "text": "Great book by @antloewenstein",
+    "raw_text": {
+      "text": "Great book by @antloewenstein https://t.co/WeyTfeUcxI",
+      "display_text_range": [
+        0,
+        29
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            14,
+            29
+          ],
+          "original": "antloewenstein",
+          "id": "45510215"
+        },
+        {
+          "type": "media",
+          "indices": [
+            30,
+            53
+          ],
+          "id": "1897809345963786240",
+          "display": "pic.x.com/WeyTfeUcxI",
+          "original": "https://t.co/WeyTfeUcxI",
+          "replacement": "https://x.com/EmmaVigeland/status/1897809349591933016/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "EmmaVigeland",
+      "url": "https://x.com/EmmaVigeland",
+      "id": "742453163098296320",
+      "followers": 310799,
+      "following": 1773,
+      "likes": 73111,
+      "media_count": 3668,
+      "name": "Emma Vigeland",
+      "description": "@majorityfm co-host. Live Monday-Friday, 12 PM ET. @ESVNShow. New York sports fan who tweets about it. Free Palestine 🇵🇸",
+      "raw_description": {
+        "text": "@majorityfm co-host. Live Monday-Friday, 12 PM ET. @ESVNShow. New York sports fan who tweets about it. Free Palestine 🇵🇸",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/742453163098296320/1784295775",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1096081647026556928/GsozVrDu_200x200.png",
+      "joined": "Mon Jun 13 20:26:43 +0000 2016",
+      "protected": false,
+      "website": {
+        "url": "http://majority.fm",
+        "display_url": "majority.fm"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 33,
+    "retweets": 76,
+    "likes": 481,
+    "bookmarks": 106,
+    "quotes": 0,
+    "created_at": "Fri Mar 07 00:39:43 +0000 2025",
+    "created_timestamp": 1741307983,
+    "possibly_sensitive": false,
+    "views": 59111,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1897809345963786240",
+          "url": "https://pbs.twimg.com/media/GlZfi42WgAASmFV.jpg?name=orig",
+          "width": 1332,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1897809345963786240",
+          "url": "https://pbs.twimg.com/media/GlZfi42WgAASmFV.jpg?name=orig",
+          "width": 1332,
+          "height": 2048
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/YousefMunayyer/status/1897795417011572893",
+      "id": "1897795417011572893",
+      "text": "Another reminder that Palestine is the canary in the coal mine of authoritarianism and repression. The bombs they drop in Palestine won't stay there. The laws that target Palestine won't stop there. The tech tools they abuse won't be limited to there.",
+      "raw_text": {
+        "text": "Another reminder that Palestine is the canary in the coal mine of authoritarianism and repression. The bombs they drop in Palestine won't stay there. The laws that target Palestine won't stop there. The tech tools they abuse won't be limited to there.",
+        "display_text_range": [
+          0,
+          251
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "YousefMunayyer",
+        "url": "https://x.com/YousefMunayyer",
+        "id": "47646735",
+        "followers": 138952,
+        "following": 4429,
+        "likes": 3,
+        "media_count": 2929,
+        "name": "Yousef Munayyer",
+        "description": "Baba. Poli Sci PhD. Thinks outside tanks, laughs at hasbara, stops pucks. Mid East, Social Justice & Sports  Opinions Mine. I block trolls.",
+        "raw_description": {
+          "text": "Baba. Poli Sci PhD. Thinks outside tanks, laughs at hasbara, stops pucks. Mid East, Social Justice & Sports  Opinions Mine. I block trolls.",
+          "facets": []
+        },
+        "location": "The Imperial Capital",
+        "banner_url": "https://pbs.twimg.com/profile_banners/47646735/1597851681",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1380599329111543813/kG8tdWrM_200x200.jpg",
+        "joined": "Tue Jun 16 15:10:36 +0000 2009",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 131,
+      "retweets": 5813,
+      "likes": 20461,
+      "bookmarks": 909,
+      "quotes": 42,
+      "created_at": "Thu Mar 06 23:44:21 +0000 2025",
+      "created_timestamp": 1741304661,
+      "views": 502756,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for Android",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1897836020281856233"
+}

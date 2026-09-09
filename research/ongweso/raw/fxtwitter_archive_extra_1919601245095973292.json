@@ -1,0 +1,73 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MattZeitlin/status/1919570498544931159",
+    "id": "1919570498544931159",
+    "text": "NEW YORK CITY, YOU LISTEN TO ME. IF YOU'RE NEAR A CONVENIENCE STORE RIGHT NOW, ANY TYPE OF 24-HOUR STORE, GO INTO THE STORE RIGHT NOW AND PUT YOUR HAND IN THE CASH REGISTER FOR NO REASON.",
+    "raw_text": {
+      "text": "NEW YORK CITY, YOU LISTEN TO ME. IF YOU'RE NEAR A CONVENIENCE STORE RIGHT NOW, ANY TYPE OF 24-HOUR STORE, GO INTO THE STORE RIGHT NOW AND PUT YOUR HAND IN THE CASH REGISTER FOR NO REASON.",
+      "display_text_range": [
+        0,
+        187
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "MattZeitlin",
+      "url": "https://x.com/MattZeitlin",
+      "id": "12263542",
+      "followers": 77605,
+      "following": 3846,
+      "likes": 42274,
+      "media_count": 16010,
+      "name": "Matthew Zeitlin",
+      "description": "correspondent @heatmap_news matthew at heatmap dot news",
+      "raw_description": {
+        "text": "correspondent @heatmap_news matthew at heatmap dot news",
+        "facets": []
+      },
+      "location": "New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/12263542/1586530402",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1710414226064314368/5AhSWZHk_200x200.jpg",
+      "joined": "Tue Jan 15 09:57:55 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://matthewzeitlin.com",
+        "display_url": "matthewzeitlin.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 23,
+    "retweets": 1326,
+    "likes": 14670,
+    "bookmarks": 652,
+    "quotes": 53,
+    "created_at": "Tue May 06 01:50:45 +0000 2025",
+    "created_timestamp": 1746496245,
+    "views": 488791,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1919601245095973292"
+}

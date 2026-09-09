@@ -1,0 +1,161 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thedrift_mag/status/1911795611197636895",
+    "id": "1911795611197636895",
+    "text": "Didn’t get a ticket to our sold-out twitter event? You can still hear from  @elenasb_ , @bigblackjacobin, @willystaley, @delia_cai, and @SamAdlerBell by tuning in to the livestream at the link below: \n\nhttps://nyu.zoom.us/j/98727685171",
+    "raw_text": {
+      "text": "Didn’t get a ticket to our sold-out twitter event? You can still hear from  @elenasb_ , @bigblackjacobin, @willystaley, @delia_cai, and @SamAdlerBell by tuning in to the livestream at the link below: \n\nhttps://t.co/2d5rpxvIpC https://t.co/BZjTXNkRqE",
+      "display_text_range": [
+        0,
+        225
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            76,
+            85
+          ],
+          "original": "elenasb_",
+          "id": "304205302"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            88,
+            104
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            106,
+            118
+          ],
+          "original": "willystaley",
+          "id": "17974586"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            120,
+            130
+          ],
+          "original": "delia_cai",
+          "id": "31319241"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            136,
+            149
+          ],
+          "original": "SamAdlerBell",
+          "id": "142386580"
+        },
+        {
+          "type": "url",
+          "indices": [
+            202,
+            225
+          ],
+          "original": "https://t.co/2d5rpxvIpC",
+          "replacement": "https://nyu.zoom.us/j/98727685171",
+          "display": "nyu.zoom.us/j/98727685171"
+        },
+        {
+          "type": "media",
+          "indices": [
+            226,
+            249
+          ],
+          "id": "1911791749665619968",
+          "display": "pic.x.com/BZjTXNkRqE",
+          "original": "https://t.co/BZjTXNkRqE",
+          "replacement": "https://x.com/thedrift_mag/status/1911795611197636895/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thedrift_mag",
+      "url": "https://x.com/thedrift_mag",
+      "id": "1155907653002022912",
+      "followers": 26028,
+      "following": 574,
+      "likes": 5681,
+      "media_count": 636,
+      "name": "The Drift",
+      "description": "A magazine of culture and politics \n\nPitch us at: pitches@thedriftmag.com",
+      "raw_description": {
+        "text": "A magazine of culture and politics \n\nPitch us at: pitches@thedriftmag.com",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1155907653002022912/1776783993",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1257531525136035842/UhIOch-4_200x200.jpg",
+      "joined": "Mon Jul 29 18:27:14 +0000 2019",
+      "protected": false,
+      "website": {
+        "url": "http://thedriftmag.com",
+        "display_url": "thedriftmag.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 12,
+    "likes": 15,
+    "bookmarks": 5,
+    "quotes": 1,
+    "created_at": "Mon Apr 14 14:56:07 +0000 2025",
+    "created_timestamp": 1744642567,
+    "possibly_sensitive": false,
+    "views": 4739,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1911791749665619968",
+          "url": "https://pbs.twimg.com/media/GogMd5tXgAA_TJJ.jpg?name=orig",
+          "width": 3000,
+          "height": 3000
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1911791749665619968",
+          "url": "https://pbs.twimg.com/media/GogMd5tXgAA_TJJ.jpg?name=orig",
+          "width": 3000,
+          "height": 3000
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1911798685781926156"
+}

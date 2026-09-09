@@ -1,0 +1,85 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/mer__edith/status/1791533668412080489",
+    "id": "1791533668412080489",
+    "text": "PSA: Signal will never do this ❤️😇\n\nWe don’t collect your data in the first place, so we don’t have anything to “mine” for “AI” \n\nhttps://techcrunch.com/2024/05/17/slack-under-attack-over-sneaky-ai-training-policy/?guccounter=1",
+    "raw_text": {
+      "text": "PSA: Signal will never do this ❤️😇\n\nWe don’t collect your data in the first place, so we don’t have anything to “mine” for “AI” \n\nhttps://t.co/DMyuaTFP33",
+      "display_text_range": [
+        0,
+        153
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            130,
+            153
+          ],
+          "original": "https://t.co/DMyuaTFP33",
+          "replacement": "https://techcrunch.com/2024/05/17/slack-under-attack-over-sneaky-ai-training-policy/?guccounter=1",
+          "display": "techcrunch.com/2024/05/17/sla…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "mer__edith",
+      "url": "https://x.com/mer__edith",
+      "id": "2492917412",
+      "followers": 120891,
+      "following": 4328,
+      "likes": 78126,
+      "media_count": 321,
+      "name": "Meredith Whittaker",
+      "description": "President of @signalapp, Chief Advisor to @ainowinstitute (Also on Mastodon @mer__edith@mastodon.world, also on bsky @meredithmeredith.bsky.social)",
+      "raw_description": {
+        "text": "President of @signalapp, Chief Advisor to @ainowinstitute (Also on Mastodon @mer__edith@mastodon.world, also on bsky @meredithmeredith.bsky.social)",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2492917412/1724924471",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1829091572912209920/e676zQKd_200x200.jpg",
+      "joined": "Tue May 13 12:39:44 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://signal.org/",
+        "display_url": "signal.org"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 19,
+    "retweets": 162,
+    "likes": 877,
+    "bookmarks": 84,
+    "quotes": 7,
+    "created_at": "Fri May 17 18:18:06 +0000 2024",
+    "created_timestamp": 1715969886,
+    "possibly_sensitive": false,
+    "views": 54264,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1791535807494324691"
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/adamkesselx/status/1796979109538513064",
+    "id": "1796979109538513064",
+    "text": "How it feels to leave the house for the sole purpose of drinking all day",
+    "raw_text": {
+      "text": "How it feels to leave the house for the sole purpose of drinking all day https://t.co/ud2O6gzObf",
+      "display_text_range": [
+        0,
+        72
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            73,
+            96
+          ],
+          "id": "1796979104035610624",
+          "display": "pic.x.com/ud2O6gzObf",
+          "original": "https://t.co/ud2O6gzObf",
+          "replacement": "https://x.com/Adam_Kessel1/status/1796979109538513064/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "adamkesselx",
+      "url": "https://x.com/adamkesselx",
+      "id": "1027741761018441728",
+      "followers": 570,
+      "following": 466,
+      "likes": 2250,
+      "media_count": 472,
+      "name": "Adam Kessel",
+      "description": "@oldrowofficial",
+      "raw_description": {
+        "text": "@oldrowofficial",
+        "facets": []
+      },
+      "location": "Charlotte, NC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1027741761018441728/1788276968",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2094811507481559040/U1ZrG_EG_200x200.jpg",
+      "joined": "Fri Aug 10 02:21:45 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "http://shop.oldrow.net",
+        "display_url": "shop.oldrow.net"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 25,
+    "retweets": 2360,
+    "likes": 38737,
+    "bookmarks": 1899,
+    "quotes": 99,
+    "created_at": "Sat Jun 01 18:56:20 +0000 2024",
+    "created_timestamp": 1717268180,
+    "possibly_sensitive": false,
+    "views": 1409168,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1796979104035610624",
+          "url": "https://pbs.twimg.com/media/GPAm-WzXoAAPqlY.jpg?name=orig",
+          "width": 640,
+          "height": 771
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1796979104035610624",
+          "url": "https://pbs.twimg.com/media/GPAm-WzXoAAPqlY.jpg?name=orig",
+          "width": 640,
+          "height": 771
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1797404006614278583"
+}

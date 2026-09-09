@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/a_bazeley/status/1933182242408337619",
+    "id": "1933182242408337619",
+    "text": "Six sentences summarizing Zohran's candidacy for mayor of NEW YORK CITY and three of them are about his stance on Israel 👍",
+    "raw_text": {
+      "text": "Six sentences summarizing Zohran's candidacy for mayor of NEW YORK CITY and three of them are about his stance on Israel 👍 https://t.co/KAZQOdamd2",
+      "display_text_range": [
+        0,
+        122
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            123,
+            146
+          ],
+          "id": "1933179805341499392",
+          "display": "pic.x.com/KAZQOdamd2",
+          "original": "https://t.co/KAZQOdamd2",
+          "replacement": "https://x.com/a_bazeley/status/1933182242408337619/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "a_bazeley",
+      "url": "https://x.com/a_bazeley",
+      "id": "2874622397",
+      "followers": 2434,
+      "following": 1985,
+      "likes": 123822,
+      "media_count": 1581,
+      "name": "alex",
+      "description": "can i get a goddamn timpani roll? // listen to @tipping_pitches // he/him",
+      "raw_description": {
+        "text": "can i get a goddamn timpani roll? // listen to @tipping_pitches // he/him",
+        "facets": []
+      },
+      "location": "oakland ➡️ new york",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2874622397/1703909106",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1544833046267908096/6ltR1Qb__200x200.jpg",
+      "joined": "Thu Nov 13 03:24:08 +0000 2014",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 119,
+    "retweets": 1380,
+    "likes": 38861,
+    "bookmarks": 1533,
+    "quotes": 155,
+    "created_at": "Thu Jun 12 15:18:58 +0000 2025",
+    "created_timestamp": 1749741538,
+    "possibly_sensitive": false,
+    "views": 1191054,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1933179805341499392",
+          "url": "https://pbs.twimg.com/media/GtQIymBWwAAwjUE.jpg?name=orig",
+          "width": 1115,
+          "height": 682
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1933179805341499392",
+          "url": "https://pbs.twimg.com/media/GtQIymBWwAAwjUE.jpg?name=orig",
+          "width": 1115,
+          "height": 682
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1933207640160498137"
+}

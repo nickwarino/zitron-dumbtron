@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2097470262736289872",
+    "id": "2097470262736289872",
+    "text": "why would it?",
+    "raw_text": {
+      "text": "why would it?",
+      "display_text_range": [
+        0,
+        13
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220242,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 12,
+    "retweets": 6,
+    "likes": 349,
+    "bookmarks": 21,
+    "quotes": 1,
+    "created_at": "Tue Sep 08 23:40:54 +0000 2026",
+    "created_timestamp": 1788910854,
+    "views": 29377,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/souljagoyteller/status/2097457887740137521",
+      "id": "2097457887740137521",
+      "text": "As someone sympathetic to Ed Zitron’s goals, today’s news has to fundamentally disprove hard AI skepticism right",
+      "raw_text": {
+        "text": "As someone sympathetic to Ed Zitron’s goals, today’s news has to fundamentally disprove hard AI skepticism right",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "souljagoyteller",
+        "url": "https://x.com/souljagoyteller",
+        "id": "862855129908862976",
+        "followers": 32951,
+        "following": 5447,
+        "likes": 237550,
+        "media_count": 14906,
+        "name": "Sami Gold",
+        "description": "Essayist/writer | bylines @liberalcurrents | Jewish, apparently to the surprise of many | Luddite | 🍉🇺🇦🇵🇸 | DMs Open!",
+        "raw_description": {
+          "text": "Essayist/writer | bylines @liberalcurrents | Jewish, apparently to the surprise of many | Luddite | 🍉🇺🇦🇵🇸 | DMs Open!",
+          "facets": []
+        },
+        "location": "NYC/DC (he/him)",
+        "banner_url": "https://pbs.twimg.com/profile_banners/862855129908862976/1703015057",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1739391977060237313/Dm5b32Nx_200x200.jpg",
+        "joined": "Fri May 12 02:21:08 +0000 2017",
+        "protected": false,
+        "website": {
+          "url": "https://shmulikstakes.substack.com/",
+          "display_url": "shmulikstakes.substack.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 47,
+      "retweets": 7,
+      "likes": 247,
+      "bookmarks": 41,
+      "quotes": 11,
+      "created_at": "Tue Sep 08 22:51:43 +0000 2026",
+      "created_timestamp": 1788907903,
+      "views": 56510,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2097470262736289872"
+}

@@ -1,0 +1,137 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Alchemist/status/1876040751064490458",
+    "id": "1876040751064490458",
+    "text": "Def Jam A&R.",
+    "raw_text": {
+      "text": "Def Jam A&amp;R.",
+      "display_text_range": [
+        0,
+        16
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "Alchemist",
+      "url": "https://x.com/Alchemist",
+      "id": "20647266",
+      "followers": 535741,
+      "following": 1334,
+      "likes": 47,
+      "media_count": 2198,
+      "name": "Alchemist Type Beat",
+      "description": "I made a few beats here and there",
+      "raw_description": {
+        "text": "I made a few beats here and there",
+        "facets": []
+      },
+      "location": "fall back.",
+      "banner_url": "https://pbs.twimg.com/profile_banners/20647266/1692346699",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1692450793394188288/iKzSsW27_200x200.jpg",
+      "joined": "Thu Feb 12 01:59:09 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 343,
+    "retweets": 1556,
+    "likes": 12170,
+    "bookmarks": 598,
+    "quotes": 356,
+    "created_at": "Sun Jan 05 22:59:04 +0000 2025",
+    "created_timestamp": 1736117944,
+    "views": 945592,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/Alex19370577/status/1876028752926228905",
+      "id": "1876028752926228905",
+      "text": "@Alchemist What profession would you switch to if you lost your hearing?",
+      "raw_text": {
+        "text": "@Alchemist What profession would you switch to if you lost your hearing?",
+        "display_text_range": [
+          11,
+          72
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              10
+            ],
+            "original": "Alchemist",
+            "id": "20647266"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "Alex19370577",
+        "url": "https://x.com/Alex19370577",
+        "id": "1134568409079975943",
+        "followers": 73,
+        "following": 128,
+        "likes": 1312,
+        "media_count": 33,
+        "name": "Alex",
+        "description": "",
+        "raw_description": {
+          "text": "",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1134568409079975943/1732597552",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1978426867028729856/YkHWSQvk_200x200.jpg",
+        "joined": "Fri May 31 21:12:42 +0000 2019",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 0,
+      "retweets": 0,
+      "likes": 12,
+      "bookmarks": 3,
+      "quotes": 9,
+      "created_at": "Sun Jan 05 22:11:24 +0000 2025",
+      "created_timestamp": 1736115084,
+      "views": 846182,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "Alchemist",
+      "replying_to_status": "1876016982115655833",
+      "source": "Twitter for Android",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1876219331966865710"
+}

@@ -1,0 +1,112 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/linamkhan/status/1935723329010520394",
+    "id": "1935723329010520394",
+    "text": "Thanks to @DouthatNYT for the rich discussion, exploring how monopolies can both raise prices and lower wages—but also deprive Americans of agency and control, where key decisions about people’s daily lives are dependent on the whims of distant giants.",
+    "raw_text": {
+      "text": "Thanks to @DouthatNYT for the rich discussion, exploring how monopolies can both raise prices and lower wages—but also deprive Americans of agency and control, where key decisions about people’s daily lives are dependent on the whims of distant giants. https://t.co/59uxzJ9ZC6",
+      "display_text_range": [
+        0,
+        252
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            10,
+            21
+          ],
+          "original": "DouthatNYT",
+          "id": "546135718"
+        },
+        {
+          "type": "media",
+          "indices": [
+            253,
+            276
+          ],
+          "id": "1935723322303471616",
+          "display": "pic.x.com/59uxzJ9ZC6",
+          "original": "https://t.co/59uxzJ9ZC6",
+          "replacement": "https://x.com/linamkhan/status/1935723329010520394/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "linamkhan",
+      "url": "https://x.com/linamkhan",
+      "id": "255481647",
+      "followers": 146631,
+      "following": 751,
+      "likes": 523,
+      "media_count": 111,
+      "name": "Lina Khan",
+      "description": "Served as 57th Chair of the Federal Trade Commission. Retweets, Follows, & Likes ≠ Endorsements.",
+      "raw_description": {
+        "text": "Served as 57th Chair of the Federal Trade Commission. Retweets, Follows, & Likes ≠ Endorsements.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1885519466252898304/onMeGz6-_200x200.jpg",
+      "joined": "Mon Feb 21 13:13:28 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 22,
+    "retweets": 180,
+    "likes": 1005,
+    "bookmarks": 113,
+    "quotes": 16,
+    "created_at": "Thu Jun 19 15:36:20 +0000 2025",
+    "created_timestamp": 1750347380,
+    "possibly_sensitive": false,
+    "views": 70017,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1935723322303471616",
+          "url": "https://pbs.twimg.com/media/Gt0SGxFWYAALOUe.jpg?name=orig",
+          "width": 1334,
+          "height": 610
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1935723322303471616",
+          "url": "https://pbs.twimg.com/media/Gt0SGxFWYAALOUe.jpg?name=orig",
+          "width": 1334,
+          "height": 610
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1935797327115305404"
+}

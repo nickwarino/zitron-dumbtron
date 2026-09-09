@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/richten_nach/status/2013742811724612061",
+    "id": "2013742811724612061",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/2lLMVg8QmC",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2013742801758896128",
+          "display": "pic.x.com/2lLMVg8QmC",
+          "original": "https://t.co/2lLMVg8QmC",
+          "replacement": "https://x.com/richten_nach/status/2013742811724612061/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "richten_nach",
+      "url": "https://x.com/richten_nach",
+      "id": "926517049",
+      "followers": 5235,
+      "following": 7494,
+      "likes": 298491,
+      "media_count": 7094,
+      "name": "Johannes Schmitthenner",
+      "description": "interest in politics, history, religion, psychology, philosophy and more || like=no endors||\ner/he @richten_nach@det.social",
+      "raw_description": {
+        "text": "interest in politics, history, religion, psychology, philosophy and more || like=no endors||\ner/he @richten_nach@det.social",
+        "facets": []
+      },
+      "location": "Frankfurt a. M., Germany",
+      "banner_url": "https://pbs.twimg.com/profile_banners/926517049/1687000620",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1222855898206482437/yjRwRSmb_200x200.jpg",
+      "joined": "Mon Nov 05 00:38:24 +0000 2012",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 56,
+    "likes": 870,
+    "bookmarks": 60,
+    "quotes": 1,
+    "created_at": "Tue Jan 20 22:37:54 +0000 2026",
+    "created_timestamp": 1768948674,
+    "possibly_sensitive": false,
+    "views": 25508,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2013742801758896128",
+          "url": "https://pbs.twimg.com/media/G_JAaK_WwAAjnKm.jpg?name=orig",
+          "width": 1121,
+          "height": 642
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2013742801758896128",
+          "url": "https://pbs.twimg.com/media/G_JAaK_WwAAjnKm.jpg?name=orig",
+          "width": 1121,
+          "height": 642
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2014061217619300562"
+}

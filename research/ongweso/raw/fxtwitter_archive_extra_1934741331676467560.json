@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ZohranKMamdani/status/1934708865632706964",
+    "id": "1934708865632706964",
+    "text": "Proud to cross-endorse with Michael Blake and to be ranked #2 on his ballot. \n\nWe can turn the page on Andrew Cuomo's politics of disgrace with unity.",
+    "raw_text": {
+      "text": "Proud to cross-endorse with Michael Blake and to be ranked #2 on his ballot. \n\nWe can turn the page on Andrew Cuomo's politics of disgrace with unity. https://t.co/dGvOwQjiDC",
+      "display_text_range": [
+        0,
+        150
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            151,
+            174
+          ],
+          "id": "1934708541991829504",
+          "display": "pic.x.com/dGvOwQjiDC",
+          "original": "https://t.co/dGvOwQjiDC",
+          "replacement": "https://x.com/ZohranKMamdani/status/1934708865632706964/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ZohranKMamdani",
+      "url": "https://x.com/ZohranKMamdani",
+      "id": "266980765",
+      "followers": 1291363,
+      "following": 1001,
+      "likes": 47582,
+      "media_count": 3631,
+      "name": "Zohran Kwame Mamdani",
+      "description": "Mayor of New York City",
+      "raw_description": {
+        "text": "Mayor of New York City",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/266980765/1762364581",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1986127121501032448/oefzvYhS_200x200.jpg",
+      "joined": "Wed Mar 16 03:57:57 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 73,
+    "retweets": 889,
+    "likes": 17347,
+    "bookmarks": 167,
+    "quotes": 48,
+    "created_at": "Mon Jun 16 20:25:13 +0000 2025",
+    "created_timestamp": 1750105513,
+    "possibly_sensitive": false,
+    "views": 321144,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1934708541991829504",
+          "url": "https://pbs.twimg.com/media/Gtl3Kx1WQAAaPQe.jpg?name=orig",
+          "width": 1274,
+          "height": 1274
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1934708541991829504",
+          "url": "https://pbs.twimg.com/media/Gtl3Kx1WQAAaPQe.jpg?name=orig",
+          "width": 1274,
+          "height": 1274
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1934741331676467560"
+}

@@ -1,0 +1,134 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/70sBachchan/status/1791585696068563335",
+    "id": "1791585696068563335",
+    "text": "Everything said about the tariff war is BOOORRING.\n\nExcept for this hilarious @solar_chase riff on a cartoon that sums it up. \n\nIf you want to know the grubby and boring details, @kmac and I tell you about the green fortresses, & the cat & mouse game afoot https://www.phenomenalworld.org/analysis/great-green-wall/",
+    "raw_text": {
+      "text": "Everything said about the tariff war is BOOORRING.\n\nExcept for this hilarious @solar_chase riff on a cartoon that sums it up. \n\nIf you want to know the grubby and boring details, @kmac and I tell you about the green fortresses, &amp; the cat &amp; mouse game afoot https://t.co/kdGSIsVAwB https://t.co/w5YWrWWjfX",
+      "display_text_range": [
+        0,
+        288
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            78,
+            90
+          ],
+          "original": "solar_chase",
+          "id": "2891295334"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            179,
+            184
+          ],
+          "original": "kmac",
+          "id": "2032411"
+        },
+        {
+          "type": "url",
+          "indices": [
+            265,
+            288
+          ],
+          "original": "https://t.co/kdGSIsVAwB",
+          "replacement": "https://www.phenomenalworld.org/analysis/great-green-wall/",
+          "display": "phenomenalworld.org/analysis/great…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            289,
+            312
+          ],
+          "id": "1791585240546193408",
+          "display": "pic.x.com/w5YWrWWjfX",
+          "original": "https://t.co/w5YWrWWjfX",
+          "replacement": "https://x.com/70sBachchan/status/1791585696068563335/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "70sBachchan",
+      "url": "https://x.com/70sBachchan",
+      "id": "2563372862",
+      "followers": 16742,
+      "following": 10016,
+      "likes": 57192,
+      "media_count": 10077,
+      "name": "Albert Pinto",
+      "description": "Defiant, Dispirited, Despondent. Without illusions but not disillusioned. Focus on Climate, Inequality, Development. Twitter threads turn into Polycrisis essays",
+      "raw_description": {
+        "text": "Defiant, Dispirited, Despondent. Without illusions but not disillusioned. Focus on Climate, Inequality, Development. Twitter threads turn into Polycrisis essays",
+        "facets": []
+      },
+      "location": "Barcelona, Spain",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2563372862/1402581810",
+      "avatar_url": "https://pbs.twimg.com/profile_images/477085020490698753/xuM2uHDM_200x200.jpeg",
+      "joined": "Thu Jun 12 13:03:05 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://www.phenomenalworld.org/series/the-polycrisis/",
+        "display_url": "phenomenalworld.org/series/the-pol…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 6,
+    "retweets": 96,
+    "likes": 322,
+    "bookmarks": 75,
+    "quotes": 7,
+    "created_at": "Fri May 17 21:44:50 +0000 2024",
+    "created_timestamp": 1715982290,
+    "possibly_sensitive": false,
+    "views": 44891,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1791585240546193408",
+          "url": "https://pbs.twimg.com/media/GNz9SLeWsAAmAcL.jpg?name=orig",
+          "width": 657,
+          "height": 450
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1791585240546193408",
+          "url": "https://pbs.twimg.com/media/GNz9SLeWsAAmAcL.jpg?name=orig",
+          "width": 657,
+          "height": 450
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1791698365601988716"
+}

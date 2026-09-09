@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MotherJones/status/2016990050337124462",
+    "id": "2016990050337124462",
+    "text": "“The only way that we’re able to win against a company that has as much power and influence as Palantir, is if as many people get involved as possible.\" https://www.motherjones.com/politics/2026/01/purge-palantir-donation-tracker-ice-congress/",
+    "raw_text": {
+      "text": "“The only way that we’re able to win against a company that has as much power and influence as Palantir, is if as many people get involved as possible.\" https://t.co/qdRR78JZU7",
+      "display_text_range": [
+        0,
+        176
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            153,
+            176
+          ],
+          "original": "https://t.co/qdRR78JZU7",
+          "replacement": "https://www.motherjones.com/politics/2026/01/purge-palantir-donation-tracker-ice-congress/",
+          "display": "motherjones.com/politics/2026/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "MotherJones",
+      "url": "https://x.com/MotherJones",
+      "id": "18510860",
+      "followers": 725357,
+      "following": 257,
+      "likes": 1577,
+      "media_count": 58620,
+      "name": "Mother Jones",
+      "description": "Smart, fearless journalism. Reader-supported since 1976. Sign up for our newsletter: http://bit.ly/34j2uEt\n\nSupport us with a donation: https://bit.ly/4eU88fs",
+      "raw_description": {
+        "text": "Smart, fearless journalism. Reader-supported since 1976. Sign up for our newsletter: https://t.co/adsFqRgkzz\n\nSupport us with a donation: https://t.co/dhYvhWGKIm",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              85,
+              108
+            ],
+            "original": "https://t.co/adsFqRgkzz",
+            "replacement": "http://bit.ly/34j2uEt",
+            "display": "bit.ly/34j2uEt"
+          },
+          {
+            "type": "url",
+            "indices": [
+              138,
+              161
+            ],
+            "original": "https://t.co/dhYvhWGKIm",
+            "replacement": "https://bit.ly/4eU88fs",
+            "display": "bit.ly/4eU88fs"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/18510860/1781017669",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1054453881890004992/xmAefhLr_200x200.jpg",
+      "joined": "Wed Dec 31 17:21:13 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://www.motherjones.com",
+        "display_url": "motherjones.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 438,
+    "likes": 929,
+    "bookmarks": 109,
+    "quotes": 10,
+    "created_at": "Thu Jan 29 21:41:16 +0000 2026",
+    "created_timestamp": 1769722876,
+    "possibly_sensitive": false,
+    "views": 23391,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Buffer",
+    "card": {
+      "url": "https://www.motherjones.com/politics/2026/01/purge-palantir-donation-tracker-ice-congress/",
+      "title": "Who takes Palantir's money? A new tracker finds out.",
+      "description": "ICE relies on the firm for deportation tech—and its PAC pays it forward to Congress.",
+      "domain": "www.motherjones.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096793255379922944/n-L35qQN?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2017279954912760042"
+}

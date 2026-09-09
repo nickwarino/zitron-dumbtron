@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/simontorracinta/status/1886432438668185700",
+    "id": "1886432438668185700",
+    "text": "For @Parapraxis_Mag I wrote about the \"vibecession\" debate and the many past efforts to assert a hierarchy of needs and desires — and ultimately ask what a politics without that hierarchy might look like",
+    "raw_text": {
+      "text": "For @Parapraxis_Mag I wrote about the \"vibecession\" debate and the many past efforts to assert a hierarchy of needs and desires — and ultimately ask what a politics without that hierarchy might look like https://t.co/YGxcXohMYk",
+      "display_text_range": [
+        0,
+        203
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            4,
+            19
+          ],
+          "original": "Parapraxis_Mag",
+          "id": "1499618898865385472"
+        },
+        {
+          "type": "media",
+          "indices": [
+            204,
+            227
+          ],
+          "id": "1886430812804968448",
+          "display": "pic.x.com/YGxcXohMYk",
+          "original": "https://t.co/YGxcXohMYk",
+          "replacement": "https://x.com/simontorracinta/status/1886432438668185700/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "simontorracinta",
+      "url": "https://x.com/simontorracinta",
+      "id": "760588484197421056",
+      "followers": 2625,
+      "following": 877,
+      "likes": 6068,
+      "media_count": 85,
+      "name": "Simon Torracinta",
+      "description": "senior editor @DissentMag / contributing editor @BostonReview / associate @HarvardHistSci",
+      "raw_description": {
+        "text": "senior editor @DissentMag / contributing editor @BostonReview / associate @HarvardHistSci",
+        "facets": []
+      },
+      "location": "New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/760588484197421056/1600914297",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1951742192902356992/kEqkhstG_200x200.jpg",
+      "joined": "Tue Aug 02 21:30:00 +0000 2016",
+      "protected": false,
+      "website": {
+        "url": "http://simontorracinta.com",
+        "display_url": "simontorracinta.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 29,
+    "likes": 186,
+    "bookmarks": 137,
+    "quotes": 2,
+    "created_at": "Mon Feb 03 15:11:56 +0000 2025",
+    "created_timestamp": 1738595516,
+    "possibly_sensitive": false,
+    "views": 27305,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1886430812804968448",
+          "url": "https://pbs.twimg.com/media/Gi3y1FqXcAAu_-d.jpg?name=orig",
+          "width": 1156,
+          "height": 1282
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1886430812804968448",
+          "url": "https://pbs.twimg.com/media/Gi3y1FqXcAAu_-d.jpg?name=orig",
+          "width": 1156,
+          "height": 1282
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1886566220742451350"
+}

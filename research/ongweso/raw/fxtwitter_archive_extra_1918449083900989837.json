@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/rohangrey/status/1918418684483387883",
+    "id": "1918418684483387883",
+    "text": "Happy to announce my recent paper, 'Digitizing the Fisc', will be published by Rutgers Law Review (in slightly abridged form).\n\nIn the meantime, the paper is now citable, and a version up on SSRN:\n\nhttps://papers.ssrn.com/sol3/papers.cfm?abstract_id=5239760",
+    "raw_text": {
+      "text": "Happy to announce my recent paper, 'Digitizing the Fisc', will be published by Rutgers Law Review (in slightly abridged form).\n\nIn the meantime, the paper is now citable, and a version up on SSRN:\n\nhttps://t.co/K4riXw7hw4 https://t.co/JTejqRr4L4",
+      "display_text_range": [
+        0,
+        221
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            198,
+            221
+          ],
+          "original": "https://t.co/K4riXw7hw4",
+          "replacement": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5239760",
+          "display": "papers.ssrn.com/sol3/papers.cf…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            222,
+            245
+          ],
+          "id": "1918418382510260224",
+          "display": "pic.x.com/JTejqRr4L4",
+          "original": "https://t.co/JTejqRr4L4",
+          "replacement": "https://x.com/rohangrey/status/1918418684483387883/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "rohangrey",
+      "url": "https://x.com/rohangrey",
+      "id": "161057733",
+      "followers": 26474,
+      "following": 11230,
+      "likes": 34450,
+      "media_count": 2660,
+      "name": "Rohan Grey",
+      "description": "law | money | tech",
+      "raw_description": {
+        "text": "law | money | tech",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/161057733/1741826728",
+      "avatar_url": "https://pbs.twimg.com/profile_images/903507760985329666/VFMOdbd1_200x200.jpg",
+      "joined": "Tue Jun 29 21:49:18 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://rohangrey.net",
+        "display_url": "rohangrey.net"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 51,
+    "likes": 141,
+    "bookmarks": 49,
+    "quotes": 5,
+    "created_at": "Fri May 02 21:33:51 +0000 2025",
+    "created_timestamp": 1746221631,
+    "possibly_sensitive": false,
+    "views": 30378,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1918418382510260224",
+          "url": "https://pbs.twimg.com/media/Gp-XWswagAA6R69.jpg?name=orig",
+          "width": 640,
+          "height": 839
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1918418382510260224",
+          "url": "https://pbs.twimg.com/media/Gp-XWswagAA6R69.jpg?name=orig",
+          "width": 640,
+          "height": 839
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1918449083900989837"
+}

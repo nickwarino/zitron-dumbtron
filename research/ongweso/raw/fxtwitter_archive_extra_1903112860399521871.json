@@ -1,0 +1,114 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ddayen/status/1903106667111178665",
+    "id": "1903106667111178665",
+    "text": "NEW: Because of Trump's executive power grab, illegally attempting to fire two FTC commissioners, millions of diabetics allegedly harmed by pharmacy benefit managers into paying inflated prices for lifesaving insulin have literally nobody to hear the case.",
+    "raw_text": {
+      "text": "NEW: Because of Trump's executive power grab, illegally attempting to fire two FTC commissioners, millions of diabetics allegedly harmed by pharmacy benefit managers into paying inflated prices for lifesaving insulin have literally nobody to hear the case. https://t.co/Xs3bnAqW0S",
+      "display_text_range": [
+        0,
+        256
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            257,
+            280
+          ],
+          "id": "1903106398902493184",
+          "display": "pic.x.com/Xs3bnAqW0S",
+          "original": "https://t.co/Xs3bnAqW0S",
+          "replacement": "https://x.com/ddayen/status/1903106667111178665/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ddayen",
+      "url": "https://x.com/ddayen",
+      "id": "7864222",
+      "followers": 94392,
+      "following": 1141,
+      "likes": 6326,
+      "media_count": 7647,
+      "name": "David Dayen",
+      "description": "Executive editor, @TheProspect. Author, Chain of Title and Monopolized. Organized Money podcast, http://organizedmoney.fm. Tips/pitches: ddayen at prospect dot org.",
+      "raw_description": {
+        "text": "Executive editor, @TheProspect. Author, Chain of Title and Monopolized. Organized Money podcast, https://t.co/7n78H1Tykt. Tips/pitches: ddayen at prospect dot org.",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              97,
+              120
+            ],
+            "original": "https://t.co/7n78H1Tykt",
+            "replacement": "http://organizedmoney.fm",
+            "display": "organizedmoney.fm"
+          }
+        ]
+      },
+      "location": "Los Angeles",
+      "banner_url": "https://pbs.twimg.com/profile_banners/7864222/1673189319",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1846035257297883136/Jeguuhy0_200x200.jpg",
+      "joined": "Wed Aug 01 01:02:40 +0000 2007",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 163,
+    "likes": 284,
+    "bookmarks": 29,
+    "quotes": 8,
+    "created_at": "Fri Mar 21 15:29:22 +0000 2025",
+    "created_timestamp": 1742570962,
+    "possibly_sensitive": false,
+    "views": 17340,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1903106398902493184",
+          "url": "https://pbs.twimg.com/media/GmkxL8xbIAAY7ka.jpg?name=orig",
+          "width": 1450,
+          "height": 834
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1903106398902493184",
+          "url": "https://pbs.twimg.com/media/GmkxL8xbIAAY7ka.jpg?name=orig",
+          "width": 1450,
+          "height": 834
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1903112860399521871"
+}

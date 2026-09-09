@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MorningBrew/status/1899165938483667053",
+    "id": "1899165938483667053",
+    "text": "Why would they do this",
+    "raw_text": {
+      "text": "Why would they do this https://t.co/sxN6T3k1Rg",
+      "display_text_range": [
+        0,
+        22
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            23,
+            46
+          ],
+          "id": "1899165857621692416",
+          "display": "pic.x.com/sxN6T3k1Rg",
+          "original": "https://t.co/sxN6T3k1Rg",
+          "replacement": "https://x.com/MorningBrew/status/1899165938483667053/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "MorningBrew",
+      "url": "https://x.com/MorningBrew",
+      "id": "3092541736",
+      "followers": 594108,
+      "following": 1699,
+      "likes": 27919,
+      "media_count": 23033,
+      "name": "Morning Brew ☕️",
+      "description": "Everything you need to know about the world of business and the business of the world. ☕️",
+      "raw_description": {
+        "text": "Everything you need to know about the world of business and the business of the world. ☕️",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/3092541736/1729611308",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1848749881667522560/jllY_hdv_200x200.png",
+      "joined": "Mon Mar 16 18:43:25 +0000 2015",
+      "protected": false,
+      "website": {
+        "url": "https://www.morningbrew.com/daily?utm_source=twitter",
+        "display_url": "morningbrew.com/daily?utm_sour…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "organization"
+      },
+      "avatar_color": null
+    },
+    "replies": 72,
+    "retweets": 1468,
+    "likes": 23658,
+    "bookmarks": 904,
+    "quotes": 66,
+    "created_at": "Mon Mar 10 18:30:19 +0000 2025",
+    "created_timestamp": 1741631419,
+    "possibly_sensitive": false,
+    "views": 956729,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1899165857621692416",
+          "url": "https://pbs.twimg.com/media/GlsxSQkXUAABcv4.jpg?name=orig",
+          "width": 1486,
+          "height": 1934
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1899165857621692416",
+          "url": "https://pbs.twimg.com/media/GlsxSQkXUAABcv4.jpg?name=orig",
+          "width": 1486,
+          "height": 1934
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1899448474661196150"
+}

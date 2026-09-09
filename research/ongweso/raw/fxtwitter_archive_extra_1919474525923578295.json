@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/equine__dentist/status/1919187635102208032",
+    "id": "1919187635102208032",
+    "text": "maybe we’re not too different after all",
+    "raw_text": {
+      "text": "maybe we’re not too different after all https://t.co/aAcWao9GiC",
+      "display_text_range": [
+        0,
+        39
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            40,
+            63
+          ],
+          "id": "1919187631906185216",
+          "display": "pic.x.com/aAcWao9GiC",
+          "original": "https://t.co/aAcWao9GiC",
+          "replacement": "https://x.com/equine__dentist/status/1919187635102208032/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "equine__dentist",
+      "url": "https://x.com/equine__dentist",
+      "id": "2922320919",
+      "followers": 74772,
+      "following": 760,
+      "likes": 58743,
+      "media_count": 15078,
+      "name": "horse dentist",
+      "description": "horse god formerly known as balthazar the exalted",
+      "raw_description": {
+        "text": "horse god formerly known as balthazar the exalted",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2922320919/1667917497",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1594080000805945345/zwKVAWO4_200x200.jpg",
+      "joined": "Mon Dec 15 03:00:26 +0000 2014",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 18,
+    "retweets": 235,
+    "likes": 5254,
+    "bookmarks": 151,
+    "quotes": 31,
+    "created_at": "Mon May 05 00:29:23 +0000 2025",
+    "created_timestamp": 1746404963,
+    "possibly_sensitive": false,
+    "views": 175013,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1919187631906185216",
+          "url": "https://pbs.twimg.com/media/GqJS-6EXYAA9Sus.jpg?name=orig",
+          "width": 385,
+          "height": 600
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1919187631906185216",
+          "url": "https://pbs.twimg.com/media/GqJS-6EXYAA9Sus.jpg?name=orig",
+          "width": 385,
+          "height": 600
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1919474525923578295"
+}

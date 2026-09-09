@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/elextra__/status/1796745033137221638",
+    "id": "1796745033137221638",
+    "text": "time to bring back this classic",
+    "raw_text": {
+      "text": "time to bring back this classic https://t.co/R6OQfK1J1C",
+      "display_text_range": [
+        0,
+        31
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            32,
+            55
+          ],
+          "id": "1796745029441957888",
+          "display": "pic.x.com/R6OQfK1J1C",
+          "original": "https://t.co/R6OQfK1J1C",
+          "replacement": "https://x.com/elextra__/status/1796745033137221638/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "elextra__",
+      "url": "https://x.com/elextra__",
+      "id": "1056894785431265280",
+      "followers": 2886,
+      "following": 222,
+      "likes": 469015,
+      "media_count": 8487,
+      "name": "lexi",
+      "description": "shitposting comes to me in divine visions // priv: @beepbug",
+      "raw_description": {
+        "text": "shitposting comes to me in divine visions // priv: @beepbug",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1056894785431265280/1782649016",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2071206105674391552/rkZ-SPHu_200x200.jpg",
+      "joined": "Mon Oct 29 13:05:27 +0000 2018",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 14,
+    "retweets": 5667,
+    "likes": 77789,
+    "bookmarks": 2721,
+    "quotes": 96,
+    "created_at": "Sat Jun 01 03:26:12 +0000 2024",
+    "created_timestamp": 1717212372,
+    "possibly_sensitive": false,
+    "views": 1565255,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1796745029441957888",
+          "url": "https://pbs.twimg.com/media/GO9SFa_WMAAoclH.jpg?name=orig",
+          "width": 1124,
+          "height": 1073
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1796745029441957888",
+          "url": "https://pbs.twimg.com/media/GO9SFa_WMAAoclH.jpg?name=orig",
+          "width": 1124,
+          "height": 1073
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1797430455077331136"
+}

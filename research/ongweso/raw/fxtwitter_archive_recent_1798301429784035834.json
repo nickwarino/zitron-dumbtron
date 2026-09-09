@@ -1,0 +1,92 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/trashfuturepod/status/1798275926675124251",
+    "id": "1798275926675124251",
+    "text": "🚨BONUS: American Herstory X ft. Jathan Sadowski🚨\n\n@machinekillspod's @jathansadowski talks about a “new” generation of AI models, which all seem to imitate the movie Her. Also, fear and loathing at the Palantir-sponsored \"Blood Soaked Imperial Colossus\" expo. Get it on Patreon!",
+    "raw_text": {
+      "text": "🚨BONUS: American Herstory X ft. Jathan Sadowski🚨\n\n@machinekillspod's @jathansadowski talks about a “new” generation of AI models, which all seem to imitate the movie Her. Also, fear and loathing at the Palantir-sponsored \"Blood Soaked Imperial Colossus\" expo. Get it on Patreon!",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            50,
+            66
+          ],
+          "original": "machinekillspod",
+          "id": "1287887700566011904"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            69,
+            84
+          ],
+          "original": "jathansadowski",
+          "id": "561722062"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "trashfuturepod",
+      "url": "https://x.com/trashfuturepod",
+      "id": "884549107402117120",
+      "followers": 25680,
+      "following": 627,
+      "likes": 8071,
+      "media_count": 418,
+      "name": "TRASHFUTURE PODCAST",
+      "description": "podcast abt the bad times / @raaleh @milo_edwards @hkesvani @inthesedeserts @postoctobrist",
+      "raw_description": {
+        "text": "podcast abt the bad times / @raaleh @milo_edwards @hkesvani @inthesedeserts @postoctobrist",
+        "facets": []
+      },
+      "location": "E8",
+      "banner_url": "https://pbs.twimg.com/profile_banners/884549107402117120/1500567644",
+      "avatar_url": "https://pbs.twimg.com/profile_images/927485290226253827/wmWUDGba_200x200.jpg",
+      "joined": "Mon Jul 10 23:05:16 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://www.patreon.com/trashfuture",
+        "display_url": "patreon.com/trashfuture"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 5,
+    "likes": 14,
+    "bookmarks": 2,
+    "quotes": 0,
+    "created_at": "Wed Jun 05 08:49:25 +0000 2024",
+    "created_timestamp": 1717577365,
+    "views": 6972,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1798301429784035834"
+}

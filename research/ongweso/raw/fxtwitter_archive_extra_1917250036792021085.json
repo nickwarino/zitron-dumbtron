@@ -1,0 +1,119 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/danmcquillan/status/1917164852973293589",
+    "id": "1917164852973293589",
+    "text": "\"Should we start taking the welfare of AI seriously?\" Anthropic + The New York Times try to divert everyone's attention from the fact that AI is an austerity-machine which will be applied to decimate any kind of welfare for everyone else.",
+    "raw_text": {
+      "text": "\"Should we start taking the welfare of AI seriously?\" Anthropic + The New York Times try to divert everyone's attention from the fact that AI is an austerity-machine which will be applied to decimate any kind of welfare for everyone else. https://t.co/sEpDWzWIs9",
+      "display_text_range": [
+        0,
+        238
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            239,
+            262
+          ],
+          "id": "1917164453503655936",
+          "display": "pic.x.com/sEpDWzWIs9",
+          "original": "https://t.co/sEpDWzWIs9",
+          "replacement": "https://x.com/danmcquillan/status/1917164852973293589/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "danmcquillan",
+      "url": "https://x.com/danmcquillan",
+      "id": "9888872",
+      "followers": 7153,
+      "following": 2623,
+      "likes": 5569,
+      "media_count": 1320,
+      "name": "danmcquillan (@danmcquillan@kolektiva.social)",
+      "description": "Paradigm dissident. My book 'Resisting AI - \nAn Anti-fascist Approach to Artificial Intelligence' is available from http://bristoluniversitypress.co.uk/resisting-ai",
+      "raw_description": {
+        "text": "Paradigm dissident. My book 'Resisting AI - \nAn Anti-fascist Approach to Artificial Intelligence' is available from https://t.co/epnZJq7bHh",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              116,
+              139
+            ],
+            "original": "https://t.co/epnZJq7bHh",
+            "replacement": "http://bristoluniversitypress.co.uk/resisting-ai",
+            "display": "bristoluniversitypress.co.uk/resisting-ai"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1537785107620274176/_EoeOxbm_200x200.jpg",
+      "joined": "Fri Nov 02 15:45:35 +0000 2007",
+      "protected": false,
+      "website": {
+        "url": "http://danmcquillan.org",
+        "display_url": "danmcquillan.org"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 19,
+    "likes": 79,
+    "bookmarks": 6,
+    "quotes": 3,
+    "created_at": "Tue Apr 29 10:31:34 +0000 2025",
+    "created_timestamp": 1745922694,
+    "possibly_sensitive": false,
+    "views": 4398,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1917164453503655936",
+          "url": "https://pbs.twimg.com/media/Gpsi6bMXYAAbVSs.png?name=orig",
+          "width": 590,
+          "height": 822,
+          "altText": "Screenshot of NYT article posted by Kevin Roose: \"\"Kevin Roose\n@kevinroose\nNew column: Anthropic is studying \"model welfare\" to determine if Claude or other AI systems are (or will soon be) conscious and deserve moral status.\nI talked to Kyle Fish, who leads the research, and thinks there's a ~15% chance that Claude or another AI is conscious today.\"\nThe original article can be found at https://www.nytimes.com/2025/04/24/technology/ai-welfare-anthropic-claude.html"
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1917164453503655936",
+          "url": "https://pbs.twimg.com/media/Gpsi6bMXYAAbVSs.png?name=orig",
+          "width": 590,
+          "height": 822,
+          "altText": "Screenshot of NYT article posted by Kevin Roose: \"\"Kevin Roose\n@kevinroose\nNew column: Anthropic is studying \"model welfare\" to determine if Claude or other AI systems are (or will soon be) conscious and deserve moral status.\nI talked to Kyle Fish, who leads the research, and thinks there's a ~15% chance that Claude or another AI is conscious today.\"\nThe original article can be found at https://www.nytimes.com/2025/04/24/technology/ai-welfare-anthropic-claude.html"
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1917250036792021085"
+}

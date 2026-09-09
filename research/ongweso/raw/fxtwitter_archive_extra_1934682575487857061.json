@@ -1,0 +1,139 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/molly0xFFF/status/1934680970671894930",
+    "id": "1934680970671894930",
+    "text": "Just updated my diagram of Trump’s crypto entanglements based on his most recent financial disclosures 😵‍💫",
+    "raw_text": {
+      "text": "Just updated my diagram of Trump’s crypto entanglements based on his most recent financial disclosures 😵‍💫 https://t.co/bnivWod82s",
+      "display_text_range": [
+        0,
+        106
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            107,
+            130
+          ],
+          "id": "1934680947921756160",
+          "display": "pic.x.com/bnivWod82s",
+          "original": "https://t.co/bnivWod82s",
+          "replacement": "https://x.com/molly0xFFF/status/1934680970671894930/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "molly0xFFF",
+      "url": "https://x.com/molly0xFFF",
+      "id": "545445165",
+      "followers": 121715,
+      "following": 2064,
+      "likes": 28343,
+      "media_count": 3807,
+      "name": "Molly White",
+      "description": "bsky: @​http://molly.wiki\n\ncrypto & tech industry researcher & critic at http://citationneeded.news & @web3isgreat\n\nsupport my work: http://citationneeded.news/signup",
+      "raw_description": {
+        "text": "bsky: @​https://t.co/jJXL8GfoBs\n\ncrypto & tech industry researcher & critic at https://t.co/hb1tT2Q3bJ & @web3isgreat\n\nsupport my work: https://t.co/FPG3uvikH0",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              8,
+              31
+            ],
+            "original": "https://t.co/jJXL8GfoBs",
+            "replacement": "http://molly.wiki",
+            "display": "molly.wiki"
+          },
+          {
+            "type": "url",
+            "indices": [
+              79,
+              102
+            ],
+            "original": "https://t.co/hb1tT2Q3bJ",
+            "replacement": "http://citationneeded.news",
+            "display": "citationneeded.news"
+          },
+          {
+            "type": "url",
+            "indices": [
+              136,
+              159
+            ],
+            "original": "https://t.co/FPG3uvikH0",
+            "replacement": "http://citationneeded.news/signup",
+            "display": "citationneeded.news/signup"
+          }
+        ]
+      },
+      "location": "she/her 💗💜💙",
+      "banner_url": "https://pbs.twimg.com/profile_banners/545445165/1679274939",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1624591082494255104/BqIgOsLt_200x200.jpg",
+      "joined": "Wed Apr 04 19:00:12 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://www.mollywhite.net/linktree",
+        "display_url": "mollywhite.net/linktree"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 170,
+    "retweets": 2320,
+    "likes": 8313,
+    "bookmarks": 2835,
+    "quotes": 152,
+    "created_at": "Mon Jun 16 18:34:22 +0000 2025",
+    "created_timestamp": 1750098862,
+    "possibly_sensitive": false,
+    "views": 450517,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1934680947921756160",
+          "url": "https://pbs.twimg.com/media/GtleEl6XoAAsIqd.jpg?name=orig",
+          "width": 4096,
+          "height": 3675,
+          "altText": "Extremely tangled diagram depicting relationships between LLCs, major companies, the Trump family, Bill Zanker and various other individuals, and various crypto projects including the $TRUMP memecoin, NFTs, World Liberty Financial, etc."
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1934680947921756160",
+          "url": "https://pbs.twimg.com/media/GtleEl6XoAAsIqd.jpg?name=orig",
+          "width": 4096,
+          "height": 3675,
+          "altText": "Extremely tangled diagram depicting relationships between LLCs, major companies, the Trump family, Bill Zanker and various other individuals, and various crypto projects including the $TRUMP memecoin, NFTs, World Liberty Financial, etc."
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1934682575487857061"
+}

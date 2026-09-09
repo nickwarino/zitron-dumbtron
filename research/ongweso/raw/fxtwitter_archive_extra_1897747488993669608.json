@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bcmerchant/status/1897745026651742262",
+    "id": "1897745026651742262",
+    "text": "For years, Silicon Valley has touted AI as delivering a future of abundance that will benefit workers everywhere.  \n\nA new study shows workers aren't buying it. Workers know exactly who AI will serve: Corporations, execs, and startup founders—at their expense.",
+    "raw_text": {
+      "text": "For years, Silicon Valley has touted AI as delivering a future of abundance that will benefit workers everywhere.  \n\nA new study shows workers aren't buying it. Workers know exactly who AI will serve: Corporations, execs, and startup founders—at their expense. https://t.co/PuW4eqHyQ2",
+      "display_text_range": [
+        0,
+        260
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            261,
+            284
+          ],
+          "id": "1897744993579614208",
+          "display": "pic.x.com/PuW4eqHyQ2",
+          "original": "https://t.co/PuW4eqHyQ2",
+          "replacement": "https://x.com/bcmerchant/status/1897745026651742262/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bcmerchant",
+      "url": "https://x.com/bcmerchant",
+      "id": "15934978",
+      "followers": 28823,
+      "following": 3505,
+      "likes": 24805,
+      "media_count": 650,
+      "name": "Brian Merchant",
+      "description": "author: BLOOD IN THE MACHINE and THE ONE DEVICE editor: TERRAFORM formerly: LA Times tech columnist, Motherboard, etc \n\nNEWSLETTER ----------v",
+      "raw_description": {
+        "text": "author: BLOOD IN THE MACHINE and THE ONE DEVICE editor: TERRAFORM formerly: LA Times tech columnist, Motherboard, etc \n\nNEWSLETTER ----------v",
+        "facets": []
+      },
+      "location": "Los Angeles, CA",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1887619397356789760/ykUMJHe7_200x200.jpg",
+      "joined": "Thu Aug 21 18:41:04 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://www.bloodinthemachine.com/",
+        "display_url": "bloodinthemachine.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 55,
+    "likes": 167,
+    "bookmarks": 32,
+    "quotes": 3,
+    "created_at": "Thu Mar 06 20:24:07 +0000 2025",
+    "created_timestamp": 1741292647,
+    "possibly_sensitive": false,
+    "views": 7504,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1897744993579614208",
+          "url": "https://pbs.twimg.com/media/GlYlBFiWwAAyh0V.jpg?name=orig",
+          "width": 1996,
+          "height": 1084
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1897744993579614208",
+          "url": "https://pbs.twimg.com/media/GlYlBFiWwAAyh0V.jpg?name=orig",
+          "width": 1996,
+          "height": 1084
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1897747488993669608"
+}

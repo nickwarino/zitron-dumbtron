@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/LuciusTheSaint/status/1801996407303188503",
+    "id": "1801996407303188503",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/C0Pewv6tmi",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1801996400118358017",
+          "display": "pic.x.com/C0Pewv6tmi",
+          "original": "https://t.co/C0Pewv6tmi",
+          "replacement": "https://x.com/LuciusTheSaint/status/1801996407303188503/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "LuciusTheSaint",
+      "url": "https://x.com/LuciusTheSaint",
+      "id": "1243198899793334273",
+      "followers": 21307,
+      "following": 344,
+      "likes": 29558,
+      "media_count": 1917,
+      "name": "Lucius",
+      "description": "the jungle is dark but full of diamonds",
+      "raw_description": {
+        "text": "the jungle is dark but full of diamonds",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1243198899793334273/1783031068",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2021862997510021120/W7oefCME_200x200.jpg",
+      "joined": "Thu Mar 26 15:31:38 +0000 2020",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 227,
+    "retweets": 30240,
+    "likes": 162823,
+    "bookmarks": 14675,
+    "quotes": 1635,
+    "created_at": "Sat Jun 15 15:13:17 +0000 2024",
+    "created_timestamp": 1718464397,
+    "possibly_sensitive": false,
+    "views": 11919300,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1801996400118358017",
+          "url": "https://pbs.twimg.com/media/GQH6LbOWYAEqhe0.jpg?name=orig",
+          "width": 1064,
+          "height": 1027
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1801996400118358017",
+          "url": "https://pbs.twimg.com/media/GQH6LbOWYAEqhe0.jpg?name=orig",
+          "width": 1064,
+          "height": 1027
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1802094322784850067"
+}

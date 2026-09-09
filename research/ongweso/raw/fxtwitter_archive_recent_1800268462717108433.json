@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/broderick/status/1800231836783923657",
+    "id": "1800231836783923657",
+    "text": "AI doomerism is just marketing https://www.garbageday.email/p/cargo-cults-autocorrect",
+    "raw_text": {
+      "text": "AI doomerism is just marketing https://t.co/Vi5L7nhKtv https://t.co/TWcnW0H5gB",
+      "display_text_range": [
+        0,
+        54
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            31,
+            54
+          ],
+          "original": "https://t.co/Vi5L7nhKtv",
+          "replacement": "https://www.garbageday.email/p/cargo-cults-autocorrect",
+          "display": "garbageday.email/p/cargo-cults-…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            55,
+            78
+          ],
+          "id": "1800231516330455040",
+          "display": "pic.x.com/TWcnW0H5gB",
+          "original": "https://t.co/TWcnW0H5gB",
+          "replacement": "https://x.com/broderick/status/1800231836783923657/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "broderick",
+      "url": "https://x.com/broderick",
+      "id": "18205531",
+      "followers": 69077,
+      "following": 2734,
+      "likes": 18686,
+      "media_count": 14754,
+      "name": "Ryan Broderick",
+      "description": "Founder of Garbage Media, where I write the award-winning Garbage Day newsletter about web culture and host the Panic World podcast. They're both really good.",
+      "raw_description": {
+        "text": "Founder of Garbage Media, where I write the award-winning Garbage Day newsletter about web culture and host the Panic World podcast. They're both really good.",
+        "facets": []
+      },
+      "location": "New York, I guess",
+      "banner_url": "https://pbs.twimg.com/profile_banners/18205531/1422647849",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1419661731324956678/XFT3yMLU_200x200.jpg",
+      "joined": "Thu Dec 18 01:29:08 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.garbageday.email",
+        "display_url": "garbageday.email"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 10,
+    "retweets": 62,
+    "likes": 383,
+    "bookmarks": 62,
+    "quotes": 3,
+    "created_at": "Mon Jun 10 18:21:31 +0000 2024",
+    "created_timestamp": 1718043691,
+    "possibly_sensitive": false,
+    "views": 60225,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1800231516330455040",
+          "url": "https://pbs.twimg.com/media/GPu1BqxW8AATj1a.jpg?name=orig",
+          "width": 1170,
+          "height": 528
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1800231516330455040",
+          "url": "https://pbs.twimg.com/media/GPu1BqxW8AATj1a.jpg?name=orig",
+          "width": 1170,
+          "height": 528
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1800268462717108433"
+}

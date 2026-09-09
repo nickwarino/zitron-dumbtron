@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/policytensor/status/1789533466406646188",
+    "id": "1789533466406646188",
+    "text": "How we got to the Big Five.",
+    "raw_text": {
+      "text": "How we got to the Big Five. https://t.co/13G976JYFl",
+      "display_text_range": [
+        0,
+        27
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            28,
+            51
+          ],
+          "id": "1789533152030908416",
+          "display": "pic.x.com/13G976JYFl",
+          "original": "https://t.co/13G976JYFl",
+          "replacement": "https://x.com/policytensor/status/1789533466406646188/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "policytensor",
+      "url": "https://x.com/policytensor",
+      "id": "16158055",
+      "followers": 39205,
+      "following": 4431,
+      "likes": 42205,
+      "media_count": 7977,
+      "name": "Policy Tensor",
+      "description": "Anusar Farooqui, Founder and CEO, Systematic Portfolios LLC. Words: http://policytensor.substack.com/?sort=top",
+      "raw_description": {
+        "text": "Anusar Farooqui, Founder and CEO, Systematic Portfolios LLC. Words: https://t.co/ATzak2R4A0",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              68,
+              91
+            ],
+            "original": "https://t.co/ATzak2R4A0",
+            "replacement": "http://policytensor.substack.com/?sort=top",
+            "display": "policytensor.substack.com/?sort=top"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/16158055/1750282058",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1905445327471017984/zPTDqKkn_200x200.jpg",
+      "joined": "Sat Sep 06 16:22:33 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://www.systematicportfolios.com",
+        "display_url": "systematicportfolios.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 12,
+    "retweets": 49,
+    "likes": 193,
+    "bookmarks": 83,
+    "quotes": 5,
+    "created_at": "Sun May 12 05:50:00 +0000 2024",
+    "created_timestamp": 1715493000,
+    "possibly_sensitive": false,
+    "views": 35276,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1789533152030908416",
+          "url": "https://pbs.twimg.com/media/GNWy66CWYAA5dQf.jpg?name=orig",
+          "width": 2032,
+          "height": 1678
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1789533152030908416",
+          "url": "https://pbs.twimg.com/media/GNWy66CWYAA5dQf.jpg?name=orig",
+          "width": 2032,
+          "height": 1678
+        }
+      ]
+    },
+    "source": "TweetDeck Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1789660098945601897"
+}

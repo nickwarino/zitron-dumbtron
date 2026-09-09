@@ -1,0 +1,206 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/evgenymorozov/status/1801971709592916463",
+    "id": "1801971709592916463",
+    "text": "My new podcast explores the history of a secret, eccentric project from the 1960s: a tech start-up run by nerdy hippies. It challenged AI status quo of the time - and had a tragic end. Here is a wild video from *inside* that lab, a mix of counterculture, tech, and, well, chaos.",
+    "raw_text": {
+      "text": "My new podcast explores the history of a secret, eccentric project from the 1960s: a tech start-up run by nerdy hippies. It challenged AI status quo of the time - and had a tragic end. Here is a wild video from *inside* that lab, a mix of counterculture, tech, and, well, chaos. https://t.co/HjcqR6iLgV",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            279,
+            302
+          ],
+          "id": "1801971006451453952",
+          "display": "pic.x.com/HjcqR6iLgV",
+          "original": "https://t.co/HjcqR6iLgV",
+          "replacement": "https://x.com/evgenymorozov/status/1801971709592916463/video/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "evgenymorozov",
+      "url": "https://x.com/evgenymorozov",
+      "id": "30331417",
+      "followers": 86090,
+      "following": 8051,
+      "likes": 598,
+      "media_count": 2247,
+      "name": "Evgeny Morozov",
+      "description": "Founder and publisher @syllabus_tweets; author; A SENSE OF REBELLION podcast coming out in June 2024",
+      "raw_description": {
+        "text": "Founder and publisher @syllabus_tweets; author; A SENSE OF REBELLION podcast coming out in June 2024",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/30331417/1706191034",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1339141856345600000/R2J48kha_200x200.jpg",
+      "joined": "Fri Apr 10 22:39:27 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://sense-of-rebellion.com/",
+        "display_url": "sense-of-rebellion.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 72,
+    "likes": 292,
+    "bookmarks": 167,
+    "quotes": 5,
+    "created_at": "Sat Jun 15 13:35:09 +0000 2024",
+    "created_timestamp": 1718458509,
+    "possibly_sensitive": false,
+    "views": 28251,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "id": "1801971006451453952",
+          "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/vid/avc1/718x536/GWK9u796LsTktQ5P.mp4?tag=12",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1801971006451453952/pu/img/FZgJm9ZPV3fxRUs8.jpg",
+          "duration": 463.701,
+          "width": 720,
+          "height": 537,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/pl/0OTDHrD-HGDz0sWA.m3u8?tag=12&v=de3",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/vid/avc1/362x270/1L-wTdvC8iwMtEk2.mp4?tag=12",
+              "bitrate": 256000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/vid/avc1/482x360/uKnn5faQANA9WIO6.mp4?tag=12",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/vid/avc1/718x536/GWK9u796LsTktQ5P.mp4?tag=12",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/pl/0OTDHrD-HGDz0sWA.m3u8?tag=12&v=de3",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/vid/avc1/362x270/1L-wTdvC8iwMtEk2.mp4?tag=12",
+              "bitrate": 256000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/vid/avc1/482x360/uKnn5faQANA9WIO6.mp4?tag=12",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/vid/avc1/718x536/GWK9u796LsTktQ5P.mp4?tag=12",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "1801971006451453952",
+          "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/vid/avc1/718x536/GWK9u796LsTktQ5P.mp4?tag=12",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1801971006451453952/pu/img/FZgJm9ZPV3fxRUs8.jpg",
+          "duration": 463.701,
+          "width": 720,
+          "height": 537,
+          "format": "video/mp4",
+          "type": "video",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/pl/0OTDHrD-HGDz0sWA.m3u8?tag=12&v=de3",
+              "container": "m3u8"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/vid/avc1/362x270/1L-wTdvC8iwMtEk2.mp4?tag=12",
+              "bitrate": 256000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/vid/avc1/482x360/uKnn5faQANA9WIO6.mp4?tag=12",
+              "bitrate": 832000,
+              "container": "mp4",
+              "codec": "h264"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/vid/avc1/718x536/GWK9u796LsTktQ5P.mp4?tag=12",
+              "bitrate": 2176000,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/pl/0OTDHrD-HGDz0sWA.m3u8?tag=12&v=de3",
+              "bitrate": 0,
+              "content_type": "application/x-mpegURL"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/vid/avc1/362x270/1L-wTdvC8iwMtEk2.mp4?tag=12",
+              "bitrate": 256000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/vid/avc1/482x360/uKnn5faQANA9WIO6.mp4?tag=12",
+              "bitrate": 832000,
+              "content_type": "video/mp4"
+            },
+            {
+              "url": "https://video.twimg.com/ext_tw_video/1801971006451453952/pu/vid/avc1/718x536/GWK9u796LsTktQ5P.mp4?tag=12",
+              "bitrate": 2176000,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1802022305503043930"
+}

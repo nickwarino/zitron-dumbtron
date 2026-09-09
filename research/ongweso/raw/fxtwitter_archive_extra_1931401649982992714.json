@@ -1,0 +1,83 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/carlfranzen/status/1931397409503899993",
+    "id": "1931397409503899993",
+    "text": "The Humiliation Ritual of @elonmusk begins…",
+    "raw_text": {
+      "text": "The Humiliation Ritual of @elonmusk begins…",
+      "display_text_range": [
+        0,
+        43
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            26,
+            35
+          ],
+          "original": "elonmusk",
+          "id": "44196397"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "carlfranzen",
+      "url": "https://x.com/carlfranzen",
+      "id": "16645918",
+      "followers": 9417,
+      "following": 10363,
+      "likes": 594019,
+      "media_count": 6225,
+      "name": "Carl Franzen",
+      "description": "executive editor @venturebeat • creator @onebigstorynews and @prompt_scene • fiction writer of @offduty2087 repped by @fleabanelit",
+      "raw_description": {
+        "text": "executive editor @venturebeat • creator @onebigstorynews and @prompt_scene • fiction writer of @offduty2087 repped by @fleabanelit",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/16645918/1745500310",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1938414460281966592/iT9cqlyR_200x200.jpg",
+      "joined": "Wed Oct 08 07:15:23 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://carlfranzen.net",
+        "display_url": "carlfranzen.net"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 3,
+    "likes": 10,
+    "bookmarks": 1,
+    "quotes": 1,
+    "created_at": "Sat Jun 07 17:06:40 +0000 2025",
+    "created_timestamp": 1749316000,
+    "views": 2257,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1931401649982992714"
+}

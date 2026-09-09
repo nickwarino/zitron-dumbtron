@@ -1,0 +1,94 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/RanaForoohar/status/1797578854048862692",
+    "id": "1797578854048862692",
+    "text": "The many-sided crisis in consulting via @FT\nThe industry that pushed disruption on all of us is finally being disrupted itself  https://on.ft.com/3VoONvL",
+    "raw_text": {
+      "text": "The many-sided crisis in consulting via @FT\nThe industry that pushed disruption on all of us is finally being disrupted itself  https://t.co/onw3mrDEIL",
+      "display_text_range": [
+        0,
+        151
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            40,
+            43
+          ],
+          "original": "FT",
+          "id": "18949452"
+        },
+        {
+          "type": "url",
+          "indices": [
+            128,
+            151
+          ],
+          "original": "https://t.co/onw3mrDEIL",
+          "replacement": "https://on.ft.com/3VoONvL",
+          "display": "on.ft.com/3VoONvL"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "RanaForoohar",
+      "url": "https://x.com/RanaForoohar",
+      "id": "468823008",
+      "followers": 38854,
+      "following": 470,
+      "likes": 7967,
+      "media_count": 202,
+      "name": "Rana Foroohar",
+      "description": "@FT columnist & associate editor. @CNN economic analyst. Author of ‘Sea Change’ (out Oct 6), 'Don't Be Evil,’ 'Makers & Takers,’ and ‘Homecoming.’",
+      "raw_description": {
+        "text": "@FT columnist & associate editor. @CNN economic analyst. Author of ‘Sea Change’ (out Oct 6), 'Don't Be Evil,’ 'Makers & Takers,’ and ‘Homecoming.’",
+        "facets": []
+      },
+      "location": "New York, USA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/468823008/1783967673",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1166392474245509120/I_mOjhWO_200x200.jpg",
+      "joined": "Thu Jan 19 23:24:04 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "http://www.ranaforoohar.com/",
+        "display_url": "ranaforoohar.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 21,
+    "likes": 80,
+    "bookmarks": 32,
+    "quotes": 2,
+    "created_at": "Mon Jun 03 10:39:30 +0000 2024",
+    "created_timestamp": 1717411170,
+    "possibly_sensitive": false,
+    "views": 15126,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1797761614852305345"
+}

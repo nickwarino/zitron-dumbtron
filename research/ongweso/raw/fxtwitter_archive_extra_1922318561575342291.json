@@ -1,0 +1,73 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/johncoogan/status/1922135638863642733",
+    "id": "1922135638863642733",
+    "text": "People talk about AI being a “friend” but my real friends would never hesitate to infringe on Disney intellectual property if I needed help designing a birthday card.",
+    "raw_text": {
+      "text": "People talk about AI being a “friend” but my real friends would never hesitate to infringe on Disney intellectual property if I needed help designing a birthday card.",
+      "display_text_range": [
+        0,
+        166
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "johncoogan",
+      "url": "https://x.com/johncoogan",
+      "id": "30736937",
+      "followers": 75458,
+      "following": 2986,
+      "likes": 44229,
+      "media_count": 2243,
+      "name": "John Coogan",
+      "description": "Host @TBPN",
+      "raw_description": {
+        "text": "Host @TBPN",
+        "facets": []
+      },
+      "location": "Pasadena, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/30736937/1767901582",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1969828026042257409/1W3Ddyfu_200x200.jpg",
+      "joined": "Sun Apr 12 22:25:56 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://tbpn.com/",
+        "display_url": "tbpn.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 54,
+    "retweets": 1205,
+    "likes": 21306,
+    "bookmarks": 446,
+    "quotes": 25,
+    "created_at": "Tue May 13 03:43:42 +0000 2025",
+    "created_timestamp": 1747107822,
+    "views": 439014,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1922318561575342291"
+}

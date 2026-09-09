@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/edzitron/status/2028906622597382380",
+    "id": "2028906622597382380",
+    "text": "Free newsletter: The AI bubble's info war demands that we believe in things that aren’t true, like the economic fundamentals of the AI industry are perfectly sound, or that Sam Altman and Dario Amodei don't support using LLMs as part of a war.\nhttps://www.wheresyoured.at/the-ai-bubble-is-an-information-war/",
+    "raw_text": {
+      "text": "Free newsletter: The AI bubble's info war demands that we believe in things that aren’t true, like the economic fundamentals of the AI industry are perfectly sound, or that Sam Altman and Dario Amodei don't support using LLMs as part of a war.\nhttps://t.co/wsgv75rvB4",
+      "display_text_range": [
+        0,
+        267
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            244,
+            267
+          ],
+          "original": "https://t.co/wsgv75rvB4",
+          "replacement": "https://www.wheresyoured.at/the-ai-bubble-is-an-information-war/",
+          "display": "wheresyoured.at/the-ai-bubble-…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "edzitron",
+      "url": "https://x.com/edzitron",
+      "id": "18359716",
+      "followers": 149312,
+      "following": 5579,
+      "likes": 238588,
+      "media_count": 9255,
+      "name": "Ed Zitron",
+      "description": "Newsletter http://wheresyoured.at - Better Offline Podcast - http://betteroffline.com - CEO at http://EZPR.com",
+      "raw_description": {
+        "text": "Newsletter https://t.co/D5qDgUKaNR - Better Offline Podcast - https://t.co/pUoGsuaQTw - CEO at https://t.co/5idt8AyPqr",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              11,
+              34
+            ],
+            "original": "https://t.co/D5qDgUKaNR",
+            "replacement": "http://wheresyoured.at",
+            "display": "wheresyoured.at"
+          },
+          {
+            "type": "url",
+            "indices": [
+              62,
+              85
+            ],
+            "original": "https://t.co/pUoGsuaQTw",
+            "replacement": "http://betteroffline.com",
+            "display": "betteroffline.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              95,
+              118
+            ],
+            "original": "https://t.co/5idt8AyPqr",
+            "replacement": "http://EZPR.com",
+            "display": "EZPR.com"
+          }
+        ]
+      },
+      "location": "Beautful Las Vegas Nevada",
+      "banner_url": "https://pbs.twimg.com/profile_banners/18359716/1664415649",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2070326703281553408/ILxQjQF7_200x200.jpg",
+      "joined": "Wed Dec 24 16:04:52 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://www.ezpr.com",
+        "display_url": "ezpr.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 45,
+    "likes": 256,
+    "bookmarks": 55,
+    "quotes": 3,
+    "created_at": "Tue Mar 03 18:53:28 +0000 2026",
+    "created_timestamp": 1772564008,
+    "possibly_sensitive": false,
+    "views": 53266,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.wheresyoured.at/the-ai-bubble-is-an-information-war/",
+      "title": "The AI Bubble Is An Information War",
+      "description": "Editor's Note: Apologies if you received this email twice - we had an issue with our mail server that meant it was hitting spam in many cases! Hi! If you like this piece and want to support my work,...",
+      "domain": "www.wheresyoured.at",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2093333399427567617/vq6NkGQq?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2029003703101919326"
+}

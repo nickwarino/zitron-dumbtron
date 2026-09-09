@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/tracyalloway/status/2011533644142387385",
+    "id": "2011533644142387385",
+    "text": "Two hours after publishing the Odd Lots newsletter crunching the numbers on the data center overbuild, PJM is cutting its forecast for power demand.\n\nhttps://www.bloomberg.com/news/newsletters/2026-01-14/there-s-already-a-havelockai-killer-on-the-market?srnd=undefined",
+    "raw_text": {
+      "text": "Two hours after publishing the Odd Lots newsletter crunching the numbers on the data center overbuild, PJM is cutting its forecast for power demand.\n\nhttps://t.co/Qnr7iPVmF3 https://t.co/g4sHEl6wLp",
+      "display_text_range": [
+        0,
+        173
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            150,
+            173
+          ],
+          "original": "https://t.co/Qnr7iPVmF3",
+          "replacement": "https://www.bloomberg.com/news/newsletters/2026-01-14/there-s-already-a-havelockai-killer-on-the-market?srnd=undefined",
+          "display": "bloomberg.com/news/newslette…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            174,
+            197
+          ],
+          "id": "2011533558788055042",
+          "display": "pic.x.com/g4sHEl6wLp",
+          "original": "https://t.co/g4sHEl6wLp",
+          "replacement": "https://x.com/tracyalloway/status/2011533644142387385/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "tracyalloway",
+      "url": "https://x.com/tracyalloway",
+      "id": "20169416",
+      "followers": 212392,
+      "following": 4829,
+      "likes": 26746,
+      "media_count": 5490,
+      "name": "Tracy Alloway",
+      "description": "Co-host of the Odd Lots podcast. I like financial crisis hindsight, spurious correlation and puppies. London ➡️ New York ➡️ Abu Dhabi ➡️ Hong Kong ➡️ New York",
+      "raw_description": {
+        "text": "Co-host of the Odd Lots podcast. I like financial crisis hindsight, spurious correlation and puppies. London ➡️ New York ➡️ Abu Dhabi ➡️ Hong Kong ➡️ New York",
+        "facets": []
+      },
+      "location": "New York",
+      "banner_url": "https://pbs.twimg.com/profile_banners/20169416/1611540733",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1952450594725072896/FNhs3wF2_200x200.jpg",
+      "joined": "Thu Feb 05 17:57:56 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://linktr.ee/tracyalloway",
+        "display_url": "linktr.ee/tracyalloway"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 22,
+    "retweets": 85,
+    "likes": 729,
+    "bookmarks": 378,
+    "quotes": 16,
+    "created_at": "Wed Jan 14 20:19:27 +0000 2026",
+    "created_timestamp": 1768421967,
+    "possibly_sensitive": false,
+    "views": 116103,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2011533558788055042",
+          "url": "https://pbs.twimg.com/media/G-pnHTlW4AIlQdB.png?name=orig",
+          "width": 833,
+          "height": 687
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2011533558788055042",
+          "url": "https://pbs.twimg.com/media/G-pnHTlW4AIlQdB.png?name=orig",
+          "width": 833,
+          "height": 687
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2011567161689670017"
+}

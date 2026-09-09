@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/KindaHagi/status/1885501479223779618",
+    "id": "1885501479223779618",
+    "text": "anyway ….",
+    "raw_text": {
+      "text": "anyway …. https://t.co/X0n474U3fH",
+      "display_text_range": [
+        0,
+        9
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            10,
+            33
+          ],
+          "id": "1885501474815565827",
+          "display": "pic.x.com/X0n474U3fH",
+          "original": "https://t.co/X0n474U3fH",
+          "replacement": "https://x.com/KindaHagi/status/1885501479223779618/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "KindaHagi",
+      "url": "https://x.com/KindaHagi",
+      "id": "1335766234328129539",
+      "followers": 52278,
+      "following": 900,
+      "likes": 32527,
+      "media_count": 1454,
+      "name": "sarah hagi",
+      "description": "i write and talk and write and talk",
+      "raw_description": {
+        "text": "i write and talk and write and talk",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1335766234328129539/1720287353",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2077817447319490560/B7sPLf-M_200x200.jpg",
+      "joined": "Mon Dec 07 02:01:11 +0000 2020",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 1414,
+    "likes": 25722,
+    "bookmarks": 566,
+    "quotes": 86,
+    "created_at": "Sat Feb 01 01:32:38 +0000 2025",
+    "created_timestamp": 1738373558,
+    "possibly_sensitive": false,
+    "views": 772112,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1885501474815565827",
+          "url": "https://pbs.twimg.com/media/Giqlmf3bYAMplSu.jpg?name=orig",
+          "width": 1179,
+          "height": 756
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1885501474815565827",
+          "url": "https://pbs.twimg.com/media/Giqlmf3bYAMplSu.jpg?name=orig",
+          "width": 1179,
+          "height": 756
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1885554344369795141"
+}

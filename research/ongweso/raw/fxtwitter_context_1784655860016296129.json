@@ -1,0 +1,78 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/LouisAnslow/status/1784655860016296129",
+    "id": "1784655860016296129",
+    "text": "A Waymo costs $7.60 for 15 min ride. \n\nSo for 8 hours that is $243. \n\nPut a bed in it and you have moving hotel room.\n\nExtend range and you could go to sleep in SF and Wake up in LA.",
+    "raw_text": {
+      "text": "A Waymo costs $7.60 for 15 min ride. \n\nSo for 8 hours that is $243. \n\nPut a bed in it and you have moving hotel room.\n\nExtend range and you could go to sleep in SF and Wake up in LA.",
+      "display_text_range": [
+        0,
+        182
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "LouisAnslow",
+      "url": "https://x.com/LouisAnslow",
+      "id": "1010176645523820544",
+      "followers": 4790,
+      "following": 5845,
+      "likes": 73228,
+      "media_count": 7545,
+      "name": "Louis Anslow",
+      "description": "Building http://Cycle.Computer • Curator of @PessimistsArc • Software Imagineer • Email: louis@hey.com •",
+      "raw_description": {
+        "text": "Building https://t.co/eaONJjSgKn • Curator of @PessimistsArc • Software Imagineer • Email: louis@hey.com •",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              9,
+              32
+            ],
+            "original": "https://t.co/eaONJjSgKn",
+            "replacement": "http://Cycle.Computer",
+            "display": "Cycle.Computer"
+          }
+        ]
+      },
+      "location": "London",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1010176645523820544/1764610355",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2007573929016119296/zja7fnfR_200x200.jpg",
+      "joined": "Fri Jun 22 15:04:15 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "https://x.com/search?q=from%3Alouisanslow%20min_faves%3A50%20-filter%3Areplies&src=typed_que",
+        "display_url": "x.com/search?q=from%…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 100,
+    "retweets": 47,
+    "likes": 1923,
+    "bookmarks": 194,
+    "quotes": 65,
+    "created_at": "Sun Apr 28 18:48:08 +0000 2024",
+    "created_timestamp": 1714330088,
+    "views": 608152,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1784655860016296129"
+}

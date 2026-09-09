@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ivancalcantara/status/1887527228113563980",
+    "id": "1887527228113563980",
+    "text": "Joke’s on you the NIH doesn’t consider grad students employees 🙃",
+    "raw_text": {
+      "text": "Joke’s on you the NIH doesn’t consider grad students employees 🙃 https://t.co/LPzbBhrepU",
+      "display_text_range": [
+        0,
+        64
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            65,
+            88
+          ],
+          "id": "1887527223428591616",
+          "display": "pic.x.com/LPzbBhrepU",
+          "original": "https://t.co/LPzbBhrepU",
+          "replacement": "https://x.com/ivancalcantara/status/1887527228113563980/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ivancalcantara",
+      "url": "https://x.com/ivancalcantara",
+      "id": "1062827057275699200",
+      "followers": 17703,
+      "following": 542,
+      "likes": 13781,
+      "media_count": 409,
+      "name": "Ivan Alcantara",
+      "description": "CV Starr Postdoc Fellow @PrincetonNeuro • PhD in Neuroscience @NIH & @BrownUniversity • MSc in Cell Biology @MpiBrain • early-career baker 🇵🇭🏳️‍🌈 he/him",
+      "raw_description": {
+        "text": "CV Starr Postdoc Fellow @PrincetonNeuro • PhD in Neuroscience @NIH & @BrownUniversity • MSc in Cell Biology @MpiBrain • early-career baker 🇵🇭🏳️‍🌈 he/him",
+        "facets": []
+      },
+      "location": "Princeton, NJ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1062827057275699200/1554654290",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1882103808785842176/XkBSHb4N_200x200.jpg",
+      "joined": "Wed Nov 14 21:58:11 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "https://scholar.google.com/citations?user=3Fmam68AAAAJ&hl=en",
+        "display_url": "scholar.google.com/citations?user…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 63,
+    "retweets": 683,
+    "likes": 28737,
+    "bookmarks": 301,
+    "quotes": 15,
+    "created_at": "Thu Feb 06 15:42:14 +0000 2025",
+    "created_timestamp": 1738856534,
+    "possibly_sensitive": false,
+    "views": 479609,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1887527223428591616",
+          "url": "https://pbs.twimg.com/media/GjHYAlhXMAAA20l.jpg?name=orig",
+          "width": 1179,
+          "height": 1705
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1887527223428591616",
+          "url": "https://pbs.twimg.com/media/GjHYAlhXMAAA20l.jpg?name=orig",
+          "width": 1179,
+          "height": 1705
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1887703258342564039"
+}

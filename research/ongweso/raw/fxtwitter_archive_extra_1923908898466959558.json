@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/noachlive/status/1923843781482180824",
+    "id": "1923843781482180824",
+    "text": "I notice something new with every watch",
+    "raw_text": {
+      "text": "I notice something new with every watch https://t.co/EKh9LtUSsk",
+      "display_text_range": [
+        0,
+        39
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            40,
+            63
+          ],
+          "id": "1923843730865311744",
+          "display": "pic.x.com/EKh9LtUSsk",
+          "original": "https://t.co/EKh9LtUSsk",
+          "replacement": "https://x.com/noachlive/status/1923843781482180824/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "noachlive",
+      "url": "https://x.com/noachlive",
+      "id": "1592663310566047750",
+      "followers": 1680,
+      "following": 750,
+      "likes": 91898,
+      "media_count": 6472,
+      "name": "Noach",
+      "description": "If you look past the legend and instead look at the story itself...\n\n...you'll find LOVE.",
+      "raw_description": {
+        "text": "If you look past the legend and instead look at the story itself...\n\n...you'll find LOVE.",
+        "facets": []
+      },
+      "location": "he/him | 18",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1592663310566047750/1781654102",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2085636740073553920/GNdQXLoW_200x200.jpg",
+      "joined": "Tue Nov 15 23:38:27 +0000 2022",
+      "protected": false,
+      "website": {
+        "url": "https://letterboxd.com/noachlive/",
+        "display_url": "letterboxd.com/noachlive/"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 35,
+    "retweets": 243,
+    "likes": 8641,
+    "bookmarks": 253,
+    "quotes": 8,
+    "created_at": "Sat May 17 20:51:15 +0000 2025",
+    "created_timestamp": 1747515075,
+    "possibly_sensitive": false,
+    "views": 157514,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1923843730865311744",
+          "url": "https://pbs.twimg.com/media/GrLdriWW0AAVywB.jpg?name=orig",
+          "width": 1920,
+          "height": 816
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1923843730865311744",
+          "url": "https://pbs.twimg.com/media/GrLdriWW0AAVywB.jpg?name=orig",
+          "width": 1920,
+          "height": 816
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1923908898466959558"
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DouglasLFarrar/status/2034654922516426963",
+    "id": "2034654922516426963",
+    "text": "The FTC’s Meta lawsuit was often framed as an abstract attempt to rein in Big Tech. But in the end, the acquisition’s human cost was obvious — and an example of precisely why antitrust law matters. \n\n“Bringing to light that [Supernatural] was a core way for communities to stay healthy shows that there were real stakes here.”",
+    "raw_text": {
+      "text": "The FTC’s Meta lawsuit was often framed as an abstract attempt to rein in Big Tech. But in the end, the acquisition’s human cost was obvious — and an example of precisely why antitrust law matters. \n\n“Bringing to light that [Supernatural] was a core way for communities to stay healthy shows that there were real stakes here.”",
+      "display_text_range": [
+        0,
+        326
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            278,
+            301
+          ],
+          "id": "2034654121786286080",
+          "display": "pic.x.com/YzTUEeRnYM",
+          "original": "https://t.co/YzTUEeRnYM",
+          "replacement": "https://x.com/DouglasLFarrar/status/2034654922516426963/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DouglasLFarrar",
+      "url": "https://x.com/DouglasLFarrar",
+      "id": "25720798",
+      "followers": 5125,
+      "following": 988,
+      "likes": 11649,
+      "media_count": 515,
+      "name": "Douglas Farrar",
+      "description": "Former Director of Public Affairs @FTC 🇺🇸 | Opinions are mine and should be adopted by you immediately.",
+      "raw_description": {
+        "text": "Former Director of Public Affairs @FTC 🇺🇸 | Opinions are mine and should be adopted by you immediately.",
+        "facets": []
+      },
+      "location": "Washington, D.C.",
+      "banner_url": "https://pbs.twimg.com/profile_banners/25720798/1540391141",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1935773927453704192/-Qd9oEdm_200x200.jpg",
+      "joined": "Sat Mar 21 20:06:28 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://www.maywoodstrategies.com",
+        "display_url": "maywoodstrategies.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 32,
+    "likes": 109,
+    "bookmarks": 17,
+    "quotes": 1,
+    "created_at": "Thu Mar 19 15:35:10 +0000 2026",
+    "created_timestamp": 1773934510,
+    "possibly_sensitive": false,
+    "views": 10269,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2034654121786286080",
+          "url": "https://pbs.twimg.com/media/HDyLJMnbIAAAKxU.jpg?name=orig",
+          "width": 1131,
+          "height": 616
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2034654121786286080",
+          "url": "https://pbs.twimg.com/media/HDyLJMnbIAAAKxU.jpg?name=orig",
+          "width": 1131,
+          "height": 616
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2034788166700540191"
+}

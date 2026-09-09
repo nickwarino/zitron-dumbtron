@@ -1,0 +1,164 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/hamandcheese/status/2027533266685706569",
+    "id": "2027533266685706569",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/eP5KMAvhs4",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2027533264802521088",
+          "display": "pic.x.com/eP5KMAvhs4",
+          "original": "https://t.co/eP5KMAvhs4",
+          "replacement": "https://x.com/hamandcheese/status/2027533266685706569/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "hamandcheese",
+      "url": "https://x.com/hamandcheese",
+      "id": "5633152",
+      "followers": 31547,
+      "following": 2735,
+      "likes": 68699,
+      "media_count": 7639,
+      "name": "Samuel Hammond 🦉",
+      "description": "Chief economist + AI Policy Director, @joinFAI. Nonresident fellow @NiskanenCenter. Pluralist. 'The world is second best, at best.' | samuel@thefai.org",
+      "raw_description": {
+        "text": "Chief economist + AI Policy Director, @joinFAI. Nonresident fellow @NiskanenCenter. Pluralist. 'The world is second best, at best.' | samuel@thefai.org",
+        "facets": []
+      },
+      "location": "Washington, DC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/5633152/1682532552",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1941687232538013696/jN33mhMu_200x200.jpg",
+      "joined": "Sun Apr 29 14:54:40 +0000 2007",
+      "protected": false,
+      "website": {
+        "url": "http://www.secondbest.ca",
+        "display_url": "secondbest.ca"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 38,
+    "retweets": 208,
+    "likes": 4640,
+    "bookmarks": 232,
+    "quotes": 4,
+    "created_at": "Fri Feb 27 23:56:15 +0000 2026",
+    "created_timestamp": 1772236575,
+    "possibly_sensitive": false,
+    "views": 211957,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2027533264802521088",
+          "url": "https://pbs.twimg.com/media/HCM-wxLXoAAPbMs.jpg?name=orig",
+          "width": 1080,
+          "height": 931
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2027533264802521088",
+          "url": "https://pbs.twimg.com/media/HCM-wxLXoAAPbMs.jpg?name=orig",
+          "width": 1080,
+          "height": 931
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/rabois/status/2027530759053947081",
+      "id": "2027530759053947081",
+      "text": "Imagine Apple sold computers or iPads to the DOD and tried to tell the Pentagon what missions could be planned on their computers.",
+      "raw_text": {
+        "text": "Imagine Apple sold computers or iPads to the DOD and tried to tell the Pentagon what missions could be planned on their computers.",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "rabois",
+        "url": "https://x.com/rabois",
+        "id": "20263710",
+        "followers": 490865,
+        "following": 1726,
+        "likes": 333362,
+        "media_count": 679,
+        "name": "Keith Rabois",
+        "description": "entrepreneur, investor, contrarian",
+        "raw_description": {
+          "text": "entrepreneur, investor, contrarian",
+          "facets": []
+        },
+        "location": "Miami, FL",
+        "banner_url": "https://pbs.twimg.com/profile_banners/20263710/1696029447",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2036932720710848513/4mYQtemA_200x200.jpg",
+        "joined": "Fri Feb 06 19:32:35 +0000 2009",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 359,
+      "retweets": 194,
+      "likes": 3567,
+      "bookmarks": 181,
+      "quotes": 93,
+      "created_at": "Fri Feb 27 23:46:17 +0000 2026",
+      "created_timestamp": 1772235977,
+      "views": 1190867,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPad",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2027837872795988337"
+}

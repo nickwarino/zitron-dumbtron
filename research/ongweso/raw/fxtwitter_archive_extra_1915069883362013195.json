@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/antitrustmemes/status/1915061044633796750",
+    "id": "1915061044633796750",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/RJD9yDb9TY",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1915061034903117824",
+          "display": "pic.x.com/RJD9yDb9TY",
+          "original": "https://t.co/RJD9yDb9TY",
+          "replacement": "https://x.com/antitrustmemes/status/1915061044633796750/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "antitrustmemes",
+      "url": "https://x.com/antitrustmemes",
+      "id": "1489416983674245125",
+      "followers": 3250,
+      "following": 193,
+      "likes": 1196,
+      "media_count": 730,
+      "name": "Antitrust Memes 🔨 ⚖️",
+      "description": "Busting trusts since 1890. DMs (submissions) open. #TeamLina #CantDeterTheKanter #SlaterTheSlayer",
+      "raw_description": {
+        "text": "Busting trusts since 1890. DMs (submissions) open. #TeamLina #CantDeterTheKanter #SlaterTheSlayer",
+        "facets": []
+      },
+      "location": "Federal Based Commission ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1489416983674245125/1692999715",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2052084804124803073/wOComCek_200x200.jpg",
+      "joined": "Fri Feb 04 01:54:28 +0000 2022",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 111,
+    "likes": 3300,
+    "bookmarks": 67,
+    "quotes": 6,
+    "created_at": "Wed Apr 23 15:11:47 +0000 2025",
+    "created_timestamp": 1745421107,
+    "possibly_sensitive": false,
+    "views": 37704,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1915061034903117824",
+          "url": "https://pbs.twimg.com/media/GpOp3WSXoAAatks.jpg?name=orig",
+          "width": 1080,
+          "height": 979
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1915061034903117824",
+          "url": "https://pbs.twimg.com/media/GpOp3WSXoAAatks.jpg?name=orig",
+          "width": 1080,
+          "height": 979
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1915069883362013195"
+}

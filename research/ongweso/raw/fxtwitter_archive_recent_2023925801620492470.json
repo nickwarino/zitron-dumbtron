@@ -1,0 +1,136 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2023925801620492470",
+    "id": "2023925801620492470",
+    "text": "do you mean the campaign? the platform? the already articulated reasons?",
+    "raw_text": {
+      "text": "do you mean the campaign? the platform? the already articulated reasons?",
+      "display_text_range": [
+        0,
+        72
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 1,
+    "likes": 104,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Wed Feb 18 01:01:28 +0000 2026",
+    "created_timestamp": 1771376488,
+    "views": 10392,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/deanwball/status/2023920374849957950",
+      "id": "2023920374849957950",
+      "text": "Think about the fact that NYC has a 12-figure ($100b+) budget and *this doesn’t include the subway*. Yet Mamdani offers *zero* justification for why, despite all this, NYC needs yet more, nor any discussion about why things will be better in the future. Not even an attempt!",
+      "raw_text": {
+        "text": "Think about the fact that NYC has a 12-figure ($100b+) budget and *this doesn’t include the subway*. Yet Mamdani offers *zero* justification for why, despite all this, NYC needs yet more, nor any discussion about why things will be better in the future. Not even an attempt!",
+        "display_text_range": [
+          0,
+          274
+        ],
+        "facets": [
+          {
+            "type": "symbol",
+            "indices": [
+              47,
+              53
+            ],
+            "original": "100b+"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "deanwball",
+        "url": "https://x.com/deanwball",
+        "id": "30557408",
+        "followers": 73798,
+        "following": 1800,
+        "likes": 28409,
+        "media_count": 863,
+        "name": "Dean W. Ball",
+        "description": "head of strategic futures @openai | views mine, and mine alone",
+        "raw_description": {
+          "text": "head of strategic futures @openai | views mine, and mine alone",
+          "facets": []
+        },
+        "location": "Washington, DC",
+        "banner_url": "https://pbs.twimg.com/profile_banners/30557408/1739583713",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1997065021491130368/X76ALSbp_200x200.jpg",
+        "joined": "Sun Apr 12 00:08:00 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "https://hyperdimensional.co",
+          "display_url": "hyperdimensional.co"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 8,
+      "retweets": 20,
+      "likes": 479,
+      "bookmarks": 23,
+      "quotes": 5,
+      "created_at": "Wed Feb 18 00:39:54 +0000 2026",
+      "created_timestamp": 1771375194,
+      "views": 44035,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2023925801620492470"
+}

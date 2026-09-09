@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/terminallyOL/status/1908124164667412514",
+    "id": "1908124164667412514",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/TCEynddgFV",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1908124099940859904",
+          "display": "pic.x.com/TCEynddgFV",
+          "original": "https://t.co/TCEynddgFV",
+          "replacement": "https://x.com/terminallyOL/status/1908124164667412514/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "terminallyOL",
+      "url": "https://x.com/terminallyOL",
+      "id": "1438886157304090626",
+      "followers": 34968,
+      "following": 420,
+      "likes": 307654,
+      "media_count": 35410,
+      "name": "Terminally Online Leftist 🥂",
+      "description": "PFP: @AnarchoHelenism\n VIDEOS: http://youtube.com/@TerminallyOnlineLeftist\n STREAMS: https://www.twitch.tv/terminallyol\n\nJohn 15:13\nActs 2:44-45",
+      "raw_description": {
+        "text": "PFP: @AnarchoHelenism\n VIDEOS: https://t.co/X07Svtrnzl\n STREAMS: https://t.co/bOXoBUWuHS\n\nJohn 15:13\nActs 2:44-45",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              31,
+              54
+            ],
+            "original": "https://t.co/X07Svtrnzl",
+            "replacement": "http://youtube.com/@TerminallyOnlineLeftist",
+            "display": "youtube.com/@TerminallyOnl…"
+          },
+          {
+            "type": "url",
+            "indices": [
+              65,
+              88
+            ],
+            "original": "https://t.co/bOXoBUWuHS",
+            "replacement": "https://www.twitch.tv/terminallyol",
+            "display": "twitch.tv/terminallyol"
+          }
+        ]
+      },
+      "location": "pronouns ; 34",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1438886157304090626/1701467054",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2072674391863808000/egup_nxk_200x200.jpg",
+      "joined": "Fri Sep 17 15:22:55 +0000 2021",
+      "protected": false,
+      "website": {
+        "url": "https://linktr.ee/terminallyol",
+        "display_url": "linktr.ee/terminallyol"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 8,
+    "retweets": 619,
+    "likes": 6434,
+    "bookmarks": 321,
+    "quotes": 10,
+    "created_at": "Fri Apr 04 11:47:06 +0000 2025",
+    "created_timestamp": 1743767226,
+    "possibly_sensitive": false,
+    "views": 241414,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1908124099940859904",
+          "url": "https://pbs.twimg.com/media/GnsEwlxWQAAwtBe.jpg?name=orig",
+          "width": 1290,
+          "height": 1671
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1908124099940859904",
+          "url": "https://pbs.twimg.com/media/GnsEwlxWQAAwtBe.jpg?name=orig",
+          "width": 1290,
+          "height": 1671
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1908302768747749458"
+}

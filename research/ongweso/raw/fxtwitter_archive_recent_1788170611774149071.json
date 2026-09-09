@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/stevesalaita/status/1787900839777935794",
+    "id": "1787900839777935794",
+    "text": "A brief response to Zadie Smith's recent essay, \"Shibboleth.\"\n\nhttps://stevesalaita.com/our-your-pitiful-ethics-a-response-to-zadie-smiths-shibboleth/",
+    "raw_text": {
+      "text": "A brief response to Zadie Smith's recent essay, \"Shibboleth.\"\n\nhttps://t.co/8y4ofAKf0x",
+      "display_text_range": [
+        0,
+        86
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            63,
+            86
+          ],
+          "original": "https://t.co/8y4ofAKf0x",
+          "replacement": "https://stevesalaita.com/our-your-pitiful-ethics-a-response-to-zadie-smiths-shibboleth/",
+          "display": "stevesalaita.com/our-your-pitif…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "stevesalaita",
+      "url": "https://x.com/stevesalaita",
+      "id": "74323323",
+      "followers": 63578,
+      "following": 3476,
+      "likes": 40567,
+      "media_count": 332,
+      "name": "Steven Salaita",
+      "description": "An Honest Living (memoir) now available in paperback from Fordham University Press. Jerry and Rodrigo Go to War (novel) now available from Common Notions Press.",
+      "raw_description": {
+        "text": "An Honest Living (memoir) now available in paperback from Fordham University Press. Jerry and Rodrigo Go to War (novel) now available from Common Notions Press.",
+        "facets": []
+      },
+      "location": "Cairo",
+      "banner_url": "https://pbs.twimg.com/profile_banners/74323323/1376110029",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1434709476532183042/-28MZSen_200x200.jpg",
+      "joined": "Tue Sep 15 01:08:51 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://www.commonnotions.org/jerry-and-rodrigo-go-to-war?srsltid=AfmBOooA3Md6N4Ne8zkXfOpr0UxCxviPPy",
+        "display_url": "commonnotions.org/jerry-and-rodr…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 34,
+    "retweets": 522,
+    "likes": 1753,
+    "bookmarks": 699,
+    "quotes": 126,
+    "created_at": "Tue May 07 17:42:32 +0000 2024",
+    "created_timestamp": 1715103752,
+    "possibly_sensitive": false,
+    "views": 353025,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://stevesalaita.com/our-your-pitiful-ethics-a-response-to-zadie-smiths-shibboleth/",
+      "title": "Our (Your) Pitiful Ethics!:  A Response to Zadie Smith’s “Shibboleth” - Steve Salaita",
+      "description": "In its apparent nothingness, Zadie Smith’s essay “Shibboleth” tells us plenty about how genocide can be rationalized.",
+      "domain": "stevesalaita.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2097019101403037696/yXrWZ6XS?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1788170611774149071"
+}

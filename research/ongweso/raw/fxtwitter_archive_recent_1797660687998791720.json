@@ -1,0 +1,148 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sundaylongread/status/1797639447326105971",
+    "id": "1797639447326105971",
+    "text": "Don't miss this week's newsletter, guest edited by @michaelwwaters and featuring excellent writing by @bigblackjacobin, @athenasofides, @timothypmurphy, @cestmoiLanglois, @oliviacgeorge, @aznfusion + many more https://mailchi.mp/sundaylongread/june-2?e=d38334bdf0",
+    "raw_text": {
+      "text": "Don't miss this week's newsletter, guest edited by @michaelwwaters and featuring excellent writing by @bigblackjacobin, @athenasofides, @timothypmurphy, @cestmoiLanglois, @oliviacgeorge, @aznfusion + many more https://t.co/rLYDuMzNkc",
+      "display_text_range": [
+        0,
+        233
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            51,
+            66
+          ],
+          "original": "michaelwwaters",
+          "id": "359562913"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            102,
+            118
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            120,
+            134
+          ],
+          "original": "athenasofides",
+          "id": "1710737818287304704"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            136,
+            151
+          ],
+          "original": "timothypmurphy",
+          "id": "17291452"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            153,
+            169
+          ],
+          "original": "cestmoiLanglois",
+          "id": "1563503360"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            171,
+            185
+          ],
+          "original": "oliviacgeorge",
+          "id": "1103161770468929536"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            187,
+            197
+          ],
+          "original": "aznfusion",
+          "id": "1449296004"
+        },
+        {
+          "type": "url",
+          "indices": [
+            210,
+            233
+          ],
+          "original": "https://t.co/rLYDuMzNkc",
+          "replacement": "https://mailchi.mp/sundaylongread/june-2?e=d38334bdf0",
+          "display": "mailchi.mp/sundaylongread…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sundaylongread",
+      "url": "https://x.com/sundaylongread",
+      "id": "2944922649",
+      "followers": 8764,
+      "following": 1096,
+      "likes": 1372,
+      "media_count": 832,
+      "name": "The Sunday Long Read",
+      "description": "The best longform journalism, every Sunday from @DVNJr & @JacobFeldman4. “A newsletter born of love.” — @AirMailWeekly. Since 2014. And: True Crime. The Lineup",
+      "raw_description": {
+        "text": "The best longform journalism, every Sunday from @DVNJr & @JacobFeldman4. “A newsletter born of love.” — @AirMailWeekly. Since 2014. And: True Crime. The Lineup",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2944922649/1521498993",
+      "avatar_url": "https://pbs.twimg.com/profile_images/976484512568881152/FYwcwrwR_200x200.jpg",
+      "joined": "Sat Dec 27 23:37:24 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "http://sundaylongread.com/subscribe/",
+        "display_url": "sundaylongread.com/subscribe/"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 2,
+    "likes": 9,
+    "bookmarks": 0,
+    "quotes": 1,
+    "created_at": "Mon Jun 03 14:40:17 +0000 2024",
+    "created_timestamp": 1717425617,
+    "possibly_sensitive": false,
+    "views": 3309,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1797660687998791720"
+}

@@ -1,0 +1,162 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/edzitron/status/2008560003683406037",
+    "id": "2008560003683406037",
+    "text": "Here's Ep 1 of Better Offline's CES Coverage - I'm joined by @IwriteOK, @bigblackjacobin, David Roth, Scott Stein (CNET), @LisaEadicicco and @MattBinder to talk NVIDIA's tepid keynote, LLMs in TVs, smart glasses, and… exoskeletons.\nhttps://open.spotify.com/episode/1a5PIQkQdcFMYvR2STXswV\nhttps://linktr.ee/betteroffline",
+    "raw_text": {
+      "text": "Here's Ep 1 of Better Offline's CES Coverage - I'm joined by @IwriteOK, @bigblackjacobin, David Roth, Scott Stein (CNET), @LisaEadicicco and @MattBinder to talk NVIDIA's tepid keynote, LLMs in TVs, smart glasses, and… exoskeletons.\nhttps://t.co/A2NT32no40\nhttps://t.co/imqdSevifq",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            61,
+            70
+          ],
+          "original": "IwriteOK",
+          "id": "137395584"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            72,
+            88
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            122,
+            136
+          ],
+          "original": "LisaEadicicco",
+          "id": "287884272"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            141,
+            152
+          ],
+          "original": "MattBinder",
+          "id": "14931637"
+        },
+        {
+          "type": "url",
+          "indices": [
+            232,
+            255
+          ],
+          "original": "https://t.co/A2NT32no40",
+          "replacement": "https://open.spotify.com/episode/1a5PIQkQdcFMYvR2STXswV",
+          "display": "open.spotify.com/episode/1a5PIQ…"
+        },
+        {
+          "type": "url",
+          "indices": [
+            256,
+            279
+          ],
+          "original": "https://t.co/imqdSevifq",
+          "replacement": "https://linktr.ee/betteroffline",
+          "display": "linktr.ee/betteroffline"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "edzitron",
+      "url": "https://x.com/edzitron",
+      "id": "18359716",
+      "followers": 149314,
+      "following": 5579,
+      "likes": 238588,
+      "media_count": 9255,
+      "name": "Ed Zitron",
+      "description": "Newsletter http://wheresyoured.at - Better Offline Podcast - http://betteroffline.com - CEO at http://EZPR.com",
+      "raw_description": {
+        "text": "Newsletter https://t.co/D5qDgUKaNR - Better Offline Podcast - https://t.co/pUoGsuaQTw - CEO at https://t.co/5idt8AyPqr",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              11,
+              34
+            ],
+            "original": "https://t.co/D5qDgUKaNR",
+            "replacement": "http://wheresyoured.at",
+            "display": "wheresyoured.at"
+          },
+          {
+            "type": "url",
+            "indices": [
+              62,
+              85
+            ],
+            "original": "https://t.co/pUoGsuaQTw",
+            "replacement": "http://betteroffline.com",
+            "display": "betteroffline.com"
+          },
+          {
+            "type": "url",
+            "indices": [
+              95,
+              118
+            ],
+            "original": "https://t.co/5idt8AyPqr",
+            "replacement": "http://EZPR.com",
+            "display": "EZPR.com"
+          }
+        ]
+      },
+      "location": "Beautful Las Vegas Nevada",
+      "banner_url": "https://pbs.twimg.com/profile_banners/18359716/1664415649",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2070326703281553408/ILxQjQF7_200x200.jpg",
+      "joined": "Wed Dec 24 16:04:52 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://www.ezpr.com",
+        "display_url": "ezpr.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 7,
+    "likes": 54,
+    "bookmarks": 4,
+    "quotes": 0,
+    "created_at": "Tue Jan 06 15:23:16 +0000 2026",
+    "created_timestamp": 1767712996,
+    "possibly_sensitive": false,
+    "views": 13599,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2008598829436924193"
+}

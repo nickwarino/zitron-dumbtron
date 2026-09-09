@@ -1,0 +1,90 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2093467490474983432",
+    "id": "2093467490474983432",
+    "text": "Went on The Tech Report to talk about the AI infrastructure buildout, its geopolitics, domestic backlash, impact on labor & capital markets, and visions for what it should or shouldn't be used for https://www.youtube.com/watch?v=UJ_SNBMd6v4",
+    "raw_text": {
+      "text": "Went on The Tech Report to talk about the AI infrastructure buildout, its geopolitics, domestic backlash, impact on labor &amp; capital markets, and visions for what it should or shouldn't be used for https://t.co/ArRWFbKgTQ",
+      "display_text_range": [
+        0,
+        224
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            201,
+            224
+          ],
+          "original": "https://t.co/ArRWFbKgTQ",
+          "replacement": "https://www.youtube.com/watch?v=UJ_SNBMd6v4",
+          "display": "youtube.com/watch?v=UJ_SNB…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220242,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 9,
+    "likes": 63,
+    "bookmarks": 28,
+    "quotes": 0,
+    "created_at": "Fri Aug 28 22:35:19 +0000 2026",
+    "created_timestamp": 1787956519,
+    "possibly_sensitive": false,
+    "views": 14722,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.youtube.com/watch?v=UJ_SNBMd6v4",
+      "title": "AI is failing to boost productivity | Edward Ongweso Jr",
+      "description": "“Until it’s clear how AI development can be centred on what workers...",
+      "domain": "www.youtube.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095575067631534081/aWrjM2TN?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2093467490474983432"
+}

@@ -1,0 +1,93 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/BrandyLJensen/status/1919479431791358045",
+    "id": "1919479431791358045",
+    "text": "On Marx’s bday do yourself a favor and read this astonishingly lucid essay  https://harpers.org/archive/2025/05/the-sameness-of-different-things-benjamin-kunkel-capital/",
+    "raw_text": {
+      "text": "On Marx’s bday do yourself a favor and read this astonishingly lucid essay  https://t.co/vEImwPb8f4",
+      "display_text_range": [
+        0,
+        99
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            76,
+            99
+          ],
+          "original": "https://t.co/vEImwPb8f4",
+          "replacement": "https://harpers.org/archive/2025/05/the-sameness-of-different-things-benjamin-kunkel-capital/",
+          "display": "harpers.org/archive/2025/0…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "BrandyLJensen",
+      "url": "https://x.com/BrandyLJensen",
+      "id": "3099901028",
+      "followers": 136188,
+      "following": 1513,
+      "likes": 195581,
+      "media_count": 6551,
+      "name": "Brandy Jensen",
+      "description": "See that she chews her food well, and sets her foot down firmly on the ground when she walks, and you're all right.",
+      "raw_description": {
+        "text": "See that she chews her food well, and sets her foot down firmly on the ground when she walks, and you're all right.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/3099901028/1533692605",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1573820742482944003/Y308jbzf_200x200.jpg",
+      "joined": "Fri Mar 20 16:04:29 +0000 2015",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 87,
+    "likes": 830,
+    "bookmarks": 1018,
+    "quotes": 1,
+    "created_at": "Mon May 05 19:48:53 +0000 2025",
+    "created_timestamp": 1746474533,
+    "possibly_sensitive": false,
+    "views": 55743,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://harpers.org/archive/2025/05/the-sameness-of-different-things-benjamin-kunkel-capital/",
+      "title": "The Sameness of Different Things, by Benjamin Kunkel",
+      "description": "Reading a new translation of Capital",
+      "domain": "harpers.org",
+      "image": {
+        "width": 798,
+        "height": 418,
+        "url": "https://pbs.twimg.com/card_img/2097013539495964673/woXkp5xP?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1919540640292995404"
+}

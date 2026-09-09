@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Knibbs/status/1928060798049349908",
+    "id": "1928060798049349908",
+    "text": "The US has collected DNA samples from upwards of 133,000 migrant children and teenagers—including at least one 4-year-old—and uploaded their genetic data into a national criminal database https://www.wired.com/story/cbp-dna-migrant-children-fbi-codis/",
+    "raw_text": {
+      "text": "The US has collected DNA samples from upwards of 133,000 migrant children and teenagers—including at least one 4-year-old—and uploaded their genetic data into a national criminal database https://t.co/0uRNU12Dtz",
+      "display_text_range": [
+        0,
+        211
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            188,
+            211
+          ],
+          "original": "https://t.co/0uRNU12Dtz",
+          "replacement": "https://www.wired.com/story/cbp-dna-migrant-children-fbi-codis/",
+          "display": "wired.com/story/cbp-dna-…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Knibbs",
+      "url": "https://x.com/Knibbs",
+      "id": "207579675",
+      "followers": 16373,
+      "following": 3139,
+      "likes": 27134,
+      "media_count": 865,
+      "name": "Kate Knibbs 🏄🏻‍♀️",
+      "description": "senior writer at Wired 🦐 Story tips: kate_knibbs@wired.com (or DM me for Signal/WhatsApp!) extremeknibbs on Insta/Threads and @knibbs.bsky.social",
+      "raw_description": {
+        "text": "senior writer at Wired 🦐 Story tips: kate_knibbs@wired.com (or DM me for Signal/WhatsApp!) extremeknibbs on Insta/Threads and @knibbs.bsky.social",
+        "facets": []
+      },
+      "location": "Chicago, IL",
+      "banner_url": "https://pbs.twimg.com/profile_banners/207579675/1544146127",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1273339027693998080/BehbMApu_200x200.jpg",
+      "joined": "Mon Oct 25 16:14:07 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "http://kateknibbs.blog",
+        "display_url": "kateknibbs.blog"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 16,
+    "retweets": 191,
+    "likes": 219,
+    "bookmarks": 62,
+    "quotes": 14,
+    "created_at": "Thu May 29 12:08:10 +0000 2025",
+    "created_timestamp": 1748520490,
+    "possibly_sensitive": false,
+    "views": 43246,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.wired.com/story/cbp-dna-migrant-children-fbi-codis/",
+      "title": "The US Is Storing Migrant Children’s DNA in a Criminal Database",
+      "description": "Customs and Border Protection has swabbed the DNA of migrant children as young as 4, whose genetic data is uploaded to an FBI-run database that can track them if they commit crimes in the future.",
+      "domain": "www.wired.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2094918386761281536/LrLoRxWF?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1928124127413461049"
+}

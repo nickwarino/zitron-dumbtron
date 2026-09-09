@@ -1,0 +1,107 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/danmcquillan/status/1878491738169364689",
+    "id": "1878491738169364689",
+    "text": "'We’re trusted by governments and defence clients to apply AI ethically to help keep citizens safe' says Faculty AI, while flogging drone swarms to the military https://www.theguardian.com/technology/2025/jan/07/uk-government-ai-military-drones-faculty-ai-artificial-intelligence p.s. they also did Brexit data analytics for Dominic Cummings 🤮",
+    "raw_text": {
+      "text": "'We’re trusted by governments and defence clients to apply AI ethically to help keep citizens safe' says Faculty AI, while flogging drone swarms to the military https://t.co/fyMlItdXi7 p.s. they also did Brexit data analytics for Dominic Cummings 🤮",
+      "display_text_range": [
+        0,
+        248
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            161,
+            184
+          ],
+          "original": "https://t.co/fyMlItdXi7",
+          "replacement": "https://www.theguardian.com/technology/2025/jan/07/uk-government-ai-military-drones-faculty-ai-artificial-intelligence",
+          "display": "theguardian.com/technology/202…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "danmcquillan",
+      "url": "https://x.com/danmcquillan",
+      "id": "9888872",
+      "followers": 7153,
+      "following": 2623,
+      "likes": 5569,
+      "media_count": 1320,
+      "name": "danmcquillan (@danmcquillan@kolektiva.social)",
+      "description": "Paradigm dissident. My book 'Resisting AI - \nAn Anti-fascist Approach to Artificial Intelligence' is available from http://bristoluniversitypress.co.uk/resisting-ai",
+      "raw_description": {
+        "text": "Paradigm dissident. My book 'Resisting AI - \nAn Anti-fascist Approach to Artificial Intelligence' is available from https://t.co/epnZJq7bHh",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              116,
+              139
+            ],
+            "original": "https://t.co/epnZJq7bHh",
+            "replacement": "http://bristoluniversitypress.co.uk/resisting-ai",
+            "display": "bristoluniversitypress.co.uk/resisting-ai"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1537785107620274176/_EoeOxbm_200x200.jpg",
+      "joined": "Fri Nov 02 15:45:35 +0000 2007",
+      "protected": false,
+      "website": {
+        "url": "http://danmcquillan.org",
+        "display_url": "danmcquillan.org"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 11,
+    "likes": 19,
+    "bookmarks": 2,
+    "quotes": 1,
+    "created_at": "Sun Jan 12 17:18:25 +0000 2025",
+    "created_timestamp": 1736702305,
+    "possibly_sensitive": false,
+    "views": 2940,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.theguardian.com/technology/2025/jan/07/uk-government-ai-military-drones-faculty-ai-artificial-intelligence",
+      "title": "British AI startup with government ties is developing tech for military drones",
+      "description": "Exclusive: Concerns raised over role of Faculty AI, which has worked with NHS and government safety body",
+      "domain": "www.theguardian.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096116366763778053/UzZPKrBp?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1878542537469690346"
+}

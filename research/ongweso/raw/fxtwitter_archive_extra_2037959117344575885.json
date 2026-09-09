@@ -1,0 +1,73 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/pastapilled/status/2037923574942450003",
+    "id": "2037923574942450003",
+    "text": "they don't want to give head they want to endlessly critique giving head",
+    "raw_text": {
+      "text": "they don't want to give head they want to endlessly critique giving head",
+      "display_text_range": [
+        0,
+        72
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "pastapilled",
+      "url": "https://x.com/pastapilled",
+      "id": "573708109",
+      "followers": 36042,
+      "following": 1234,
+      "likes": 79281,
+      "media_count": 2011,
+      "name": "mariana",
+      "description": ":)",
+      "raw_description": {
+        "text": ":)",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/573708109/1707781383",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2088533048161644544/XRctZRnN_200x200.jpg",
+      "joined": "Mon May 07 14:55:13 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://boxd.it/ebkNB",
+        "display_url": "boxd.it/ebkNB"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 24,
+    "retweets": 943,
+    "likes": 13970,
+    "bookmarks": 477,
+    "quotes": 24,
+    "created_at": "Sat Mar 28 16:03:37 +0000 2026",
+    "created_timestamp": 1774713817,
+    "views": 228885,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for Android",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2037959117344575885"
+}

@@ -1,0 +1,85 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Pat_Garofalo/status/2012158537720598748",
+    "id": "2012158537720598748",
+    "text": "“We find no clear evidence that data centers stimulate local growth in tech employment” \n\nhttps://papers.ssrn.com/sol3/papers.cfm?abstract_id=5881105",
+    "raw_text": {
+      "text": "“We find no clear evidence that data centers stimulate local growth in tech employment” \n\nhttps://t.co/OQ3O2wCOOj",
+      "display_text_range": [
+        0,
+        113
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            90,
+            113
+          ],
+          "original": "https://t.co/OQ3O2wCOOj",
+          "replacement": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5881105",
+          "display": "papers.ssrn.com/sol3/papers.cf…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Pat_Garofalo",
+      "url": "https://x.com/Pat_Garofalo",
+      "id": "356564509",
+      "followers": 4902,
+      "following": 967,
+      "likes": 4534,
+      "media_count": 1091,
+      "name": "Pat_Garofalo",
+      "description": "Director of state/local policy at @econliberties & @fightmonopolies. Author: \"The Billionaire Boondoggle\" & Boondoggle newsletter. Opinions/endorsements my own.",
+      "raw_description": {
+        "text": "Director of state/local policy at @econliberties & @fightmonopolies. Author: \"The Billionaire Boondoggle\" & Boondoggle newsletter. Opinions/endorsements my own.",
+        "facets": []
+      },
+      "location": "Washington, D.C.",
+      "banner_url": "https://pbs.twimg.com/profile_banners/356564509/1631886179",
+      "avatar_url": "https://pbs.twimg.com/profile_images/996811023058423809/EE1Dd0SW_200x200.jpg",
+      "joined": "Wed Aug 17 01:35:49 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://boondoggle.substack.com",
+        "display_url": "boondoggle.substack.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 56,
+    "likes": 156,
+    "bookmarks": 28,
+    "quotes": 0,
+    "created_at": "Fri Jan 16 13:42:34 +0000 2026",
+    "created_timestamp": 1768570954,
+    "possibly_sensitive": false,
+    "views": 7670,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2012351405860786352"
+}

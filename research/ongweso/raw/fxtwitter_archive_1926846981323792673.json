@@ -1,0 +1,145 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1926846981323792673",
+    "id": "1926846981323792673",
+    "text": "first president to dispossess Silicon Valley will win 3 terms",
+    "raw_text": {
+      "text": "first president to dispossess Silicon Valley will win 3 terms",
+      "display_text_range": [
+        0,
+        61
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220242,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 9,
+    "retweets": 126,
+    "likes": 2326,
+    "bookmarks": 139,
+    "quotes": 6,
+    "created_at": "Mon May 26 03:44:54 +0000 2025",
+    "created_timestamp": 1748231094,
+    "views": 107831,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/EricLevitz/status/1926842724579164637",
+      "id": "1926842724579164637",
+      "text": "Just listened to (excerpts of) the All In podcast for the first time and instantly became 50% more sympathetic to Bolshevism",
+      "raw_text": {
+        "text": "Just listened to (excerpts of) the All In podcast for the first time and instantly became 50% more sympathetic to Bolshevism",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "EricLevitz",
+        "url": "https://x.com/EricLevitz",
+        "id": "825713234",
+        "followers": 46710,
+        "following": 3156,
+        "likes": 56340,
+        "media_count": 5573,
+        "name": "Eric Levitz",
+        "description": "Think outloud for http://Vox.com https://www.vox.com/authors/eric-levitz",
+        "raw_description": {
+          "text": "Think outloud for https://t.co/1Dbt4zwdm2 https://t.co/0pFwy0400C",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                18,
+                41
+              ],
+              "original": "https://t.co/1Dbt4zwdm2",
+              "replacement": "http://Vox.com",
+              "display": "Vox.com"
+            },
+            {
+              "type": "url",
+              "indices": [
+                42,
+                65
+              ],
+              "original": "https://t.co/0pFwy0400C",
+              "replacement": "https://www.vox.com/authors/eric-levitz",
+              "display": "vox.com/authors/eric-l…"
+            }
+          ]
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/825713234/1783394252",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2074498572918104064/Vyp7fTWv_200x200.jpg",
+        "joined": "Sat Sep 15 18:08:52 +0000 2012",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 18,
+      "retweets": 29,
+      "likes": 1030,
+      "bookmarks": 114,
+      "quotes": 8,
+      "created_at": "Mon May 26 03:27:59 +0000 2025",
+      "created_timestamp": 1748230079,
+      "views": 229026,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1926846981323792673"
+}

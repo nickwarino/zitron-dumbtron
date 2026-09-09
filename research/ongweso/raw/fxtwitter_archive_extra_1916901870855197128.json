@@ -1,0 +1,102 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DavidKlion/status/1916673882662056062",
+    "id": "1916673882662056062",
+    "text": "Lots of great details in @semaforben's latest; extremely helpful for mapping out who is influencing whom on the right. Have been thinking for a while that private groupchats are at least as crazymaking as public social media, and much harder to study. https://www.semafor.com/article/04/27/2025/the-group-chats-that-changed-america",
+    "raw_text": {
+      "text": "Lots of great details in @semaforben's latest; extremely helpful for mapping out who is influencing whom on the right. Have been thinking for a while that private groupchats are at least as crazymaking as public social media, and much harder to study. https://t.co/Y6x6QxdRIN",
+      "display_text_range": [
+        0,
+        275
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            25,
+            36
+          ],
+          "original": "semaforben",
+          "id": "9532402"
+        },
+        {
+          "type": "url",
+          "indices": [
+            252,
+            275
+          ],
+          "original": "https://t.co/Y6x6QxdRIN",
+          "replacement": "https://www.semafor.com/article/04/27/2025/the-group-chats-that-changed-america",
+          "display": "semafor.com/article/04/27/…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DavidKlion",
+      "url": "https://x.com/DavidKlion",
+      "id": "25466022",
+      "followers": 69106,
+      "following": 6316,
+      "likes": 120362,
+      "media_count": 1161,
+      "name": "David Klion",
+      "description": "Working on a book about the legacy of neoconservatism. Columnist @thenation, contributing editor @jewishcurrents, writer for many lefty mags. KLEE-on",
+      "raw_description": {
+        "text": "Working on a book about the legacy of neoconservatism. Columnist @thenation, contributing editor @jewishcurrents, writer for many lefty mags. KLEE-on",
+        "facets": []
+      },
+      "location": "Brooklyn",
+      "banner_url": "https://pbs.twimg.com/profile_banners/25466022/1446855776",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1705439788138971136/fEhj0ynm_200x200.jpg",
+      "joined": "Fri Mar 20 05:23:13 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 77,
+    "likes": 334,
+    "bookmarks": 141,
+    "quotes": 10,
+    "created_at": "Mon Apr 28 02:00:38 +0000 2025",
+    "created_timestamp": 1745805638,
+    "possibly_sensitive": false,
+    "views": 87542,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.semafor.com/article/04/27/2025/the-group-chats-that-changed-america",
+      "title": "The group chats that changed America",
+      "description": "A loose private network on Signal and WhatsApp helped usher in the new alliance between Silicon Valley and Donald Trump’s new right.",
+      "domain": "www.semafor.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095289475240755200/qev5neCL?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1916901870855197128"
+}

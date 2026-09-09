@@ -1,0 +1,124 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/brian_goldstone/status/1932853096373498368",
+    "id": "1932853096373498368",
+    "text": "Stunned by this review by @libbycwatson in @thenation—not just for its praise (\"an incredible feat… the 21st-century equivalent of The Jungle\") but for how precisely  it captures the heart of my book: a system that exploits people's labor while denying them everything else.",
+    "raw_text": {
+      "text": "Stunned by this review by @libbycwatson in @thenation—not just for its praise (\"an incredible feat… the 21st-century equivalent of The Jungle\") but for how precisely  it captures the heart of my book: a system that exploits people's labor while denying them everything else. https://t.co/7T10DVW6GU",
+      "display_text_range": [
+        0,
+        274
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            26,
+            39
+          ],
+          "original": "libbycwatson",
+          "id": "26579715"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            43,
+            53
+          ],
+          "original": "thenation",
+          "id": "1947301"
+        },
+        {
+          "type": "media",
+          "indices": [
+            275,
+            298
+          ],
+          "id": "1932853044309602304",
+          "display": "pic.x.com/7T10DVW6GU",
+          "original": "https://t.co/7T10DVW6GU",
+          "replacement": "https://x.com/brian_goldstone/status/1932853096373498368/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "brian_goldstone",
+      "url": "https://x.com/brian_goldstone",
+      "id": "4309394652",
+      "followers": 10579,
+      "following": 991,
+      "likes": 18173,
+      "media_count": 355,
+      "name": "Brian Goldstone",
+      "description": "Author of There Is No Place for Us: Working and Homeless in America • Writer in Residence at Duke University",
+      "raw_description": {
+        "text": "Author of There Is No Place for Us: Working and Homeless in America • Writer in Residence at Duke University",
+        "facets": []
+      },
+      "location": "Atlanta, GA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/4309394652/1787771754",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1854648380334510091/3UKJ84ht_200x200.jpg",
+      "joined": "Sat Nov 21 07:11:22 +0000 2015",
+      "protected": false,
+      "website": {
+        "url": "https://www.penguinrandomhouse.com/books/645871/there-is-no-place-for-us-by-brian-goldstone/",
+        "display_url": "penguinrandomhouse.com/books/645871/t…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 13,
+    "retweets": 164,
+    "likes": 842,
+    "bookmarks": 251,
+    "quotes": 3,
+    "created_at": "Wed Jun 11 17:31:03 +0000 2025",
+    "created_timestamp": 1749663063,
+    "possibly_sensitive": false,
+    "views": 51172,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1932853044309602304",
+          "url": "https://pbs.twimg.com/media/GtLfmmUbMAANz-8.jpg?name=orig",
+          "width": 1179,
+          "height": 1476
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1932853044309602304",
+          "url": "https://pbs.twimg.com/media/GtLfmmUbMAANz-8.jpg?name=orig",
+          "width": 1179,
+          "height": 1476
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1932859414106812712"
+}

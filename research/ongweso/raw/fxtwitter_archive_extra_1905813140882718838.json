@@ -1,0 +1,70 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/devahaz/status/1905677369727484367",
+    "id": "1905677369727484367",
+    "text": "Bill Gurley looking at Coreweave “that’s how you fucking do it!”",
+    "raw_text": {
+      "text": "Bill Gurley looking at Coreweave “that’s how you fucking do it!”",
+      "display_text_range": [
+        0,
+        64
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "devahaz",
+      "url": "https://x.com/devahaz",
+      "id": "9462782",
+      "followers": 25405,
+      "following": 979,
+      "likes": 333974,
+      "media_count": 10250,
+      "name": "Deva Hazarika",
+      "description": "SF, tech, startups, food, sports, other stuff",
+      "raw_description": {
+        "text": "SF, tech, startups, food, sports, other stuff",
+        "facets": []
+      },
+      "location": "San Francisco",
+      "banner_url": "https://pbs.twimg.com/profile_banners/9462782/1611014175",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1366536666328883213/7vYRWnUO_200x200.jpg",
+      "joined": "Mon Oct 15 20:46:45 +0000 2007",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 20,
+    "retweets": 8,
+    "likes": 307,
+    "bookmarks": 18,
+    "quotes": 0,
+    "created_at": "Fri Mar 28 17:44:25 +0000 2025",
+    "created_timestamp": 1743183865,
+    "views": 56539,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1905813140882718838"
+}

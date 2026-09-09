@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/rohangrey/status/1936044960681271330",
+    "id": "1936044960681271330",
+    "text": "😐",
+    "raw_text": {
+      "text": "😐 https://t.co/EE4fxMRByR",
+      "display_text_range": [
+        0,
+        1
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            2,
+            25
+          ],
+          "id": "1936044957686497280",
+          "display": "pic.x.com/EE4fxMRByR",
+          "original": "https://t.co/EE4fxMRByR",
+          "replacement": "https://x.com/rohangrey/status/1936044960681271330/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            2,
+            25
+          ],
+          "id": "1936044956923158528",
+          "display": "pic.x.com/EE4fxMRByR",
+          "original": "https://t.co/EE4fxMRByR",
+          "replacement": "https://x.com/rohangrey/status/1936044960681271330/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "rohangrey",
+      "url": "https://x.com/rohangrey",
+      "id": "161057733",
+      "followers": 26474,
+      "following": 11230,
+      "likes": 34450,
+      "media_count": 2660,
+      "name": "Rohan Grey",
+      "description": "law | money | tech",
+      "raw_description": {
+        "text": "law | money | tech",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/161057733/1741826728",
+      "avatar_url": "https://pbs.twimg.com/profile_images/903507760985329666/VFMOdbd1_200x200.jpg",
+      "joined": "Tue Jun 29 21:49:18 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://rohangrey.net",
+        "display_url": "rohangrey.net"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 38,
+    "retweets": 1796,
+    "likes": 25789,
+    "bookmarks": 1323,
+    "quotes": 44,
+    "created_at": "Fri Jun 20 12:54:23 +0000 2025",
+    "created_timestamp": 1750424063,
+    "possibly_sensitive": false,
+    "views": 642315,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1936044957686497280",
+          "url": "https://pbs.twimg.com/media/Gt42oaQXAAA37mC.jpg?name=orig",
+          "width": 922,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "1936044956923158528",
+          "url": "https://pbs.twimg.com/media/Gt42oXaXYAAhkyz.jpg?name=orig",
+          "width": 922,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1936044957686497280",
+          "url": "https://pbs.twimg.com/media/Gt42oaQXAAA37mC.jpg?name=orig",
+          "width": 922,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "id": "1936044956923158528",
+          "url": "https://pbs.twimg.com/media/Gt42oXaXYAAhkyz.jpg?name=orig",
+          "width": 922,
+          "height": 2048
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1936044960681271330/Gt42oaQXAAA37mC/Gt42oXaXYAAhkyz",
+          "webp": "https://mosaic.fxtwitter.com/webp/1936044960681271330/Gt42oaQXAAA37mC/Gt42oXaXYAAhkyz"
+        }
+      }
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1936082010759483498"
+}

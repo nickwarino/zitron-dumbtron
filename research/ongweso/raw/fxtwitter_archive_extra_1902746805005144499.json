@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bennpeifert/status/1902721752096223280",
+    "id": "1902721752096223280",
+    "text": "Worth emphasizing. The VC mentality and the trader skill sets are diametrically opposed. VCs win by thinking crazy thoughts and tripling down on them without any caveats and occasionally being right in a big way. Traders have to manage risk and admit when they are wrong",
+    "raw_text": {
+      "text": "Worth emphasizing. The VC mentality and the trader skill sets are diametrically opposed. VCs win by thinking crazy thoughts and tripling down on them without any caveats and occasionally being right in a big way. Traders have to manage risk and admit when they are wrong https://t.co/8ZzFtgRS8g",
+      "display_text_range": [
+        0,
+        270
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            271,
+            294
+          ],
+          "id": "1902721747788713984",
+          "display": "pic.x.com/8ZzFtgRS8g",
+          "original": "https://t.co/8ZzFtgRS8g",
+          "replacement": "https://x.com/bennpeifert/status/1902721752096223280/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bennpeifert",
+      "url": "https://x.com/bennpeifert",
+      "id": "272696832",
+      "followers": 120337,
+      "following": 1469,
+      "likes": 198083,
+      "media_count": 5090,
+      "name": "Benn Eifert 🥷🏴‍☠️",
+      "description": "Hedge fund manager (volatility/derivatives), QVR. Personal account. Oathbreaker paladin and Nightreign princess bodyguard. Chief Investment Officer of Antifa.",
+      "raw_description": {
+        "text": "Hedge fund manager (volatility/derivatives), QVR. Personal account. Oathbreaker paladin and Nightreign princess bodyguard. Chief Investment Officer of Antifa.",
+        "facets": []
+      },
+      "location": "San Francisco, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/272696832/1664939945",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1885912587684237312/uW7ydjkb_200x200.jpg",
+      "joined": "Sun Mar 27 00:50:22 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 36,
+    "retweets": 51,
+    "likes": 811,
+    "bookmarks": 262,
+    "quotes": 5,
+    "created_at": "Thu Mar 20 13:59:51 +0000 2025",
+    "created_timestamp": 1742479191,
+    "possibly_sensitive": false,
+    "views": 66666,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1902721747788713984",
+          "url": "https://pbs.twimg.com/media/GmfTWTtbUAA9XBv.jpg?name=orig",
+          "width": 945,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1902721747788713984",
+          "url": "https://pbs.twimg.com/media/GmfTWTtbUAA9XBv.jpg?name=orig",
+          "width": 945,
+          "height": 2048
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1902746805005144499"
+}

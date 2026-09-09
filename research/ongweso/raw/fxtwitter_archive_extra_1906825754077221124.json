@@ -1,0 +1,167 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Jerkstorecaller/status/1906360612046696957",
+    "id": "1906360612046696957",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/EsDaklYdtB",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1906360610054397952",
+          "display": "pic.x.com/EsDaklYdtB",
+          "original": "https://t.co/EsDaklYdtB",
+          "replacement": "https://x.com/Jerkstorecaller/status/1906360612046696957/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Jerkstorecaller",
+      "url": "https://x.com/Jerkstorecaller",
+      "id": "45232981",
+      "followers": 881,
+      "following": 793,
+      "likes": 176147,
+      "media_count": 4759,
+      "name": "Jeff Boyardee",
+      "description": "Former Fox 11 A-Student of the Week. Current Librarian. I'm 8 1/2 years old and it's as old as I'm going to get. he/him",
+      "raw_description": {
+        "text": "Former Fox 11 A-Student of the Week. Current Librarian. I'm 8 1/2 years old and it's as old as I'm going to get. he/him",
+        "facets": []
+      },
+      "location": "Ohio",
+      "banner_url": "https://pbs.twimg.com/profile_banners/45232981/1398837668",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1253883276172935169/aukvGEiL_200x200.jpg",
+      "joined": "Sat Jun 06 22:54:14 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://jerkstorecalling.bsky.social",
+        "display_url": "jerkstorecalling.bsky.social"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 20,
+    "retweets": 7226,
+    "likes": 110635,
+    "bookmarks": 1705,
+    "quotes": 42,
+    "created_at": "Sun Mar 30 14:59:23 +0000 2025",
+    "created_timestamp": 1743346763,
+    "possibly_sensitive": false,
+    "views": 2099245,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1906360610054397952",
+          "url": "https://pbs.twimg.com/media/GnTA3-AW4AAuJYL.jpg?name=orig",
+          "width": 746,
+          "height": 579
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1906360610054397952",
+          "url": "https://pbs.twimg.com/media/GnTA3-AW4AAuJYL.jpg?name=orig",
+          "width": 746,
+          "height": 579
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/raw_jude/status/1906067243710210381",
+      "id": "1906067243710210381",
+      "text": "you should be allowed to hand a cop whatever trash you’re holding",
+      "raw_text": {
+        "text": "you should be allowed to hand a cop whatever trash you’re holding",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "raw_jude",
+        "url": "https://x.com/raw_jude",
+        "id": "816542377",
+        "followers": 1379,
+        "following": 608,
+        "likes": 50339,
+        "media_count": 677,
+        "name": "JUDE RAW",
+        "description": "internet",
+        "raw_description": {
+          "text": "internet",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/816542377/1569979189",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2598093432/image_200x200.jpg",
+        "joined": "Tue Sep 11 02:48:18 +0000 2012",
+        "protected": false,
+        "website": {
+          "url": "https://www.heavensgate.com/",
+          "display_url": "heavensgate.com"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 108,
+      "retweets": 5053,
+      "likes": 74491,
+      "bookmarks": 910,
+      "quotes": 165,
+      "created_at": "Sat Mar 29 19:33:38 +0000 2025",
+      "created_timestamp": 1743276818,
+      "views": 3411459,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1906825754077221124"
+}

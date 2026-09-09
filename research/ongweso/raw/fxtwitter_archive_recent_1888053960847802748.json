@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/AricToler/status/1888026119301120313",
+    "id": "1888026119301120313",
+    "text": "The Internet Archive has removed its archives of individual tweets from the account belonging to DOGE staffer Marko Elez. \n\nThe WSJ reported yesterday that this account belonged to Ekes, and that many of these tweets were racist and led to his resignation.",
+    "raw_text": {
+      "text": "The Internet Archive has removed its archives of individual tweets from the account belonging to DOGE staffer Marko Elez. \n\nThe WSJ reported yesterday that this account belonged to Ekes, and that many of these tweets were racist and led to his resignation. https://t.co/RUJvDscs5h",
+      "display_text_range": [
+        0,
+        256
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            257,
+            280
+          ],
+          "id": "1888026116117643264",
+          "display": "pic.x.com/RUJvDscs5h",
+          "original": "https://t.co/RUJvDscs5h",
+          "replacement": "https://x.com/AricToler/status/1888026119301120313/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "AricToler",
+      "url": "https://x.com/AricToler",
+      "id": "2519044628",
+      "followers": 132923,
+      "following": 1427,
+      "likes": 25069,
+      "media_count": 5168,
+      "name": "Aric Toler",
+      "description": "@nytimes Visual Investigations\nPreviously @bellingcat\naric.toler@nytimes.com\nhttps://bsky.app/profile/aric.bsky.social\nSignal/Telegram/WhatsApp: +1 913-209-0215",
+      "raw_description": {
+        "text": "@nytimes Visual Investigations\nPreviously @bellingcat\naric.toler@nytimes.com\nhttps://t.co/aHPY73i935\nSignal/Telegram/WhatsApp: +1 913-209-0215",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              77,
+              100
+            ],
+            "original": "https://t.co/aHPY73i935",
+            "replacement": "https://bsky.app/profile/aric.bsky.social",
+            "display": "bsky.app/profile/aric.b…"
+          }
+        ]
+      },
+      "location": "Kansas City",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2519044628/1470773317",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1703423707874496512/r9rbeRNV_200x200.jpg",
+      "joined": "Sat May 24 00:38:04 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://www.nytimes.com/by/aric-toler",
+        "display_url": "nytimes.com/by/aric-toler"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 70,
+    "retweets": 580,
+    "likes": 1805,
+    "bookmarks": 218,
+    "quotes": 59,
+    "created_at": "Sat Feb 08 00:44:39 +0000 2025",
+    "created_timestamp": 1738975479,
+    "possibly_sensitive": false,
+    "views": 178056,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1888026116117643264",
+          "url": "https://pbs.twimg.com/media/GjOdv9naQAAGXgB.jpg?name=orig",
+          "width": 1516,
+          "height": 1252
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1888026116117643264",
+          "url": "https://pbs.twimg.com/media/GjOdv9naQAAGXgB.jpg?name=orig",
+          "width": 1516,
+          "height": 1252
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1888053960847802748"
+}

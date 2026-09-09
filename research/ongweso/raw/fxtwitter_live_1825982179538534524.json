@@ -1,0 +1,78 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1825982179538534524",
+    "id": "1825982179538534524",
+    "text": "this time will be different! last time, media companies inked deals for new revenue with tech firms that already ate their lunch. this time media companies are inking deals for new revenue with tech firms that hope to eat their lunch!!! https://www.wired.com/story/conde-nast-openai-deal/",
+    "raw_text": {
+      "text": "this time will be different! last time, media companies inked deals for new revenue with tech firms that already ate their lunch. this time media companies are inking deals for new revenue with tech firms that hope to eat their lunch!!! https://t.co/fl0M25A6Sz",
+      "display_text_range": [
+        0,
+        260
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            237,
+            260
+          ],
+          "original": "https://t.co/fl0M25A6Sz",
+          "replacement": "https://www.wired.com/story/conde-nast-openai-deal/",
+          "display": "wired.com/story/conde-na…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 5,
+    "retweets": 32,
+    "likes": 137,
+    "bookmarks": 7,
+    "quotes": 2,
+    "created_at": "Tue Aug 20 19:44:11 +0000 2024",
+    "created_timestamp": 1724183051,
+    "possibly_sensitive": false,
+    "views": 10814,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200
+}

@@ -1,0 +1,152 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/woodbinenyc/status/2016270848953352366",
+    "id": "2016270848953352366",
+    "text": "On Friday February 13th we'll present \"Publishing & Political Culture Forum: Media Production & Radical Politics in a Time of Upheaval\" at The New School: https://event.newschool.edu/pubandpoliticalforum\n\nFeat. @natashalennard @bigblackjacobin @macfathom @cgvanderburg & more tagged below. 6 East 16th St.",
+    "raw_text": {
+      "text": "On Friday February 13th we'll present \"Publishing &amp; Political Culture Forum: Media Production &amp; Radical Politics in a Time of Upheaval\" at The New School: https://t.co/3tOjHxRt7l\n\nFeat. @natashalennard @bigblackjacobin @macfathom @cgvanderburg &amp; more tagged below. 6 East 16th St. https://t.co/uSnrf5vkjO",
+      "display_text_range": [
+        0,
+        292
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            163,
+            186
+          ],
+          "original": "https://t.co/3tOjHxRt7l",
+          "replacement": "https://event.newschool.edu/pubandpoliticalforum",
+          "display": "event.newschool.edu/pubandpolitica…"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            194,
+            209
+          ],
+          "original": "natashalennard",
+          "id": "65774480"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            210,
+            226
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            227,
+            237
+          ],
+          "original": "macfathom",
+          "id": "19469743"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            238,
+            251
+          ],
+          "original": "cgvanderburg",
+          "id": "115844455"
+        },
+        {
+          "type": "media",
+          "indices": [
+            293,
+            316
+          ],
+          "id": "2016269439566577665",
+          "display": "pic.x.com/uSnrf5vkjO",
+          "original": "https://t.co/uSnrf5vkjO",
+          "replacement": "https://x.com/woodbinenyc/status/2016270848953352366/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "woodbinenyc",
+      "url": "https://x.com/woodbinenyc",
+      "id": "2717384215",
+      "followers": 3747,
+      "following": 150,
+      "likes": 3148,
+      "media_count": 1065,
+      "name": "Woodbine",
+      "description": "An experimental hub for developing the practices, skills, and tools needed to build autonomy.",
+      "raw_description": {
+        "text": "An experimental hub for developing the practices, skills, and tools needed to build autonomy.",
+        "facets": []
+      },
+      "location": "414 Broadway, New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2717384215/1411091414",
+      "avatar_url": "https://pbs.twimg.com/profile_images/965667340540174343/Dq3gX0Qk_200x200.jpg",
+      "joined": "Fri Aug 08 15:45:18 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "http://www.woodbine.nyc",
+        "display_url": "woodbine.nyc"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 5,
+    "likes": 15,
+    "bookmarks": 2,
+    "quotes": 0,
+    "created_at": "Tue Jan 27 22:03:25 +0000 2026",
+    "created_timestamp": 1769551405,
+    "possibly_sensitive": false,
+    "views": 2841,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2016269439566577665",
+          "url": "https://pbs.twimg.com/media/G_s6X2TXgAE_HAj.jpg?name=orig",
+          "width": 810,
+          "height": 1242
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2016269439566577665",
+          "url": "https://pbs.twimg.com/media/G_s6X2TXgAE_HAj.jpg?name=orig",
+          "width": 810,
+          "height": 1242
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2016272057378460101"
+}

@@ -1,0 +1,95 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2032198438704857362",
+    "id": "2032198438704857362",
+    "text": "@jaycaspiankang @BharatRamamurti @AnuraagRoutray you guys should have Natasha Dow Schüll on to talk about this too!",
+    "raw_text": {
+      "text": "@jaycaspiankang @BharatRamamurti @AnuraagRoutray you guys should have Natasha Dow Schüll on to talk about this too!",
+      "display_text_range": [
+        49,
+        115
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            15
+          ],
+          "original": "jaycaspiankang",
+          "id": "25772065"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            16,
+            32
+          ],
+          "original": "BharatRamamurti",
+          "id": "887924208"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            33,
+            48
+          ],
+          "original": "AnuraagRoutray",
+          "id": "3527614578"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 0,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Thu Mar 12 20:53:58 +0000 2026",
+    "created_timestamp": 1773348838,
+    "views": 174,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "jaycaspiankang",
+    "replying_to_status": "2032093791184957939",
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2032198438704857362"
+}

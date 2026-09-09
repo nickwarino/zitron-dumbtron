@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/picotop/status/1912876654046634309",
+    "id": "1912876654046634309",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/WYGipCvZNl",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1912876644966019073",
+          "display": "pic.x.com/WYGipCvZNl",
+          "original": "https://t.co/WYGipCvZNl",
+          "replacement": "https://x.com/picotop/status/1912876654046634309/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "picotop",
+      "url": "https://x.com/picotop",
+      "id": "1463240769800658952",
+      "followers": 24432,
+      "following": 189,
+      "likes": 63480,
+      "media_count": 633,
+      "name": "low yield lucy",
+      "description": "unprofitable trader | milady",
+      "raw_description": {
+        "text": "unprofitable trader | milady",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1463240769800658952/1677862452",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1794880903870648320/06fPjO19_200x200.jpg",
+      "joined": "Tue Nov 23 20:19:27 +0000 2021",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 119,
+    "retweets": 1469,
+    "likes": 21966,
+    "bookmarks": 904,
+    "quotes": 71,
+    "created_at": "Thu Apr 17 14:31:48 +0000 2025",
+    "created_timestamp": 1744900308,
+    "possibly_sensitive": false,
+    "views": 936183,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1912876644966019073",
+          "url": "https://pbs.twimg.com/media/GovnLHpXMAE3XRF.jpg?name=orig",
+          "width": 1416,
+          "height": 1416
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1912876644966019073",
+          "url": "https://pbs.twimg.com/media/GovnLHpXMAE3XRF.jpg?name=orig",
+          "width": 1416,
+          "height": 1416
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1912900437545492987"
+}

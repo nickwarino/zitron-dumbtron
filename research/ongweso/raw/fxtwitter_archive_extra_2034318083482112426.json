@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/joerussotweets/status/2034055368486359229",
+    "id": "2034055368486359229",
+    "text": "How bad do you want that Oscar, Timmy?",
+    "raw_text": {
+      "text": "How bad do you want that Oscar, Timmy? https://t.co/iZvsOS3ed8",
+      "display_text_range": [
+        0,
+        38
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            39,
+            62
+          ],
+          "id": "2034055365311205376",
+          "display": "pic.x.com/iZvsOS3ed8",
+          "original": "https://t.co/iZvsOS3ed8",
+          "replacement": "https://x.com/joerussotweets/status/2034055368486359229/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "joerussotweets",
+      "url": "https://x.com/joerussotweets",
+      "id": "4847750999",
+      "followers": 34163,
+      "following": 1802,
+      "likes": 216296,
+      "media_count": 13157,
+      "name": "Joe Russo",
+      "description": "Joined Twitter for a pizza. My Movies: PORTRAIT OF GOD, NIGHTMARE CINEMA, INHERITANCE, AU PAIR, SOUL MATES, BEER RUN AND MORE! Pod: POST MORTEM w/ @mickgarrisPM",
+      "raw_description": {
+        "text": "Joined Twitter for a pizza. My Movies: PORTRAIT OF GOD, NIGHTMARE CINEMA, INHERITANCE, AU PAIR, SOUL MATES, BEER RUN AND MORE! Pod: POST MORTEM w/ @mickgarrisPM",
+        "facets": []
+      },
+      "location": "Los Angeles, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/4847750999/1588027071",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1559389704813887492/lKqcrvSc_200x200.jpg",
+      "joined": "Tue Jan 26 02:04:15 +0000 2016",
+      "protected": false,
+      "website": {
+        "url": "http://www.joerussofilm.com",
+        "display_url": "joerussofilm.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 63,
+    "retweets": 559,
+    "likes": 18058,
+    "bookmarks": 406,
+    "quotes": 56,
+    "created_at": "Tue Mar 17 23:52:45 +0000 2026",
+    "created_timestamp": 1773791565,
+    "possibly_sensitive": false,
+    "views": 429855,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2034055365311205376",
+          "url": "https://pbs.twimg.com/media/HDpqk-7aEAAjLyV.jpg?name=orig",
+          "width": 510,
+          "height": 640
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2034055365311205376",
+          "url": "https://pbs.twimg.com/media/HDpqk-7aEAAjLyV.jpg?name=orig",
+          "width": 510,
+          "height": 640
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2034318083482112426"
+}

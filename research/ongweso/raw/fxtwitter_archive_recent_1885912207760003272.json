@@ -1,0 +1,114 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/alexnpress/status/1885701348114456663",
+    "id": "1885701348114456663",
+    "text": "sorry but this stuff is so silly. people on the left are dealing with repression and threats of deportation by the right, on the basis of their politics, because the right hates them. what would it even mean to “prefer” the right",
+    "raw_text": {
+      "text": "sorry but this stuff is so silly. people on the left are dealing with repression and threats of deportation by the right, on the basis of their politics, because the right hates them. what would it even mean to “prefer” the right https://t.co/IK6I9RsEwJ",
+      "display_text_range": [
+        0,
+        229
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            230,
+            253
+          ],
+          "id": "1885701343148478464",
+          "display": "pic.x.com/IK6I9RsEwJ",
+          "original": "https://t.co/IK6I9RsEwJ",
+          "replacement": "https://x.com/alexnpress/status/1885701348114456663/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "alexnpress",
+      "url": "https://x.com/alexnpress",
+      "id": "2789857374",
+      "followers": 82933,
+      "following": 2052,
+      "likes": 124240,
+      "media_count": 4638,
+      "name": "Alex Press",
+      "description": "labor reporter 📬: saxlepres@gmail.com 📝 https://jacobin.com/author/alex-press @radio_cio",
+      "raw_description": {
+        "text": "labor reporter 📬: saxlepres@gmail.com 📝 https://t.co/KVgxqVezeL @radio_cio",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              40,
+              63
+            ],
+            "original": "https://t.co/KVgxqVezeL",
+            "replacement": "https://jacobin.com/author/alex-press",
+            "display": "jacobin.com/author/alex-pr…"
+          }
+        ]
+      },
+      "location": "New York City",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2789857374/1564282690",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1832853101088264192/3h_1ISnF_200x200.jpg",
+      "joined": "Thu Sep 04 14:28:22 +0000 2014",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 56,
+    "retweets": 192,
+    "likes": 3462,
+    "bookmarks": 113,
+    "quotes": 24,
+    "created_at": "Sat Feb 01 14:46:50 +0000 2025",
+    "created_timestamp": 1738421210,
+    "possibly_sensitive": false,
+    "views": 145741,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1885701343148478464",
+          "url": "https://pbs.twimg.com/media/GitbYXbXkAAeuSg.jpg?name=orig",
+          "width": 1178,
+          "height": 704
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1885701343148478464",
+          "url": "https://pbs.twimg.com/media/GitbYXbXkAAeuSg.jpg?name=orig",
+          "width": 1178,
+          "height": 704
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1885912207760003272"
+}

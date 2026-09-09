@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/cinesighs/status/2026263313383039009",
+    "id": "2026263313383039009",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/VDkDuPDze4",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2026263310681993216",
+          "display": "pic.x.com/VDkDuPDze4",
+          "original": "https://t.co/VDkDuPDze4",
+          "replacement": "https://x.com/cinesighs/status/2026263313383039009/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "cinesighs",
+      "url": "https://x.com/cinesighs",
+      "id": "1700136174692827136",
+      "followers": 2339,
+      "following": 1143,
+      "likes": 25662,
+      "media_count": 979,
+      "name": "mai",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "she/her | ph",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1700136174692827136/1776680796",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2046173686382891008/mhP9pQyq_200x200.jpg",
+      "joined": "Fri Sep 08 13:17:41 +0000 2023",
+      "protected": false,
+      "website": {
+        "url": "https://boxd.it/7giXh",
+        "display_url": "boxd.it/7giXh"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 36,
+    "retweets": 1358,
+    "likes": 10000,
+    "bookmarks": 512,
+    "quotes": 128,
+    "created_at": "Tue Feb 24 11:49:54 +0000 2026",
+    "created_timestamp": 1771933794,
+    "possibly_sensitive": false,
+    "views": 185704,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2026263310681993216",
+          "url": "https://pbs.twimg.com/media/HB67vtabcAAvB1e.jpg?name=orig",
+          "width": 1290,
+          "height": 1707
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2026263310681993216",
+          "url": "https://pbs.twimg.com/media/HB67vtabcAAvB1e.jpg?name=orig",
+          "width": 1290,
+          "height": 1707
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2026365420400218545"
+}

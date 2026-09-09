@@ -1,0 +1,206 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/MacherM/status/2034304740243222994",
+    "id": "2034304740243222994",
+    "text": ".@bigblackjacobin with the decisive question.",
+    "raw_text": {
+      "text": ".@bigblackjacobin with the decisive question. https://t.co/4f3KnFISab",
+      "display_text_range": [
+        0,
+        45
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            1,
+            17
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "media",
+          "indices": [
+            46,
+            69
+          ],
+          "id": "2034303466319822848",
+          "display": "pic.x.com/4f3KnFISab",
+          "original": "https://t.co/4f3KnFISab",
+          "replacement": "https://x.com/MacherM/status/2034304740243222994/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "MacherM",
+      "url": "https://x.com/MacherM",
+      "id": "95778610",
+      "followers": 846,
+      "following": 1054,
+      "likes": 3213,
+      "media_count": 67,
+      "name": "Michael Macher",
+      "description": "🙀",
+      "raw_description": {
+        "text": "🙀",
+        "facets": []
+      },
+      "location": "NYC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/95778610/1525997748",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1803986515946598401/evx_bHym_200x200.jpg",
+      "joined": "Thu Dec 10 00:49:18 +0000 2009",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 2,
+    "likes": 14,
+    "bookmarks": 2,
+    "quotes": 0,
+    "created_at": "Wed Mar 18 16:23:40 +0000 2026",
+    "created_timestamp": 1773851020,
+    "possibly_sensitive": false,
+    "views": 2124,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2034303466319822848",
+          "url": "https://pbs.twimg.com/media/HDtMOXNWwAAN5hE.png?name=orig",
+          "width": 807,
+          "height": 215
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2034303466319822848",
+          "url": "https://pbs.twimg.com/media/HDtMOXNWwAAN5hE.png?name=orig",
+          "width": 807,
+          "height": 215
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/bigblackjacobin/status/2034054127811211528",
+      "id": "2034054127811211528",
+      "text": "wrote about the petrodollar & Gulf sovereign capital, AI-powered warfare & the AI buildout, the Compute Axis & St. Augustine's City of God, Pax Silica & America's sabotage of the imperial architecture underwriting its technological supremacy",
+      "raw_text": {
+        "text": "wrote about the petrodollar &amp; Gulf sovereign capital, AI-powered warfare &amp; the AI buildout, the Compute Axis &amp; St. Augustine's City of God, Pax Silica &amp; America's sabotage of the imperial architecture underwriting its technological supremacy https://t.co/awcor57O7K",
+        "display_text_range": [
+          0,
+          257
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              258,
+              281
+            ],
+            "id": "2034053432701816839",
+            "display": "pic.x.com/awcor57O7K",
+            "original": "https://t.co/awcor57O7K",
+            "replacement": "https://x.com/bigblackjacobin/status/2034054127811211528/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "bigblackjacobin",
+        "url": "https://x.com/bigblackjacobin",
+        "id": "1135622396",
+        "followers": 64860,
+        "following": 4668,
+        "likes": 220243,
+        "media_count": 687,
+        "name": "Edward Ongweso Jr",
+        "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "raw_description": {
+          "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+          "facets": []
+        },
+        "location": "Brooklyn, NY",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+        "joined": "Thu Jan 31 00:48:21 +0000 2013",
+        "protected": false,
+        "website": {
+          "url": "https://www.thetechbubble.info/",
+          "display_url": "thetechbubble.info"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 3,
+      "retweets": 66,
+      "likes": 305,
+      "bookmarks": 213,
+      "quotes": 7,
+      "created_at": "Tue Mar 17 23:47:49 +0000 2026",
+      "created_timestamp": 1773791269,
+      "possibly_sensitive": false,
+      "views": 57363,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2034053432701816839",
+            "url": "https://pbs.twimg.com/media/HDpo0fZbEAcazyR.jpg?name=orig",
+            "width": 800,
+            "height": 800
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2034053432701816839",
+            "url": "https://pbs.twimg.com/media/HDpo0fZbEAcazyR.jpg?name=orig",
+            "width": 800,
+            "height": 800
+          }
+        ]
+      },
+      "source": "Twitter Web App",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2034310581029929302"
+}

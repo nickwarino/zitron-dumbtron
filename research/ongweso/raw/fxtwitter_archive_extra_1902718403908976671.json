@@ -1,0 +1,134 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1902718403908976671",
+    "id": "1902718403908976671",
+    "text": "lol almost there",
+    "raw_text": {
+      "text": "lol almost there",
+      "display_text_range": [
+        0,
+        16
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 39,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Thu Mar 20 13:46:32 +0000 2025",
+    "created_timestamp": 1742478392,
+    "views": 3186,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/dannhave/status/1902687739063197832",
+      "id": "1902687739063197832",
+      "text": "@bigblackjacobin There is nothing socialists hate more than an easy fix.",
+      "raw_text": {
+        "text": "@bigblackjacobin There is nothing socialists hate more than an easy fix.",
+        "display_text_range": [
+          17,
+          72
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              16
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "dannhave",
+        "url": "https://x.com/dannhave",
+        "id": "560423762",
+        "followers": 93,
+        "following": 418,
+        "likes": 3653,
+        "media_count": 120,
+        "name": "Danny",
+        "description": "why won’t I delete this.",
+        "raw_description": {
+          "text": "why won’t I delete this.",
+          "facets": []
+        },
+        "location": "Denver, CO",
+        "banner_url": "https://pbs.twimg.com/profile_banners/560423762/1530583091",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1438516637158707209/BUwH5li2_200x200.jpg",
+        "joined": "Sun Apr 22 16:50:12 +0000 2012",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 1,
+      "retweets": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "quotes": 1,
+      "created_at": "Thu Mar 20 11:44:41 +0000 2025",
+      "created_timestamp": 1742471081,
+      "views": 3415,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1902718403908976671"
+}

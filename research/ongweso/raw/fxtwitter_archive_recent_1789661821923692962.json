@@ -1,0 +1,114 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/EoinHiggins_/status/1789512153096954044",
+    "id": "1789512153096954044",
+    "text": "🎶BBL Yggy🎶",
+    "raw_text": {
+      "text": "🎶BBL Yggy🎶 https://t.co/9S5qY60NYQ",
+      "display_text_range": [
+        0,
+        10
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            11,
+            34
+          ],
+          "id": "1789512149301075968",
+          "display": "pic.x.com/9S5qY60NYQ",
+          "original": "https://t.co/9S5qY60NYQ",
+          "replacement": "https://x.com/EoinHiggins_/status/1789512153096954044/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "EoinHiggins_",
+      "url": "https://x.com/EoinHiggins_",
+      "id": "277880167",
+      "followers": 75196,
+      "following": 1657,
+      "likes": 83495,
+      "media_count": 1357,
+      "name": "Eoin Higgins",
+      "description": "Signal: eoinhiggins.413 email: eoinhiggins@gmail.com :: get OWNED 50% off here: https://www.amazon.com/Owned-Billionaires-Bought-Loudest-Voices/dp/1645030466/",
+      "raw_description": {
+        "text": "Signal: eoinhiggins.413 email: eoinhiggins@gmail.com :: get OWNED 50% off here: https://t.co/XWEWA9ipKT",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              80,
+              103
+            ],
+            "original": "https://t.co/XWEWA9ipKT",
+            "replacement": "https://www.amazon.com/Owned-Billionaires-Bought-Loudest-Voices/dp/1645030466/",
+            "display": "amazon.com/Owned-Billiona…"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/277880167/1745616227",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1859428292454993920/Ho--OHiK_200x200.jpg",
+      "joined": "Wed Apr 06 06:09:53 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 6,
+    "retweets": 21,
+    "likes": 283,
+    "bookmarks": 3,
+    "quotes": 3,
+    "created_at": "Sun May 12 04:25:19 +0000 2024",
+    "created_timestamp": 1715487919,
+    "possibly_sensitive": false,
+    "views": 16800,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1789512149301075968",
+          "url": "https://pbs.twimg.com/media/GNWf0YxWIAAdNSK.jpg?name=orig",
+          "width": 950,
+          "height": 1044
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1789512149301075968",
+          "url": "https://pbs.twimg.com/media/GNWf0YxWIAAdNSK.jpg?name=orig",
+          "width": 950,
+          "height": 1044
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1789661821923692962"
+}

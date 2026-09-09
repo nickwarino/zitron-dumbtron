@@ -1,0 +1,131 @@
+{
+  "scope": {
+    "author": "Edward Ongweso Jr",
+    "handle": "@bigblackjacobin",
+    "date_start": "2020-09-08",
+    "date_end": "2026-09-08",
+    "topic": "driverless/self-driving/autonomous vehicles, robotaxis, Tesla/Waymo/Uber AV",
+    "method": "Targeted web searches and indexed mirrors/secondary pages; no authenticated full-feed export",
+    "coverage_warning": "This is a bounded recovery of publicly indexed evidence, not an exhaustive tweet archive. Exact status IDs are recorded only when independently recovered."
+  },
+  "records": [
+    {
+      "date": "2021-02-04",
+      "author": "@bigblackjacobin",
+      "tweet_url": null,
+      "tweet_id": null,
+      "text": "It's just so wild to me that Amazon frames driver safety as an issue of drivers not being disciplined enough instead of Amazon's notoriously inhumane demands and working conditions",
+      "text_access": "Exact text in Techmeme's indexed tweet excerpt; the original X URL/status ID was not exposed.",
+      "evidence_url": "https://www.techmeme.com/210204/p33",
+      "evidence_type": "Techmeme indexed tweet excerpt",
+      "context": "Posted in the context of Amazon driver-surveillance coverage, alongside Ongweso's VICE/Motherboard reporting on the Driveri/Netradyne camera system.",
+      "classification": [
+        "capability acknowledgment: surveillance and driver coaching exist",
+        "labor/ownership critique",
+        "causal attribution critique"
+      ],
+      "assessment": "He rejects Amazon's individual-discipline explanation and attributes safety risk to working conditions. The statement does not deny that monitoring can detect driving events; it denies that monitoring addresses the governing cause."
+    },
+    {
+      "date": "2021-04-19",
+      "author": "@bigblackjacobin",
+      "tweet_url": "https://twitter.com/bigblackjacobin/status/1384167041922322444",
+      "tweet_id": "1384167041922322444",
+      "text": "Honestly it's insane that Tesla is allowed to experiment on the public by advertising a flawed driver assist feature a…",
+      "text_access": "Indexed excerpt is truncated after the final visible 'a…'; the remainder is not reconstructed.",
+      "evidence_url": "https://usa.streetsblog.org/2021/04/19/regulators-could-have-prevented-fatal-tesla-crash/",
+      "secondary_evidence_urls": [
+        "https://cafiac.com/?q=fr%2FIAExpert%2Fkhari-johnson"
+      ],
+      "evidence_type": "Streetsblog article linking/embedding the original status; CAFIAC indexed result supplies the date/time",
+      "context": "Fatal Tesla crash in Texas; the surrounding reporting concerns the absence of a driver in the seat and misleading semi-autonomous branding.",
+      "classification": [
+        "capability/safety critique",
+        "commercial labeling and regulation",
+        "public experimentation"
+      ],
+      "assessment": "He categorically describes the marketed driver-assistance feature as flawed and objects to public experimentation. He does not say autonomous driving is technically impossible or that every driver-assistance function is nonexistent."
+    }
+  ],
+  "index_only_mentions": [
+    {
+      "date": "2022-06-09",
+      "evidence_url": "https://www.techmeme.com/220609/p38",
+      "note": "Techmeme's NHTSA/Tesla Autopilot page lists @bigblackjacobin in the tweet set, but its indexed text does not expose his post or status ID. Retained as an index hit only; no position is inferred."
+    },
+    {
+      "date": "2022-10-05",
+      "evidence_url": "https://www.techmeme.com/221005/p11",
+      "note": "Techmeme's Tesla camera/sensor page includes an Ongweso post, but the recovered text is an unrelated prediction that Musk would sell Twitter at a loss. Excluded from driverless claims."
+    },
+    {
+      "date": "2021-08-18",
+      "evidence_url": "https://www.techmeme.com/210818/p3",
+      "note": "The page includes @bigblackjacobin among tweet results, but the recovered Ongweso line is about Apple rather than driverless vehicles. Excluded from substantive claims."
+    },
+    {
+      "date": "2021-09-17",
+      "evidence_url": "https://www.techmeme.com/210917/p12",
+      "note": "The page lists @bigblackjacobin in a Tesla FSD-beta tweet set, but exposes neither a recoverable tweet text nor status ID. Excluded from substantive claims."
+    }
+  ],
+  "excluded_false_positives": [
+    {
+      "date": "2022-08-27",
+      "evidence_url": "https://www.cafiac.com/?q=en%2FIAExpert%2Fjack-clark",
+      "note": "The page contains Jack Clark's post saying he expected a car bought in 2020 to be autonomous and found Tesla's available autonomy below expectations. @bigblackjacobin appears elsewhere in the page as a reply target, but the autonomous-car post is Clark's, not Ongweso's."
+    },
+    {
+      "date": "2023-04-10",
+      "evidence_url": "https://cafiac.com/?q=fr%2FIAExpert%2Fkhari-johnson",
+      "note": "The page contains Khari Johnson's retweet of Wired's report on driverless cars clogging San Francisco. It does not attribute that post to Ongweso."
+    }
+  ],
+  "search_coverage": [
+    {
+      "surface": "X/Twitter indexed search",
+      "queries": [
+        "site:x.com/bigblackjacobin/status (driverless OR self-driving OR autonomous OR robotaxi OR Tesla OR Waymo OR Uber)",
+        "site:twitter.com/bigblackjacobin/status (driverless OR self-driving OR autonomous OR robotaxi OR Tesla OR Waymo OR Uber)",
+        "@bigblackjacobin Tesla FSD",
+        "@bigblackjacobin driverless"
+      ],
+      "result": "Very sparse direct indexing; one historical status URL was recovered."
+    },
+    {
+      "surface": "Secondary tweet indexes and mirrors",
+      "urls": [
+        "https://www.techmeme.com/210204/p33",
+        "https://www.techmeme.com/210818/p3",
+        "https://www.techmeme.com/210917/p12",
+        "https://www.techmeme.com/220609/p38",
+        "https://www.techmeme.com/221005/p11",
+        "https://cafiac.com/?q=fr%2FIAExpert%2Fkhari-johnson",
+        "https://www.cafiac.com/?q=en%2FIAExpert%2Fjack-clark",
+        "https://nitter.net/bigblackjacobin"
+      ],
+      "result": "Two substantive historical records recovered; two index-only mentions retained as negative evidence. Nitter profile/search access was unavailable or returned cache/rate-limit failures."
+    },
+    {
+      "surface": "Reporting that embeds or quotes posts",
+      "urls": [
+        "https://usa.streetsblog.org/2021/04/19/regulators-could-have-prevented-fatal-tesla-crash/"
+      ],
+      "result": "Recovered the April 2021 status URL and a truncated indexed excerpt."
+    },
+    {
+      "surface": "Wayback/Xarchive route",
+      "urls": [
+        "https://www.xarchive.net/",
+        "https://web.archive.org/cdx/search/cdx?url=twitter.com/bigblackjacobin/status/*&output=json&filter=statuscode:200"
+      ],
+      "result": "Archive route identified, but profile-level CDX retrieval was blocked/unavailable in this environment; no claim of complete historical recovery."
+    }
+  ],
+  "interpretation": {
+    "technical": "The recovered posts acknowledge that camera-based monitoring and driver-assistance systems perform real functions. Their categorical claims target flawed safety performance and deceptive or expansive autonomy framing, rather than asserting that all automated driving is fake.",
+    "political_economy": "The posts assign risk to corporate incentives, working conditions, liability transfer, and permission to experiment on the public. Ownership and labor critique are analytically distinct from a claim about model or vehicle capability.",
+    "prediction_update": "The 2020 Ongweso VICE Uber report separately argued that there was no concrete evidence that driverless cars were near a practical horizon. The 2021 posts reinforce caution about marketing and safety but provide no precise technical forecast or claim that autonomous vehicles can never work.",
+    "bottom_line": "The recoverable driverless-tweet evidence supports conditional technical skepticism joined to a structural critique. It is insufficient to support the stronger claim that Ongweso treats the entire technology as fabricated."
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thedigradio/status/1917034086146756776",
+    "id": "1917034086146756776",
+    "text": "After our episode with the @TrueAnonPod hosts, guest writer Edward Ongweso Jr. (@bigblackjacobin) wrote about our tech oligarchy and the \"demonic orgy of violence and speculation and authoritarianism waiting for us.\" Read the latest Dig newsletter here: https://tinyurl.com/2ef75kr7",
+    "raw_text": {
+      "text": "After our episode with the @TrueAnonPod hosts, guest writer Edward Ongweso Jr. (@bigblackjacobin) wrote about our tech oligarchy and the \"demonic orgy of violence and speculation and authoritarianism waiting for us.\" Read the latest Dig newsletter here: https://t.co/ihgbPnfqU7",
+      "display_text_range": [
+        0,
+        277
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            27,
+            39
+          ],
+          "original": "TrueAnonPod",
+          "id": "1151947743188774912"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            80,
+            96
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "url",
+          "indices": [
+            254,
+            277
+          ],
+          "original": "https://t.co/ihgbPnfqU7",
+          "replacement": "https://tinyurl.com/2ef75kr7",
+          "display": "tinyurl.com/2ef75kr7"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thedigradio",
+      "url": "https://x.com/thedigradio",
+      "id": "2878407731",
+      "followers": 16939,
+      "following": 333,
+      "likes": 6564,
+      "media_count": 36,
+      "name": "The Dig",
+      "description": "@jacobin podcast. Host: @danieldenvir. Producer: @alexjrlewis. Listen. Give $$ http://patreon.com/user?u=4839800",
+      "raw_description": {
+        "text": "@jacobin podcast. Host: @danieldenvir. Producer: @alexjrlewis. Listen. Give $$ https://t.co/gI9XOBRTRB",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              79,
+              102
+            ],
+            "original": "https://t.co/gI9XOBRTRB",
+            "replacement": "http://patreon.com/user?u=4839800",
+            "display": "patreon.com/user?u=4839800"
+          }
+        ]
+      },
+      "location": "Providence, RI",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2878407731/1486315321",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2023519314309996544/YUhCx5JI_200x200.jpg",
+      "joined": "Sat Nov 15 19:07:52 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://www.thedigradio.com/",
+        "display_url": "thedigradio.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 8,
+    "likes": 15,
+    "bookmarks": 8,
+    "quotes": 0,
+    "created_at": "Tue Apr 29 01:51:57 +0000 2025",
+    "created_timestamp": 1745891517,
+    "possibly_sensitive": false,
+    "views": 4238,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://tinyurl.com/2ef75kr7",
+      "title": "Newsletter #101: Who’s Going to Save the World?",
+      "description": "By Edward Ongweso Jr",
+      "domain": "thedigradio.com",
+      "image": {
+        "width": 420,
+        "height": 420,
+        "url": "https://pbs.twimg.com/card_img/2094294762555596800/bZusz0lv?format=jpg&name=420x420_2"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1917046386538827956"
+}

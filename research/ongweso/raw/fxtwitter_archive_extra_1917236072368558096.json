@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jason_koebler/status/1917223173285880202",
+    "id": "1917223173285880202",
+    "text": "New: This is the leaked internal ethical justification Palantir has given its employees for building a massive immigrant deportation database with ICE:\n\nhttps://www.404media.co/this-is-palantirs-justification-for-building-ices-master-database/",
+    "raw_text": {
+      "text": "New: This is the leaked internal ethical justification Palantir has given its employees for building a massive immigrant deportation database with ICE:\n\nhttps://t.co/Jr6sG6KmuG",
+      "display_text_range": [
+        0,
+        176
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            153,
+            176
+          ],
+          "original": "https://t.co/Jr6sG6KmuG",
+          "replacement": "https://www.404media.co/this-is-palantirs-justification-for-building-ices-master-database/",
+          "display": "404media.co/this-is-palant…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jason_koebler",
+      "url": "https://x.com/jason_koebler",
+      "id": "16714347",
+      "followers": 39201,
+      "following": 2419,
+      "likes": 9954,
+      "media_count": 1838,
+      "name": "Jason Koebler",
+      "description": "Journalist @404mediaco, former EIC @motherboard \n\nSignal: jason.404 // email: jason@404media.co",
+      "raw_description": {
+        "text": "Journalist @404mediaco, former EIC @motherboard \n\nSignal: jason.404 // email: jason@404media.co",
+        "facets": []
+      },
+      "location": "ESR",
+      "banner_url": "https://pbs.twimg.com/profile_banners/16714347/1426769115",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1279164101453910018/ucEvBBuW_200x200.jpg",
+      "joined": "Mon Oct 13 01:03:28 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.404media.co/",
+        "display_url": "404media.co"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 38,
+    "likes": 84,
+    "bookmarks": 21,
+    "quotes": 3,
+    "created_at": "Tue Apr 29 14:23:19 +0000 2025",
+    "created_timestamp": 1745936599,
+    "possibly_sensitive": false,
+    "views": 6494,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.404media.co/this-is-palantirs-justification-for-building-ices-master-database/",
+      "title": "This Is Palantir’s Justification for Building ICE’s Master Database",
+      "description": "404 Media is now publishing the full internal wiki page in which Palantir explains its work with ICE building a system for finding the location of people to deport.",
+      "domain": "www.404media.co",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095902590525472768/8U7GiwYV?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1917236072368558096"
+}

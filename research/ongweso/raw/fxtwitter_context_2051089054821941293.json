@@ -1,0 +1,77 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/KelseyTuoc/status/2051089054821941293",
+    "id": "2051089054821941293",
+    "text": "@bigblackjacobin That is why it is a reasonable expectation that people make their strongest arguments, not contradict themselves, and avoid repeatedly making basic numerical errors they fail to fix.",
+    "raw_text": {
+      "text": "@bigblackjacobin That is why it is a reasonable expectation that people make their strongest arguments, not contradict themselves, and avoid repeatedly making basic numerical errors they fail to fix.",
+      "display_text_range": [
+        17,
+        199
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            16
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "KelseyTuoc",
+      "url": "https://x.com/KelseyTuoc",
+      "id": "1008492120125030400",
+      "followers": 70148,
+      "following": 1574,
+      "likes": 125253,
+      "media_count": 621,
+      "name": "Kelsey Piper",
+      "description": "We're not doomed, we just have a big to-do list.",
+      "raw_description": {
+        "text": "We're not doomed, we just have a big to-do list.",
+        "facets": []
+      },
+      "location": "Oakland, CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1008492120125030400/1579037323",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1957484507730518016/JKtDNrOH_200x200.jpg",
+      "joined": "Sun Jun 17 23:30:33 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "https://www.theargumentmag.com/",
+        "display_url": "theargumentmag.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 23,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Sun May 03 23:58:32 +0000 2026",
+    "created_timestamp": 1777852712,
+    "views": 1518,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "KelseyTuoc",
+    "replying_to_status": "2051088747954151746",
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2051089054821941293"
+}

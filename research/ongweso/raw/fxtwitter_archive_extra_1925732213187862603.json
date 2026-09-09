@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/greerdraws/status/1925372002363232549",
+    "id": "1925372002363232549",
+    "text": "just watched this and the entire concept just horrified me tbh",
+    "raw_text": {
+      "text": "just watched this and the entire concept just horrified me tbh https://t.co/y3Ob265jaJ",
+      "display_text_range": [
+        0,
+        62
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            63,
+            86
+          ],
+          "id": "1925371999523688448",
+          "display": "pic.x.com/y3Ob265jaJ",
+          "original": "https://t.co/y3Ob265jaJ",
+          "replacement": "https://x.com/greerdraws/status/1925372002363232549/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "greerdraws",
+      "url": "https://x.com/greerdraws",
+      "id": "948042620336594944",
+      "followers": 24650,
+      "following": 1593,
+      "likes": 436824,
+      "media_count": 12232,
+      "name": "greer",
+      "description": "illustration/character design/animation. pfp by @grapedaped",
+      "raw_description": {
+        "text": "illustration/character design/animation. pfp by @grapedaped",
+        "facets": []
+      },
+      "location": "she/her",
+      "banner_url": "https://pbs.twimg.com/profile_banners/948042620336594944/1779042172",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1585109366637830146/g8CK_kiB_200x200.jpg",
+      "joined": "Tue Jan 02 04:05:49 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "https://linktr.ee/greerdraws",
+        "display_url": "linktr.ee/greerdraws"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 180,
+    "retweets": 5193,
+    "likes": 177360,
+    "bookmarks": 30462,
+    "quotes": 302,
+    "created_at": "Thu May 22 02:03:51 +0000 2025",
+    "created_timestamp": 1747879431,
+    "possibly_sensitive": false,
+    "views": 3796305,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1925371999523688448",
+          "url": "https://pbs.twimg.com/media/GrhLoewX0AApnTj.jpg?name=orig",
+          "width": 828,
+          "height": 642
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1925371999523688448",
+          "url": "https://pbs.twimg.com/media/GrhLoewX0AApnTj.jpg?name=orig",
+          "width": 828,
+          "height": 642
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1925732213187862603"
+}

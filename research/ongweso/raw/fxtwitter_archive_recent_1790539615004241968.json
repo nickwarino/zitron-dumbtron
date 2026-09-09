@@ -1,0 +1,70 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/crybabybuick/status/1789868889326653589",
+    "id": "1789868889326653589",
+    "text": "Can u watch me while I go smoke",
+    "raw_text": {
+      "text": "Can u watch me while I go smoke",
+      "display_text_range": [
+        0,
+        31
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "crybabybuick",
+      "url": "https://x.com/crybabybuick",
+      "id": "2869801272",
+      "followers": 8387,
+      "following": 2046,
+      "likes": 205865,
+      "media_count": 11800,
+      "name": "schizzy ☆",
+      "description": "they can’t stop me even if they stopped me",
+      "raw_description": {
+        "text": "they can’t stop me even if they stopped me",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2869801272/1786378042",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1805727557053976577/FVXrZ6BY_200x200.jpg",
+      "joined": "Wed Oct 22 01:00:23 +0000 2014",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 13,
+    "retweets": 3520,
+    "likes": 19622,
+    "bookmarks": 649,
+    "quotes": 191,
+    "created_at": "Mon May 13 04:02:52 +0000 2024",
+    "created_timestamp": 1715572972,
+    "views": 754904,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1790539615004241968"
+}

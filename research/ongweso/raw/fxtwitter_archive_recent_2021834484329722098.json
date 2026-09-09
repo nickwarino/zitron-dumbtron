@@ -1,0 +1,73 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/fchollet/status/2021748146951606545",
+    "id": "2021748146951606545",
+    "text": "I don't know if you've noticed, but there's a wave of mass psychosis rolling through tech Twitter, very similar to what we experienced in spring 2023 and spring 2020 (interesting that the periodicity is exactly 3 years)\n\nBut the vibes are much darker now than they were last time",
+    "raw_text": {
+      "text": "I don't know if you've noticed, but there's a wave of mass psychosis rolling through tech Twitter, very similar to what we experienced in spring 2023 and spring 2020 (interesting that the periodicity is exactly 3 years)\n\nBut the vibes are much darker now than they were last time",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "fchollet",
+      "url": "https://x.com/fchollet",
+      "id": "68746721",
+      "followers": 726836,
+      "following": 828,
+      "likes": 10874,
+      "media_count": 1514,
+      "name": "François Chollet",
+      "description": "Co-founder @ndea. Co-founder @arcprize. Creator of Keras and ARC-AGI. Author of 'Deep Learning with Python'.",
+      "raw_description": {
+        "text": "Co-founder @ndea. Co-founder @arcprize. Creator of Keras and ARC-AGI. Author of 'Deep Learning with Python'.",
+        "facets": []
+      },
+      "location": "United States",
+      "banner_url": "https://pbs.twimg.com/profile_banners/68746721/1463719109",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2006806326140350470/Kd5oZv-f_200x200.jpg",
+      "joined": "Tue Aug 25 17:09:25 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://fchollet.com/",
+        "display_url": "fchollet.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 164,
+    "retweets": 147,
+    "likes": 3324,
+    "bookmarks": 716,
+    "quotes": 29,
+    "created_at": "Thu Feb 12 00:48:15 +0000 2026",
+    "created_timestamp": 1770857295,
+    "views": 405935,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2021834484329722098"
+}

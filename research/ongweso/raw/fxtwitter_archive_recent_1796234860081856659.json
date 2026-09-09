@@ -1,0 +1,107 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/dlberes/status/1795960775007142187",
+    "id": "1795960775007142187",
+    "text": "I wrote about The Atlantic's new business partnership with OpenAI. I have concerns. https://www.theatlantic.com/technology/archive/2024/05/a-devils-bargain-with-openai/678537/?gift=iWa_iB9lkw4UuiWbIbrWGeo9PEb4hmzjDbi8Fn8nlyk&utm_source=copy-link&utm_medium=social&utm_campaign=share",
+    "raw_text": {
+      "text": "I wrote about The Atlantic's new business partnership with OpenAI. I have concerns. https://t.co/t4tx6c3e3P",
+      "display_text_range": [
+        0,
+        107
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            84,
+            107
+          ],
+          "original": "https://t.co/t4tx6c3e3P",
+          "replacement": "https://www.theatlantic.com/technology/archive/2024/05/a-devils-bargain-with-openai/678537/?gift=iWa_iB9lkw4UuiWbIbrWGeo9PEb4hmzjDbi8Fn8nlyk&utm_source=copy-link&utm_medium=social&utm_campaign=share",
+          "display": "theatlantic.com/technology/arc…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "dlberes",
+      "url": "https://x.com/dlberes",
+      "id": "119512652",
+      "followers": 11251,
+      "following": 925,
+      "likes": 39946,
+      "media_count": 447,
+      "name": "Damon Beres",
+      "description": "Senior editor at @TheAtlantic, focused on tech. Former EIC, @ozm. 🫡 Not posting here anymore, follow me here: https://bsky.app/profile/damonberes.com",
+      "raw_description": {
+        "text": "Senior editor at @TheAtlantic, focused on tech. Former EIC, @ozm. 🫡 Not posting here anymore, follow me here: https://t.co/ANSdS6kgYB",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              110,
+              133
+            ],
+            "original": "https://t.co/ANSdS6kgYB",
+            "replacement": "https://bsky.app/profile/damonberes.com",
+            "display": "bsky.app/profile/damonb…"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/119512652/1676728737",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1841896860581015552/r-UTPG1u_200x200.jpg",
+      "joined": "Wed Mar 03 21:50:49 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "http://damonberes.com",
+        "display_url": "damonberes.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 104,
+    "likes": 289,
+    "bookmarks": 97,
+    "quotes": 13,
+    "created_at": "Wed May 29 23:29:50 +0000 2024",
+    "created_timestamp": 1717025390,
+    "possibly_sensitive": false,
+    "views": 171455,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.theatlantic.com/technology/archive/2024/05/a-devils-bargain-with-openai/678537/?gift=iWa_iB9lkw4UuiWbIbrWGeo9PEb4hmzjDbi8Fn8nlyk&utm_source=copy-link&utm_medium=social&utm_campaign=share",
+      "title": "A Devil’s Bargain With OpenAI",
+      "description": "Publishers including The Atlantic are signing deals with the AI giant. Where does this lead?",
+      "domain": "www.theatlantic.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2097214117853720576/ZrAuttCH?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1796234860081856659"
+}

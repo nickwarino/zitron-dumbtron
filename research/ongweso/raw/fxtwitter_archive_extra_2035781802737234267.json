@@ -1,0 +1,111 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/SchererSteve/status/2035363894114316417",
+    "id": "2035363894114316417",
+    "text": "From Foreign Correspondent to Uber Driver\n@thenation published my essay with a few additions in its latest issue with the valued support of the @econhardship. Thanks to both.\n https://www.thenation.com/article/society/from-foreign-correspondent-to-uber-driver/",
+    "raw_text": {
+      "text": "From Foreign Correspondent to Uber Driver\n@thenation published my essay with a few additions in its latest issue with the valued support of the @econhardship. Thanks to both.\n https://t.co/S3QkhyiW7B",
+      "display_text_range": [
+        0,
+        199
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            42,
+            52
+          ],
+          "original": "thenation",
+          "id": "1947301"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            144,
+            157
+          ],
+          "original": "econhardship",
+          "id": "518593549"
+        },
+        {
+          "type": "url",
+          "indices": [
+            176,
+            199
+          ],
+          "original": "https://t.co/S3QkhyiW7B",
+          "replacement": "https://www.thenation.com/article/society/from-foreign-correspondent-to-uber-driver/",
+          "display": "thenation.com/article/societ…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "SchererSteve",
+      "url": "https://x.com/SchererSteve",
+      "id": "406904271",
+      "followers": 5500,
+      "following": 3231,
+      "likes": 2974,
+      "media_count": 167,
+      "name": "Steve Scherer",
+      "description": "Senior Reporter of Intellectual Property at MLex. Tweets in English & Italian. RTs not opinions.",
+      "raw_description": {
+        "text": "Senior Reporter of Intellectual Property at MLex. Tweets in English & Italian. RTs not opinions.",
+        "facets": []
+      },
+      "location": "Washington, DC, United States",
+      "banner_url": "https://pbs.twimg.com/profile_banners/406904271/1696339748",
+      "avatar_url": "https://pbs.twimg.com/profile_images/378800000571867711/698444b2b3f416aa09497c6e29bb3029_200x200.jpeg",
+      "joined": "Mon Nov 07 10:54:34 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 124,
+    "retweets": 536,
+    "likes": 2082,
+    "bookmarks": 977,
+    "quotes": 48,
+    "created_at": "Sat Mar 21 14:32:22 +0000 2026",
+    "created_timestamp": 1774103542,
+    "possibly_sensitive": false,
+    "views": 1066713,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.thenation.com/article/society/from-foreign-correspondent-to-uber-driver/",
+      "title": "From Foreign Correspondent to Uber Driver",
+      "description": "I once documented human displacement and desperation. Now, due to a crumbling media ecosystem, I am living it.",
+      "domain": "www.thenation.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2097441925036998656/U74kjyig?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2035781802737234267"
+}

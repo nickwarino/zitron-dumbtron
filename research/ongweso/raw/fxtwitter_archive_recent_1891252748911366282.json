@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/_John_Handel/status/1890923567585337507",
+    "id": "1890923567585337507",
+    "text": ". @adam_tooze wrote this in early November 2020. Unfortunately all too prescient",
+    "raw_text": {
+      "text": ". @adam_tooze wrote this in early November 2020. Unfortunately all too prescient https://t.co/Ed3MX3CrSY",
+      "display_text_range": [
+        0,
+        80
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            2,
+            13
+          ],
+          "original": "adam_tooze",
+          "id": "3311286493"
+        },
+        {
+          "type": "media",
+          "indices": [
+            81,
+            104
+          ],
+          "id": "1890923545103896576",
+          "display": "pic.x.com/Ed3MX3CrSY",
+          "original": "https://t.co/Ed3MX3CrSY",
+          "replacement": "https://x.com/_John_Handel/status/1890923567585337507/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "_John_Handel",
+      "url": "https://x.com/_John_Handel",
+      "id": "395718600",
+      "followers": 3818,
+      "following": 1816,
+      "likes": 119025,
+      "media_count": 2685,
+      "name": "John Handel",
+      "description": "Research Director, Center for Economy & Society @johnshopkins. Research Professor @SNFAgora. Economic & financial historian. Former @UVAMcintire. Loves pelicans",
+      "raw_description": {
+        "text": "Research Director, Center for Economy & Society @johnshopkins. Research Professor @SNFAgora. Economic & financial historian. Former @UVAMcintire. Loves pelicans",
+        "facets": []
+      },
+      "location": "Baltimore",
+      "banner_url": "https://pbs.twimg.com/profile_banners/395718600/1628104169",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1897651132714917889/1tJqwKXp_200x200.jpg",
+      "joined": "Sat Oct 22 04:00:47 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://www.john-handel.com/",
+        "display_url": "john-handel.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 69,
+    "likes": 553,
+    "bookmarks": 101,
+    "quotes": 0,
+    "created_at": "Sun Feb 16 00:38:04 +0000 2025",
+    "created_timestamp": 1739666284,
+    "possibly_sensitive": false,
+    "views": 43479,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1890923545103896576",
+          "url": "https://pbs.twimg.com/media/Gj3o8htXEAAtIHR.jpg?name=orig",
+          "width": 1302,
+          "height": 452
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1890923545103896576",
+          "url": "https://pbs.twimg.com/media/Gj3o8htXEAAtIHR.jpg?name=orig",
+          "width": 1302,
+          "height": 452
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1891252748911366282"
+}

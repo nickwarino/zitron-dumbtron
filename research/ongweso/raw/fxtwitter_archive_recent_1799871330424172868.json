@@ -1,0 +1,80 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/DelJohnsonVC/status/1799769470942208333",
+    "id": "1799769470942208333",
+    "text": "And somehow people still think this about profit maximization.\n\nThe profits have not been profiting. These people want power. @gilduran76",
+    "raw_text": {
+      "text": "And somehow people still think this about profit maximization.\n\nThe profits have not been profiting. These people want power. @gilduran76",
+      "display_text_range": [
+        0,
+        137
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            126,
+            137
+          ],
+          "original": "gilduran76",
+          "id": "227430010"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "DelJohnsonVC",
+      "url": "https://x.com/DelJohnsonVC",
+      "id": "815847044",
+      "followers": 22050,
+      "following": 4475,
+      "likes": 23650,
+      "media_count": 722,
+      "name": "Del Johnson",
+      "description": "\"The Most contrarian thinker in VC\" & Father of Modern Venture Capital. VC, Angel, LP. prev: @Google @Oracle @ucberkeley @Columbialaw",
+      "raw_description": {
+        "text": "\"The Most contrarian thinker in VC\" & Father of Modern Venture Capital. VC, Angel, LP. prev: @Google @Oracle @ucberkeley @Columbialaw",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/815847044/1657438550",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1546063073269669888/d2OTyz4P_200x200.jpg",
+      "joined": "Mon Sep 10 19:09:36 +0000 2012",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 8,
+    "likes": 22,
+    "bookmarks": 5,
+    "quotes": 2,
+    "created_at": "Sun Jun 09 11:44:14 +0000 2024",
+    "created_timestamp": 1717933454,
+    "views": 8052,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1799871330424172868"
+}

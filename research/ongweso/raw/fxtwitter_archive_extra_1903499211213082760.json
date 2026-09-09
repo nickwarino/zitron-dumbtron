@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/WireRacing/status/1903215759418929216",
+    "id": "1903215759418929216",
+    "text": "Stancil’s had two actually good takes in the past week, these truly are the last days",
+    "raw_text": {
+      "text": "Stancil’s had two actually good takes in the past week, these truly are the last days https://t.co/tRLKBUAsXO",
+      "display_text_range": [
+        0,
+        85
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            86,
+            109
+          ],
+          "id": "1903215607778250752",
+          "display": "pic.x.com/tRLKBUAsXO",
+          "original": "https://t.co/tRLKBUAsXO",
+          "replacement": "https://x.com/WireRacing/status/1903215759418929216/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "WireRacing",
+      "url": "https://x.com/WireRacing",
+      "id": "1318589899365359616",
+      "followers": 4719,
+      "following": 1711,
+      "likes": 101799,
+      "media_count": 8144,
+      "name": "Nougat Hand Bank",
+      "description": "Data-driven pragmatist.",
+      "raw_description": {
+        "text": "Data-driven pragmatist.",
+        "facets": []
+      },
+      "location": "The Great Dismal Swamp",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1318589899365359616/1747886697",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1889511921134473216/8Au3jJis_200x200.jpg",
+      "joined": "Tue Oct 20 16:28:52 +0000 2020",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 37,
+    "retweets": 205,
+    "likes": 2760,
+    "bookmarks": 165,
+    "quotes": 23,
+    "created_at": "Fri Mar 21 22:42:51 +0000 2025",
+    "created_timestamp": 1742596971,
+    "possibly_sensitive": false,
+    "views": 71887,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1903215607778250752",
+          "url": "https://pbs.twimg.com/media/GmmUgviaEAAxkGr.jpg?name=orig",
+          "width": 1179,
+          "height": 555
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1903215607778250752",
+          "url": "https://pbs.twimg.com/media/GmmUgviaEAAxkGr.jpg?name=orig",
+          "width": 1179,
+          "height": 555
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1903499211213082760"
+}

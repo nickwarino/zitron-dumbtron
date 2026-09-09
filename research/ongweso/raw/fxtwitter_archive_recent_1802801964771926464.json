@@ -1,0 +1,148 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/evanhill/status/1802798442235703396",
+    "id": "1802798442235703396",
+    "text": "Israel's war in Gaza is wiping out entire Palestinian families at a rate never seen before: An Associated Press investigation identified at least 60 Palestinian families where at least 25 people were killed — sometimes four generations from the same bloodline — in bombings between October and December. \n\nhttps://apnews.com/article/gaza-palestinians-families-israel-war-deaths-a9f8bcfe402c17f1f78903eae67b7a7d?utm_source=copy&utm_medium=share",
+    "raw_text": {
+      "text": "Israel's war in Gaza is wiping out entire Palestinian families at a rate never seen before: An Associated Press investigation identified at least 60 Palestinian families where at least 25 people were killed — sometimes four generations from the same bloodline — in bombings between October and December. \n\nhttps://t.co/IZk8pFIvC6",
+      "display_text_range": [
+        0,
+        329
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            274,
+            297
+          ],
+          "id": "1802798435759722496",
+          "display": "pic.x.com/5zomdxwMAE",
+          "original": "https://t.co/5zomdxwMAE",
+          "replacement": "https://x.com/evanhill/status/1802798442235703396/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            274,
+            297
+          ],
+          "id": "1802798435763929088",
+          "display": "pic.x.com/5zomdxwMAE",
+          "original": "https://t.co/5zomdxwMAE",
+          "replacement": "https://x.com/evanhill/status/1802798442235703396/photo/1"
+        },
+        {
+          "type": "url",
+          "indices": [
+            306,
+            329
+          ],
+          "original": "https://t.co/IZk8pFIvC6",
+          "replacement": "https://apnews.com/article/gaza-palestinians-families-israel-war-deaths-a9f8bcfe402c17f1f78903eae67b7a7d?utm_source=copy&utm_medium=share",
+          "display": "apnews.com/article/gaza-p…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "evanhill",
+      "url": "https://x.com/evanhill",
+      "id": "21675256",
+      "followers": 127477,
+      "following": 1245,
+      "likes": 12609,
+      "media_count": 1304,
+      "name": "Evan Hill",
+      "description": "Open source and visual forensic investigations @washingtonpost.",
+      "raw_description": {
+        "text": "Open source and visual forensic investigations @washingtonpost.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/21675256/1702011475",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1732987847932575744/7bvnQnLL_200x200.jpg",
+      "joined": "Mon Feb 23 18:08:56 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://letterboxd.com/Evan_C_Hill/",
+        "display_url": "letterboxd.com/Evan_C_Hill/"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 130,
+    "retweets": 745,
+    "likes": 1279,
+    "bookmarks": 188,
+    "quotes": 64,
+    "created_at": "Mon Jun 17 20:20:17 +0000 2024",
+    "created_timestamp": 1718655617,
+    "possibly_sensitive": false,
+    "views": 420164,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1802798435759722496",
+          "url": "https://pbs.twimg.com/media/GQTToC0WkAAJwWi.png?name=orig",
+          "width": 1494,
+          "height": 550
+        },
+        {
+          "type": "photo",
+          "id": "1802798435763929088",
+          "url": "https://pbs.twimg.com/media/GQTToC1WwAAY2dB.jpg?name=orig",
+          "width": 1478,
+          "height": 1062
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1802798435759722496",
+          "url": "https://pbs.twimg.com/media/GQTToC0WkAAJwWi.png?name=orig",
+          "width": 1494,
+          "height": 550
+        },
+        {
+          "type": "photo",
+          "id": "1802798435763929088",
+          "url": "https://pbs.twimg.com/media/GQTToC1WwAAY2dB.jpg?name=orig",
+          "width": 1478,
+          "height": 1062
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1802798442235703396/GQTToC0WkAAJwWi/GQTToC1WwAAY2dB",
+          "webp": "https://mosaic.fxtwitter.com/webp/1802798442235703396/GQTToC0WkAAJwWi/GQTToC1WwAAY2dB"
+        }
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1802801964771926464"
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/VorosTwins/status/1925018026820452815",
+    "id": "1925018026820452815",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/rXpht7Xwkd",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1925018003751763970",
+          "display": "pic.x.com/rXpht7Xwkd",
+          "original": "https://t.co/rXpht7Xwkd",
+          "replacement": "https://x.com/VorosTwins/status/1925018026820452815/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "VorosTwins",
+      "url": "https://x.com/VorosTwins",
+      "id": "36201559",
+      "followers": 384663,
+      "following": 643,
+      "likes": 93529,
+      "media_count": 5165,
+      "name": "DA VINKI",
+      "description": "Da followy for daily da jokeys! da Vinki!",
+      "raw_description": {
+        "text": "Da followy for daily da jokeys! da Vinki!",
+        "facets": []
+      },
+      "location": "Vancouver Canada",
+      "banner_url": "https://pbs.twimg.com/profile_banners/36201559/1771274101",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1484161306512920576/PE8QqPge_200x200.jpg",
+      "joined": "Tue Apr 28 22:28:36 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://www.cameo.com/vorostwins",
+        "display_url": "cameo.com/vorostwins"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 645,
+    "retweets": 20442,
+    "likes": 168559,
+    "bookmarks": 3485,
+    "quotes": 787,
+    "created_at": "Wed May 21 02:37:17 +0000 2025",
+    "created_timestamp": 1747795037,
+    "possibly_sensitive": false,
+    "views": 11435665,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1925018003751763970",
+          "url": "https://pbs.twimg.com/media/GrcJrNvbAAI-bPK.jpg?name=orig",
+          "width": 1280,
+          "height": 1144
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1925018003751763970",
+          "url": "https://pbs.twimg.com/media/GrcJrNvbAAI-bPK.jpg?name=orig",
+          "width": 1280,
+          "height": 1144
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1925242289724461113"
+}

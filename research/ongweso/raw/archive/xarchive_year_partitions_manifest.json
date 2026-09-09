@@ -1,0 +1,151 @@
+{
+  "username": "bigblackjacobin",
+  "endpoint": "https://xarchive.net/api/archive",
+  "query": {
+    "unique": true,
+    "limit": 200,
+    "resumption_parameter": "resumptionKey",
+    "resumption_encoding": "URL-encoded by urllib.parse.urlencode"
+  },
+  "scope": "Separate calendar-year XArchive index partitions for 2021, 2022, and 2023",
+  "body_policy": "Index metadata only; no tweet-body hydration",
+  "years": {
+    "2021": {
+      "timestamp_from": "2021-01-01",
+      "timestamp_to": "2021-12-31",
+      "next_page": 14,
+      "resumption_key": "v2:{\"twitter\":\"eJwFwVsKgCAQBdCt9BsE3pnRapajEmEvISfavufkek_2F7PtHV0qe7piPo-YayqPaxbta44kBBBk1oVU4En9wGACscILeO1ONxSX\",\"x\":null}",
+      "status": "stopped_error",
+      "pages": [
+        {
+          "page": 1,
+          "file": "ongweso/raw/archive/2021_page1.json",
+          "rows": 200,
+          "first_timestamp": "20210101000651",
+          "last_timestamp": "20211230193715",
+          "resumption_key_present": true
+        },
+        {
+          "page": 2,
+          "file": "ongweso/raw/archive/2021_page2.json",
+          "rows": 200,
+          "first_timestamp": "20210101090003",
+          "last_timestamp": "20210106120153",
+          "resumption_key_present": true
+        },
+        {
+          "page": 3,
+          "file": "ongweso/raw/archive/2021_page3.json",
+          "rows": 200,
+          "first_timestamp": "20210104213149",
+          "last_timestamp": "20210106150848",
+          "resumption_key_present": true
+        },
+        {
+          "page": 4,
+          "file": "ongweso/raw/archive/2021_page4.json",
+          "rows": 200,
+          "first_timestamp": "20210106151602",
+          "last_timestamp": "20210108213921",
+          "resumption_key_present": true
+        },
+        {
+          "page": 5,
+          "file": "ongweso/raw/archive/2021_page5.json",
+          "rows": 200,
+          "first_timestamp": "20210108003319",
+          "last_timestamp": "20210109181539",
+          "resumption_key_present": true
+        },
+        {
+          "page": 6,
+          "file": "ongweso/raw/archive/2021_page6.json",
+          "rows": 200,
+          "first_timestamp": "20210109185854",
+          "last_timestamp": "20210112034708",
+          "resumption_key_present": true
+        },
+        {
+          "page": 7,
+          "file": "ongweso/raw/archive/2021_page7.json",
+          "rows": 200,
+          "first_timestamp": "20210112021630",
+          "last_timestamp": "20210117131132",
+          "resumption_key_present": true
+        },
+        {
+          "page": 8,
+          "file": "ongweso/raw/archive/2021_page8.json",
+          "rows": 200,
+          "first_timestamp": "20210114153659",
+          "last_timestamp": "20210116154350",
+          "resumption_key_present": true
+        },
+        {
+          "page": 9,
+          "file": "ongweso/raw/archive/2021_page9.json",
+          "rows": 200,
+          "first_timestamp": "20210116154935",
+          "last_timestamp": "20210615022212",
+          "resumption_key_present": true
+        },
+        {
+          "page": 10,
+          "file": "ongweso/raw/archive/2021_page10.json",
+          "rows": 200,
+          "first_timestamp": "20210118234920",
+          "last_timestamp": "20210121004242",
+          "resumption_key_present": true
+        },
+        {
+          "page": 11,
+          "file": "ongweso/raw/archive/2021_page11.json",
+          "rows": 200,
+          "first_timestamp": "20210121005552",
+          "last_timestamp": "20210123010816",
+          "resumption_key_present": true
+        },
+        {
+          "page": 12,
+          "file": "ongweso/raw/archive/2021_page12.json",
+          "rows": 200,
+          "first_timestamp": "20210123011034",
+          "last_timestamp": "20210208042749",
+          "resumption_key_present": true
+        },
+        {
+          "page": 13,
+          "file": "ongweso/raw/archive/2021_page13.json",
+          "rows": 200,
+          "first_timestamp": "20210126023427",
+          "last_timestamp": "20210404012112",
+          "resumption_key_present": true
+        }
+      ],
+      "rows": 2600,
+      "last_url": "https://xarchive.net/api/archive?username=bigblackjacobin&timestampFrom=2021-01-01&timestampTo=2021-12-31&unique=true&limit=200&resumptionKey=v2%3A%7B%22twitter%22%3A%22eJwFwUkKgDAMAMCveBWEZjE2PqcpInUr2Ijf70yu9-R_cd_eMVjZ7Ur5PFKuVp7QPPnXArKwRiUVXgUh6gwDASEgLYBMIB1P_xSe%22%2C%22x%22%3Anull%7D",
+      "last_error": "<HTTPError 503: 'Service Unavailable'>",
+      "failed_url": "https://xarchive.net/api/archive?username=bigblackjacobin&timestampFrom=2021-01-01&timestampTo=2021-12-31&unique=true&limit=200&resumptionKey=v2%3A%7B%22twitter%22%3A%22eJwFwVsKgCAQBdCt9BsE3pnRapajEmEvISfavufkek_2F7PtHV0qe7piPo-YayqPaxbta44kBBBk1oVU4En9wGACscILeO1ONxSX%22%2C%22x%22%3Anull%7D"
+    },
+    "2022": {
+      "timestamp_from": "2022-01-01",
+      "timestamp_to": "2022-12-31",
+      "next_page": 1,
+      "resumption_key": null,
+      "status": "stopped_error",
+      "pages": [],
+      "last_error": "<HTTPError 503: 'Service Unavailable'>",
+      "failed_url": "https://xarchive.net/api/archive?username=bigblackjacobin&timestampFrom=2022-01-01&timestampTo=2022-12-31&unique=true&limit=200"
+    },
+    "2023": {
+      "timestamp_from": "2023-01-01",
+      "timestamp_to": "2023-12-31",
+      "next_page": 1,
+      "resumption_key": null,
+      "status": "stopped_error",
+      "pages": [],
+      "last_error": "<HTTPError 503: 'Service Unavailable'>",
+      "failed_url": "https://xarchive.net/api/archive?username=bigblackjacobin&timestampFrom=2023-01-01&timestampTo=2023-12-31&unique=true&limit=200"
+    }
+  }
+}

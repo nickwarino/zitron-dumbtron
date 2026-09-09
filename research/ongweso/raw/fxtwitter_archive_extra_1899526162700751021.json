@@ -1,0 +1,160 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Sturgeons_Law/status/1899295331223048296",
+    "id": "1899295331223048296",
+    "text": "Justin Trudeau in his dreams at night",
+    "raw_text": {
+      "text": "Justin Trudeau in his dreams at night",
+      "display_text_range": [
+        0,
+        37
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "Sturgeons_Law",
+      "url": "https://x.com/Sturgeons_Law",
+      "id": "2978298451",
+      "followers": 41145,
+      "following": 1775,
+      "likes": 242797,
+      "media_count": 8541,
+      "name": "Sturgeon's Law",
+      "description": "🤢",
+      "raw_description": {
+        "text": "🤢",
+        "facets": []
+      },
+      "location": "Lemuria",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2978298451/1699233345",
+      "avatar_url": "https://pbs.twimg.com/profile_images/993712049719984128/ob5qPxfz_200x200.jpg",
+      "joined": "Tue Jan 13 02:50:40 +0000 2015",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 22,
+    "retweets": 1698,
+    "likes": 40104,
+    "bookmarks": 1159,
+    "quotes": 25,
+    "created_at": "Tue Mar 11 03:04:28 +0000 2025",
+    "created_timestamp": 1741662268,
+    "views": 932466,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/xe0_xeo/status/1899267191822057703",
+      "id": "1899267191822057703",
+      "text": "Yoshitaka Amano",
+      "raw_text": {
+        "text": "Yoshitaka Amano https://t.co/6T2MGI68HQ",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              16,
+              39
+            ],
+            "id": "1899267178568060928",
+            "display": "pic.x.com/6T2MGI68HQ",
+            "original": "https://t.co/6T2MGI68HQ",
+            "replacement": "https://x.com/xe0_xeo/status/1899267191822057703/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "xe0_xeo",
+        "url": "https://x.com/xe0_xeo",
+        "id": "1370968333583982592",
+        "followers": 267410,
+        "following": 454,
+        "likes": 15715,
+        "media_count": 6492,
+        "name": "Xeo ¯³",
+        "description": "malboro SW06 // priv @xch1e",
+        "raw_description": {
+          "text": "malboro SW06 // priv @xch1e",
+          "facets": []
+        },
+        "location": "😸",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1370968333583982592/1784557023",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2079208656919502848/JAmzuSSY_200x200.jpg",
+        "joined": "Sun Mar 14 05:21:42 +0000 2021",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 6,
+      "retweets": 929,
+      "likes": 8694,
+      "bookmarks": 1099,
+      "quotes": 37,
+      "created_at": "Tue Mar 11 01:12:39 +0000 2025",
+      "created_timestamp": 1741655559,
+      "possibly_sensitive": false,
+      "views": 1066750,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "tl",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1899267178568060928",
+            "url": "https://pbs.twimg.com/media/GluNb6gbkAA7bef.jpg?name=orig",
+            "width": 1432,
+            "height": 2048
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1899267178568060928",
+            "url": "https://pbs.twimg.com/media/GluNb6gbkAA7bef.jpg?name=orig",
+            "width": 1432,
+            "height": 2048
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1899526162700751021"
+}

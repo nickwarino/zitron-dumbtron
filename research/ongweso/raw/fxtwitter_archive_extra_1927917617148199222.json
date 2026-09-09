@@ -1,0 +1,105 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/moresycamore/status/1927824478714683762",
+    "id": "1927824478714683762",
+    "text": "AI didn't come from nowhere—there are thousands of underpaid workers keeping it going, and they're organizing. Thank you so much to the workers for trusting me with your stories! @thenation  https://www.thenation.com/article/society/google-ai-workers-union/",
+    "raw_text": {
+      "text": "AI didn't come from nowhere—there are thousands of underpaid workers keeping it going, and they're organizing. Thank you so much to the workers for trusting me with your stories! @thenation  https://t.co/It5vnciuN6",
+      "display_text_range": [
+        0,
+        214
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            179,
+            189
+          ],
+          "original": "thenation",
+          "id": "1947301"
+        },
+        {
+          "type": "url",
+          "indices": [
+            191,
+            214
+          ],
+          "original": "https://t.co/It5vnciuN6",
+          "replacement": "https://www.thenation.com/article/society/google-ai-workers-union/",
+          "display": "thenation.com/article/societ…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "moresycamore",
+      "url": "https://x.com/moresycamore",
+      "id": "1583828523076165636",
+      "followers": 149,
+      "following": 179,
+      "likes": 1346,
+      "media_count": 7,
+      "name": "emmet fraizer",
+      "description": "thunderstorm enthusiast and library patron. currently @haymarketbooks, formerly @parisreview, @inthesetimes, @thenation. they/them",
+      "raw_description": {
+        "text": "thunderstorm enthusiast and library patron. currently @haymarketbooks, formerly @parisreview, @inthesetimes, @thenation. they/them",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1583828523076165636/1683856925",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1656842143070138369/N9baTbvk_200x200.jpg",
+      "joined": "Sat Oct 22 14:32:15 +0000 2022",
+      "protected": false,
+      "website": {
+        "url": "http://emmetfraizer.weebly.com",
+        "display_url": "emmetfraizer.weebly.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 39,
+    "likes": 99,
+    "bookmarks": 33,
+    "quotes": 5,
+    "created_at": "Wed May 28 20:29:07 +0000 2025",
+    "created_timestamp": 1748464147,
+    "possibly_sensitive": false,
+    "views": 13470,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.thenation.com/article/society/google-ai-workers-union/",
+      "title": "The Human Workforce Behind AI Wants a Union",
+      "description": "Contractors who work on Google’s AI products are trying to organize, but new obstacles keep appearing in their path.",
+      "domain": "www.thenation.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095670884543442945/DS0249C9?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1927917617148199222"
+}

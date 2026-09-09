@@ -1,0 +1,127 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1876399246985003196",
+    "id": "1876399246985003196",
+    "text": "LET HIM COOK",
+    "raw_text": {
+      "text": "LET HIM COOK",
+      "display_text_range": [
+        0,
+        12
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 11,
+    "likes": 96,
+    "bookmarks": 3,
+    "quotes": 0,
+    "created_at": "Mon Jan 06 22:43:36 +0000 2025",
+    "created_timestamp": 1736203416,
+    "views": 6309,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/tnyfrontrow/status/1876384605785489693",
+      "id": "1876384605785489693",
+      "text": "The current obsession with the Roman Empire and the Homeric age is fantasy about enslaving the conquered and taking women as plunder. The rest is costumes.",
+      "raw_text": {
+        "text": "The current obsession with the Roman Empire and the Homeric age is fantasy about enslaving the conquered and taking women as plunder. The rest is costumes.",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "tnyfrontrow",
+        "url": "https://x.com/tnyfrontrow",
+        "id": "23483324",
+        "followers": 73050,
+        "following": 3394,
+        "likes": 10198,
+        "media_count": 2086,
+        "name": "Richard Brody",
+        "description": "I am the movies editor for Goings On About Town and the author of “Everything Is Cinema: The Working Life of Jean-Luc Godard.”",
+        "raw_description": {
+          "text": "I am the movies editor for Goings On About Town and the author of “Everything Is Cinema: The Working Life of Jean-Luc Godard.”",
+          "facets": []
+        },
+        "location": "New York, New York",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/422447203/Brody_Jacket_photo_200x200.jpg",
+        "joined": "Mon Mar 09 19:13:31 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "http://www.newyorker.com/contributors/richard-brody",
+          "display_url": "newyorker.com/contributors/r…"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 20,
+      "retweets": 40,
+      "likes": 551,
+      "bookmarks": 60,
+      "quotes": 23,
+      "created_at": "Mon Jan 06 21:45:26 +0000 2025",
+      "created_timestamp": 1736199926,
+      "views": 53256,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for Android",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1876399246985003196"
+}

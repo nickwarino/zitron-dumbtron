@@ -1,0 +1,161 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1883238192146731158",
+    "id": "1883238192146731158",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/zPPUPi9dIe",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1883238188812054528",
+          "display": "pic.x.com/zPPUPi9dIe",
+          "original": "https://t.co/zPPUPi9dIe",
+          "replacement": "https://x.com/bigblackjacobin/status/1883238192146731158/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 84,
+    "bookmarks": 2,
+    "quotes": 0,
+    "created_at": "Sat Jan 25 19:39:08 +0000 2025",
+    "created_timestamp": 1737833948,
+    "possibly_sensitive": false,
+    "views": 5358,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1883238188812054528",
+          "url": "https://pbs.twimg.com/media/GiKbJ6eXsAA7o4U.jpg?name=orig",
+          "width": 941,
+          "height": 993
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1883238188812054528",
+          "url": "https://pbs.twimg.com/media/GiKbJ6eXsAA7o4U.jpg?name=orig",
+          "width": 941,
+          "height": 993
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/bocxtop/status/1883198029605613976",
+      "id": "1883198029605613976",
+      "text": "silicon valley being exposed as greedy frauds by a chinese company whose main thing isn’t even AI…i used to pray for times like this",
+      "raw_text": {
+        "text": "silicon valley being exposed as greedy frauds by a chinese company whose main thing isn’t even AI…i used to pray for times like this",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "bocxtop",
+        "url": "https://x.com/bocxtop",
+        "id": "2845917028",
+        "followers": 250367,
+        "following": 1377,
+        "likes": 118213,
+        "media_count": 1810,
+        "name": "prance",
+        "description": "crisis actor",
+        "raw_description": {
+          "text": "crisis actor",
+          "facets": []
+        },
+        "location": "he/him (nyc/la)",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2845917028/1591142351",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1984634208396918784/BZTDNNPg_200x200.jpg",
+        "joined": "Sun Oct 26 22:14:49 +0000 2014",
+        "protected": false,
+        "website": {
+          "url": "https://www.instagram.com/bocxtop",
+          "display_url": "instagram.com/bocxtop"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 202,
+      "retweets": 12729,
+      "likes": 149839,
+      "bookmarks": 8118,
+      "quotes": 268,
+      "created_at": "Sat Jan 25 16:59:33 +0000 2025",
+      "created_timestamp": 1737824373,
+      "views": 3644297,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1883238192146731158"
+}

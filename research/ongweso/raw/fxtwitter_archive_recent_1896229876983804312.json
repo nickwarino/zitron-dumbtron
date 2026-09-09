@@ -1,0 +1,143 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1896229876983804312",
+    "id": "1896229876983804312",
+    "text": "Everyone telling me to stop after 4,5,6 needs to understand I genuinely believe 3 is one of the best Star Wars movies if not the best. Your Jedi tricks do not work here.",
+    "raw_text": {
+      "text": "Everyone telling me to stop after 4,5,6 needs to understand I genuinely believe 3 is one of the best Star Wars movies if not the best. Your Jedi tricks do not work here.",
+      "display_text_range": [
+        0,
+        169
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 2,
+    "likes": 64,
+    "bookmarks": 1,
+    "quotes": 1,
+    "created_at": "Sun Mar 02 16:03:27 +0000 2025",
+    "created_timestamp": 1740931407,
+    "views": 9167,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/YorubaCowboy/status/1896226484685345084",
+      "id": "1896226484685345084",
+      "text": "@PhxInsurgent @bigblackjacobin 3 is better than the entire OT",
+      "raw_text": {
+        "text": "@PhxInsurgent @bigblackjacobin 3 is better than the entire OT",
+        "display_text_range": [
+          31,
+          61
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              13
+            ],
+            "original": "PhxInsurgent",
+            "id": "333842957"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              14,
+              30
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "YorubaCowboy",
+        "url": "https://x.com/YorubaCowboy",
+        "id": "4740582314",
+        "followers": 697,
+        "following": 642,
+        "likes": 709847,
+        "media_count": 1325,
+        "name": "zzszzzszz",
+        "description": "The people that built their heaven on your back claim yours is in the sky",
+        "raw_description": {
+          "text": "The people that built their heaven on your back claim yours is in the sky",
+          "facets": []
+        },
+        "location": "loading",
+        "banner_url": "https://pbs.twimg.com/profile_banners/4740582314/1759191137",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1881215336441413633/IiaI68Jh_200x200.jpg",
+        "joined": "Sun Jan 10 23:58:08 +0000 2016",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 1,
+      "retweets": 0,
+      "likes": 1,
+      "bookmarks": 0,
+      "quotes": 1,
+      "created_at": "Sun Mar 02 15:49:58 +0000 2025",
+      "created_timestamp": 1740930598,
+      "views": 9206,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "PhxInsurgent",
+      "replying_to_status": "1896058786315641166",
+      "source": "Twitter for Android",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1896229876983804312"
+}

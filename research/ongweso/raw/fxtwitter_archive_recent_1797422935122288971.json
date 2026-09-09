@@ -1,0 +1,143 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/michaelwwaters/status/1797418145105490271",
+    "id": "1797418145105490271",
+    "text": "I was so honored to edit the @sundaylongread this week, a newsletter I’ve read religiously for years\n\nsee my thoughts on journalism as archival practice, and then read pieces by fave writers like @aznfusion, @bigblackjacobin, @tessmslittle, and more\n\nhttps://mailchi.mp/sundaylongread/june-2",
+    "raw_text": {
+      "text": "I was so honored to edit the @sundaylongread this week, a newsletter I’ve read religiously for years\n\nsee my thoughts on journalism as archival practice, and then read pieces by fave writers like @aznfusion, @bigblackjacobin, @tessmslittle, and more\n\nhttps://t.co/5HXedxPek1 https://t.co/uxILqvuAKY",
+      "display_text_range": [
+        0,
+        274
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            29,
+            44
+          ],
+          "original": "sundaylongread",
+          "id": "2944922649"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            196,
+            206
+          ],
+          "original": "aznfusion",
+          "id": "1449296004"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            208,
+            224
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "url",
+          "indices": [
+            251,
+            274
+          ],
+          "original": "https://t.co/5HXedxPek1",
+          "replacement": "https://mailchi.mp/sundaylongread/june-2",
+          "display": "mailchi.mp/sundaylongread…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            275,
+            298
+          ],
+          "id": "1797416757268758528",
+          "display": "pic.x.com/uxILqvuAKY",
+          "original": "https://t.co/uxILqvuAKY",
+          "replacement": "https://x.com/michaelwwaters/status/1797418145105490271/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "michaelwwaters",
+      "url": "https://x.com/michaelwwaters",
+      "id": "359562913",
+      "followers": 6121,
+      "following": 2402,
+      "likes": 8804,
+      "media_count": 607,
+      "name": "Michael Waters",
+      "description": "historian // copywriter by day // author of THE OTHER OLYMPIANS (out now from @fsgbooks!)",
+      "raw_description": {
+        "text": "historian // copywriter by day // author of THE OTHER OLYMPIANS (out now from @fsgbooks!)",
+        "facets": []
+      },
+      "location": "Brooklyn",
+      "banner_url": "https://pbs.twimg.com/profile_banners/359562913/1708360090",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1680962887282483202/W4x8zmW2_200x200.jpg",
+      "joined": "Sun Aug 21 20:10:03 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://www.michaelwaters.com/",
+        "display_url": "michaelwaters.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 3,
+    "likes": 35,
+    "bookmarks": 4,
+    "quotes": 0,
+    "created_at": "Mon Jun 03 00:00:54 +0000 2024",
+    "created_timestamp": 1717372854,
+    "possibly_sensitive": false,
+    "views": 5839,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1797416757268758528",
+          "url": "https://pbs.twimg.com/media/GPG1BIJWwAAtoeR.jpg?name=orig",
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1797416757268758528",
+          "url": "https://pbs.twimg.com/media/GPG1BIJWwAAtoeR.jpg?name=orig",
+          "width": 1200,
+          "height": 675
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1797422935122288971"
+}

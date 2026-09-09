@@ -1,0 +1,164 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Birdyword/status/1908897019919290457",
+    "id": "1908897019919290457",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/48OmJ9kZ6p",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1908897015058010112",
+          "display": "pic.x.com/48OmJ9kZ6p",
+          "original": "https://t.co/48OmJ9kZ6p",
+          "replacement": "https://x.com/Birdyword/status/1908897019919290457/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Birdyword",
+      "url": "https://x.com/Birdyword",
+      "id": "138141969",
+      "followers": 109778,
+      "following": 2326,
+      "likes": 26879,
+      "media_count": 3661,
+      "name": "Mike Bird",
+      "description": "Wall Street editor @TheEconomist. Money Talks podcast co-host. Into markets, history and economics. Author of THE LAND TRAP.",
+      "raw_description": {
+        "text": "Wall Street editor @TheEconomist. Money Talks podcast co-host. Into markets, history and economics. Author of THE LAND TRAP.",
+        "facets": []
+      },
+      "location": "New York, USA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/138141969/1461495906",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2036177118510383104/J9hINK13_200x200.jpg",
+      "joined": "Wed Apr 28 18:53:58 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://mikebird.co/",
+        "display_url": "mikebird.co"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 16,
+    "retweets": 292,
+    "likes": 6648,
+    "bookmarks": 150,
+    "quotes": 5,
+    "created_at": "Sun Apr 06 14:58:09 +0000 2025",
+    "created_timestamp": 1743951489,
+    "possibly_sensitive": false,
+    "views": 177386,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1908897015058010112",
+          "url": "https://pbs.twimg.com/media/Gn3DuK9WEAAyWZ9.jpg?name=orig",
+          "width": 2048,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1908897015058010112",
+          "url": "https://pbs.twimg.com/media/Gn3DuK9WEAAyWZ9.jpg?name=orig",
+          "width": 2048,
+          "height": 2048
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/DeItaone/status/1908893792863731913",
+      "id": "1908893792863731913",
+      "text": "U.S. COMMERCE CHIEF LUTNICK SAYS HAD TO INCLUDE PENGUIN ISLAND IN TARIFFS IN CASE SOME COUNTRY TRIES TO USE IT AS LOOPHOLE - CBS NEWS",
+      "raw_text": {
+        "text": "U.S. COMMERCE CHIEF LUTNICK SAYS HAD TO INCLUDE PENGUIN ISLAND IN TARIFFS IN CASE SOME COUNTRY TRIES TO USE IT AS LOOPHOLE - CBS NEWS",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "DeItaone",
+        "url": "https://x.com/DeItaone",
+        "id": "2704294333",
+        "followers": 1922886,
+        "following": 40,
+        "likes": 8361,
+        "media_count": 6052,
+        "name": "*Walter Bloomberg",
+        "description": "",
+        "raw_description": {
+          "text": "",
+          "facets": []
+        },
+        "location": "Geneva, Switzerland",
+        "banner_url": "https://pbs.twimg.com/profile_banners/2704294333/1771002964",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2088360110095478784/El9anzXH_200x200.jpg",
+        "joined": "Sun Aug 03 14:34:52 +0000 2014",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 350,
+      "retweets": 390,
+      "likes": 4098,
+      "bookmarks": 221,
+      "quotes": 418,
+      "created_at": "Sun Apr 06 14:45:20 +0000 2025",
+      "created_timestamp": 1743950720,
+      "views": 2001586,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1908999651467887036"
+}

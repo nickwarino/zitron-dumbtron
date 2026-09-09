@@ -1,0 +1,134 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1882204397624865147",
+    "id": "1882204397624865147",
+    "text": "not sleeping with them!",
+    "raw_text": {
+      "text": "not sleeping with them!",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 21,
+    "retweets": 13,
+    "likes": 4917,
+    "bookmarks": 41,
+    "quotes": 6,
+    "created_at": "Wed Jan 22 23:11:12 +0000 2025",
+    "created_timestamp": 1737587472,
+    "views": 359680,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1882203212373270916",
+    "quote": {
+      "url": "https://x.com/TSBurkhardt/status/1882203709050081684",
+      "id": "1882203709050081684",
+      "text": "@bigblackjacobin sex addiction, disgusting. you need to get him hooked on existential despair and glowing screens to soothe this malaise.",
+      "raw_text": {
+        "text": "@bigblackjacobin sex addiction, disgusting. you need to get him hooked on existential despair and glowing screens to soothe this malaise.",
+        "display_text_range": [
+          17,
+          137
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              16
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "TSBurkhardt",
+        "url": "https://x.com/TSBurkhardt",
+        "id": "521689086",
+        "followers": 2216,
+        "following": 1579,
+        "likes": 149172,
+        "media_count": 5576,
+        "name": "🔥Temporary Solutions💉",
+        "description": "Director of Harm Diffusion",
+        "raw_description": {
+          "text": "Director of Harm Diffusion",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/521689086/1353537200",
+        "avatar_url": "https://pbs.twimg.com/profile_images/697173471806115840/pJuPdDqP_200x200.png",
+        "joined": "Sun Mar 11 21:18:17 +0000 2012",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 0,
+      "retweets": 9,
+      "likes": 120,
+      "bookmarks": 14,
+      "quotes": 2,
+      "created_at": "Wed Jan 22 23:08:28 +0000 2025",
+      "created_timestamp": 1737587308,
+      "views": 370864,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "bigblackjacobin",
+      "replying_to_status": "1882203212373270916",
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1882204397624865147"
+}

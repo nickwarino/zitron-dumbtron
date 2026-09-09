@@ -1,0 +1,109 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2020289786326442418",
+    "id": "2020289786326442418",
+    "text": "@brunellaism",
+    "raw_text": {
+      "text": "@brunellaism https://t.co/XERP6n6tjB",
+      "display_text_range": [
+        12,
+        12
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            12
+          ],
+          "original": "brunellaism",
+          "id": "1321385785"
+        },
+        {
+          "type": "media",
+          "indices": [
+            13,
+            36
+          ],
+          "id": "2020289781385609216",
+          "display": "pic.x.com/XERP6n6tjB",
+          "original": "https://t.co/XERP6n6tjB",
+          "replacement": "https://x.com/bigblackjacobin/status/2020289786326442418/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 2,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Sun Feb 08 00:13:14 +0000 2026",
+    "created_timestamp": 1770509594,
+    "possibly_sensitive": false,
+    "views": 429,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": "brunellaism",
+    "replying_to_status": "2020286294358724653",
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2020289781385609216",
+          "url": "https://pbs.twimg.com/media/HAmC2irXQAAW8Q2.jpg?name=orig",
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2020289781385609216",
+          "url": "https://pbs.twimg.com/media/HAmC2irXQAAW8Q2.jpg?name=orig",
+          "width": 1200,
+          "height": 675
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2020289786326442418"
+}

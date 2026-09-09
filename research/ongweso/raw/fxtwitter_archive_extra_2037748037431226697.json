@@ -1,0 +1,145 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2037748037431226697",
+    "id": "2037748037431226697",
+    "text": "Has it made the columns better?",
+    "raw_text": {
+      "text": "Has it made the columns better?",
+      "display_text_range": [
+        0,
+        31
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 6,
+    "likes": 192,
+    "bookmarks": 5,
+    "quotes": 0,
+    "created_at": "Sat Mar 28 04:26:06 +0000 2026",
+    "created_timestamp": 1774671966,
+    "views": 10828,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/asymmetricinfo/status/2037503490004578388",
+      "id": "2037503490004578388",
+      "text": "I use AI to do research (i.e., find things to read, explain parts of academic papers I find ambiguous or confusing), transcribe interviews, generate pushback on my column thesis, suggest trims when I'm over my word count, sharpen podcast interview questions, and perform a final fact check on columns and editorials. But mostly it's compressing the ancillary tasks to the main job: reading, thinking, and writing.",
+      "raw_text": {
+        "text": "I use AI to do research (i.e., find things to read, explain parts of academic papers I find ambiguous or confusing), transcribe interviews, generate pushback on my column thesis, suggest trims when I'm over my word count, sharpen podcast interview questions, and perform a final fact check on columns and editorials. But mostly it's compressing the ancillary tasks to the main job: reading, thinking, and writing.",
+        "display_text_range": [
+          0,
+          413
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "asymmetricinfo",
+        "url": "https://x.com/asymmetricinfo",
+        "id": "16353245",
+        "followers": 110922,
+        "following": 826,
+        "likes": 11767,
+        "media_count": 512,
+        "name": "Megan McArdle",
+        "description": "Columnist at the Washington Post. Opinions my own. Email me: Megan.McArdle -at- http://washpost.com Buy my book, The Up Side of Down http://amzn.to/1a3i2tK",
+        "raw_description": {
+          "text": "Columnist at the Washington Post. Opinions my own. Email me: Megan.McArdle -at- https://t.co/0v35DOybb0 Buy my book, The Up Side of Down https://t.co/awicv1MdkX",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                80,
+                103
+              ],
+              "original": "https://t.co/0v35DOybb0",
+              "replacement": "http://washpost.com",
+              "display": "washpost.com"
+            },
+            {
+              "type": "url",
+              "indices": [
+                137,
+                160
+              ],
+              "original": "https://t.co/awicv1MdkX",
+              "replacement": "http://amzn.to/1a3i2tK",
+              "display": "amzn.to/1a3i2tK"
+            }
+          ]
+        },
+        "location": "Washington, DC",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1429915693823242242/l-Ijn1B9_200x200.jpg",
+        "joined": "Thu Sep 18 21:05:03 +0000 2008",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 112,
+      "retweets": 33,
+      "likes": 796,
+      "bookmarks": 351,
+      "quotes": 155,
+      "created_at": "Fri Mar 27 12:14:21 +0000 2026",
+      "created_timestamp": 1774613661,
+      "views": 606194,
+      "is_note_tweet": true,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2037748037431226697"
+}

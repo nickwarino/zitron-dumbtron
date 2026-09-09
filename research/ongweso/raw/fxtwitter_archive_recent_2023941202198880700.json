@@ -1,0 +1,228 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/nikhil_palsingh/status/2023754433210015922",
+    "id": "2023754433210015922",
+    "text": "Zhang Weiwei in @Equatormag on US revanchism and the emerging multipolar world.",
+    "raw_text": {
+      "text": "Zhang Weiwei in @Equatormag on US revanchism and the emerging multipolar world. https://t.co/tEdxdjqLo8",
+      "display_text_range": [
+        0,
+        79
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            16,
+            27
+          ],
+          "original": "Equatormag",
+          "id": "1967315411629719552"
+        },
+        {
+          "type": "media",
+          "indices": [
+            80,
+            103
+          ],
+          "id": "2023754427426107392",
+          "display": "pic.x.com/tEdxdjqLo8",
+          "original": "https://t.co/tEdxdjqLo8",
+          "replacement": "https://x.com/nikhil_palsingh/status/2023754433210015922/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            80,
+            103
+          ],
+          "id": "2023754427476414465",
+          "display": "pic.x.com/tEdxdjqLo8",
+          "original": "https://t.co/tEdxdjqLo8",
+          "replacement": "https://x.com/nikhil_palsingh/status/2023754433210015922/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "nikhil_palsingh",
+      "url": "https://x.com/nikhil_palsingh",
+      "id": "395283583",
+      "followers": 25247,
+      "following": 4628,
+      "likes": 99237,
+      "media_count": 1430,
+      "name": "Nikhil Pal Singh",
+      "description": "",
+      "raw_description": {
+        "text": "",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/395283583/1624640650",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1930686191952629760/RjjMP1Zn_200x200.jpg",
+      "joined": "Fri Oct 21 12:38:54 +0000 2011",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 50,
+    "likes": 153,
+    "bookmarks": 97,
+    "quotes": 0,
+    "created_at": "Tue Feb 17 13:40:31 +0000 2026",
+    "created_timestamp": 1771335631,
+    "possibly_sensitive": false,
+    "views": 17985,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2023754427426107392",
+          "url": "https://pbs.twimg.com/media/HBXR7e9bcAAcofN.jpg?name=orig",
+          "width": 1179,
+          "height": 1770
+        },
+        {
+          "type": "photo",
+          "id": "2023754427476414465",
+          "url": "https://pbs.twimg.com/media/HBXR7fJbEAEMaOh.jpg?name=orig",
+          "width": 1179,
+          "height": 1582
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2023754427426107392",
+          "url": "https://pbs.twimg.com/media/HBXR7e9bcAAcofN.jpg?name=orig",
+          "width": 1179,
+          "height": 1770
+        },
+        {
+          "type": "photo",
+          "id": "2023754427476414465",
+          "url": "https://pbs.twimg.com/media/HBXR7fJbEAEMaOh.jpg?name=orig",
+          "width": 1179,
+          "height": 1582
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2023754433210015922/HBXR7e9bcAAcofN/HBXR7fJbEAEMaOh",
+          "webp": "https://mosaic.fxtwitter.com/webp/2023754433210015922/HBXR7e9bcAAcofN/HBXR7fJbEAEMaOh"
+        }
+      }
+    },
+    "quote": {
+      "url": "https://x.com/Equatormag/status/2023441832739246113",
+      "id": "2023441832739246113",
+      "text": "Pankaj Mishra interviews the Chinese scholar Zhang Weiwei about the coming multipolar  order: ”I’d already said that the American model will not work for the Global South, but it doesn’t even seem to be working for the West itself now.” https://www.equator.org/articles/china-and-the-world-to-come",
+      "raw_text": {
+        "text": "Pankaj Mishra interviews the Chinese scholar Zhang Weiwei about the coming multipolar  order: ”I’d already said that the American model will not work for the Global South, but it doesn’t even seem to be working for the West itself now.” https://t.co/L8Q22cPwn4",
+        "display_text_range": [
+          0,
+          260
+        ],
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              237,
+              260
+            ],
+            "original": "https://t.co/L8Q22cPwn4",
+            "replacement": "https://www.equator.org/articles/china-and-the-world-to-come",
+            "display": "equator.org/articles/china…"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "Equatormag",
+        "url": "https://x.com/Equatormag",
+        "id": "1967315411629719552",
+        "followers": 10809,
+        "following": 1,
+        "likes": 112,
+        "media_count": 156,
+        "name": "Equator",
+        "description": "A new magazine of politics, culture and art",
+        "raw_description": {
+          "text": "A new magazine of politics, culture and art",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1967315411629719552/1771870179",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2025379181274525696/5Nyw2GOv_200x200.jpg",
+        "joined": "Sun Sep 14 19:52:16 +0000 2025",
+        "protected": false,
+        "website": {
+          "url": "http://equator.org",
+          "display_url": "equator.org"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 9,
+      "retweets": 52,
+      "likes": 237,
+      "bookmarks": 150,
+      "quotes": 6,
+      "created_at": "Mon Feb 16 16:58:21 +0000 2026",
+      "created_timestamp": 1771261101,
+      "possibly_sensitive": false,
+      "views": 32568,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Buffer",
+      "card": {
+        "url": "https://www.equator.org/articles/china-and-the-world-to-come",
+        "title": "China and the World to Come • EQUATOR",
+        "description": "How elites in Beijing view the collapse of American hegemony",
+        "domain": "www.equator.org",
+        "image": {
+          "width": 800,
+          "height": 419,
+          "url": "https://pbs.twimg.com/card_img/2096603318818615299/eDCcHS7E?format=jpg&name=800x419"
+        }
+      },
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2023941202198880700"
+}

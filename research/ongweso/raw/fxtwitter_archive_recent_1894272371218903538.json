@@ -1,0 +1,123 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1894272371218903538",
+    "id": "1894272371218903538",
+    "text": "This is when the lawyer broke his burner",
+    "raw_text": {
+      "text": "This is when the lawyer broke his burner",
+      "display_text_range": [
+        0,
+        40
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 2,
+    "likes": 40,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Tue Feb 25 06:25:01 +0000 2025",
+    "created_timestamp": 1740464701,
+    "views": 5086,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/SBF_FTX/status/1894204107205816531",
+      "id": "1894204107205816531",
+      "text": "10) But there’s no point in keeping them around, doing nothing.",
+      "raw_text": {
+        "text": "10) But there’s no point in keeping them around, doing nothing.",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "SBF_FTX",
+        "url": "https://x.com/SBF_FTX",
+        "id": "1110877798820777986",
+        "followers": 1002135,
+        "following": 3427,
+        "likes": 32104,
+        "media_count": 1251,
+        "name": "SBF",
+        "description": "Posting via proxy using BOP-approved 📧/📞\n\nContact: mail (include return address & \"Samuel Bankman-Fried 37244-510\") / 11235813sam at gmail (indirect). No DMs.",
+        "raw_description": {
+          "text": "Posting via proxy using BOP-approved 📧/📞\n\nContact: mail (include return address & \"Samuel Bankman-Fried 37244-510\") / 11235813sam at gmail (indirect). No DMs.",
+          "facets": []
+        },
+        "location": "FCI Lompoc I, Lompoc CA 93436",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1110877798820777986/1648240595",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1493575109424160772/AKRRTAI-_200x200.jpg",
+        "joined": "Wed Mar 27 12:14:41 +0000 2019",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 0,
+      "retweets": 57,
+      "likes": 988,
+      "bookmarks": 51,
+      "quotes": 147,
+      "created_at": "Tue Feb 25 01:53:46 +0000 2025",
+      "created_timestamp": 1740448426,
+      "views": 944394,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "SBF_FTX",
+      "replying_to_status": "1894204104873758981",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1894272371218903538"
+}

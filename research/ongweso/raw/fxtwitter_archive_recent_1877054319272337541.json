@@ -1,0 +1,164 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1877054319272337541",
+    "id": "1877054319272337541",
+    "text": "my first CES is going great, listen to our coverage on Better Offline! https://www.iheart.com/podcast/139-better-offline-150284547/",
+    "raw_text": {
+      "text": "my first CES is going great, listen to our coverage on Better Offline! https://t.co/rcSZo7YCEI",
+      "display_text_range": [
+        0,
+        94
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            71,
+            94
+          ],
+          "original": "https://t.co/rcSZo7YCEI",
+          "replacement": "https://www.iheart.com/podcast/139-better-offline-150284547/",
+          "display": "iheart.com/podcast/139-be…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 1,
+    "likes": 7,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Wed Jan 08 18:06:38 +0000 2025",
+    "created_timestamp": 1736359598,
+    "possibly_sensitive": false,
+    "views": 3008,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/jhaas/status/1877053330842628528",
+      "id": "1877053330842628528",
+      "text": "@edzitron 's coverage of CES with\n@bigblackjacobin, @iwriteok, and others (including a radiation safety officer and a Christian minister!) is already the treat of the year for me. Recommended!",
+      "raw_text": {
+        "text": "@edzitron 's coverage of CES with\n@bigblackjacobin, @iwriteok, and others (including a radiation safety officer and a Christian minister!) is already the treat of the year for me. Recommended!",
+        "display_text_range": [
+          0,
+          192
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              9
+            ],
+            "original": "edzitron",
+            "id": "18359716"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              34,
+              50
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              52,
+              61
+            ],
+            "original": "iwriteok",
+            "id": "137395584"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "jhaas",
+        "url": "https://x.com/jhaas",
+        "id": "6896522",
+        "followers": 1611,
+        "following": 5254,
+        "likes": 273804,
+        "media_count": 508,
+        "name": "wyrd dad",
+        "description": "12th house stellium. @jhaas.bsky.social",
+        "raw_description": {
+          "text": "12th house stellium. @jhaas.bsky.social",
+          "facets": []
+        },
+        "location": "Arlington, MA",
+        "banner_url": "https://pbs.twimg.com/profile_banners/6896522/1699200169",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1796367584767410176/HZoZy4XI_200x200.jpg",
+        "joined": "Mon Jun 18 17:53:08 +0000 2007",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 1,
+      "retweets": 0,
+      "likes": 1,
+      "bookmarks": 0,
+      "quotes": 1,
+      "created_at": "Wed Jan 08 18:02:42 +0000 2025",
+      "created_timestamp": 1736359362,
+      "views": 3128,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "edzitron",
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1877054319272337541"
+}

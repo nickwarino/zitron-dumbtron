@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/yesnosuremaybe/status/2028652385271255143",
+    "id": "2028652385271255143",
+    "text": "Right",
+    "raw_text": {
+      "text": "Right https://t.co/HQ1PVo44pE",
+      "display_text_range": [
+        0,
+        5
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            6,
+            29
+          ],
+          "id": "2028652381919977473",
+          "display": "pic.x.com/HQ1PVo44pE",
+          "original": "https://t.co/HQ1PVo44pE",
+          "replacement": "https://x.com/yesnosuremaybe/status/2028652385271255143/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            6,
+            29
+          ],
+          "id": "2028652381936746496",
+          "display": "pic.x.com/HQ1PVo44pE",
+          "original": "https://t.co/HQ1PVo44pE",
+          "replacement": "https://x.com/yesnosuremaybe/status/2028652385271255143/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "yesnosuremaybe",
+      "url": "https://x.com/yesnosuremaybe",
+      "id": "100647777",
+      "followers": 5862,
+      "following": 610,
+      "likes": 34373,
+      "media_count": 732,
+      "name": "Allison",
+      "description": "all mythicalogical and wikipediated",
+      "raw_description": {
+        "text": "all mythicalogical and wikipediated",
+        "facets": []
+      },
+      "location": "Brooklyn",
+      "banner_url": "https://pbs.twimg.com/profile_banners/100647777/1768761092",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2012954558289297408/QMUuP7Zj_200x200.jpg",
+      "joined": "Thu Dec 31 01:40:46 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://letterboxd.com/xoxoalli",
+        "display_url": "letterboxd.com/xoxoalli"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 21,
+    "retweets": 53,
+    "likes": 3098,
+    "bookmarks": 242,
+    "quotes": 28,
+    "created_at": "Tue Mar 03 02:03:13 +0000 2026",
+    "created_timestamp": 1772503393,
+    "possibly_sensitive": false,
+    "views": 134947,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2028652381919977473",
+          "url": "https://pbs.twimg.com/media/HCc4l9UXIAENrmE.jpg?name=orig",
+          "width": 827,
+          "height": 827
+        },
+        {
+          "type": "photo",
+          "id": "2028652381936746496",
+          "url": "https://pbs.twimg.com/media/HCc4l9YXAAAVaLN.jpg?name=orig",
+          "width": 827,
+          "height": 827
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2028652381919977473",
+          "url": "https://pbs.twimg.com/media/HCc4l9UXIAENrmE.jpg?name=orig",
+          "width": 827,
+          "height": 827
+        },
+        {
+          "type": "photo",
+          "id": "2028652381936746496",
+          "url": "https://pbs.twimg.com/media/HCc4l9YXAAAVaLN.jpg?name=orig",
+          "width": 827,
+          "height": 827
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2028652385271255143/HCc4l9UXIAENrmE/HCc4l9YXAAAVaLN",
+          "webp": "https://mosaic.fxtwitter.com/webp/2028652385271255143/HCc4l9UXIAENrmE/HCc4l9YXAAAVaLN"
+        }
+      }
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2028684890351325627"
+}

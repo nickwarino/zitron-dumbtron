@@ -1,0 +1,163 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/arvofart/status/1926372767701561822",
+    "id": "1926372767701561822",
+    "text": "Good news!",
+    "raw_text": {
+      "text": "Good news!",
+      "display_text_range": [
+        0,
+        10
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "arvofart",
+      "url": "https://x.com/arvofart",
+      "id": "1330649528",
+      "followers": 12357,
+      "following": 1771,
+      "likes": 369902,
+      "media_count": 3228,
+      "name": "arvo färt",
+      "description": "America’s foremost Tom Waits enjoyer | please commission me to write a Hellraiser opera | he/him",
+      "raw_description": {
+        "text": "America’s foremost Tom Waits enjoyer | please commission me to write a Hellraiser opera | he/him",
+        "facets": []
+      },
+      "location": "hell ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1330649528/1664843876",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1984692711249903616/10ktgqQU_200x200.jpg",
+      "joined": "Sat Apr 06 04:01:18 +0000 2013",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 10,
+    "retweets": 489,
+    "likes": 17649,
+    "bookmarks": 820,
+    "quotes": 6,
+    "created_at": "Sat May 24 20:20:32 +0000 2025",
+    "created_timestamp": 1748118032,
+    "views": 1245256,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/wendellsandico/status/1926081429718364598",
+      "id": "1926081429718364598",
+      "text": "i’m gonna Challengers them",
+      "raw_text": {
+        "text": "i’m gonna Challengers them https://t.co/ECmgd5kBP2",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              27,
+              50
+            ],
+            "id": "1926081426111238146",
+            "display": "pic.x.com/ECmgd5kBP2",
+            "original": "https://t.co/ECmgd5kBP2",
+            "replacement": "https://x.com/RhodeToLove/status/1926081429718364598/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "wendellsandico",
+        "url": "https://x.com/wendellsandico",
+        "id": "20142463",
+        "followers": 10267,
+        "following": 873,
+        "likes": 173223,
+        "media_count": 13045,
+        "name": "wendell sandico",
+        "description": "",
+        "raw_description": {
+          "text": "",
+          "facets": []
+        },
+        "location": "Toronto, Ontario",
+        "banner_url": "https://pbs.twimg.com/profile_banners/20142463/1587646763",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2054909195359604738/mrLFKR7u_200x200.jpg",
+        "joined": "Thu Feb 05 12:14:01 +0000 2009",
+        "protected": false,
+        "website": {
+          "url": "https://letterboxd.com/wendellsandico/",
+          "display_url": "letterboxd.com/wendellsandico/"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 39,
+      "retweets": 106,
+      "likes": 2906,
+      "bookmarks": 205,
+      "quotes": 257,
+      "created_at": "Sat May 24 01:02:52 +0000 2025",
+      "created_timestamp": 1748048572,
+      "possibly_sensitive": false,
+      "views": 4708841,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1926081426111238146",
+            "url": "https://pbs.twimg.com/media/GrrQ2ivWkAIh4YH.jpg?name=orig",
+            "width": 1200,
+            "height": 800
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1926081426111238146",
+            "url": "https://pbs.twimg.com/media/GrrQ2ivWkAIh4YH.jpg?name=orig",
+            "width": 1200,
+            "height": 800
+          }
+        ]
+      },
+      "source": "Twitter for iPhone",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1926790470958473546"
+}

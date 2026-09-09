@@ -1,0 +1,128 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/IsabellaMWeber/status/2035349999165333966",
+    "id": "2035349999165333966",
+    "text": "The world energy shock is coming — it will deepen inequality in ways we've seen before. Our new @newstatesman piece argues that without urgent government action, the Strait of Hormuz crisis will ripple through our economies and rip apart our societies. Here's why. 1/",
+    "raw_text": {
+      "text": "The world energy shock is coming — it will deepen inequality in ways we've seen before. Our new @newstatesman piece argues that without urgent government action, the Strait of Hormuz crisis will ripple through our economies and rip apart our societies. Here's why. 1/ https://t.co/VuWrdR8MHz",
+      "display_text_range": [
+        0,
+        267
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            96,
+            109
+          ],
+          "original": "NewStatesman",
+          "id": "19906615"
+        },
+        {
+          "type": "media",
+          "indices": [
+            268,
+            291
+          ],
+          "id": "2035349596168388608",
+          "display": "pic.x.com/VuWrdR8MHz",
+          "original": "https://t.co/VuWrdR8MHz",
+          "replacement": "https://x.com/IsabellaMWeber/status/2035349999165333966/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "IsabellaMWeber",
+      "url": "https://x.com/IsabellaMWeber",
+      "id": "2391392488",
+      "followers": 86475,
+      "following": 5427,
+      "likes": 19750,
+      "media_count": 1352,
+      "name": "Isabella M Weber",
+      "description": "Author of “Anti-fascist Economics” coming 10/20/2026 \nSigniertes Exemplar: https://shop.autorenwelt.de/products/antifaschistische-wirtschaftspolitik-von-isabell",
+      "raw_description": {
+        "text": "Author of “Anti-fascist Economics” coming 10/20/2026 \nSigniertes Exemplar: https://t.co/HzHMXRGPyH",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              75,
+              98
+            ],
+            "original": "https://t.co/HzHMXRGPyH",
+            "replacement": "https://shop.autorenwelt.de/products/antifaschistische-wirtschaftspolitik-von-isabell",
+            "display": "shop.autorenwelt.de/products/antif…"
+          }
+        ]
+      },
+      "location": "🌏",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2391392488/1784793620",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1718760860678582272/wMy_Y_wK_200x200.jpg",
+      "joined": "Fri Mar 07 16:06:45 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://www.penguinrandomhouse.com/books/804175/anti-fascist-economics-by-isabella-weber/",
+        "display_url": "penguinrandomhouse.com/books/804175/a…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 59,
+    "retweets": 1629,
+    "likes": 3710,
+    "bookmarks": 1722,
+    "quotes": 135,
+    "created_at": "Sat Mar 21 13:37:09 +0000 2026",
+    "created_timestamp": 1774100229,
+    "possibly_sensitive": false,
+    "views": 705018,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2035349596168388608",
+          "url": "https://pbs.twimg.com/media/HD8DrIlaAAALmyh.jpg?name=orig",
+          "width": 1330,
+          "height": 1438,
+          "altText": "screenshot of the article heading at https://www.newstatesman.com/international-politics/geopolitics/2026/03/the-world-energy-shock-is-coming"
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2035349596168388608",
+          "url": "https://pbs.twimg.com/media/HD8DrIlaAAALmyh.jpg?name=orig",
+          "width": 1330,
+          "height": 1438,
+          "altText": "screenshot of the article heading at https://www.newstatesman.com/international-politics/geopolitics/2026/03/the-world-energy-shock-is-coming"
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2035365868251775100"
+}

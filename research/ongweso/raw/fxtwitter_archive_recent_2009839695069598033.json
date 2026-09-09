@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/lionel_trolling/status/2009745750909989261",
+    "id": "2009745750909989261",
+    "text": "Exxon calls Venezuela \"uninvestable.\"",
+    "raw_text": {
+      "text": "Exxon calls Venezuela \"uninvestable.\" https://t.co/Ciy6XI7rPd",
+      "display_text_range": [
+        0,
+        37
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            38,
+            61
+          ],
+          "id": "2009745420608507904",
+          "display": "pic.x.com/Ciy6XI7rPd",
+          "original": "https://t.co/Ciy6XI7rPd",
+          "replacement": "https://x.com/lionel_trolling/status/2009745750909989261/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "lionel_trolling",
+      "url": "https://x.com/lionel_trolling",
+      "id": "3441357856",
+      "followers": 57800,
+      "following": 2918,
+      "likes": 62849,
+      "media_count": 8208,
+      "name": "John Ganz",
+      "description": "dottore, ingegnere, avvocato\n\nWhen the Clock Broke: Con Men, Conspiracists, and How America Cracked Up in the Early 1990s — out now from @fsgbooks",
+      "raw_description": {
+        "text": "dottore, ingegnere, avvocato\n\nWhen the Clock Broke: Con Men, Conspiracists, and How America Cracked Up in the Early 1990s — out now from @fsgbooks",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/3441357856/1719232443",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2003684559066427392/zh4IsY1Q_200x200.jpg",
+      "joined": "Tue Aug 25 23:58:50 +0000 2015",
+      "protected": false,
+      "website": {
+        "url": "https://www.unpopularfront.news/",
+        "display_url": "unpopularfront.news"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 29,
+    "retweets": 224,
+    "likes": 922,
+    "bookmarks": 109,
+    "quotes": 54,
+    "created_at": "Fri Jan 09 21:55:00 +0000 2026",
+    "created_timestamp": 1767995700,
+    "possibly_sensitive": false,
+    "views": 294371,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "es",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2009745420608507904",
+          "url": "https://pbs.twimg.com/media/G-QMz9xWkAAJsPL.png?name=orig",
+          "width": 703,
+          "height": 652
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2009745420608507904",
+          "url": "https://pbs.twimg.com/media/G-QMz9xWkAAJsPL.png?name=orig",
+          "width": 703,
+          "height": 652
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2009839695069598033"
+}

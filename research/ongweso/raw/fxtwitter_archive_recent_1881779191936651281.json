@@ -1,0 +1,84 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/isabelunraveled/status/1881427907723321472",
+    "id": "1881427907723321472",
+    "text": "if you are stuck, act. if you are uninspired, create something. anything. even if you think it sucks.\n\nthe path through stagnation is expression.",
+    "raw_text": {
+      "text": "if you are stuck, act. if you are uninspired, create something. anything. even if you think it sucks.\n\nthe path through stagnation is expression.",
+      "display_text_range": [
+        0,
+        145
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "isabelunraveled",
+      "url": "https://x.com/isabelunraveled",
+      "id": "1333196822446301185",
+      "followers": 43884,
+      "following": 1501,
+      "likes": 26188,
+      "media_count": 2035,
+      "name": "Isabel🌻",
+      "description": "Helping you remember yourself. http://isabelunraveled.com",
+      "raw_description": {
+        "text": "Helping you remember yourself. https://t.co/zd214f5RaZ",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              31,
+              54
+            ],
+            "original": "https://t.co/zd214f5RaZ",
+            "replacement": "http://isabelunraveled.com",
+            "display": "isabelunraveled.com"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1333196822446301185/1693407674",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2083359653237293056/wMhazU_p_200x200.jpg",
+      "joined": "Sun Nov 29 23:51:19 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "http://read.isabelunraveled.com",
+        "display_url": "read.isabelunraveled.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 55,
+    "likes": 658,
+    "bookmarks": 197,
+    "quotes": 2,
+    "created_at": "Mon Jan 20 19:45:43 +0000 2025",
+    "created_timestamp": 1737402343,
+    "views": 13570,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPad",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1881779191936651281"
+}

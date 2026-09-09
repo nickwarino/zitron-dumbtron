@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ContraPoints/status/1912813535819637217",
+    "id": "1912813535819637217",
+    "text": "Has the left finally decided to embrace the raw unstoppable power of simply making shit up?",
+    "raw_text": {
+      "text": "Has the left finally decided to embrace the raw unstoppable power of simply making shit up? https://t.co/lwCjhVrbgE",
+      "display_text_range": [
+        0,
+        91
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            92,
+            115
+          ],
+          "id": "1912813531067482112",
+          "display": "pic.x.com/lwCjhVrbgE",
+          "original": "https://t.co/lwCjhVrbgE",
+          "replacement": "https://x.com/ContraPoints/status/1912813535819637217/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ContraPoints",
+      "url": "https://x.com/ContraPoints",
+      "id": "27938182",
+      "followers": 543558,
+      "following": 2137,
+      "likes": 35090,
+      "media_count": 909,
+      "name": "Natalie Wynn",
+      "description": "Ex-philosopher, ex-Tweeter. Email: info@contrapoints.com",
+      "raw_description": {
+        "text": "Ex-philosopher, ex-Tweeter. Email: info@contrapoints.com",
+        "facets": []
+      },
+      "location": "Baltimore, MD",
+      "banner_url": "https://pbs.twimg.com/profile_banners/27938182/1581978764",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1904244055028146176/kFjg_Riz_200x200.jpg",
+      "joined": "Tue Mar 31 19:07:19 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://contrapoints.com",
+        "display_url": "contrapoints.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 439,
+    "retweets": 1510,
+    "likes": 57863,
+    "bookmarks": 1814,
+    "quotes": 104,
+    "created_at": "Thu Apr 17 10:20:59 +0000 2025",
+    "created_timestamp": 1744885259,
+    "possibly_sensitive": false,
+    "views": 1177590,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1912813531067482112",
+          "url": "https://pbs.twimg.com/media/GoutxaDWgAAHUTi.jpg?name=orig",
+          "width": 1290,
+          "height": 1418
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1912813531067482112",
+          "url": "https://pbs.twimg.com/media/GoutxaDWgAAHUTi.jpg?name=orig",
+          "width": 1290,
+          "height": 1418
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1912896818410672182"
+}

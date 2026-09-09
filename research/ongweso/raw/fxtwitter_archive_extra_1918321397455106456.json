@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/mrpxssy/status/1918044070212960756",
+    "id": "1918044070212960756",
+    "text": "hey RFK!!!",
+    "raw_text": {
+      "text": "hey RFK!!! https://t.co/uOz5IwLBN6",
+      "display_text_range": [
+        0,
+        10
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            11,
+            34
+          ],
+          "id": "1918044068472373248",
+          "display": "pic.x.com/uOz5IwLBN6",
+          "original": "https://t.co/uOz5IwLBN6",
+          "replacement": "https://x.com/mrpxssy/status/1918044070212960756/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "mrpxssy",
+      "url": "https://x.com/mrpxssy",
+      "id": "879104601462644738",
+      "followers": 35447,
+      "following": 2323,
+      "likes": 71338,
+      "media_count": 4267,
+      "name": "mr pussy",
+      "description": "3A warrior ✊",
+      "raw_description": {
+        "text": "3A warrior ✊",
+        "facets": []
+      },
+      "location": "poopies up on the strip",
+      "banner_url": "https://pbs.twimg.com/profile_banners/879104601462644738/1759950918",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1999914640545914880/SMhRb7iV_200x200.jpg",
+      "joined": "Sun Jun 25 22:30:44 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://youtube.com/@takemywifi",
+        "display_url": "youtube.com/@takemywifi"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 43,
+    "retweets": 1560,
+    "likes": 16355,
+    "bookmarks": 581,
+    "quotes": 47,
+    "created_at": "Thu May 01 20:45:16 +0000 2025",
+    "created_timestamp": 1746132316,
+    "possibly_sensitive": false,
+    "views": 571451,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "in",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1918044068472373248",
+          "url": "https://pbs.twimg.com/media/Gp5C6wTXQAA3taf.jpg?name=orig",
+          "width": 1024,
+          "height": 683
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1918044068472373248",
+          "url": "https://pbs.twimg.com/media/Gp5C6wTXQAA3taf.jpg?name=orig",
+          "width": 1024,
+          "height": 683
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1918321397455106456"
+}

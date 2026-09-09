@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/lionel_trolling/status/1894115405167218872",
+    "id": "1894115405167218872",
+    "text": "According to AI, which its authors profess to believe in, there is an 85 percent certainty that \"The Technological Republic\" was written with AI assistance https://www.unpopularfront.news/p/palantirs-peculiar-sales-pitch",
+    "raw_text": {
+      "text": "According to AI, which its authors profess to believe in, there is an 85 percent certainty that \"The Technological Republic\" was written with AI assistance https://t.co/nCpfePR8oZ",
+      "display_text_range": [
+        0,
+        179
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            156,
+            179
+          ],
+          "original": "https://t.co/nCpfePR8oZ",
+          "replacement": "https://www.unpopularfront.news/p/palantirs-peculiar-sales-pitch",
+          "display": "unpopularfront.news/p/palantirs-pe…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "lionel_trolling",
+      "url": "https://x.com/lionel_trolling",
+      "id": "3441357856",
+      "followers": 57799,
+      "following": 2918,
+      "likes": 62849,
+      "media_count": 8208,
+      "name": "John Ganz",
+      "description": "dottore, ingegnere, avvocato\n\nWhen the Clock Broke: Con Men, Conspiracists, and How America Cracked Up in the Early 1990s — out now from @fsgbooks",
+      "raw_description": {
+        "text": "dottore, ingegnere, avvocato\n\nWhen the Clock Broke: Con Men, Conspiracists, and How America Cracked Up in the Early 1990s — out now from @fsgbooks",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/3441357856/1719232443",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2003684559066427392/zh4IsY1Q_200x200.jpg",
+      "joined": "Tue Aug 25 23:58:50 +0000 2015",
+      "protected": false,
+      "website": {
+        "url": "https://www.unpopularfront.news/",
+        "display_url": "unpopularfront.news"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 18,
+    "likes": 163,
+    "bookmarks": 39,
+    "quotes": 2,
+    "created_at": "Mon Feb 24 20:01:18 +0000 2025",
+    "created_timestamp": 1740427278,
+    "possibly_sensitive": false,
+    "views": 16091,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.unpopularfront.news/p/palantirs-peculiar-sales-pitch",
+      "title": "Palantir's Peculiar Sales-Pitch",
+      "description": "A Republic...if you can creep it",
+      "domain": "www.unpopularfront.news",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2097481551495720961/2JKtSw1L?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1894205073787441545"
+}

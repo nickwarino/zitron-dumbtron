@@ -1,0 +1,217 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/vox_union/status/1795864520650375360",
+    "id": "1795864520650375360",
+    "text": "A statement from the Vox Media Union, @thrillistunion and @thedodounion on the partnership between Vox Media and OpenAI.",
+    "raw_text": {
+      "text": "A statement from the Vox Media Union, @thrillistunion and @thedodounion on the partnership between Vox Media and OpenAI. https://t.co/TLlXrUwnjo",
+      "display_text_range": [
+        0,
+        120
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            38,
+            53
+          ],
+          "original": "thrillistunion",
+          "id": "850088620065271809"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            58,
+            71
+          ],
+          "original": "thedodounion",
+          "id": "1012090438424104967"
+        },
+        {
+          "type": "media",
+          "indices": [
+            121,
+            144
+          ],
+          "id": "1795864316370980864",
+          "display": "pic.x.com/TLlXrUwnjo",
+          "original": "https://t.co/TLlXrUwnjo",
+          "replacement": "https://x.com/vox_union/status/1795864520650375360/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "vox_union",
+      "url": "https://x.com/vox_union",
+      "id": "930976855188008962",
+      "followers": 10894,
+      "following": 78,
+      "likes": 511,
+      "media_count": 200,
+      "name": "Vox Media Union",
+      "description": "Official account for @voxmedia's editorial & video staff union with the @WGAEast.",
+      "raw_description": {
+        "text": "Official account for @voxmedia's editorial & video staff union with the @WGAEast.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/930976855188008962/1655139256",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1730299919594917888/DJmppt2r_200x200.jpg",
+      "joined": "Thu Nov 16 01:52:33 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "http://www.voxunion.org",
+        "display_url": "voxunion.org"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 9,
+    "retweets": 400,
+    "likes": 917,
+    "bookmarks": 40,
+    "quotes": 55,
+    "created_at": "Wed May 29 17:07:21 +0000 2024",
+    "created_timestamp": 1717002441,
+    "possibly_sensitive": false,
+    "views": 361913,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1795864316370980864",
+          "url": "https://pbs.twimg.com/media/GOwxFLIXkAApLtg.jpg?name=orig",
+          "width": 1712,
+          "height": 1117
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1795864316370980864",
+          "url": "https://pbs.twimg.com/media/GOwxFLIXkAApLtg.jpg?name=orig",
+          "width": 1712,
+          "height": 1117
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/voxmedia/status/1795830048282562791",
+      "id": "1795830048282562791",
+      "text": "We’re excited to partner with @openai to help inform ChatGPT and to develop innovative products for our audiences and advertising partners. https://www.voxmedia.com/2024/5/29/24166483/vox-media-openai-strategic-content-and-product-partnership",
+      "raw_text": {
+        "text": "We’re excited to partner with @openai to help inform ChatGPT and to develop innovative products for our audiences and advertising partners. https://t.co/f4Y50TGQRY",
+        "display_text_range": [
+          0,
+          163
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              30,
+              37
+            ],
+            "original": "OpenAI",
+            "id": "4398626122"
+          },
+          {
+            "type": "url",
+            "indices": [
+              140,
+              163
+            ],
+            "original": "https://t.co/f4Y50TGQRY",
+            "replacement": "https://www.voxmedia.com/2024/5/29/24166483/vox-media-openai-strategic-content-and-product-partnership",
+            "display": "voxmedia.com/2024/5/29/2416…"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "voxmedia",
+        "url": "https://x.com/voxmedia",
+        "id": "386175131",
+        "followers": 31506,
+        "following": 880,
+        "likes": 3496,
+        "media_count": 959,
+        "name": "Vox Media",
+        "description": "Home to @NYMag, @Voxdotcom, and the Vox Media Podcast Network.",
+        "raw_description": {
+          "text": "Home to @NYMag, @Voxdotcom, and the Vox Media Podcast Network.",
+          "facets": []
+        },
+        "location": "DC & NYC",
+        "banner_url": "https://pbs.twimg.com/profile_banners/386175131/1639502811",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1374452282452963338/B9F3iuxI_200x200.jpg",
+        "joined": "Thu Oct 06 19:57:57 +0000 2011",
+        "protected": false,
+        "website": {
+          "url": "http://voxmedia.com/",
+          "display_url": "voxmedia.com"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 313,
+      "retweets": 35,
+      "likes": 237,
+      "bookmarks": 70,
+      "quotes": 351,
+      "created_at": "Wed May 29 14:50:23 +0000 2024",
+      "created_timestamp": 1716994223,
+      "possibly_sensitive": false,
+      "views": 1686989,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "card": {
+        "url": "https://www.voxmedia.com/2024/5/29/24166483/vox-media-openai-strategic-content-and-product-partnership",
+        "title": "Vox Media and OpenAI Form Strategic Content and Product Partnership",
+        "description": "In a multi-faceted agreement, Vox Media’s content will enhance the output of OpenAI’s ChatGPT, and the company will build on OpenAI’s technology to develop products to better serve its audiences and...",
+        "domain": "www.voxmedia.com",
+        "image": {
+          "width": 420,
+          "height": 420,
+          "url": "https://pbs.twimg.com/card_img/2096005754281177088/IuqMhsxt?format=png&name=420x420_2"
+        }
+      },
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1795903855449792684"
+}

@@ -1,0 +1,158 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/NathanJRobinson/status/1900342064711098799",
+    "id": "1900342064711098799",
+    "text": "In the last couple of weeks @joerogan has had multiple guests who say things far closer to outright antisemitism than you'd ever hear at a students for Palestine rally. But outcry is very minimal because most discourse on antisemitism is really about Palestine, not antisemitism.",
+    "raw_text": {
+      "text": "In the last couple of weeks @joerogan has had multiple guests who say things far closer to outright antisemitism than you'd ever hear at a students for Palestine rally. But outcry is very minimal because most discourse on antisemitism is really about Palestine, not antisemitism. https://t.co/HPNFSECmFZ",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            28,
+            37
+          ],
+          "original": "joerogan",
+          "id": "18208354"
+        },
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "1900341480058757120",
+          "display": "pic.x.com/HPNFSECmFZ",
+          "original": "https://t.co/HPNFSECmFZ",
+          "replacement": "https://x.com/NathanJRobinson/status/1900342064711098799/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "1900341480033542144",
+          "display": "pic.x.com/HPNFSECmFZ",
+          "original": "https://t.co/HPNFSECmFZ",
+          "replacement": "https://x.com/NathanJRobinson/status/1900342064711098799/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "NathanJRobinson",
+      "url": "https://x.com/NathanJRobinson",
+      "id": "197080008",
+      "followers": 141051,
+      "following": 1930,
+      "likes": 1302,
+      "media_count": 4866,
+      "name": "Nathan J Robinson",
+      "description": "Editor-in-Chief of Current Affairs (@curaffairs). Subscribe to the magazine: https://www.currentaffairs.org/membership",
+      "raw_description": {
+        "text": "Editor-in-Chief of Current Affairs (@curaffairs). Subscribe to the magazine: https://t.co/h6yNAhGn41",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              77,
+              100
+            ],
+            "original": "https://t.co/h6yNAhGn41",
+            "replacement": "https://www.currentaffairs.org/membership",
+            "display": "currentaffairs.org/membership"
+          }
+        ]
+      },
+      "location": "New Orleans, LA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/197080008/1715799910",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1473477751323701250/lTIrRTRL_200x200.jpg",
+      "joined": "Thu Sep 30 16:12:04 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "http://currentaffairs.org",
+        "display_url": "currentaffairs.org"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 70,
+    "retweets": 712,
+    "likes": 6289,
+    "bookmarks": 345,
+    "quotes": 15,
+    "created_at": "Fri Mar 14 00:23:49 +0000 2025",
+    "created_timestamp": 1741911829,
+    "possibly_sensitive": false,
+    "views": 152088,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1900341480058757120",
+          "url": "https://pbs.twimg.com/media/Gl9egfbXoAAr8sh.jpg?name=orig",
+          "width": 1046,
+          "height": 642
+        },
+        {
+          "type": "photo",
+          "id": "1900341480033542144",
+          "url": "https://pbs.twimg.com/media/Gl9egfVW4AAsxWT.jpg?name=orig",
+          "width": 908,
+          "height": 566
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1900341480058757120",
+          "url": "https://pbs.twimg.com/media/Gl9egfbXoAAr8sh.jpg?name=orig",
+          "width": 1046,
+          "height": 642
+        },
+        {
+          "type": "photo",
+          "id": "1900341480033542144",
+          "url": "https://pbs.twimg.com/media/Gl9egfVW4AAsxWT.jpg?name=orig",
+          "width": 908,
+          "height": 566
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1900342064711098799/Gl9egfbXoAAr8sh/Gl9egfVW4AAsxWT",
+          "webp": "https://mosaic.fxtwitter.com/webp/1900342064711098799/Gl9egfbXoAAr8sh/Gl9egfVW4AAsxWT"
+        }
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1900591565799555487"
+}

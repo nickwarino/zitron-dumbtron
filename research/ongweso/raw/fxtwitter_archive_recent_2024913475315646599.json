@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/daisandconfused/status/2024843805992632779",
+    "id": "2024843805992632779",
+    "text": "The type of high vibrational reporting that simply can't be replicated by another techno-optimist video agency. https://harpers.org/archive/2026/03/childs-play-sam-kriss-ai-startup-roy-lee/",
+    "raw_text": {
+      "text": "The type of high vibrational reporting that simply can't be replicated by another techno-optimist video agency. https://t.co/pJ1e0ZKE9N https://t.co/g8kao4eolz",
+      "display_text_range": [
+        0,
+        135
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            112,
+            135
+          ],
+          "original": "https://t.co/pJ1e0ZKE9N",
+          "replacement": "https://harpers.org/archive/2026/03/childs-play-sam-kriss-ai-startup-roy-lee/",
+          "display": "harpers.org/archive/2026/0…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            136,
+            159
+          ],
+          "id": "2024843603755827200",
+          "display": "pic.x.com/g8kao4eolz",
+          "original": "https://t.co/g8kao4eolz",
+          "replacement": "https://x.com/daisandconfused/status/2024843805992632779/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "daisandconfused",
+      "url": "https://x.com/daisandconfused",
+      "id": "204157873",
+      "followers": 13625,
+      "following": 890,
+      "likes": 158431,
+      "media_count": 3169,
+      "name": "𝒹𝒶𝒾𝓈𝓎",
+      "description": "So we beat on… ⛵️",
+      "raw_description": {
+        "text": "So we beat on… ⛵️",
+        "facets": []
+      },
+      "location": "daisy(at)dirt(dot)fyi",
+      "banner_url": "https://pbs.twimg.com/profile_banners/204157873/1745805044",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2052805144362844163/TBHX-6f7_200x200.jpg",
+      "joined": "Mon Oct 18 01:54:20 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://dirt.fyi/",
+        "display_url": "dirt.fyi"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 32,
+    "likes": 388,
+    "bookmarks": 103,
+    "quotes": 7,
+    "created_at": "Fri Feb 20 13:49:17 +0000 2026",
+    "created_timestamp": 1771595357,
+    "possibly_sensitive": false,
+    "views": 30344,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2024843603755827200",
+          "url": "https://pbs.twimg.com/media/HBmwh4-WgAAOLfZ.jpg?name=orig",
+          "width": 1576,
+          "height": 586
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2024843603755827200",
+          "url": "https://pbs.twimg.com/media/HBmwh4-WgAAOLfZ.jpg?name=orig",
+          "width": 1576,
+          "height": 586
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2024913475315646599"
+}

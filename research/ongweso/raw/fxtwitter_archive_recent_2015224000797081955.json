@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/sunraysunray/status/2015206116565696805",
+    "id": "2015206116565696805",
+    "text": "This is a great book and, mostly for the better, barely about Caesar. It’s about early egalitarian movements and how Roman elites violently blocked redistribution, justifying it as a defense of republican order. Elites haven’t changed much. RIP Michael Parenti.",
+    "raw_text": {
+      "text": "This is a great book and, mostly for the better, barely about Caesar. It’s about early egalitarian movements and how Roman elites violently blocked redistribution, justifying it as a defense of republican order. Elites haven’t changed much. RIP Michael Parenti. https://t.co/Ypyi5juewE",
+      "display_text_range": [
+        0,
+        261
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            262,
+            285
+          ],
+          "id": "2015206114229379072",
+          "display": "pic.x.com/Ypyi5juewE",
+          "original": "https://t.co/Ypyi5juewE",
+          "replacement": "https://x.com/sunraysunray/status/2015206116565696805/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "sunraysunray",
+      "url": "https://x.com/sunraysunray",
+      "id": "33805522",
+      "followers": 91005,
+      "following": 3169,
+      "likes": 20436,
+      "media_count": 1183,
+      "name": "Bhaskar Sunkara",
+      "description": "President @thenation, founding editor @jacobin, member @demsocialists",
+      "raw_description": {
+        "text": "President @thenation, founding editor @jacobin, member @demsocialists",
+        "facets": []
+      },
+      "location": "🇺🇸",
+      "banner_url": "https://pbs.twimg.com/profile_banners/33805522/1585860147",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1234158332920958979/lPVLto2k_200x200.jpg",
+      "joined": "Tue Apr 21 04:07:04 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "https://www.basicbooks.com/titles/bhaskar-sunkara/the-socialist-manifesto/9781541674004/",
+        "display_url": "basicbooks.com/titles/bhaskar…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 23,
+    "retweets": 136,
+    "likes": 1454,
+    "bookmarks": 449,
+    "quotes": 8,
+    "created_at": "Sat Jan 24 23:32:33 +0000 2026",
+    "created_timestamp": 1769297553,
+    "possibly_sensitive": false,
+    "views": 49543,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2015206114229379072",
+          "url": "https://pbs.twimg.com/media/G_dzSKvWYAAjRq4.jpg?name=orig",
+          "width": 358,
+          "height": 500
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2015206114229379072",
+          "url": "https://pbs.twimg.com/media/G_dzSKvWYAAjRq4.jpg?name=orig",
+          "width": 358,
+          "height": 500
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2015224000797081955"
+}

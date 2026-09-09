@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/pahlkadot/status/1925530180350570940",
+    "id": "1925530180350570940",
+    "text": "Work requirements are welfare for Deloitte.",
+    "raw_text": {
+      "text": "Work requirements are welfare for Deloitte. https://t.co/MFqGKeoIZH",
+      "display_text_range": [
+        0,
+        43
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            44,
+            67
+          ],
+          "id": "1925530099874426880",
+          "display": "pic.x.com/MFqGKeoIZH",
+          "original": "https://t.co/MFqGKeoIZH",
+          "replacement": "https://x.com/pahlkadot/status/1925530180350570940/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "pahlkadot",
+      "url": "https://x.com/pahlkadot",
+      "id": "74543",
+      "followers": 37060,
+      "following": 3289,
+      "likes": 11365,
+      "media_count": 706,
+      "name": "Jennifer Pahlka",
+      "description": "Chair of the Recoding America Fund, Advisor to Niskanen Center, Abundance Network, JHU SGP\nPast: Code for America, USDS, Defense Innovation Board, USDR",
+      "raw_description": {
+        "text": "Chair of the Recoding America Fund, Advisor to Niskanen Center, Abundance Network, JHU SGP\nPast: Code for America, USDS, Defense Innovation Board, USDR",
+        "facets": []
+      },
+      "location": "Alexandria, VA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/74543/1699121881",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1709187506678214656/2OF5OkH1_200x200.jpg",
+      "joined": "Sat Dec 16 22:30:36 +0000 2006",
+      "protected": false,
+      "website": {
+        "url": "http://eatingpolicy.com",
+        "display_url": "eatingpolicy.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 163,
+    "likes": 863,
+    "bookmarks": 94,
+    "quotes": 12,
+    "created_at": "Thu May 22 12:32:24 +0000 2025",
+    "created_timestamp": 1747917144,
+    "possibly_sensitive": false,
+    "views": 51885,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1925530099874426880",
+          "url": "https://pbs.twimg.com/media/GrjbbIdWcAAfKJd.jpg?name=orig",
+          "width": 1200,
+          "height": 2133
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1925530099874426880",
+          "url": "https://pbs.twimg.com/media/GrjbbIdWcAAfKJd.jpg?name=orig",
+          "width": 1200,
+          "height": 2133
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1925684805259166119"
+}

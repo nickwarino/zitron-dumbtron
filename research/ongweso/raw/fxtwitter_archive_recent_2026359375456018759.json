@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jonathanshainin/status/2026289069785800936",
+    "id": "2026289069785800936",
+    "text": "Join @Equatormag this Thursday for an online event with Quinn Slobodian and Melinda Cooper, talking about her recent Equator essay on the Epstein files and the ideology of America's billionaire class\nFree – sign up here: \nhttps://www.eventbrite.com/e/epstein-family-values-registration-1983542372632\n\nhttps://www.equator.org/articles/epstein-family-values",
+    "raw_text": {
+      "text": "Join @Equatormag this Thursday for an online event with Quinn Slobodian and Melinda Cooper, talking about her recent Equator essay on the Epstein files and the ideology of America's billionaire class\nFree – sign up here: \nhttps://t.co/g7NFrlDllG\n\nhttps://t.co/bx4XXv3Woh",
+      "display_text_range": [
+        0,
+        270
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            5,
+            16
+          ],
+          "original": "Equatormag",
+          "id": "1967315411629719552"
+        },
+        {
+          "type": "url",
+          "indices": [
+            222,
+            245
+          ],
+          "original": "https://t.co/g7NFrlDllG",
+          "replacement": "https://www.eventbrite.com/e/epstein-family-values-registration-1983542372632",
+          "display": "eventbrite.com/e/epstein-fami…"
+        },
+        {
+          "type": "url",
+          "indices": [
+            247,
+            270
+          ],
+          "original": "https://t.co/bx4XXv3Woh",
+          "replacement": "https://www.equator.org/articles/epstein-family-values",
+          "display": "equator.org/articles/epste…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jonathanshainin",
+      "url": "https://x.com/jonathanshainin",
+      "id": "46073276",
+      "followers": 30890,
+      "following": 1879,
+      "likes": 12952,
+      "media_count": 476,
+      "name": "Jonathan Shainin",
+      "description": "making @equatormag",
+      "raw_description": {
+        "text": "making @equatormag",
+        "facets": []
+      },
+      "location": "clapton",
+      "banner_url": "https://pbs.twimg.com/profile_banners/46073276/1405896596",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1968084114856198144/FmsIhuoj_200x200.jpg",
+      "joined": "Wed Jun 10 09:17:00 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://equator.org",
+        "display_url": "equator.org"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 21,
+    "likes": 79,
+    "bookmarks": 49,
+    "quotes": 4,
+    "created_at": "Tue Feb 24 13:32:15 +0000 2026",
+    "created_timestamp": 1771939935,
+    "possibly_sensitive": false,
+    "views": 31526,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.eventbrite.com/e/epstein-family-values-registration-1983542372632",
+      "title": "Epstein Family Values",
+      "description": "Melinda Cooper and Quinn Slobodian discuss the depredations of Jeffrey Epstein, America's billionaire patriarchs, and the far right",
+      "domain": "www.eventbrite.co.uk",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096671328480661505/9qFnOaq7?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2026359375456018759"
+}

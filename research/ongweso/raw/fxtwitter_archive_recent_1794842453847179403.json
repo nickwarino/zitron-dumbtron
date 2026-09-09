@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/asianfilmfiles/status/1794571184169955394",
+    "id": "1794571184169955394",
+    "text": "now available: wong kar-wai’s filmography 🇭🇰\n\nthe cinema of karwai is a dance of light and shadow, where vibrant colors meet melancholy. his poetic stories explore love and loneliness, revealing the human soul in all its complexity and beauty.\n\ndrive link: https://drive.google.com/drive/u/0/mobile/folders/1Uot3LPKO0_2g_5NxNkapzx6BHpD4v5x1?usp=sharing",
+    "raw_text": {
+      "text": "now available: wong kar-wai’s filmography 🇭🇰\n\nthe cinema of karwai is a dance of light and shadow, where vibrant colors meet melancholy. his poetic stories explore love and loneliness, revealing the human soul in all its complexity and beauty.\n\ndrive link: https://t.co/u91rAw9Lfg https://t.co/nuTSh0cJm8",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            257,
+            280
+          ],
+          "original": "https://t.co/u91rAw9Lfg",
+          "replacement": "https://drive.google.com/drive/u/0/mobile/folders/1Uot3LPKO0_2g_5NxNkapzx6BHpD4v5x1?usp=sharing",
+          "display": "drive.google.com/drive/u/0/mobi…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            281,
+            304
+          ],
+          "id": "1794571179786698752",
+          "display": "pic.x.com/nuTSh0cJm8",
+          "original": "https://t.co/nuTSh0cJm8",
+          "replacement": "https://x.com/asianfilmfiles/status/1794571184169955394/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "asianfilmfiles",
+      "url": "https://x.com/asianfilmfiles",
+      "id": "1736452324925530112",
+      "followers": 63236,
+      "following": 1,
+      "likes": 261,
+      "media_count": 320,
+      "name": "asian film files",
+      "description": "‘once you overcome the one-inch tall barrier of subtitles, you will be introduced to so many more amazing films’ — bong joonho 🎬",
+      "raw_description": {
+        "text": "‘once you overcome the one-inch tall barrier of subtitles, you will be introduced to so many more amazing films’ — bong joonho 🎬",
+        "facets": []
+      },
+      "location": "🇧🇷",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1736452324925530112/1703180629",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1860512074532634625/gFjBFvKR_200x200.jpg",
+      "joined": "Sun Dec 17 18:24:42 +0000 2023",
+      "protected": false,
+      "website": {
+        "url": "https://boxd.it/2ZWWt",
+        "display_url": "boxd.it/2ZWWt"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 3325,
+    "likes": 18974,
+    "bookmarks": 23164,
+    "quotes": 556,
+    "created_at": "Sun May 26 03:28:06 +0000 2024",
+    "created_timestamp": 1716694086,
+    "possibly_sensitive": false,
+    "views": 1130387,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1794571179786698752",
+          "url": "https://pbs.twimg.com/media/GOeY-t9XAAAU8Po.jpg?name=orig",
+          "width": 1638,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1794571179786698752",
+          "url": "https://pbs.twimg.com/media/GOeY-t9XAAAU8Po.jpg?name=orig",
+          "width": 1638,
+          "height": 2048
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1794842453847179403"
+}

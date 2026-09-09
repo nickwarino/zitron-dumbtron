@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/AINowInstitute/status/1924827938312069498",
+    "id": "1924827938312069498",
+    "text": "NEWS: As AI’s energy demands surge, tech leaders are looking to nuclear energy to fuel its power-hungry AI usage. We’re launching a stream of work focused on energy infrastructure, safety, and the risks of fast-tracking oversight in the name of AI. https://shorturl.at/HSwsn",
+    "raw_text": {
+      "text": "NEWS: As AI’s energy demands surge, tech leaders are looking to nuclear energy to fuel its power-hungry AI usage. We’re launching a stream of work focused on energy infrastructure, safety, and the risks of fast-tracking oversight in the name of AI. https://t.co/Iqlowlqebz https://t.co/6PMaoWyBMp",
+      "display_text_range": [
+        0,
+        272
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            249,
+            272
+          ],
+          "original": "https://t.co/Iqlowlqebz",
+          "replacement": "https://shorturl.at/HSwsn",
+          "display": "shorturl.at/HSwsn"
+        },
+        {
+          "type": "media",
+          "indices": [
+            273,
+            296
+          ],
+          "id": "1924798844455280640",
+          "display": "pic.x.com/6PMaoWyBMp",
+          "original": "https://t.co/6PMaoWyBMp",
+          "replacement": "https://x.com/AINowInstitute/status/1924827938312069498/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "AINowInstitute",
+      "url": "https://x.com/AINowInstitute",
+      "id": "840618056678293504",
+      "followers": 58576,
+      "following": 1004,
+      "likes": 2369,
+      "media_count": 347,
+      "name": "AI Now Institute",
+      "description": "The AI Now Institute produces diagnosis and actionable policy research on artificial intelligence.",
+      "raw_description": {
+        "text": "The AI Now Institute produces diagnosis and actionable policy research on artificial intelligence.",
+        "facets": []
+      },
+      "location": "New York City",
+      "banner_url": "https://pbs.twimg.com/profile_banners/840618056678293504/1682517593",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1645754376495984640/lnoCLpwF_200x200.jpg",
+      "joined": "Sat Mar 11 17:38:57 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://ainowinstitute.org/",
+        "display_url": "ainowinstitute.org"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 18,
+    "likes": 32,
+    "bookmarks": 2,
+    "quotes": 0,
+    "created_at": "Tue May 20 14:01:56 +0000 2025",
+    "created_timestamp": 1747749716,
+    "possibly_sensitive": false,
+    "views": 4353,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1924798844455280640",
+          "url": "https://pbs.twimg.com/media/GrZCWdvW4AAEwcc.jpg?name=orig",
+          "width": 2400,
+          "height": 3000
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1924798844455280640",
+          "url": "https://pbs.twimg.com/media/GrZCWdvW4AAEwcc.jpg?name=orig",
+          "width": 2400,
+          "height": 3000
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1924985805715517774"
+}

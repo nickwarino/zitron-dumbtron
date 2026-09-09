@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/thecaptain_nemo/status/1793283517851533467",
+    "id": "1793283517851533467",
+    "text": "waking up early, having a coffee and appreciating the gift of life for 30 seconds before spending the next 12 hours looking at a screen",
+    "raw_text": {
+      "text": "waking up early, having a coffee and appreciating the gift of life for 30 seconds before spending the next 12 hours looking at a screen https://t.co/WFQwjzlLMP",
+      "display_text_range": [
+        0,
+        135
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            136,
+            159
+          ],
+          "id": "1793283515095851008",
+          "display": "pic.x.com/WFQwjzlLMP",
+          "original": "https://t.co/WFQwjzlLMP",
+          "replacement": "https://x.com/thecaptain_nemo/status/1793283517851533467/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "thecaptain_nemo",
+      "url": "https://x.com/thecaptain_nemo",
+      "id": "1337433908074467328",
+      "followers": 35788,
+      "following": 3016,
+      "likes": 134738,
+      "media_count": 1790,
+      "name": "Nemo",
+      "description": "the human instrumentality project will not be televised",
+      "raw_description": {
+        "text": "the human instrumentality project will not be televised",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1337433908074467328/1645226583",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1823515007042379778/4x2rmsk8_200x200.jpg",
+      "joined": "Fri Dec 11 16:27:52 +0000 2020",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 20,
+    "retweets": 644,
+    "likes": 7134,
+    "bookmarks": 509,
+    "quotes": 34,
+    "created_at": "Wed May 22 14:11:22 +0000 2024",
+    "created_timestamp": 1716387082,
+    "possibly_sensitive": false,
+    "views": 337067,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1793283515095851008",
+          "url": "https://pbs.twimg.com/media/GOMF2xLaIAAl4Xk.jpg?name=orig",
+          "width": 1230,
+          "height": 1230
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1793283515095851008",
+          "url": "https://pbs.twimg.com/media/GOMF2xLaIAAl4Xk.jpg?name=orig",
+          "width": 1230,
+          "height": 1230
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1793308385296646144"
+}

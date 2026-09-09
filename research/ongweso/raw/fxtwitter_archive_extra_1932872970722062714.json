@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/Knibbs/status/1932859148049240445",
+    "id": "1932859148049240445",
+    "text": "This one is major: https://www.wired.com/story/disney-universal-sue-midjourney/",
+    "raw_text": {
+      "text": "This one is major: https://t.co/MMOh1nkltP",
+      "display_text_range": [
+        0,
+        42
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            19,
+            42
+          ],
+          "original": "https://t.co/MMOh1nkltP",
+          "replacement": "https://www.wired.com/story/disney-universal-sue-midjourney/",
+          "display": "wired.com/story/disney-u…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Knibbs",
+      "url": "https://x.com/Knibbs",
+      "id": "207579675",
+      "followers": 16373,
+      "following": 3139,
+      "likes": 27134,
+      "media_count": 865,
+      "name": "Kate Knibbs 🏄🏻‍♀️",
+      "description": "senior writer at Wired 🦐 Story tips: kate_knibbs@wired.com (or DM me for Signal/WhatsApp!) extremeknibbs on Insta/Threads and @knibbs.bsky.social",
+      "raw_description": {
+        "text": "senior writer at Wired 🦐 Story tips: kate_knibbs@wired.com (or DM me for Signal/WhatsApp!) extremeknibbs on Insta/Threads and @knibbs.bsky.social",
+        "facets": []
+      },
+      "location": "Chicago, IL",
+      "banner_url": "https://pbs.twimg.com/profile_banners/207579675/1544146127",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1273339027693998080/BehbMApu_200x200.jpg",
+      "joined": "Mon Oct 25 16:14:07 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "http://kateknibbs.blog",
+        "display_url": "kateknibbs.blog"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 19,
+    "likes": 97,
+    "bookmarks": 13,
+    "quotes": 3,
+    "created_at": "Wed Jun 11 17:55:06 +0000 2025",
+    "created_timestamp": 1749664506,
+    "possibly_sensitive": false,
+    "views": 8788,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.wired.com/story/disney-universal-sue-midjourney/",
+      "title": "Disney and Universal Sue AI Company Midjourney for Copyright Infringement",
+      "description": "In the complaint, the Hollywood giants allege Midjourney generates “endless” ripoffs of everything from minions to Darth Vader.",
+      "domain": "www.wired.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095591490089046018/euCF7his?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1932872970722062714"
+}

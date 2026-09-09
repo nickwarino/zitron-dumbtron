@@ -1,0 +1,116 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ScottNover/status/1798034241072316590",
+    "id": "1798034241072316590",
+    "text": "It would have been really nice if G/O Media just never touched Quartz—or any of these titles. Private equity effectively wiping out publications and selling them for scraps. Parasites of the worst kind. https://www.adweek.com/media/gizmodo-acquired-keleops-go-media/",
+    "raw_text": {
+      "text": "It would have been really nice if G/O Media just never touched Quartz—or any of these titles. Private equity effectively wiping out publications and selling them for scraps. Parasites of the worst kind. https://t.co/C34t83d4GB https://t.co/7R08qgOZMH",
+      "display_text_range": [
+        0,
+        226
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            203,
+            226
+          ],
+          "original": "https://t.co/C34t83d4GB",
+          "replacement": "https://www.adweek.com/media/gizmodo-acquired-keleops-go-media/",
+          "display": "adweek.com/media/gizmodo-…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            227,
+            250
+          ],
+          "id": "1798034042602045440",
+          "display": "pic.x.com/7R08qgOZMH",
+          "original": "https://t.co/7R08qgOZMH",
+          "replacement": "https://x.com/ScottNover/status/1798034241072316590/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ScottNover",
+      "url": "https://x.com/ScottNover",
+      "id": "1611627979",
+      "followers": 25564,
+      "following": 5427,
+      "likes": 218826,
+      "media_count": 2232,
+      "name": "Scott Nover",
+      "description": "I write about media for the @washingtonpost and teach journalism at @smpagwu • Send tips securely via Signal: scottnover.99",
+      "raw_description": {
+        "text": "I write about media for the @washingtonpost and teach journalism at @smpagwu • Send tips securely via Signal: scottnover.99",
+        "facets": []
+      },
+      "location": "Washington, DC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1611627979/1762655117",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1987340670495772672/Cql0p6WF_200x200.jpg",
+      "joined": "Sun Jul 21 23:59:14 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.washingtonpost.com/people/scott-nover/",
+        "display_url": "washingtonpost.com/people/scott-n…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 14,
+    "likes": 60,
+    "bookmarks": 4,
+    "quotes": 1,
+    "created_at": "Tue Jun 04 16:49:03 +0000 2024",
+    "created_timestamp": 1717519743,
+    "possibly_sensitive": false,
+    "views": 8369,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1798034042602045440",
+          "url": "https://pbs.twimg.com/media/GPPmb3NawAAT5pG.png?name=orig",
+          "width": 1222,
+          "height": 562
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1798034042602045440",
+          "url": "https://pbs.twimg.com/media/GPPmb3NawAAT5pG.png?name=orig",
+          "width": 1222,
+          "height": 562
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1798044224145023160"
+}

@@ -1,0 +1,100 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/scottstts/status/2090028410722476204",
+    "id": "2090028410722476204",
+    "text": "I predict that in 5-10 years every household will have a local AI server that serves all the AI workload of the house, digital or robotics. It’ll be as common as a WiFi router or a fridge\n\nit creates a private mesh network to link all the devices in the house and does inference completely locally, with built in data vault resistant to remote data hacking or physical tampering. That way you can have every single piece of information about you and your family stored in there and never leaves it, and AI can use them to provide most accurate and customized services",
+    "raw_text": {
+      "text": "I predict that in 5-10 years every household will have a local AI server that serves all the AI workload of the house, digital or robotics. It’ll be as common as a WiFi router or a fridge\n\nit creates a private mesh network to link all the devices in the house and does inference completely locally, with built in data vault resistant to remote data hacking or physical tampering. That way you can have every single piece of information about you and your family stored in there and never leaves it, and AI can use them to provide most accurate and customized services",
+      "display_text_range": [
+        0,
+        567
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            279,
+            302
+          ],
+          "id": "2090028405513154560",
+          "display": "pic.x.com/bJA3oVEti2",
+          "original": "https://t.co/bJA3oVEti2",
+          "replacement": "https://x.com/scottstts/status/2090028410722476204/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "scottstts",
+      "url": "https://x.com/scottstts",
+      "id": "1698356339364302848",
+      "followers": 2920,
+      "following": 249,
+      "likes": 37202,
+      "media_count": 1653,
+      "name": "Scott",
+      "description": "From the infinite potential of energy to the total actualization of entropy, intelligence charts a course for the pursuit of meaning, mission and love.",
+      "raw_description": {
+        "text": "From the infinite potential of energy to the total actualization of entropy, intelligence charts a course for the pursuit of meaning, mission and love.",
+        "facets": []
+      },
+      "location": "Dublin City, Ireland",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1698356339364302848/1787062034",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1908069171029544960/0SNz063B_200x200.jpg",
+      "joined": "Sun Sep 03 15:24:46 +0000 2023",
+      "protected": false,
+      "website": {
+        "url": "http://scottsun.io",
+        "display_url": "scottsun.io"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3276,
+    "retweets": 894,
+    "likes": 9390,
+    "bookmarks": 2846,
+    "quotes": 1243,
+    "created_at": "Wed Aug 19 10:49:38 +0000 2026",
+    "created_timestamp": 1787136578,
+    "possibly_sensitive": false,
+    "views": 2596635,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2090028405513154560",
+          "url": "https://pbs.twimg.com/media/HQFFwukWcAAxG5W.jpg?name=orig",
+          "width": 1448,
+          "height": 1086
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2090028405513154560",
+          "url": "https://pbs.twimg.com/media/HQFFwukWcAAxG5W.jpg?name=orig",
+          "width": 1448,
+          "height": 1086
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2090028410722476204"
+}

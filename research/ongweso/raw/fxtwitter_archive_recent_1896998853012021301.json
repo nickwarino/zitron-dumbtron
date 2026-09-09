@@ -1,0 +1,73 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/pourfairelevide/status/1896991626964426978",
+    "id": "1896991626964426978",
+    "text": "Just saw a commercial for AI where a woman uses it to pretend she read Moby Dick for a book club she voluntarily joined. It’s so, so bleak out here",
+    "raw_text": {
+      "text": "Just saw a commercial for AI where a woman uses it to pretend she read Moby Dick for a book club she voluntarily joined. It’s so, so bleak out here",
+      "display_text_range": [
+        0,
+        147
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "pourfairelevide",
+      "url": "https://x.com/pourfairelevide",
+      "id": "1564656451129380864",
+      "followers": 16933,
+      "following": 2479,
+      "likes": 67819,
+      "media_count": 1101,
+      "name": "jon repetti",
+      "description": "writer & critic - long suffering Mets fan - marketing director @DeepVellum & @Dalkey_Archive",
+      "raw_description": {
+        "text": "writer & critic - long suffering Mets fan - marketing director @DeepVellum & @Dalkey_Archive",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1564656451129380864/1692968394",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2094169106480054273/0_M3iibX_200x200.jpg",
+      "joined": "Tue Aug 30 16:49:13 +0000 2022",
+      "protected": false,
+      "website": {
+        "url": "https://jonrepetti.squarespace.com",
+        "display_url": "jonrepetti.squarespace.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 27,
+    "retweets": 86,
+    "likes": 1122,
+    "bookmarks": 45,
+    "quotes": 29,
+    "created_at": "Tue Mar 04 18:30:22 +0000 2025",
+    "created_timestamp": 1741113022,
+    "views": 72595,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1896998853012021301"
+}

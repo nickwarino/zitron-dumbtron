@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/gabydvj/status/1931374572412031333",
+    "id": "1931374572412031333",
+    "text": "excuse me what",
+    "raw_text": {
+      "text": "excuse me what https://t.co/UCYKxMfQm2",
+      "display_text_range": [
+        0,
+        14
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            15,
+            38
+          ],
+          "id": "1931374565113929728",
+          "display": "pic.x.com/UCYKxMfQm2",
+          "original": "https://t.co/UCYKxMfQm2",
+          "replacement": "https://x.com/gabydvj/status/1931374572412031333/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "gabydvj",
+      "url": "https://x.com/gabydvj",
+      "id": "585905313",
+      "followers": 13828,
+      "following": 2041,
+      "likes": 105833,
+      "media_count": 2928,
+      "name": "g a b y",
+      "description": "policy @verge ✨ other writing elsewhere ✨ working on a book",
+      "raw_description": {
+        "text": "policy @verge ✨ other writing elsewhere ✨ working on a book",
+        "facets": []
+      },
+      "location": "🇨🇴",
+      "banner_url": "https://pbs.twimg.com/profile_banners/585905313/1665075457",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2030834891513118720/nP6zVB-7_200x200.jpg",
+      "joined": "Sun May 20 17:11:50 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "http://gabydelvalle.substack.com",
+        "display_url": "gabydelvalle.substack.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 17,
+    "retweets": 62,
+    "likes": 616,
+    "bookmarks": 35,
+    "quotes": 50,
+    "created_at": "Sat Jun 07 15:35:55 +0000 2025",
+    "created_timestamp": 1749310555,
+    "possibly_sensitive": false,
+    "views": 176169,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1931374565113929728",
+          "url": "https://pbs.twimg.com/media/Gs2e7yHXIAAXUdj.jpg?name=orig",
+          "width": 1168,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1931374565113929728",
+          "url": "https://pbs.twimg.com/media/Gs2e7yHXIAAXUdj.jpg?name=orig",
+          "width": 1168,
+          "height": 2048
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1931433768557953262"
+}

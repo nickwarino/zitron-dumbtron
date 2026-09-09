@@ -1,0 +1,124 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/kylascan/status/2009637214955966580",
+    "id": "2009637214955966580",
+    "text": "NEW INTERVIEW\n\nI sat down with @sffed President Mary Daly and @RichmondFed President Tom Barkin to talk about what really matters in 2026. Are we headed for the 1970s or the 1990s? Why does the economy keep not breaking? And why should we count cranes?",
+    "raw_text": {
+      "text": "NEW INTERVIEW\n\nI sat down with @sffed President Mary Daly and @RichmondFed President Tom Barkin to talk about what really matters in 2026. Are we headed for the 1970s or the 1990s? Why does the economy keep not breaking? And why should we count cranes? https://t.co/v7dPUHS92z",
+      "display_text_range": [
+        0,
+        252
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            31,
+            37
+          ],
+          "original": "sffed",
+          "id": "117237387"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            62,
+            74
+          ],
+          "original": "RichmondFed",
+          "id": "16532451"
+        },
+        {
+          "type": "media",
+          "indices": [
+            253,
+            276
+          ],
+          "id": "2009636859908104192",
+          "display": "pic.x.com/v7dPUHS92z",
+          "original": "https://t.co/v7dPUHS92z",
+          "replacement": "https://x.com/kylascan/status/2009637214955966580/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "kylascan",
+      "url": "https://x.com/kylascan",
+      "id": "2725104191",
+      "followers": 204799,
+      "following": 975,
+      "likes": 47934,
+      "media_count": 3436,
+      "name": "Kyla Scanlon",
+      "description": "CNN, Foreign Policy, NYT Opinion, Vanderbilt Policy Accelerator\nDaily econ explainers\nIn This Economy?” + Kyla's Newsletter\n\nKylaScanlonTeam@unitedtalent.com",
+      "raw_description": {
+        "text": "CNN, Foreign Policy, NYT Opinion, Vanderbilt Policy Accelerator\nDaily econ explainers\nIn This Economy?” + Kyla's Newsletter\n\nKylaScanlonTeam@unitedtalent.com",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2725104191/1753027533",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2094061463862415360/4_imY9sU_200x200.jpg",
+      "joined": "Sat Jul 26 10:52:01 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "http://kylascanlon.com",
+        "display_url": "kylascanlon.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 8,
+    "likes": 76,
+    "bookmarks": 13,
+    "quotes": 2,
+    "created_at": "Fri Jan 09 14:43:43 +0000 2026",
+    "created_timestamp": 1767969823,
+    "possibly_sensitive": false,
+    "views": 19426,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2009636859908104192",
+          "url": "https://pbs.twimg.com/media/G-OqE5paoAAlgAi.jpg?name=orig",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2009636859908104192",
+          "url": "https://pbs.twimg.com/media/G-OqE5paoAAlgAi.jpg?name=orig",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2010051330245833175"
+}

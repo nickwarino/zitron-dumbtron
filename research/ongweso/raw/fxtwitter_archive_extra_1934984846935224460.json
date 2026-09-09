@@ -1,0 +1,95 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ShaoulSussman/status/1934966804621001200",
+    "id": "1934966804621001200",
+    "text": "I am excited to announce the formation of Simonsen Sussman LLP.  We are an antitrust firm seeking to fill significant gaps in enforcement-helping entrepreneurs, entrants, workers, small businesses, workers and governments.\n\nMore information on our website:\nhttps://www.simonsensussman.com/",
+    "raw_text": {
+      "text": "I am excited to announce the formation of Simonsen Sussman LLP.  We are an antitrust firm seeking to fill significant gaps in enforcement-helping entrepreneurs, entrants, workers, small businesses, workers and governments.\n\nMore information on our website:\nhttps://t.co/pXGgTXFhvI",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            257,
+            280
+          ],
+          "original": "https://t.co/pXGgTXFhvI",
+          "replacement": "https://www.simonsensussman.com/",
+          "display": "simonsensussman.com"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ShaoulSussman",
+      "url": "https://x.com/ShaoulSussman",
+      "id": "1074699052250472450",
+      "followers": 901,
+      "following": 587,
+      "likes": 8276,
+      "media_count": 3,
+      "name": "Shaoul Sussman",
+      "description": "Simonsen Sussman LLP\n\n@FTC @FordhamLawNYC alum.",
+      "raw_description": {
+        "text": "Simonsen Sussman LLP\n\n@FTC @FordhamLawNYC alum.",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1074699052250472450/1667784367",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1934967206548213760/jWREAhkA_200x200.jpg",
+      "joined": "Mon Dec 17 16:13:15 +0000 2018",
+      "protected": false,
+      "website": {
+        "url": "https://www.simonsensussman.com/",
+        "display_url": "simonsensussman.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 14,
+    "retweets": 25,
+    "likes": 169,
+    "bookmarks": 30,
+    "quotes": 4,
+    "created_at": "Tue Jun 17 13:30:10 +0000 2025",
+    "created_timestamp": 1750167010,
+    "possibly_sensitive": false,
+    "views": 49734,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for Android",
+    "card": {
+      "url": "https://www.simonsensussman.com/",
+      "title": "Simonsen Sussman LLP",
+      "domain": "www.simonsensussman.com",
+      "image": {
+        "width": 420,
+        "height": 420,
+        "url": "https://pbs.twimg.com/card_img/2096929471492194304/451vITfC?format=jpg&name=420x420_2"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1934984846935224460"
+}

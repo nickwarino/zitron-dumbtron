@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/emptywheel/status/2012317375761097049",
+    "id": "2012317375761097049",
+    "text": "BREAKING!!! We finally found something @DOGE did, besides killing millions of kids: Making sure Elon Musk and his buddies couldn't be audited. \n\nhttps://www.nytimes.com/2026/01/08/business/irs-private-equity-venture-capital-audits.html",
+    "raw_text": {
+      "text": "BREAKING!!! We finally found something @DOGE did, besides killing millions of kids: Making sure Elon Musk and his buddies couldn't be audited. \n\nhttps://t.co/4Qbo9yUUYo",
+      "display_text_range": [
+        0,
+        168
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            39,
+            44
+          ],
+          "original": "DOGE",
+          "id": "1856751787644260354"
+        },
+        {
+          "type": "url",
+          "indices": [
+            145,
+            168
+          ],
+          "original": "https://t.co/4Qbo9yUUYo",
+          "replacement": "https://www.nytimes.com/2026/01/08/business/irs-private-equity-venture-capital-audits.html",
+          "display": "nytimes.com/2026/01/08/bus…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "emptywheel",
+      "url": "https://x.com/emptywheel",
+      "id": "15985111",
+      "followers": 294758,
+      "following": 5845,
+      "likes": 236,
+      "media_count": 3124,
+      "name": "EU says Elon should not lie abt my blue check",
+      "description": "Abundant tweets about civil liberties & national security*** Legendary potty mouth*** Also at @emptywheel@mastodon.social & @emptywheel.bsky.social 🗽🇪🇺",
+      "raw_description": {
+        "text": "Abundant tweets about civil liberties & national security*** Legendary potty mouth*** Also at @emptywheel@mastodon.social & @emptywheel.bsky.social 🗽🇪🇺",
+        "facets": []
+      },
+      "location": "The original Limerick",
+      "banner_url": "https://pbs.twimg.com/profile_banners/15985111/1470384796",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1773870183/image1327265832_200x200.png",
+      "joined": "Mon Aug 25 18:29:06 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://emptywheel.net/",
+        "display_url": "emptywheel.net"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 31,
+    "retweets": 1708,
+    "likes": 3694,
+    "bookmarks": 386,
+    "quotes": 22,
+    "created_at": "Sat Jan 17 00:13:44 +0000 2026",
+    "created_timestamp": 1768608824,
+    "possibly_sensitive": false,
+    "views": 80853,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.nytimes.com/2026/01/08/business/irs-private-equity-venture-capital-audits.html",
+      "title": "Push to Audit Private Equity and Venture Capital Falters Under Trump",
+      "description": "Specialists have left the I.R.S. and audits have been abandoned since the president returned to office.",
+      "domain": "www.nytimes.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096953679601655808/m6oVMAjN?format=jpg&name=800x419",
+        "alt": ""
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2012615170623692868"
+}

@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jathansadowski/status/1878546072949379260",
+    "id": "1878546072949379260",
+    "text": "New essay by me – I argue that the best way to understand artificial intelligence is via the Tinkerbell Effect. This technology's existence requires us to keep channeling our psychic energy into the dreams of mega-corporations, tech billionaires, and venture capitalists.",
+    "raw_text": {
+      "text": "New essay by me – I argue that the best way to understand artificial intelligence is via the Tinkerbell Effect. This technology's existence requires us to keep channeling our psychic energy into the dreams of mega-corporations, tech billionaires, and venture capitalists. https://t.co/zNjVfbCmj8",
+      "display_text_range": [
+        0,
+        271
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            272,
+            295
+          ],
+          "id": "1878546043232722944",
+          "display": "pic.x.com/zNjVfbCmj8",
+          "original": "https://t.co/zNjVfbCmj8",
+          "replacement": "https://x.com/jathansadowski/status/1878546072949379260/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jathansadowski",
+      "url": "https://x.com/jathansadowski",
+      "id": "561722062",
+      "followers": 20972,
+      "following": 339,
+      "likes": 15410,
+      "media_count": 3284,
+      "name": "Jathan Sadowski",
+      "description": "ARC Future Fellow – Monash University // co-host – @machinekillspod // latest book – The Mechanic and The Luddite https://www.ucpress.edu/book/9780520398078/the-mechanic-and-the-luddite",
+      "raw_description": {
+        "text": "ARC Future Fellow – Monash University // co-host – @machinekillspod // latest book – The Mechanic and The Luddite https://t.co/Rgzl9unYdU",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              114,
+              137
+            ],
+            "original": "https://t.co/Rgzl9unYdU",
+            "replacement": "https://www.ucpress.edu/book/9780520398078/the-mechanic-and-the-luddite",
+            "display": "ucpress.edu/book/978052039…"
+          }
+        ]
+      },
+      "location": "Naarm / Melbourne",
+      "banner_url": "https://pbs.twimg.com/profile_banners/561722062/1611093713",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1599631030515744768/xONObiyL_200x200.jpg",
+      "joined": "Tue Apr 24 04:23:52 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://bsky.app/profile/jathansadowski.com",
+        "display_url": "bsky.app/profile/jathan…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 38,
+    "retweets": 197,
+    "likes": 1230,
+    "bookmarks": 318,
+    "quotes": 32,
+    "created_at": "Sun Jan 12 20:54:20 +0000 2025",
+    "created_timestamp": 1736715260,
+    "possibly_sensitive": false,
+    "views": 99008,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1878546043232722944",
+          "url": "https://pbs.twimg.com/media/GhHvrGEaIAAdpDQ.png?name=orig",
+          "width": 531,
+          "height": 576
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1878546043232722944",
+          "url": "https://pbs.twimg.com/media/GhHvrGEaIAAdpDQ.png?name=orig",
+          "width": 531,
+          "height": 576
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1878550921602568683"
+}

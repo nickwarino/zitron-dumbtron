@@ -1,0 +1,90 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1773739470841372704",
+    "id": "1773739470841372704",
+    "text": "My review of Kara Swisher’s BURN NOTICE is here!\n\n“Swisher may style herself as Silicon Valley’s critic laureate, but she’s much closer to the court fool.” \nhttps://thebaffler.com/latest/the-miseducation-of-kara-swisher-ongweso",
+    "raw_text": {
+      "text": "My review of Kara Swisher’s BURN NOTICE is here!\n\n“Swisher may style herself as Silicon Valley’s critic laureate, but she’s much closer to the court fool.” \nhttps://t.co/BZEY12E5bn",
+      "display_text_range": [
+        0,
+        180
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            157,
+            180
+          ],
+          "original": "https://t.co/BZEY12E5bn",
+          "replacement": "https://thebaffler.com/latest/the-miseducation-of-kara-swisher-ongweso",
+          "display": "thebaffler.com/latest/the-mis…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 36,
+    "retweets": 198,
+    "likes": 1374,
+    "bookmarks": 321,
+    "quotes": 52,
+    "created_at": "Fri Mar 29 15:50:18 +0000 2024",
+    "created_timestamp": 1711727418,
+    "possibly_sensitive": false,
+    "views": 255653,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://thebaffler.com/latest/the-miseducation-of-kara-swisher-ongweso",
+      "title": "The Miseducation of Kara Swisher | Edward Ongweso Jr.",
+      "description": "Kara Swisher made a career of dumbing down tech reporting and criticism. She’s a little sorry!",
+      "domain": "thebaffler.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095610053701009408/Prg6vKNv?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1773739470841372704"
+}

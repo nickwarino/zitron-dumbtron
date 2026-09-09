@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/filmfae/status/2032865627619152013",
+    "id": "2032865627619152013",
+    "text": "how it feels all the time",
+    "raw_text": {
+      "text": "how it feels all the time https://t.co/OKSJvTV8w6",
+      "display_text_range": [
+        0,
+        25
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            26,
+            49
+          ],
+          "id": "2032865624418828288",
+          "display": "pic.x.com/OKSJvTV8w6",
+          "original": "https://t.co/OKSJvTV8w6",
+          "replacement": "https://x.com/filmfae/status/2032865627619152013/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "filmfae",
+      "url": "https://x.com/filmfae",
+      "id": "305927818",
+      "followers": 17989,
+      "following": 734,
+      "likes": 194022,
+      "media_count": 3974,
+      "name": "۟",
+      "description": "we do a little tweeting ⋆ ˚｡⋆୨ ʚɞ ୧⋆ ˚｡⋆ | contactfilmfae@gmail.com",
+      "raw_description": {
+        "text": "we do a little tweeting ⋆ ˚｡⋆୨ ʚɞ ୧⋆ ˚｡⋆ | contactfilmfae@gmail.com",
+        "facets": []
+      },
+      "location": "midwest",
+      "banner_url": "https://pbs.twimg.com/profile_banners/305927818/1703278042",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2077359726568812544/w0GEhxaE_200x200.jpg",
+      "joined": "Fri May 27 00:40:59 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "http://linktr.ee/filmfae",
+        "display_url": "linktr.ee/filmfae"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 13,
+    "retweets": 80,
+    "likes": 1022,
+    "bookmarks": 43,
+    "quotes": 1,
+    "created_at": "Sat Mar 14 17:05:09 +0000 2026",
+    "created_timestamp": 1773507909,
+    "possibly_sensitive": false,
+    "views": 42084,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2032865624418828288",
+          "url": "https://pbs.twimg.com/media/HDYwg8uWQAAXpga.jpg?name=orig",
+          "width": 979,
+          "height": 736
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2032865624418828288",
+          "url": "https://pbs.twimg.com/media/HDYwg8uWQAAXpga.jpg?name=orig",
+          "width": 979,
+          "height": 736
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2032877336912343144"
+}

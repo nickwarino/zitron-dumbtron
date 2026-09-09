@@ -1,0 +1,147 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1903080024082653621",
+    "id": "1903080024082653621",
+    "text": "@mannyfidel legal running down the hall after that second tweet",
+    "raw_text": {
+      "text": "@mannyfidel legal running down the hall after that second tweet https://t.co/mLqdXfawJ8",
+      "display_text_range": [
+        12,
+        63
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            11
+          ],
+          "original": "mannyfidel",
+          "id": "180514753"
+        },
+        {
+          "type": "media",
+          "indices": [
+            64,
+            87
+          ],
+          "id": "1903080017644371969",
+          "display": "pic.x.com/mLqdXfawJ8",
+          "original": "https://t.co/mLqdXfawJ8",
+          "replacement": "https://x.com/bigblackjacobin/status/1903080024082653621/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 26,
+    "retweets": 493,
+    "likes": 36533,
+    "bookmarks": 530,
+    "quotes": 14,
+    "created_at": "Fri Mar 21 13:43:29 +0000 2025",
+    "created_timestamp": 1742564609,
+    "possibly_sensitive": false,
+    "views": 552331,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "mannyfidel",
+    "replying_to_status": "1903078663626645916",
+    "media": {
+      "all": [
+        {
+          "id": "1903080017644371969",
+          "url": "https://video.twimg.com/tweet_video/GmkZMW7WQAERBSZ.mp4",
+          "thumbnail_url": "https://pbs.twimg.com/tweet_video_thumb/GmkZMW7WQAERBSZ.jpg",
+          "duration": 0,
+          "width": 480,
+          "height": 270,
+          "format": "video/mp4",
+          "type": "gif",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/tweet_video/GmkZMW7WQAERBSZ.mp4",
+              "bitrate": 0,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/tweet_video/GmkZMW7WQAERBSZ.mp4",
+              "bitrate": 0,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "1903080017644371969",
+          "url": "https://video.twimg.com/tweet_video/GmkZMW7WQAERBSZ.mp4",
+          "thumbnail_url": "https://pbs.twimg.com/tweet_video_thumb/GmkZMW7WQAERBSZ.jpg",
+          "duration": 0,
+          "width": 480,
+          "height": 270,
+          "format": "video/mp4",
+          "type": "gif",
+          "formats": [
+            {
+              "url": "https://video.twimg.com/tweet_video/GmkZMW7WQAERBSZ.mp4",
+              "bitrate": 0,
+              "container": "mp4",
+              "codec": "h264"
+            }
+          ],
+          "publisher": null,
+          "variants": [
+            {
+              "url": "https://video.twimg.com/tweet_video/GmkZMW7WQAERBSZ.mp4",
+              "bitrate": 0,
+              "content_type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1903080024082653621"
+}

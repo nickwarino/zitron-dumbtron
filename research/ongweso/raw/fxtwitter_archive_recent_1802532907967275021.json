@@ -1,0 +1,96 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/zzzzaaaacccchhh/status/1802423123129541058",
+    "id": "1802423123129541058",
+    "text": "A party report that morphs into a revealing, impromptu profile of Martin Scorsese's bodyguard... this is why we need independent media. \nhttps://hellgatenyc.com/hanging-out-with-martin-scorseses-bodyguard-at-the-n1-gala",
+    "raw_text": {
+      "text": "A party report that morphs into a revealing, impromptu profile of Martin Scorsese's bodyguard... this is why we need independent media. \nhttps://t.co/kD1sjWZ4IG",
+      "display_text_range": [
+        0,
+        160
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            137,
+            160
+          ],
+          "original": "https://t.co/kD1sjWZ4IG",
+          "replacement": "https://hellgatenyc.com/hanging-out-with-martin-scorseses-bodyguard-at-the-n1-gala",
+          "display": "hellgatenyc.com/hanging-out-wi…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "zzzzaaaacccchhh",
+      "url": "https://x.com/zzzzaaaacccchhh",
+      "id": "624762482",
+      "followers": 12243,
+      "following": 1533,
+      "likes": 25349,
+      "media_count": 3685,
+      "name": "Zach Schonfeld",
+      "description": "Freelance writer and editor. Contributor to Pitchfork, Paste, Vulture, etc. Author of two books. Still sitting in a room. Email: zschonfeld@gmail.com.",
+      "raw_description": {
+        "text": "Freelance writer and editor. Contributor to Pitchfork, Paste, Vulture, etc. Author of two books. Still sitting in a room. Email: zschonfeld@gmail.com.",
+        "facets": []
+      },
+      "location": "New York, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/624762482/1401328440",
+      "avatar_url": "https://pbs.twimg.com/profile_images/986323752077017088/ldI3MdPn_200x200.jpg",
+      "joined": "Mon Jul 02 15:34:50 +0000 2012",
+      "protected": false,
+      "website": {
+        "url": "https://bookshop.org/p/books/how-coppola-became-cage-schonfeld/19929243",
+        "display_url": "bookshop.org/p/books/how-co…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 6,
+    "likes": 71,
+    "bookmarks": 42,
+    "quotes": 0,
+    "created_at": "Sun Jun 16 19:28:54 +0000 2024",
+    "created_timestamp": 1718566134,
+    "possibly_sensitive": false,
+    "views": 9476,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://hellgatenyc.com/hanging-out-with-martin-scorseses-bodyguard-at-the-n1-gala",
+      "title": "Hanging Out With Martin Scorsese's Bodyguard at the n+1 Gala - Hell Gate",
+      "description": "He tells me that people at galas are usually a bit more social than at the stalwart literary magazine's 20th anniversary fundraiser. We do things a little differently in Brooklyn.",
+      "domain": "hellgatenyc.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095719476763267072/fNllNOs7?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1802532907967275021"
+}

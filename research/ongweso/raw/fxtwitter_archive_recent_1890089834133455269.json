@@ -1,0 +1,134 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1890089834133455269",
+    "id": "1890089834133455269",
+    "text": "?",
+    "raw_text": {
+      "text": "?",
+      "display_text_range": [
+        0,
+        1
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 0,
+    "likes": 9,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Thu Feb 13 17:25:07 +0000 2025",
+    "created_timestamp": 1739467507,
+    "views": 3533,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/RemingtonWild/status/1889991903632077226",
+      "id": "1889991903632077226",
+      "text": "@woahitsjuanito I don't think you can argue that Longlegs is about generational trauma",
+      "raw_text": {
+        "text": "@woahitsjuanito I don't think you can argue that Longlegs is about generational trauma",
+        "display_text_range": [
+          16,
+          86
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              15
+            ],
+            "original": "woahitsjuanito",
+            "id": "29064684"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "RemingtonWild",
+        "url": "https://x.com/RemingtonWild",
+        "id": "633538764",
+        "followers": 1916,
+        "following": 879,
+        "likes": 110097,
+        "media_count": 29244,
+        "name": "𝐄𝐝𝐞𝐧 𝐚𝐧𝐝 𝐀𝐟𝐭𝐞𝐫 🌅 🏝 ☢️",
+        "description": "The impossibility of living the negativity in life is the optimism of your nervous system",
+        "raw_description": {
+          "text": "The impossibility of living the negativity in life is the optimism of your nervous system",
+          "facets": []
+        },
+        "location": "The subject at boiling point",
+        "banner_url": "https://pbs.twimg.com/profile_banners/633538764/1668253994",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1591861902808076289/d0lVSgRx_200x200.jpg",
+        "joined": "Thu Jul 12 04:36:04 +0000 2012",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 11,
+      "retweets": 1,
+      "likes": 52,
+      "bookmarks": 3,
+      "quotes": 10,
+      "created_at": "Thu Feb 13 10:55:58 +0000 2025",
+      "created_timestamp": 1739444158,
+      "views": 31226,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "woahitsjuanito",
+      "replying_to_status": "1889902915160256938",
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1890089834133455269"
+}

@@ -1,0 +1,94 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/xriskology/status/1875649693688197369",
+    "id": "1875649693688197369",
+    "text": "This is the second time in my career this has happened: I publish a detailed academic paper on some phenomenon; folks in the general TESCREAL space ignore it; then these same folks publish their own article saying the same thing. By @NPCollapse et al. https://pdf.thecompendium.ai/the_compendium.pdf",
+    "raw_text": {
+      "text": "This is the second time in my career this has happened: I publish a detailed academic paper on some phenomenon; folks in the general TESCREAL space ignore it; then these same folks publish their own article saying the same thing. By @NPCollapse et al. https://t.co/sAWYXmc2dG",
+      "display_text_range": [
+        0,
+        275
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            233,
+            244
+          ],
+          "original": "NPCollapse",
+          "id": "1082202896261963776"
+        },
+        {
+          "type": "url",
+          "indices": [
+            252,
+            275
+          ],
+          "original": "https://t.co/sAWYXmc2dG",
+          "replacement": "https://pdf.thecompendium.ai/the_compendium.pdf",
+          "display": "pdf.thecompendium.ai/the_compendium…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "xriskology",
+      "url": "https://x.com/xriskology",
+      "id": "192737798",
+      "followers": 26081,
+      "following": 3352,
+      "likes": 107908,
+      "media_count": 4249,
+      "name": "Dr. Émile P. Torres (they/them)",
+      "description": "Author, WaPo, LARB, Truthdig, Realtime Techpocalypse Newsletter. Co-host of Dystopia Now w/ comedian Kate Willett. Philosopher of human extinction. WonderLost.",
+      "raw_description": {
+        "text": "Author, WaPo, LARB, Truthdig, Realtime Techpocalypse Newsletter. Co-host of Dystopia Now w/ comedian Kate Willett. Philosopher of human extinction. WonderLost.",
+        "facets": []
+      },
+      "location": "Lauterbrunnen, Switzerland",
+      "banner_url": "https://pbs.twimg.com/profile_banners/192737798/1701457245",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1894129060147597312/rt8ZwmfX_200x200.jpg",
+      "joined": "Mon Sep 20 00:52:18 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://www.realtimetechpocalypse.com/",
+        "display_url": "realtimetechpocalypse.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 7,
+    "retweets": 17,
+    "likes": 79,
+    "bookmarks": 28,
+    "quotes": 2,
+    "created_at": "Sat Jan 04 21:05:09 +0000 2025",
+    "created_timestamp": 1736024709,
+    "possibly_sensitive": false,
+    "views": 6525,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1875652582083043736"
+}

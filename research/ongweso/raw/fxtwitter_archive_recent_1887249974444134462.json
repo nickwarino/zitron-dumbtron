@@ -1,0 +1,147 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/BedoyaUSA/status/1887222389408215548",
+    "id": "1887222389408215548",
+    "text": "Egg prices. Cash advance apps that rip you off. Landlords who trick you into higher rent. Housing prices. Wage theft. Drug shortages. Sports betting. CDL schools. Pig-butchering scams. Here's 10 things Chairman @AFergusonFTC  could do today to help people with the cost of living.",
+    "raw_text": {
+      "text": "Egg prices. Cash advance apps that rip you off. Landlords who trick you into higher rent. Housing prices. Wage theft. Drug shortages. Sports betting. CDL schools. Pig-butchering scams. Here's 10 things Chairman @AFergusonFTC  could do today to help people with the cost of living. https://t.co/zTgJyw5fTM",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            211,
+            224
+          ],
+          "original": "AFergusonFTC",
+          "id": "1807820819776917510"
+        },
+        {
+          "type": "media",
+          "indices": [
+            281,
+            304
+          ],
+          "id": "1887221420784066560",
+          "display": "pic.x.com/zTgJyw5fTM",
+          "original": "https://t.co/zTgJyw5fTM",
+          "replacement": "https://x.com/BedoyaFTC/status/1887222389408215548/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            281,
+            304
+          ],
+          "id": "1887221462844493824",
+          "display": "pic.x.com/zTgJyw5fTM",
+          "original": "https://t.co/zTgJyw5fTM",
+          "replacement": "https://x.com/BedoyaFTC/status/1887222389408215548/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "BedoyaUSA",
+      "url": "https://x.com/BedoyaUSA",
+      "id": "1527667673668239364",
+      "followers": 16911,
+      "following": 1421,
+      "likes": 1489,
+      "media_count": 478,
+      "name": "Alvaro Bedoya",
+      "description": "For the little guy. Former FTC commissioner. Sr. Advisor @econliberties. Co-host @thefairfightpod.",
+      "raw_description": {
+        "text": "For the little guy. Former FTC commissioner. Sr. Advisor @econliberties. Co-host @thefairfightpod.",
+        "facets": []
+      },
+      "location": "Rockville, MD",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1527667673668239364/1749652317",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2048040268256235520/7bU29_9E_200x200.jpg",
+      "joined": "Fri May 20 15:09:43 +0000 2022",
+      "protected": false,
+      "website": {
+        "url": "https://newrepublic.com/article/201171/alvaro-bedoya-ftc-became-populist",
+        "display_url": "newrepublic.com/article/201171…"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 13,
+    "retweets": 150,
+    "likes": 479,
+    "bookmarks": 84,
+    "quotes": 23,
+    "created_at": "Wed Feb 05 19:30:55 +0000 2025",
+    "created_timestamp": 1738783855,
+    "possibly_sensitive": false,
+    "views": 72404,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1887221420784066560",
+          "url": "https://pbs.twimg.com/media/GjDB4h5XoAAbZk8.png?name=orig",
+          "width": 640,
+          "height": 855
+        },
+        {
+          "type": "photo",
+          "id": "1887221462844493824",
+          "url": "https://pbs.twimg.com/media/GjDB6-lW0AARZE-.png?name=orig",
+          "width": 652,
+          "height": 855
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1887221420784066560",
+          "url": "https://pbs.twimg.com/media/GjDB4h5XoAAbZk8.png?name=orig",
+          "width": 640,
+          "height": 855
+        },
+        {
+          "type": "photo",
+          "id": "1887221462844493824",
+          "url": "https://pbs.twimg.com/media/GjDB6-lW0AARZE-.png?name=orig",
+          "width": 652,
+          "height": 855
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1887222389408215548/GjDB4h5XoAAbZk8/GjDB6-lW0AARZE-",
+          "webp": "https://mosaic.fxtwitter.com/webp/1887222389408215548/GjDB4h5XoAAbZk8/GjDB6-lW0AARZE-"
+        }
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1887249974444134462"
+}

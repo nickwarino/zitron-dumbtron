@@ -1,0 +1,81 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/SitemanReturns/status/2015869179866313032",
+    "id": "2015869179866313032",
+    "text": "If SNL had stav play Bari Weiss I'd tune in",
+    "raw_text": {
+      "text": "If SNL had stav play Bari Weiss I'd tune in",
+      "display_text_range": [
+        0,
+        43
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "SitemanReturns",
+      "url": "https://x.com/SitemanReturns",
+      "id": "1988735089572999169",
+      "followers": 515,
+      "following": 4107,
+      "likes": 27261,
+      "media_count": 307,
+      "name": "Nathan",
+      "description": "narcoterrorcommunist \nComplex Dynamical Systems = Formalized Materialist Dialectics \nhttps://nathangibbs2.substack.com/p/materialist-dialectics-and-dynamical",
+      "raw_description": {
+        "text": "narcoterrorcommunist \nComplex Dynamical Systems = Formalized Materialist Dialectics \nhttps://t.co/jSNfL8E8ON",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              85,
+              108
+            ],
+            "original": "https://t.co/jSNfL8E8ON",
+            "replacement": "https://nathangibbs2.substack.com/p/materialist-dialectics-and-dynamical",
+            "display": "nathangibbs2.substack.com/p/materialist-…"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2062955154752602113/STugU0nD_200x200.jpg",
+      "joined": "Wed Nov 12 22:26:24 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 40,
+    "retweets": 507,
+    "likes": 12711,
+    "bookmarks": 187,
+    "quotes": 13,
+    "created_at": "Mon Jan 26 19:27:20 +0000 2026",
+    "created_timestamp": 1769455640,
+    "views": 247443,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2015957610768564255"
+}

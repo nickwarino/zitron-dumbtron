@@ -1,0 +1,115 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/SamAdlerBell/status/1879152621010952499",
+    "id": "1879152621010952499",
+    "text": "I wrote about Biden's dismal legacy and the revolt against fragility. @NYMag",
+    "raw_text": {
+      "text": "I wrote about Biden's dismal legacy and the revolt against fragility. @NYMag https://t.co/Zfo8byDEPu",
+      "display_text_range": [
+        0,
+        76
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            70,
+            76
+          ],
+          "original": "NYMag",
+          "id": "45564482"
+        },
+        {
+          "type": "media",
+          "indices": [
+            77,
+            100
+          ],
+          "id": "1879152190687735808",
+          "display": "pic.x.com/Zfo8byDEPu",
+          "original": "https://t.co/Zfo8byDEPu",
+          "replacement": "https://x.com/SamAdlerBell/status/1879152621010952499/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "SamAdlerBell",
+      "url": "https://x.com/SamAdlerBell",
+      "id": "142386580",
+      "followers": 50870,
+      "following": 2145,
+      "likes": 82676,
+      "media_count": 4240,
+      "name": "Sam Adler-Bell",
+      "description": "cohost of @knowyrenemypod with my pal @matthewsitman // writing @nymag @nytimesbooks @bookworld @newrepublic // literary rep @CarolineMEisen",
+      "raw_description": {
+        "text": "cohost of @knowyrenemypod with my pal @matthewsitman // writing @nymag @nytimesbooks @bookworld @newrepublic // literary rep @CarolineMEisen",
+        "facets": []
+      },
+      "location": "NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/142386580/1641514932",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1933777505543958528/13_a3sPt_200x200.jpg",
+      "joined": "Mon May 10 19:08:44 +0000 2010",
+      "protected": false,
+      "website": {
+        "url": "https://www.patreon.com/knowyourenemy",
+        "display_url": "patreon.com/knowyourenemy"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 17,
+    "retweets": 120,
+    "likes": 795,
+    "bookmarks": 233,
+    "quotes": 14,
+    "created_at": "Tue Jan 14 13:04:32 +0000 2025",
+    "created_timestamp": 1736859872,
+    "possibly_sensitive": false,
+    "views": 82027,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1879152190687735808",
+          "url": "https://pbs.twimg.com/media/GhQW9hTW8AAMnTS.png?name=orig",
+          "width": 1062,
+          "height": 1194
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1879152190687735808",
+          "url": "https://pbs.twimg.com/media/GhQW9hTW8AAMnTS.png?name=orig",
+          "width": 1062,
+          "height": 1194
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1879245061654991075"
+}

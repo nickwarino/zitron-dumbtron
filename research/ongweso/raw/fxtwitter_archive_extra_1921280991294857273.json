@@ -1,0 +1,168 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1921280991294857273",
+    "id": "1921280991294857273",
+    "text": "https://x.com/steady_drumbeat/status/1921280516742918429",
+    "raw_text": {
+      "text": "https://t.co/xAtnZLmKDP https://t.co/NCJ6qzcQp7",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            0,
+            23
+          ],
+          "original": "https://t.co/xAtnZLmKDP",
+          "replacement": "https://x.com/steady_drumbeat/status/1921280516742918429",
+          "display": "x.com/steady_drumbea…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            24,
+            47
+          ],
+          "id": "1921280987649966080",
+          "display": "pic.x.com/NCJ6qzcQp7",
+          "original": "https://t.co/NCJ6qzcQp7",
+          "replacement": "https://x.com/bigblackjacobin/status/1921280991294857273/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 5,
+    "likes": 141,
+    "bookmarks": 3,
+    "quotes": 0,
+    "created_at": "Sat May 10 19:07:38 +0000 2025",
+    "created_timestamp": 1746904058,
+    "possibly_sensitive": false,
+    "views": 19498,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1921253288038510952",
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1921280987649966080",
+          "url": "https://pbs.twimg.com/media/GqnC4P6WgAApPVu.jpg?name=orig",
+          "width": 1170,
+          "height": 688
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1921280987649966080",
+          "url": "https://pbs.twimg.com/media/GqnC4P6WgAApPVu.jpg?name=orig",
+          "width": 1170,
+          "height": 688
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/steady_drumbeat/status/1921280516742918429",
+      "id": "1921280516742918429",
+      "text": "If Ezra Klein had any balls at all he’d invite Zephyr Teachout on his podcast. But he can’t take the heat.",
+      "raw_text": {
+        "text": "If Ezra Klein had any balls at all he’d invite Zephyr Teachout on his podcast. But he can’t take the heat.",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "steady_drumbeat",
+        "url": "https://x.com/steady_drumbeat",
+        "id": "1507502703408295938",
+        "followers": 2627,
+        "following": 355,
+        "likes": 22920,
+        "media_count": 1548,
+        "name": "Ta-Nehisi Quotes",
+        "description": "Would rather be obvious and right than esoteric and stupid. Liberal with Chinese characteristics.",
+        "raw_description": {
+          "text": "Would rather be obvious and right than esoteric and stupid. Liberal with Chinese characteristics.",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1507502703408295938/1654901659",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1859099512041545728/-diiGAMT_200x200.jpg",
+        "joined": "Fri Mar 25 23:40:45 +0000 2022",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 12,
+      "retweets": 8,
+      "likes": 680,
+      "bookmarks": 93,
+      "quotes": 3,
+      "created_at": "Sat May 10 19:05:45 +0000 2025",
+      "created_timestamp": 1746903945,
+      "views": 140014,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1921280991294857273"
+}

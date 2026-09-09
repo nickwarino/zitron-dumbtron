@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ChristopherHale/status/1936250250223874436",
+    "id": "1936250250223874436",
+    "text": "NEW: ICE cancels deportation hearings after San Diego Bishop Michael Pham — Pope Leo’s first US appointment — showed up at court with his brother priests in a show of solidarity.",
+    "raw_text": {
+      "text": "NEW: ICE cancels deportation hearings after San Diego Bishop Michael Pham — Pope Leo’s first US appointment — showed up at court with his brother priests in a show of solidarity. https://t.co/mDSdtkRfSt",
+      "display_text_range": [
+        0,
+        178
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            179,
+            202
+          ],
+          "id": "1936250196318457856",
+          "display": "pic.x.com/mDSdtkRfSt",
+          "original": "https://t.co/mDSdtkRfSt",
+          "replacement": "https://x.com/chrisjollyhale/status/1936250250223874436/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ChristopherHale",
+      "url": "https://x.com/ChristopherHale",
+      "id": "23318036",
+      "followers": 78226,
+      "following": 9357,
+      "likes": 21095,
+      "media_count": 10833,
+      "name": "Christopher Hale",
+      "description": "Letters from Leo Publisher. Catholic. 2020 nominee for Congress in rural TN & DNC Delegate. Obama-Biden White House & campaign alum. Pope Leo tweeted me once.",
+      "raw_description": {
+        "text": "Letters from Leo Publisher. Catholic. 2020 nominee for Congress in rural TN & DNC Delegate. Obama-Biden White House & campaign alum. Pope Leo tweeted me once.",
+        "facets": []
+      },
+      "location": "DC, Tennessee, & Everywhere",
+      "banner_url": "https://pbs.twimg.com/profile_banners/23318036/1779987475",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2063284475774074880/elo8taC0_200x200.jpg",
+      "joined": "Sun Mar 08 15:29:41 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://thelettersfromleo.com",
+        "display_url": "thelettersfromleo.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 431,
+    "retweets": 9275,
+    "likes": 79059,
+    "bookmarks": 2709,
+    "quotes": 423,
+    "created_at": "Sat Jun 21 02:30:08 +0000 2025",
+    "created_timestamp": 1750473008,
+    "possibly_sensitive": false,
+    "views": 2646693,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1936250196318457856",
+          "url": "https://pbs.twimg.com/media/Gt7xS3vXkAABp_g.jpg?name=orig",
+          "width": 1224,
+          "height": 702
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1936250196318457856",
+          "url": "https://pbs.twimg.com/media/Gt7xS3vXkAABp_g.jpg?name=orig",
+          "width": 1224,
+          "height": 702
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1936274379652186175"
+}

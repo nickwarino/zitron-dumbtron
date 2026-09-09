@@ -1,0 +1,103 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/FionaSmall/status/1926702915495833721",
+    "id": "1926702915495833721",
+    "text": "JD Vance found to not have any Irish blood or links to Ireland",
+    "raw_text": {
+      "text": "JD Vance found to not have any Irish blood or links to Ireland https://t.co/8mlPzWqwpe",
+      "display_text_range": [
+        0,
+        62
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            63,
+            86
+          ],
+          "id": "1926702908516532224",
+          "display": "pic.x.com/8mlPzWqwpe",
+          "original": "https://t.co/8mlPzWqwpe",
+          "replacement": "https://x.com/FionaSmall/status/1926702915495833721/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "FionaSmall",
+      "url": "https://x.com/FionaSmall",
+      "id": "223965508",
+      "followers": 5614,
+      "following": 240,
+      "likes": 343060,
+      "media_count": 4418,
+      "name": "Fiona",
+      "description": "Irishposting",
+      "raw_description": {
+        "text": "Irishposting",
+        "facets": []
+      },
+      "location": "Ireland",
+      "banner_url": "https://pbs.twimg.com/profile_banners/223965508/1763865425",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2083593952137998337/eKK6LB8t_200x200.jpg",
+      "joined": "Tue Dec 07 20:12:53 +0000 2010",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 61,
+    "retweets": 2311,
+    "likes": 50679,
+    "bookmarks": 1041,
+    "quotes": 28,
+    "created_at": "Sun May 25 18:12:26 +0000 2025",
+    "created_timestamp": 1748196746,
+    "possibly_sensitive": false,
+    "views": 1669631,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1926702908516532224",
+          "url": "https://pbs.twimg.com/media/Gr0GFlHXAAAycCC.jpg?name=orig",
+          "width": 714,
+          "height": 683
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1926702908516532224",
+          "url": "https://pbs.twimg.com/media/Gr0GFlHXAAAycCC.jpg?name=orig",
+          "width": 714,
+          "height": 683
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1926762985931866327"
+}

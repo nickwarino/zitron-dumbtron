@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/brian_callaci/status/1901342722377777449",
+    "id": "1901342722377777449",
+    "text": "Wow, this person makes some good points about why private capital won't produce \"abundance\"",
+    "raw_text": {
+      "text": "Wow, this person makes some good points about why private capital won't produce \"abundance\" https://t.co/5wtjRD5asP",
+      "display_text_range": [
+        0,
+        91
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            92,
+            115
+          ],
+          "id": "1901342516047175680",
+          "display": "pic.x.com/5wtjRD5asP",
+          "original": "https://t.co/5wtjRD5asP",
+          "replacement": "https://x.com/brian_callaci/status/1901342722377777449/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "brian_callaci",
+      "url": "https://x.com/brian_callaci",
+      "id": "3396094085",
+      "followers": 6140,
+      "following": 989,
+      "likes": 45822,
+      "media_count": 1061,
+      "name": "Brian Callaci",
+      "description": "Economist | Union guy | Personal account | he/him",
+      "raw_description": {
+        "text": "Economist | Union guy | Personal account | he/him",
+        "facets": []
+      },
+      "location": "Peekskill, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/3396094085/1763845183",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1721916478104956928/TIHuyRDL_200x200.jpg",
+      "joined": "Thu Jul 30 20:45:34 +0000 2015",
+      "protected": false,
+      "website": {
+        "url": "http://www.briancallaci.com",
+        "display_url": "briancallaci.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 9,
+    "retweets": 31,
+    "likes": 316,
+    "bookmarks": 45,
+    "quotes": 4,
+    "created_at": "Sun Mar 16 18:40:04 +0000 2025",
+    "created_timestamp": 1742150404,
+    "possibly_sensitive": false,
+    "views": 13713,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1901342516047175680",
+          "url": "https://pbs.twimg.com/media/GmLs8dFW4AAQY8Y.jpg?name=orig",
+          "width": 711,
+          "height": 807
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1901342516047175680",
+          "url": "https://pbs.twimg.com/media/GmLs8dFW4AAQY8Y.jpg?name=orig",
+          "width": 711,
+          "height": 807
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1901378097460412777"
+}

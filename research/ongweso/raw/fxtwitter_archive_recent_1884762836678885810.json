@@ -1,0 +1,100 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1884762836678885810",
+    "id": "1884762836678885810",
+    "text": "I wrote about the gig economy ride-hail model, its metastasis across the economy, and a brilliant report on gig nursing that came out last month.",
+    "raw_text": {
+      "text": "I wrote about the gig economy ride-hail model, its metastasis across the economy, and a brilliant report on gig nursing that came out last month. https://t.co/rljZPdF3ph",
+      "display_text_range": [
+        0,
+        145
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            146,
+            169
+          ],
+          "id": "1884762698837307392",
+          "display": "pic.x.com/rljZPdF3ph",
+          "original": "https://t.co/rljZPdF3ph",
+          "replacement": "https://x.com/bigblackjacobin/status/1884762836678885810/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 3,
+    "likes": 18,
+    "bookmarks": 4,
+    "quotes": 0,
+    "created_at": "Thu Jan 30 00:37:32 +0000 2025",
+    "created_timestamp": 1738197452,
+    "possibly_sensitive": false,
+    "views": 2528,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1884762698837307392",
+          "url": "https://pbs.twimg.com/media/GigFsE4asAAYOT2.jpg?name=orig",
+          "width": 800,
+          "height": 800
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1884762698837307392",
+          "url": "https://pbs.twimg.com/media/GigFsE4asAAYOT2.jpg?name=orig",
+          "width": 800,
+          "height": 800
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1884762836678885810"
+}

@@ -1,0 +1,162 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2028200533593317531",
+    "id": "2028200533593317531",
+    "text": "@boazbaraktcs I know you were quoting the under secretary, but then this raises a few other questions like:",
+    "raw_text": {
+      "text": "@boazbaraktcs I know you were quoting the under secretary, but then this raises a few other questions like:",
+      "display_text_range": [
+        14,
+        107
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            13
+          ],
+          "original": "boazbaraktcs",
+          "id": "1217628182611927040"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 2,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Sun Mar 01 20:07:44 +0000 2026",
+    "created_timestamp": 1772395664,
+    "views": 140,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "boazbaraktcs",
+    "replying_to_status": "2028197412620095663",
+    "quote": {
+      "url": "https://x.com/David_Kasten/status/2028144341022097568",
+      "id": "2028144341022097568",
+      "text": "@polynoamial @john__allard @natseckatrina I appreciate you seeking to get clarification here, but then it naturally follows that OpenAI's previous statements that the model was available for \"all lawful use\" for DoW are inaccurate or incomplete, unless I'm missing something?",
+      "raw_text": {
+        "text": "@polynoamial @john__allard @natseckatrina I appreciate you seeking to get clarification here, but then it naturally follows that OpenAI's previous statements that the model was available for \"all lawful use\" for DoW are inaccurate or incomplete, unless I'm missing something?",
+        "display_text_range": [
+          42,
+          275
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              12
+            ],
+            "original": "polynoamial",
+            "id": "825088493764407298"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              13,
+              26
+            ],
+            "original": "john__allard",
+            "id": "1288679982999285761"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              27,
+              41
+            ],
+            "original": "natseckatrina",
+            "id": "2027900281619628032"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "David_Kasten",
+        "url": "https://x.com/David_Kasten",
+        "id": "266564506",
+        "followers": 2752,
+        "following": 2996,
+        "likes": 59205,
+        "media_count": 389,
+        "name": "dave kasten",
+        "description": "AI security hawk.\n\n\"Do what seems cool next.\" Formerly: McKinsey, VaccinateCA, Activision Blizzard.",
+        "raw_description": {
+          "text": "AI security hawk.\n\n\"Do what seems cool next.\" Formerly: McKinsey, VaccinateCA, Activision Blizzard.",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1589811166670381057/Hckp4GJt_200x200.jpg",
+        "joined": "Tue Mar 15 12:49:11 +0000 2011",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 2,
+      "retweets": 0,
+      "likes": 69,
+      "bookmarks": 1,
+      "quotes": 2,
+      "created_at": "Sun Mar 01 16:24:26 +0000 2026",
+      "created_timestamp": 1772382266,
+      "views": 4620,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "polynoamial",
+      "replying_to_status": "2028124576337756358",
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2028200533593317531"
+}

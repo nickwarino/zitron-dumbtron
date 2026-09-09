@@ -1,0 +1,133 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/colin_fraser/status/1931917559424815430",
+    "id": "1931917559424815430",
+    "text": "I dunno I just don’t find this line of thought that compelling given what is observable about what LLMs do. It’s plainly obvious to me that whatever they’re doing is very different from human cognition, to the extent that I don’t find the comparison all that valuable.",
+    "raw_text": {
+      "text": "I dunno I just don’t find this line of thought that compelling given what is observable about what LLMs do. It’s plainly obvious to me that whatever they’re doing is very different from human cognition, to the extent that I don’t find the comparison all that valuable.",
+      "display_text_range": [
+        0,
+        268
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "colin_fraser",
+      "url": "https://x.com/colin_fraser",
+      "id": "15746170",
+      "followers": 14182,
+      "following": 770,
+      "likes": 10606,
+      "media_count": 2945,
+      "name": "Find me on bsky @colin-fraser.net",
+      "description": "AI tweet bot.",
+      "raw_description": {
+        "text": "AI tweet bot.",
+        "facets": []
+      },
+      "location": "Vancouver, BC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/15746170/1644023125",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1113863715659509760/JcFgUPjD_200x200.png",
+      "joined": "Wed Aug 06 04:39:00 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "http://colin-fraser.net",
+        "display_url": "colin-fraser.net"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 19,
+    "retweets": 102,
+    "likes": 1947,
+    "bookmarks": 109,
+    "quotes": 3,
+    "created_at": "Mon Jun 09 03:33:34 +0000 2025",
+    "created_timestamp": 1749440014,
+    "views": 62117,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/MattZeitlin/status/1931746717927395401",
+      "id": "1931746717927395401",
+      "text": "Everytime I read a thing about how LLMs are not “actually” thinking or intelligent I wonder how we know we’re thinking or intelligent? How much human cognition and output is pattern matching and repetition?",
+      "raw_text": {
+        "text": "Everytime I read a thing about how LLMs are not “actually” thinking or intelligent I wonder how we know we’re thinking or intelligent? How much human cognition and output is pattern matching and repetition?",
+        "display_text_range": [
+          0,
+          206
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "MattZeitlin",
+        "url": "https://x.com/MattZeitlin",
+        "id": "12263542",
+        "followers": 77605,
+        "following": 3846,
+        "likes": 42274,
+        "media_count": 16010,
+        "name": "Matthew Zeitlin",
+        "description": "correspondent @heatmap_news matthew at heatmap dot news",
+        "raw_description": {
+          "text": "correspondent @heatmap_news matthew at heatmap dot news",
+          "facets": []
+        },
+        "location": "New York",
+        "banner_url": "https://pbs.twimg.com/profile_banners/12263542/1586530402",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1710414226064314368/5AhSWZHk_200x200.jpg",
+        "joined": "Tue Jan 15 09:57:55 +0000 2008",
+        "protected": false,
+        "website": {
+          "url": "http://matthewzeitlin.com",
+          "display_url": "matthewzeitlin.com"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 96,
+      "retweets": 18,
+      "likes": 439,
+      "bookmarks": 56,
+      "quotes": 103,
+      "created_at": "Sun Jun 08 16:14:42 +0000 2025",
+      "created_timestamp": 1749399282,
+      "views": 222887,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1931954855586783253"
+}

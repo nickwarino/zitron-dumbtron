@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/maiamindel/status/1908225389148713227",
+    "id": "1908225389148713227",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/R5Eo6r8BlG",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1908225387013853184",
+          "display": "pic.x.com/R5Eo6r8BlG",
+          "original": "https://t.co/R5Eo6r8BlG",
+          "replacement": "https://x.com/maiamindel/status/1908225389148713227/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "maiamindel",
+      "url": "https://x.com/maiamindel",
+      "id": "1549383591456657409",
+      "followers": 33409,
+      "following": 474,
+      "likes": 532143,
+      "media_count": 8597,
+      "name": "Maia",
+      "description": "I was a Woke Youth :(",
+      "raw_description": {
+        "text": "I was a Woke Youth :(",
+        "facets": []
+      },
+      "location": "Buenos Aires, Argentina",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1549383591456657409/1717774020",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2077160177304846336/N60abAkO_200x200.jpg",
+      "joined": "Tue Jul 19 13:20:20 +0000 2022",
+      "protected": false,
+      "website": {
+        "url": "https://someunpleasant.substack.com/",
+        "display_url": "someunpleasant.substack.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 23,
+    "retweets": 1425,
+    "likes": 24240,
+    "bookmarks": 1181,
+    "quotes": 39,
+    "created_at": "Fri Apr 04 18:29:20 +0000 2025",
+    "created_timestamp": 1743791360,
+    "possibly_sensitive": false,
+    "views": 371550,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1908225387013853184",
+          "url": "https://pbs.twimg.com/media/Gntg4RhX0AAxmTL.jpg?name=orig",
+          "width": 1079,
+          "height": 1074
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1908225387013853184",
+          "url": "https://pbs.twimg.com/media/Gntg4RhX0AAxmTL.jpg?name=orig",
+          "width": 1079,
+          "height": 1074
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1908301182826578167"
+}

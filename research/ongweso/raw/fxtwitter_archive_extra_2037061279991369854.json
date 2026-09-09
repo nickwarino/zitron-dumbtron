@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jmailarchive/status/2036946145772265832",
+    "id": "2036946145772265832",
+    "text": "We cloned Google Calendar, but it's Jeffrey Epstein's schedule from the past 20 years. \n\nWe're calling it JCal.",
+    "raw_text": {
+      "text": "We cloned Google Calendar, but it's Jeffrey Epstein's schedule from the past 20 years. \n\nWe're calling it JCal. https://t.co/2TbyCXtp2h",
+      "display_text_range": [
+        0,
+        111
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            112,
+            135
+          ],
+          "id": "2036945020725698560",
+          "display": "pic.x.com/2TbyCXtp2h",
+          "original": "https://t.co/2TbyCXtp2h",
+          "replacement": "https://x.com/jmailarchive/status/2036946145772265832/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jmailarchive",
+      "url": "https://x.com/jmailarchive",
+      "id": "2018820828855754752",
+      "followers": 141248,
+      "following": 166,
+      "likes": 599,
+      "media_count": 63,
+      "name": "Jmail",
+      "description": "Official account for the Jmail suite, an interactive archive tracking the Jeffrey Epstein scandal",
+      "raw_description": {
+        "text": "Official account for the Jmail suite, an interactive archive tracking the Jeffrey Epstein scandal",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2018820828855754752/1770162717",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2018835320717111296/A0GkhPvE_200x200.jpg",
+      "joined": "Tue Feb 03 22:56:27 +0000 2026",
+      "protected": false,
+      "website": {
+        "url": "https://jmail.world",
+        "display_url": "jmail.world"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 198,
+    "retweets": 3442,
+    "likes": 24193,
+    "bookmarks": 2734,
+    "quotes": 145,
+    "created_at": "Wed Mar 25 23:19:40 +0000 2026",
+    "created_timestamp": 1774480780,
+    "possibly_sensitive": false,
+    "views": 1078576,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2036945020725698560",
+          "url": "https://pbs.twimg.com/media/HESutENbIAAJFLc.jpg?name=orig",
+          "width": 2334,
+          "height": 1958
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2036945020725698560",
+          "url": "https://pbs.twimg.com/media/HESutENbIAAJFLc.jpg?name=orig",
+          "width": 2334,
+          "height": 1958
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2037061279991369854"
+}

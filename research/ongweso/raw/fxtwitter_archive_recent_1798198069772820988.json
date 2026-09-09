@@ -1,0 +1,125 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/econliberties/status/1798092845733031982",
+    "id": "1798092845733031982",
+    "text": "\"RealPage has been working with at least 21 large landlords encompassing 70% of multi-family apartment  buildings ... to systematically push up rents.\"\n\n@matthewstoller on the dawn FBI raid of an Atlanta landlord implicated in algorithmic price-fixing.👇\nhttps://www.thebignewsletter.com/p/monopoly-round-up-fbi-raids-big-corporate",
+    "raw_text": {
+      "text": "\"RealPage has been working with at least 21 large landlords encompassing 70% of multi-family apartment  buildings ... to systematically push up rents.\"\n\n@matthewstoller on the dawn FBI raid of an Atlanta landlord implicated in algorithmic price-fixing.👇\nhttps://t.co/W5Xd1zx49f https://t.co/jkpMYDI1fg",
+      "display_text_range": [
+        0,
+        277
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            153,
+            168
+          ],
+          "original": "matthewstoller",
+          "id": "2030711"
+        },
+        {
+          "type": "url",
+          "indices": [
+            254,
+            277
+          ],
+          "original": "https://t.co/W5Xd1zx49f",
+          "replacement": "https://www.thebignewsletter.com/p/monopoly-round-up-fbi-raids-big-corporate",
+          "display": "thebignewsletter.com/p/monopoly-rou…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            278,
+            301
+          ],
+          "id": "1798090644608487424",
+          "display": "pic.x.com/jkpMYDI1fg",
+          "original": "https://t.co/jkpMYDI1fg",
+          "replacement": "https://x.com/econliberties/status/1798092845733031982/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "econliberties",
+      "url": "https://x.com/econliberties",
+      "id": "1199359810413707264",
+      "followers": 22035,
+      "following": 907,
+      "likes": 8150,
+      "media_count": 5463,
+      "name": "American Economic Liberties Project",
+      "description": "The American Economic Liberties Project is fighting to realize economic liberty for all, in support of a secure, inclusive democratic society.",
+      "raw_description": {
+        "text": "The American Economic Liberties Project is fighting to realize economic liberty for all, in support of a secure, inclusive democratic society.",
+        "facets": []
+      },
+      "location": "Washington, D.C.",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1199359810413707264/1618426893",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1222724334843768839/hBxA_FjR_200x200.jpg",
+      "joined": "Tue Nov 26 16:11:15 +0000 2019",
+      "protected": false,
+      "website": {
+        "url": "https://linktr.ee/econliberties",
+        "display_url": "linktr.ee/econliberties"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 4,
+    "retweets": 98,
+    "likes": 304,
+    "bookmarks": 44,
+    "quotes": 28,
+    "created_at": "Tue Jun 04 20:41:56 +0000 2024",
+    "created_timestamp": 1717533716,
+    "possibly_sensitive": false,
+    "views": 129129,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1798090644608487424",
+          "url": "https://pbs.twimg.com/media/GPQZ6iHXkAAouRM.png?name=orig",
+          "width": 758,
+          "height": 449
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1798090644608487424",
+          "url": "https://pbs.twimg.com/media/GPQZ6iHXkAAouRM.png?name=orig",
+          "width": 758,
+          "height": 449
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1798198069772820988"
+}

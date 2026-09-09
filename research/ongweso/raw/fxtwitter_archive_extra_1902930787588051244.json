@@ -1,0 +1,134 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1902930787588051244",
+    "id": "1902930787588051244",
+    "text": "There is exactly one game where you play a character who actually existed. Does anyone want to guess which one that is?",
+    "raw_text": {
+      "text": "There is exactly one game where you play a character who actually existed. Does anyone want to guess which one that is?",
+      "display_text_range": [
+        0,
+        119
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 17,
+    "retweets": 31,
+    "likes": 1417,
+    "bookmarks": 21,
+    "quotes": 2,
+    "created_at": "Fri Mar 21 03:50:29 +0000 2025",
+    "created_timestamp": 1742529029,
+    "views": 129026,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "1902825787809730769",
+    "quote": {
+      "url": "https://x.com/james_mellange/status/1902930321617633504",
+      "id": "1902930321617633504",
+      "text": "@bigblackjacobin the strength of the games was precisely to give a semblance of verisimilitude to its historical side in contrast with its fantasy and SF element. we must stop with this excuse that it is a work of fiction it is open bar to write it any way",
+      "raw_text": {
+        "text": "@bigblackjacobin the strength of the games was precisely to give a semblance of verisimilitude to its historical side in contrast with its fantasy and SF element. we must stop with this excuse that it is a work of fiction it is open bar to write it any way",
+        "display_text_range": [
+          17,
+          256
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              16
+            ],
+            "original": "bigblackjacobin",
+            "id": "1135622396"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "james_mellange",
+        "url": "https://x.com/james_mellange",
+        "id": "3901813359",
+        "followers": 233,
+        "following": 759,
+        "likes": 66277,
+        "media_count": 4009,
+        "name": "James mellange offic",
+        "description": "du a l'eur comportement sur Twitter a partir de maintenant je bloque les fans de zack Snyder à vue. et aussi de ezra miller en ce moment",
+        "raw_description": {
+          "text": "du a l'eur comportement sur Twitter a partir de maintenant je bloque les fans de zack Snyder à vue. et aussi de ezra miller en ce moment",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "",
+        "avatar_url": "https://pbs.twimg.com/profile_images/652192118212034561/xal3OCBQ_200x200.jpg",
+        "joined": "Thu Oct 08 18:37:10 +0000 2015",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 11,
+      "retweets": 0,
+      "likes": 9,
+      "bookmarks": 2,
+      "quotes": 3,
+      "created_at": "Fri Mar 21 03:48:38 +0000 2025",
+      "created_timestamp": 1742528918,
+      "views": 131628,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "bigblackjacobin",
+      "replying_to_status": "1902710708292231505",
+      "source": "Twitter for Android",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1902930787588051244"
+}

@@ -1,0 +1,135 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/dimestorepaglia/status/1792572809664716863",
+    "id": "1792572809664716863",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/ra4eEOWgut",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1792572805713653760",
+          "display": "pic.x.com/ra4eEOWgut",
+          "original": "https://t.co/ra4eEOWgut",
+          "replacement": "https://x.com/dimestorepaglia/status/1792572809664716863/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1792572805726326784",
+          "display": "pic.x.com/ra4eEOWgut",
+          "original": "https://t.co/ra4eEOWgut",
+          "replacement": "https://x.com/dimestorepaglia/status/1792572809664716863/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "dimestorepaglia",
+      "url": "https://x.com/dimestorepaglia",
+      "id": "1252461517980733441",
+      "followers": 9273,
+      "following": 1920,
+      "likes": 112424,
+      "media_count": 2295,
+      "name": "eleanor",
+      "description": "BPD candidate",
+      "raw_description": {
+        "text": "BPD candidate",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1252461517980733441/1647347617",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1739786596268843008/loI611WU_200x200.jpg",
+      "joined": "Tue Apr 21 04:57:57 +0000 2020",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 48,
+    "retweets": 3045,
+    "likes": 44629,
+    "bookmarks": 1582,
+    "quotes": 101,
+    "created_at": "Mon May 20 15:07:16 +0000 2024",
+    "created_timestamp": 1716217636,
+    "possibly_sensitive": false,
+    "views": 3082332,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1792572805713653760",
+          "url": "https://pbs.twimg.com/media/GOB_eCaWcAALE2g.jpg?name=orig",
+          "width": 640,
+          "height": 357
+        },
+        {
+          "type": "photo",
+          "id": "1792572805726326784",
+          "url": "https://pbs.twimg.com/media/GOB_eCdX0AAxLTY.jpg?name=orig",
+          "width": 1600,
+          "height": 899
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1792572805713653760",
+          "url": "https://pbs.twimg.com/media/GOB_eCaWcAALE2g.jpg?name=orig",
+          "width": 640,
+          "height": 357
+        },
+        {
+          "type": "photo",
+          "id": "1792572805726326784",
+          "url": "https://pbs.twimg.com/media/GOB_eCdX0AAxLTY.jpg?name=orig",
+          "width": 1600,
+          "height": 899
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/1792572809664716863/GOB_eCaWcAALE2g/GOB_eCdX0AAxLTY",
+          "webp": "https://mosaic.fxtwitter.com/webp/1792572809664716863/GOB_eCaWcAALE2g/GOB_eCdX0AAxLTY"
+        }
+      }
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1792623826838110464"
+}

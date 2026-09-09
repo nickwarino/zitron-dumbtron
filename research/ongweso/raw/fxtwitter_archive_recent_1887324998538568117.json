@@ -1,0 +1,117 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/JoshuaCitarella/status/1887253245103354153",
+    "id": "1887253245103354153",
+    "text": "My guest is Quinn Slobodian, a professor of international history at Boston University @zeithistoriker 📙 He is the author of “Globalists: The End of Empire and the Birth of Neoliberalism”. (If you watch this episode, you will finally learn what neoliberalism actually is):",
+    "raw_text": {
+      "text": "My guest is Quinn Slobodian, a professor of international history at Boston University @zeithistoriker 📙 He is the author of “Globalists: The End of Empire and the Birth of Neoliberalism”. (If you watch this episode, you will finally learn what neoliberalism actually is): https://t.co/0NpOOjbAfo",
+      "display_text_range": [
+        0,
+        272
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            273,
+            296
+          ],
+          "id": "1887253239915057152",
+          "display": "pic.x.com/0NpOOjbAfo",
+          "original": "https://t.co/0NpOOjbAfo",
+          "replacement": "https://x.com/JoshuaCitarella/status/1887253245103354153/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "JoshuaCitarella",
+      "url": "https://x.com/JoshuaCitarella",
+      "id": "891178067967840256",
+      "followers": 16507,
+      "following": 711,
+      "likes": 3235,
+      "media_count": 390,
+      "name": "Joshua Citarella",
+      "description": "Artist and internet culture writer. http://joshuacitarella.substack.com",
+      "raw_description": {
+        "text": "Artist and internet culture writer. https://t.co/MCS4Vj94hW",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              36,
+              59
+            ],
+            "original": "https://t.co/MCS4Vj94hW",
+            "replacement": "http://joshuacitarella.substack.com",
+            "display": "joshuacitarella.substack.com"
+          }
+        ]
+      },
+      "location": "New York, USA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/891178067967840256/1725368048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1830913542578413570/MTJIcMW0_200x200.jpg",
+      "joined": "Sat Jul 29 06:06:23 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://youtube.com/@doomscrollpodcast",
+        "display_url": "youtube.com/@doomscrollpod…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 10,
+    "retweets": 46,
+    "likes": 363,
+    "bookmarks": 147,
+    "quotes": 11,
+    "created_at": "Wed Feb 05 21:33:31 +0000 2025",
+    "created_timestamp": 1738791211,
+    "possibly_sensitive": false,
+    "views": 33836,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1887253239915057152",
+          "url": "https://pbs.twimg.com/media/GjDe0pZXkAAAKJm.jpg?name=orig",
+          "width": 1732,
+          "height": 974
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1887253239915057152",
+          "url": "https://pbs.twimg.com/media/GjDe0pZXkAAAKJm.jpg?name=orig",
+          "width": 1732,
+          "height": 974
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1887324998538568117"
+}

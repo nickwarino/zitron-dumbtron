@@ -1,0 +1,93 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/AASchapiro/status/1905038778047119399",
+    "id": "1905038778047119399",
+    "text": "Last year,  Mark Andreessen went on Rogan & accused the Consumer Fin Protection Bureau of terrorizing tech firms.\n\nIt turns out a firm he backed—Greenlight, a debit card for kids—was being probed by CFPB for not allowing kids to immediately access funds. https://www.propublica.org/article/trump-cfpb-investigation-capital-one-rocket-meta-carvana-greenlight",
+    "raw_text": {
+      "text": "Last year,  Mark Andreessen went on Rogan &amp; accused the Consumer Fin Protection Bureau of terrorizing tech firms.\n\nIt turns out a firm he backed—Greenlight, a debit card for kids—was being probed by CFPB for not allowing kids to immediately access funds. https://t.co/rYh9pArlUE",
+      "display_text_range": [
+        0,
+        282
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            259,
+            282
+          ],
+          "original": "https://t.co/rYh9pArlUE",
+          "replacement": "https://www.propublica.org/article/trump-cfpb-investigation-capital-one-rocket-meta-carvana-greenlight",
+          "display": "propublica.org/article/trump-…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "AASchapiro",
+      "url": "https://x.com/AASchapiro",
+      "id": "1248369446",
+      "followers": 21043,
+      "following": 8133,
+      "likes": 24088,
+      "media_count": 72,
+      "name": "Avi Asher-Schapiro",
+      "description": "Journalist @propublica | say hello on signal: aaschapiro.20 | email: avi.asher.schapiro@propublica.org",
+      "raw_description": {
+        "text": "Journalist @propublica | say hello on signal: aaschapiro.20 | email: avi.asher.schapiro@propublica.org",
+        "facets": []
+      },
+      "location": "Washington, DC",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1248369446/1623131434",
+      "avatar_url": "https://pbs.twimg.com/profile_images/777172960218152962/tb7FGVog_200x200.jpg",
+      "joined": "Thu Mar 07 09:50:29 +0000 2013",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 1,
+    "likes": 4,
+    "bookmarks": 1,
+    "quotes": 0,
+    "created_at": "Wed Mar 26 23:26:53 +0000 2025",
+    "created_timestamp": 1743031613,
+    "possibly_sensitive": false,
+    "views": 2320,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.propublica.org/article/trump-cfpb-investigation-capital-one-rocket-meta-carvana-greenlight",
+      "title": "Fend for Yourself: Under Trump, Consumer Protection Bureau’s Probes of Big Tech and Finance Firms...",
+      "description": "Companies may avoid consequences for alleged wrongdoing as the Consumer Financial Protection Bureau drops lawsuits against Capital One and Rocket Homes and pauses investigations into Meta and others...",
+      "domain": "www.propublica.org",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096310191478509568/yqFyaf-C?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1905039081219735947"
+}

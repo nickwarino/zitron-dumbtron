@@ -1,0 +1,124 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/PSodhan/status/1923858203332444187",
+    "id": "1923858203332444187",
+    "text": "Echoing @bigblackjacobin recommendation to buy @EoinHiggins_ eye-opening new book exploring how some of the most important members of the independent press who hold themselves up as “unbiased” are taking orders from tech billionaires, which I reviewed for @BooksinFivebelow!\n\n1/5",
+    "raw_text": {
+      "text": "Echoing @bigblackjacobin recommendation to buy @EoinHiggins_ eye-opening new book exploring how some of the most important members of the independent press who hold themselves up as “unbiased” are taking orders from tech billionaires, which I reviewed for @BooksinFivebelow!\n\n1/5 https://t.co/zzlFJFzL3M",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            8,
+            24
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            47,
+            60
+          ],
+          "original": "EoinHiggins_",
+          "id": "277880167"
+        },
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "1923858197758038016",
+          "display": "pic.x.com/zzlFJFzL3M",
+          "original": "https://t.co/zzlFJFzL3M",
+          "replacement": "https://x.com/PSodhan/status/1923858203332444187/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "PSodhan",
+      "url": "https://x.com/PSodhan",
+      "id": "3008296279",
+      "followers": 2828,
+      "following": 94,
+      "likes": 335999,
+      "media_count": 1026,
+      "name": "Pavan Sodhan",
+      "description": "Strategist | Yoga Instructor | Host of @booksinfive",
+      "raw_description": {
+        "text": "Strategist | Yoga Instructor | Host of @booksinfive",
+        "facets": []
+      },
+      "location": "Canada",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1272697223071948800/8RGHpjyS_200x200.jpg",
+      "joined": "Mon Feb 02 18:04:49 +0000 2015",
+      "protected": false,
+      "website": {
+        "url": "http://www.sodhanstrategies.com",
+        "display_url": "sodhanstrategies.com"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 15,
+    "likes": 65,
+    "bookmarks": 16,
+    "quotes": 0,
+    "created_at": "Sat May 17 21:48:33 +0000 2025",
+    "created_timestamp": 1747518513,
+    "possibly_sensitive": false,
+    "views": 6762,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1923858197758038016",
+          "url": "https://pbs.twimg.com/media/GrLq1nuXUAAJjUO.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1923858197758038016",
+          "url": "https://pbs.twimg.com/media/GrLq1nuXUAAJjUO.jpg?name=orig",
+          "width": 1536,
+          "height": 2048
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1923879998277972226"
+}

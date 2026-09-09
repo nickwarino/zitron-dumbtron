@@ -1,0 +1,156 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2093056019463049470",
+    "id": "2093056019463049470",
+    "text": "friend is experiencing AI psychosis through a genuinely novel route, I feel like I have failed her on a deep deep level",
+    "raw_text": {
+      "text": "friend is experiencing AI psychosis through a genuinely novel route, I feel like I have failed her on a deep deep level https://t.co/04aP3dYsAX",
+      "display_text_range": [
+        0,
+        119
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            120,
+            143
+          ],
+          "id": "2092258391724883968",
+          "display": "pic.x.com/04aP3dYsAX",
+          "original": "https://t.co/04aP3dYsAX",
+          "replacement": "https://x.com/bigblackjacobin/status/2093056019463049470/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            120,
+            143
+          ],
+          "id": "2092258391724900352",
+          "display": "pic.x.com/04aP3dYsAX",
+          "original": "https://t.co/04aP3dYsAX",
+          "replacement": "https://x.com/bigblackjacobin/status/2093056019463049470/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            120,
+            143
+          ],
+          "id": "2092258391901011968",
+          "display": "pic.x.com/04aP3dYsAX",
+          "original": "https://t.co/04aP3dYsAX",
+          "replacement": "https://x.com/bigblackjacobin/status/2093056019463049470/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 53,
+    "retweets": 73,
+    "likes": 7567,
+    "bookmarks": 815,
+    "quotes": 86,
+    "created_at": "Thu Aug 27 19:20:16 +0000 2026",
+    "created_timestamp": 1787858416,
+    "possibly_sensitive": false,
+    "views": 444968,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2092258391724883968",
+          "url": "https://pbs.twimg.com/media/HQkx7AkXgAAkTBK.jpg?name=orig",
+          "width": 797,
+          "height": 548
+        },
+        {
+          "type": "photo",
+          "id": "2092258391724900352",
+          "url": "https://pbs.twimg.com/media/HQkx7AkXwAAbqW3.jpg?name=orig",
+          "width": 819,
+          "height": 583
+        },
+        {
+          "type": "photo",
+          "id": "2092258391901011968",
+          "url": "https://pbs.twimg.com/media/HQkx7BOXAAAOPB1.jpg?name=orig",
+          "width": 793,
+          "height": 402
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2092258391724883968",
+          "url": "https://pbs.twimg.com/media/HQkx7AkXgAAkTBK.jpg?name=orig",
+          "width": 797,
+          "height": 548
+        },
+        {
+          "type": "photo",
+          "id": "2092258391724900352",
+          "url": "https://pbs.twimg.com/media/HQkx7AkXwAAbqW3.jpg?name=orig",
+          "width": 819,
+          "height": 583
+        },
+        {
+          "type": "photo",
+          "id": "2092258391901011968",
+          "url": "https://pbs.twimg.com/media/HQkx7BOXAAAOPB1.jpg?name=orig",
+          "width": 793,
+          "height": 402
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2093056019463049470/HQkx7AkXgAAkTBK/HQkx7AkXwAAbqW3/HQkx7BOXAAAOPB1",
+          "webp": "https://mosaic.fxtwitter.com/webp/2093056019463049470/HQkx7AkXgAAkTBK/HQkx7AkXwAAbqW3/HQkx7BOXAAAOPB1"
+        }
+      }
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200
+}

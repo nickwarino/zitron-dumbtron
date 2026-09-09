@@ -1,0 +1,161 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1817677480565580189",
+    "id": "1817677480565580189",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/hkcxVFw7ND",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1817677476228673536",
+          "display": "pic.x.com/hkcxVFw7ND",
+          "original": "https://t.co/hkcxVFw7ND",
+          "replacement": "https://x.com/bigblackjacobin/status/1817677480565580189/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220242,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 76,
+    "retweets": 1157,
+    "likes": 24756,
+    "bookmarks": 290,
+    "quotes": 87,
+    "created_at": "Sun Jul 28 21:44:16 +0000 2024",
+    "created_timestamp": 1722203056,
+    "possibly_sensitive": false,
+    "views": 978785,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1817677476228673536",
+          "url": "https://pbs.twimg.com/media/GTmwCL7WsAA_id0.jpg?name=orig",
+          "width": 1320,
+          "height": 880
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1817677476228673536",
+          "url": "https://pbs.twimg.com/media/GTmwCL7WsAA_id0.jpg?name=orig",
+          "width": 1320,
+          "height": 880
+        }
+      ]
+    },
+    "quote": {
+      "url": "https://x.com/SenFettermanPA/status/1817598826972168361",
+      "id": "1817598826972168361",
+      "text": "After a busy week in D.C., I’ve tested positive for COVID-19 and am experiencing mild symptoms.\n\nI’m grateful to be fully vaccinated and will be working from home, following the appropriate CDC guidance.",
+      "raw_text": {
+        "text": "After a busy week in D.C., I’ve tested positive for COVID-19 and am experiencing mild symptoms.\n\nI’m grateful to be fully vaccinated and will be working from home, following the appropriate CDC guidance.",
+        "display_text_range": [
+          0,
+          203
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "SenFettermanPA",
+        "url": "https://x.com/SenFettermanPA",
+        "id": "1612264272364453888",
+        "followers": 538315,
+        "following": 105,
+        "likes": 441,
+        "media_count": 807,
+        "name": "U.S. Senator John Fetterman",
+        "description": "United States Senator fighting for the people of the Commonwealth of Pennsylvania.",
+        "raw_description": {
+          "text": "United States Senator fighting for the people of the Commonwealth of Pennsylvania.",
+          "facets": []
+        },
+        "location": "Washington, D.C.",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1612264272364453888/1731443551",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1877339620230217728/6-1146Ev_200x200.jpg",
+        "joined": "Mon Jan 09 01:45:48 +0000 2023",
+        "protected": false,
+        "website": {
+          "url": "https://fetterman.senate.gov",
+          "display_url": "fetterman.senate.gov"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "government"
+        },
+        "avatar_color": null
+      },
+      "replies": 5489,
+      "retweets": 1698,
+      "likes": 17598,
+      "bookmarks": 95,
+      "quotes": 712,
+      "created_at": "Sun Jul 28 16:31:44 +0000 2024",
+      "created_timestamp": 1722184304,
+      "views": 2263252,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "Twitter for iPhone",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1817677480565580189"
+}

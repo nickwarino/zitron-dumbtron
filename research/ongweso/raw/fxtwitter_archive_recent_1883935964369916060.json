@@ -1,0 +1,85 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/jason_koebler/status/1883919445275599144",
+    "id": "1883919445275599144",
+    "text": "Turns out \"incinerate money and boil the oceans\" was not the smartest strategic gambit\n\nhttps://www.404media.co/deepseek-mania-shakes-ai-industry-to-its-core/",
+    "raw_text": {
+      "text": "Turns out \"incinerate money and boil the oceans\" was not the smartest strategic gambit\n\nhttps://t.co/B5qrzSpTpH",
+      "display_text_range": [
+        0,
+        111
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            88,
+            111
+          ],
+          "original": "https://t.co/B5qrzSpTpH",
+          "replacement": "https://www.404media.co/deepseek-mania-shakes-ai-industry-to-its-core/",
+          "display": "404media.co/deepseek-mania…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "jason_koebler",
+      "url": "https://x.com/jason_koebler",
+      "id": "16714347",
+      "followers": 39201,
+      "following": 2419,
+      "likes": 9954,
+      "media_count": 1838,
+      "name": "Jason Koebler",
+      "description": "Journalist @404mediaco, former EIC @motherboard \n\nSignal: jason.404 // email: jason@404media.co",
+      "raw_description": {
+        "text": "Journalist @404mediaco, former EIC @motherboard \n\nSignal: jason.404 // email: jason@404media.co",
+        "facets": []
+      },
+      "location": "ESR",
+      "banner_url": "https://pbs.twimg.com/profile_banners/16714347/1426769115",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1279164101453910018/ucEvBBuW_200x200.jpg",
+      "joined": "Mon Oct 13 01:03:28 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://www.404media.co/",
+        "display_url": "404media.co"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 87,
+    "likes": 454,
+    "bookmarks": 68,
+    "quotes": 4,
+    "created_at": "Mon Jan 27 16:46:11 +0000 2025",
+    "created_timestamp": 1737996371,
+    "possibly_sensitive": false,
+    "views": 20334,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1883935964369916060"
+}

@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/AlsikkanTV/status/1885439467307119051",
+    "id": "1885439467307119051",
+    "text": "getting ahead of the inevitable paul schrader criterion box set",
+    "raw_text": {
+      "text": "getting ahead of the inevitable paul schrader criterion box set https://t.co/T11xMCMjOS",
+      "display_text_range": [
+        0,
+        63
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            64,
+            87
+          ],
+          "id": "1885439463691546624",
+          "display": "pic.x.com/T11xMCMjOS",
+          "original": "https://t.co/T11xMCMjOS",
+          "replacement": "https://x.com/AlsikkanTV/status/1885439467307119051/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "AlsikkanTV",
+      "url": "https://x.com/AlsikkanTV",
+      "id": "1244359439882293252",
+      "followers": 8145,
+      "following": 2230,
+      "likes": 186098,
+      "media_count": 9919,
+      "name": "chris oldman ©",
+      "description": "Barry Lyndon in the Criterion Closet; priv: chrisaltsikkan",
+      "raw_description": {
+        "text": "Barry Lyndon in the Criterion Closet; priv: chrisaltsikkan",
+        "facets": []
+      },
+      "location": "Hollywood, FL",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1244359439882293252/1701534903",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2068365586501914624/7vhpS48l_200x200.jpg",
+      "joined": "Sun Mar 29 20:23:23 +0000 2020",
+      "protected": false,
+      "website": {
+        "url": "https://boxd.it/1APWR",
+        "display_url": "boxd.it/1APWR"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 16,
+    "retweets": 174,
+    "likes": 4774,
+    "bookmarks": 266,
+    "quotes": 9,
+    "created_at": "Fri Jan 31 21:26:13 +0000 2025",
+    "created_timestamp": 1738358773,
+    "possibly_sensitive": false,
+    "views": 113425,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1885439463691546624",
+          "url": "https://pbs.twimg.com/media/GiptM-bWcAARavS.jpg?name=orig",
+          "width": 1668,
+          "height": 2067
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1885439463691546624",
+          "url": "https://pbs.twimg.com/media/GiptM-bWcAARavS.jpg?name=orig",
+          "width": 1668,
+          "height": 2067
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1885889456651346300"
+}

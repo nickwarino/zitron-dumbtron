@@ -1,0 +1,99 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2023959139739693125",
+    "id": "2023959139739693125",
+    "text": "@jmailarchive I think Ganz’s Straussian reading here is right: “Things might get ugly, but we offer mercy, truth, and reconciliation” when in reality it’s partial declassification, political destabilization, and mystification  https://www.unpopularfront.news/p/reading-thiels-op-ed",
+    "raw_text": {
+      "text": "@jmailarchive I think Ganz’s Straussian reading here is right: “Things might get ugly, but we offer mercy, truth, and reconciliation” when in reality it’s partial declassification, political destabilization, and mystification  https://t.co/kd0wakh4DR",
+      "display_text_range": [
+        14,
+        250
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            13
+          ],
+          "original": "jmailarchive",
+          "id": "2018820828855754752"
+        },
+        {
+          "type": "url",
+          "indices": [
+            227,
+            250
+          ],
+          "original": "https://t.co/kd0wakh4DR",
+          "replacement": "https://www.unpopularfront.news/p/reading-thiels-op-ed",
+          "display": "unpopularfront.news/p/reading-thie…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 0,
+    "likes": 10,
+    "bookmarks": 6,
+    "quotes": 0,
+    "created_at": "Wed Feb 18 03:13:56 +0000 2026",
+    "created_timestamp": 1771384436,
+    "possibly_sensitive": false,
+    "views": 768,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.unpopularfront.news/p/reading-thiels-op-ed",
+      "title": "Reading Thiel's Op-Ed",
+      "description": "An Esoteric Look",
+      "domain": "www.unpopularfront.news",
+      "image": {
+        "width": 420,
+        "height": 420,
+        "url": "https://pbs.twimg.com/card_img/2095261417041530882/RlT4MORV?format=jpg&name=420x420_2"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2023959139739693125"
+}

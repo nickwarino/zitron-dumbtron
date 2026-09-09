@@ -1,0 +1,83 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/ryangrim/status/1904292315914711076",
+    "id": "1904292315914711076",
+    "text": "The reason that Jeffrey Goldberg’s name popped up in Signal for @michaelgwaltz is that he was already leaking to Goldberg, an ally in some internal Trump admin fights, per a source familiar. Probe possible.",
+    "raw_text": {
+      "text": "The reason that Jeffrey Goldberg’s name popped up in Signal for @michaelgwaltz is that he was already leaking to Goldberg, an ally in some internal Trump admin fights, per a source familiar. Probe possible.",
+      "display_text_range": [
+        0,
+        206
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            64,
+            78
+          ],
+          "original": "michaelgwaltz",
+          "id": "833673914"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ryangrim",
+      "url": "https://x.com/ryangrim",
+      "id": "16170253",
+      "followers": 531256,
+      "following": 12313,
+      "likes": 28180,
+      "media_count": 4735,
+      "name": "Ryan Grim",
+      "description": "Reporter at @DropSiteNews - Author of \"We've Got People,” “The Squad,” and “This Is Your Country On Drugs.” Co-host of Breaking Points. Signal: cherrygarcia.01",
+      "raw_description": {
+        "text": "Reporter at @DropSiteNews - Author of \"We've Got People,” “The Squad,” and “This Is Your Country On Drugs.” Co-host of Breaking Points. Signal: cherrygarcia.01",
+        "facets": []
+      },
+      "location": "washington",
+      "banner_url": "https://pbs.twimg.com/profile_banners/16170253/1524247261",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2051393897515872256/es0CAJUG_200x200.jpg",
+      "joined": "Sun Sep 07 15:34:51 +0000 2008",
+      "protected": false,
+      "website": {
+        "url": "https://linktr.ee/dropsitenews",
+        "display_url": "linktr.ee/dropsitenews"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 187,
+    "retweets": 1091,
+    "likes": 8356,
+    "bookmarks": 836,
+    "quotes": 183,
+    "created_at": "Mon Mar 24 22:00:42 +0000 2025",
+    "created_timestamp": 1742853642,
+    "views": 996412,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1904301458545369178"
+}

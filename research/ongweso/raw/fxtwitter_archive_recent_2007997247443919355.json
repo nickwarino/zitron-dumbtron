@@ -1,0 +1,109 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2007997247443919355",
+    "id": "2007997247443919355",
+    "text": "@laserboat999 this is the sort of shit a peasant would think during a sermon",
+    "raw_text": {
+      "text": "@laserboat999 this is the sort of shit a peasant would think during a sermon https://t.co/HuAmM38fin",
+      "display_text_range": [
+        14,
+        76
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            13
+          ],
+          "original": "laserboat999",
+          "id": "1379611684445114371"
+        },
+        {
+          "type": "media",
+          "indices": [
+            77,
+            100
+          ],
+          "id": "2007997244084015104",
+          "display": "pic.x.com/HuAmM38fin",
+          "original": "https://t.co/HuAmM38fin",
+          "replacement": "https://x.com/bigblackjacobin/status/2007997247443919355/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 3,
+    "likes": 298,
+    "bookmarks": 4,
+    "quotes": 0,
+    "created_at": "Mon Jan 05 02:07:05 +0000 2026",
+    "created_timestamp": 1767578825,
+    "possibly_sensitive": false,
+    "views": 6329,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "laserboat999",
+    "replying_to_status": "2007985572095332848",
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2007997244084015104",
+          "url": "https://pbs.twimg.com/media/G93W2suXUAA0Tzh.jpg?name=orig",
+          "width": 987,
+          "height": 1012
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2007997244084015104",
+          "url": "https://pbs.twimg.com/media/G93W2suXUAA0Tzh.jpg?name=orig",
+          "width": 987,
+          "height": 1012
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2007997247443919355"
+}

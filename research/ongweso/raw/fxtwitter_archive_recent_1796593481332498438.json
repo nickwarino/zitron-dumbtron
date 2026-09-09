@@ -1,0 +1,141 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/70sBachchan/status/1796316886805688326",
+    "id": "1796316886805688326",
+    "text": "Congratulations to @BrankoMilan on his new book “Visions of inequality: from the French Revolution to the end of the Cold War”. Looking forward to this debate with @PikettyWIL \nhttps://www.youtube.com/watch?v=trBFLl8F3FI",
+    "raw_text": {
+      "text": "Congratulations to @BrankoMilan on his new book “Visions of inequality: from the French Revolution to the end of the Cold War”. Looking forward to this debate with @PikettyWIL \nhttps://t.co/PcTsusixwV https://t.co/sB0WlrHN0q",
+      "display_text_range": [
+        0,
+        200
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            19,
+            31
+          ],
+          "original": "BrankoMilan",
+          "id": "990009265"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            164,
+            175
+          ],
+          "original": "PikettyWIL",
+          "id": "4068347835"
+        },
+        {
+          "type": "url",
+          "indices": [
+            177,
+            200
+          ],
+          "original": "https://t.co/PcTsusixwV",
+          "replacement": "https://www.youtube.com/watch?v=trBFLl8F3FI",
+          "display": "youtube.com/watch?v=trBFLl…"
+        },
+        {
+          "type": "media",
+          "indices": [
+            201,
+            224
+          ],
+          "id": "1796315982945738752",
+          "display": "pic.x.com/sB0WlrHN0q",
+          "original": "https://t.co/sB0WlrHN0q",
+          "replacement": "https://x.com/70sBachchan/status/1796316886805688326/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "70sBachchan",
+      "url": "https://x.com/70sBachchan",
+      "id": "2563372862",
+      "followers": 16742,
+      "following": 10016,
+      "likes": 57192,
+      "media_count": 10077,
+      "name": "Albert Pinto",
+      "description": "Defiant, Dispirited, Despondent. Without illusions but not disillusioned. Focus on Climate, Inequality, Development. Twitter threads turn into Polycrisis essays",
+      "raw_description": {
+        "text": "Defiant, Dispirited, Despondent. Without illusions but not disillusioned. Focus on Climate, Inequality, Development. Twitter threads turn into Polycrisis essays",
+        "facets": []
+      },
+      "location": "Barcelona, Spain",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2563372862/1402581810",
+      "avatar_url": "https://pbs.twimg.com/profile_images/477085020490698753/xuM2uHDM_200x200.jpeg",
+      "joined": "Thu Jun 12 13:03:05 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://www.phenomenalworld.org/series/the-polycrisis/",
+        "display_url": "phenomenalworld.org/series/the-pol…"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 8,
+    "likes": 38,
+    "bookmarks": 15,
+    "quotes": 0,
+    "created_at": "Thu May 30 23:04:54 +0000 2024",
+    "created_timestamp": 1717110294,
+    "possibly_sensitive": false,
+    "views": 5100,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1796315982945738752",
+          "url": "https://pbs.twimg.com/media/GO3L3oPWYAA6TFX.jpg?name=orig",
+          "width": 1290,
+          "height": 812
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1796315982945738752",
+          "url": "https://pbs.twimg.com/media/GO3L3oPWYAA6TFX.jpg?name=orig",
+          "width": 1290,
+          "height": 812
+        }
+      ],
+      "external": {
+        "type": "video",
+        "url": "https://www.youtube.com/embed/trBFLl8F3FI",
+        "thumbnail_url": "https://img.youtube.com/vi/trBFLl8F3FI/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "player",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1796593481332498438"
+}

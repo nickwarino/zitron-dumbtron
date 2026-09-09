@@ -1,0 +1,89 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/2006434007928680462",
+    "id": "2006434007928680462",
+    "text": "\"What did it cost?\"\n\nhttps://www.cnbc.com/2025/12/30/softbank-openai-investment.html",
+    "raw_text": {
+      "text": "\"What did it cost?\"\n\nhttps://t.co/X1WfSIBLP7",
+      "display_text_range": [
+        0,
+        44
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            21,
+            44
+          ],
+          "original": "https://t.co/X1WfSIBLP7",
+          "replacement": "https://www.cnbc.com/2025/12/30/softbank-openai-investment.html",
+          "display": "cnbc.com/2025/12/30/sof…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 6,
+    "bookmarks": 2,
+    "quotes": 0,
+    "created_at": "Wed Dec 31 18:35:19 +0000 2025",
+    "created_timestamp": 1767206119,
+    "possibly_sensitive": false,
+    "views": 2710,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.cnbc.com/2025/12/30/softbank-openai-investment.html",
+      "title": "SoftBank has fully funded $40 billion investment in OpenAI, sources tell CNBC",
+      "description": "Companies have been spending big on AI infrastructure to support growing compute and connectivity needs.",
+      "domain": "www.cnbc.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095590254157991936/wDG5e2vf?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200
+}

@@ -1,0 +1,171 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1913685295024718087",
+    "id": "1913685295024718087",
+    "text": "Ayyy This Machine Kills in The New Yorker, as well as my co-host @jathansadowski’s recent book THE MECHANIC AND THE LUDDITE",
+    "raw_text": {
+      "text": "Ayyy This Machine Kills in The New Yorker, as well as my co-host @jathansadowski’s recent book THE MECHANIC AND THE LUDDITE",
+      "display_text_range": [
+        0,
+        123
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            65,
+            80
+          ],
+          "original": "jathansadowski",
+          "id": "561722062"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 2,
+    "retweets": 7,
+    "likes": 72,
+    "bookmarks": 13,
+    "quotes": 0,
+    "created_at": "Sat Apr 19 20:05:03 +0000 2025",
+    "created_timestamp": 1745093103,
+    "views": 6670,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "quote": {
+      "url": "https://x.com/NewYorker/status/1912304926828482733",
+      "id": "1912304926828482733",
+      "text": "A recent analysis projected that generative A.I. could put 300 million full-time jobs at risk worldwide. Will we see protests akin to the Luddite attacks in the 1800s—this time targeting server farms instead of knitting frames? http://nyer.cm/sKoECxK",
+      "raw_text": {
+        "text": "A recent analysis projected that generative A.I. could put 300 million full-time jobs at risk worldwide. Will we see protests akin to the Luddite attacks in the 1800s—this time targeting server farms instead of knitting frames? https://t.co/lIjID2FKU7",
+        "display_text_range": [
+          0,
+          251
+        ],
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              228,
+              251
+            ],
+            "original": "https://t.co/lIjID2FKU7",
+            "replacement": "http://nyer.cm/sKoECxK",
+            "display": "nyer.cm/sKoECxK"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "NewYorker",
+        "url": "https://x.com/NewYorker",
+        "id": "14677919",
+        "followers": 8427121,
+        "following": 386,
+        "likes": 1752,
+        "media_count": 49530,
+        "name": "The New Yorker",
+        "description": "Unparalleled reporting and commentary on politics and culture, plus humor and cartoons, fiction and poetry. Get our Daily newsletter: http://nyer.cm/gtI6pVM",
+        "raw_description": {
+          "text": "Unparalleled reporting and commentary on politics and culture, plus humor and cartoons, fiction and poetry. Get our Daily newsletter: https://t.co/CW0Z2jGCyB",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                134,
+                157
+              ],
+              "original": "https://t.co/CW0Z2jGCyB",
+              "replacement": "http://nyer.cm/gtI6pVM",
+              "display": "nyer.cm/gtI6pVM"
+            }
+          ]
+        },
+        "location": "New York, NY",
+        "banner_url": "https://pbs.twimg.com/profile_banners/14677919/1770051375",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2018367870934077440/_BIleynJ_200x200.png",
+        "joined": "Tue May 06 19:36:33 +0000 2008",
+        "protected": false,
+        "website": {
+          "url": "http://www.newyorker.com",
+          "display_url": "newyorker.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "organization"
+        },
+        "avatar_color": null
+      },
+      "replies": 1,
+      "retweets": 15,
+      "likes": 40,
+      "bookmarks": 20,
+      "quotes": 4,
+      "created_at": "Wed Apr 16 00:39:58 +0000 2025",
+      "created_timestamp": 1744763998,
+      "possibly_sensitive": false,
+      "views": 31374,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "source": "SocialFlow",
+      "card": {
+        "url": "http://nyer.cm/sKoECxK",
+        "title": "How to Survive the A.I. Revolution",
+        "description": "The Luddites lost the fight to save their livelihoods. As the threat of artificial intelligence looms, can we do any better?",
+        "domain": "www.newyorker.com",
+        "image": {
+          "width": 800,
+          "height": 419,
+          "url": "https://pbs.twimg.com/card_img/2093488054002475008/6a7N1pxC?format=jpg&name=800x419"
+        }
+      },
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    },
+    "source": "Twitter for iPhone",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1913685295024718087"
+}

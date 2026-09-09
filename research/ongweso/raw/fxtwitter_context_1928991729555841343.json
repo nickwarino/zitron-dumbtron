@@ -1,0 +1,100 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1928991729555841343",
+    "id": "1928991729555841343",
+    "text": "Next few essays were originally one, think of them as playful attempts to use religious ideas to talk about AI. the first is loosely using Luther’s criticism of excessive indulgences to talk about the delusions, distractions, and speculative gambits obscuring gen AI’s real cost",
+    "raw_text": {
+      "text": "Next few essays were originally one, think of them as playful attempts to use religious ideas to talk about AI. the first is loosely using Luther’s criticism of excessive indulgences to talk about the delusions, distractions, and speculative gambits obscuring gen AI’s real cost https://t.co/MJ6QSY2WN2",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            279,
+            302
+          ],
+          "id": "1928991724896137222",
+          "display": "pic.x.com/MJ6QSY2WN2",
+          "original": "https://t.co/MJ6QSY2WN2",
+          "replacement": "https://x.com/bigblackjacobin/status/1928991729555841343/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64860,
+      "following": 4668,
+      "likes": 220242,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 9,
+    "likes": 34,
+    "bookmarks": 15,
+    "quotes": 0,
+    "created_at": "Sun Jun 01 01:47:21 +0000 2025",
+    "created_timestamp": 1748742441,
+    "possibly_sensitive": false,
+    "views": 7990,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1928991724896137222",
+          "url": "https://pbs.twimg.com/media/GsUnwOkaMAYiy3_.jpg?name=orig",
+          "width": 779,
+          "height": 782
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1928991724896137222",
+          "url": "https://pbs.twimg.com/media/GsUnwOkaMAYiy3_.jpg?name=orig",
+          "width": 779,
+          "height": 782
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1928991729555841343"
+}

@@ -1,0 +1,90 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1799068700068528238",
+    "id": "1799068700068528238",
+    "text": "Data transparency is insufficient—but it would’ve been a good step if Minneapolis didn’t abandon it. Otherwise, drivers will be tricked into doing certain trips, passengers into certain rides, and cities into certain arrangements with Uber and Lyft. https://www.theguardian.com/technology/article/2024/jun/07/uber-lyft-wage-increase-big-tech-win",
+    "raw_text": {
+      "text": "Data transparency is insufficient—but it would’ve been a good step if Minneapolis didn’t abandon it. Otherwise, drivers will be tricked into doing certain trips, passengers into certain rides, and cities into certain arrangements with Uber and Lyft. https://t.co/NnQ3AbrTDg",
+      "display_text_range": [
+        0,
+        273
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            250,
+            273
+          ],
+          "original": "https://t.co/NnQ3AbrTDg",
+          "replacement": "https://www.theguardian.com/technology/article/2024/jun/07/uber-lyft-wage-increase-big-tech-win",
+          "display": "theguardian.com/technology/art…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 11,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Fri Jun 07 13:19:37 +0000 2024",
+    "created_timestamp": 1717766377,
+    "possibly_sensitive": false,
+    "views": 2003,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter for iPhone",
+    "card": {
+      "url": "https://www.theguardian.com/technology/article/2024/jun/07/uber-lyft-wage-increase-big-tech-win",
+      "title": "Uber and Lyft made a deal to raise drivers’ wages. It was another victory for big tech | Edward...",
+      "description": "Minneapolis struck a deal with the companies, but it preserves integral parts of their model, allowing the firms to undermine the compromise later",
+      "domain": "www.theguardian.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2095349273177010180/h-2ILyYA?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1799068700068528238"
+}

@@ -1,0 +1,77 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/AlexYablon/status/2016199644984828175",
+    "id": "2016199644984828175",
+    "text": "@bigblackjacobin considering services account for 2/3 of US GDP, and this stuff seems to be able to massively increase productivity of service workers or automate them out of jobs entirely, coming up with 600b globally in the next decade doesn't seem that insane",
+    "raw_text": {
+      "text": "@bigblackjacobin considering services account for 2/3 of US GDP, and this stuff seems to be able to massively increase productivity of service workers or automate them out of jobs entirely, coming up with 600b globally in the next decade doesn't seem that insane",
+      "display_text_range": [
+        17,
+        262
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            16
+          ],
+          "original": "bigblackjacobin",
+          "id": "1135622396"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "AlexYablon",
+      "url": "https://x.com/AlexYablon",
+      "id": "344442463",
+      "followers": 9457,
+      "following": 4587,
+      "likes": 142138,
+      "media_count": 3018,
+      "name": "Alex Yablon",
+      "description": "Policy analyst @nyccouncil, write about policy and economics when I can. formerly @patriotact and @teamtrace.",
+      "raw_description": {
+        "text": "Policy analyst @nyccouncil, write about policy and economics when I can. formerly @patriotact and @teamtrace.",
+        "facets": []
+      },
+      "location": "Short Kings County, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/344442463/1585953104",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1546492444220575745/FZmK7nVS_200x200.jpg",
+      "joined": "Fri Jul 29 02:19:48 +0000 2011",
+      "protected": false,
+      "website": {
+        "url": "https://alex-yablon.ghost.io/",
+        "display_url": "alex-yablon.ghost.io"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 3,
+    "retweets": 0,
+    "likes": 7,
+    "bookmarks": 0,
+    "quotes": 2,
+    "created_at": "Tue Jan 27 17:20:29 +0000 2026",
+    "created_timestamp": 1769534429,
+    "views": 1224,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "bigblackjacobin",
+    "replying_to_status": "2016196196109275637",
+    "source": "Twitter Web App",
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2016199644984828175"
+}

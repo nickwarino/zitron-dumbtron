@@ -1,0 +1,107 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/bigblackjacobin/status/1792598849883664426",
+    "id": "1792598849883664426",
+    "text": "@WaterJug177013 @ehs06702 @KetracelBlack my friend it is time for you to journey down the rabbit hole https://www.youtube.com/playlist?list=PLCsx_OFEYH6sosqM6P4zrwHbScfFGlR0M",
+    "raw_text": {
+      "text": "@WaterJug177013 @ehs06702 @KetracelBlack my friend it is time for you to journey down the rabbit hole https://t.co/6WsHADn2Dl",
+      "display_text_range": [
+        41,
+        125
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            16,
+            25
+          ],
+          "original": "ehs06702",
+          "id": "28536013"
+        },
+        {
+          "type": "mention",
+          "indices": [
+            26,
+            40
+          ],
+          "original": "KetracelBlack",
+          "id": "1343262499253219331"
+        },
+        {
+          "type": "url",
+          "indices": [
+            102,
+            125
+          ],
+          "original": "https://t.co/6WsHADn2Dl",
+          "replacement": "https://www.youtube.com/playlist?list=PLCsx_OFEYH6sosqM6P4zrwHbScfFGlR0M",
+          "display": "youtube.com/playlist?list=…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "bigblackjacobin",
+      "url": "https://x.com/bigblackjacobin",
+      "id": "1135622396",
+      "followers": 64859,
+      "following": 4668,
+      "likes": 220243,
+      "media_count": 687,
+      "name": "Edward Ongweso Jr",
+      "description": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+      "raw_description": {
+        "text": "co-host - @machinekillspod // The Tech Bubble - my tech newsletter // senior researcher - @SecurityContext // Luddite & decel // rep @ianbonaparte",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1135622396/1659477048",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "joined": "Thu Jan 31 00:48:21 +0000 2013",
+      "protected": false,
+      "website": {
+        "url": "https://www.thetechbubble.info/",
+        "display_url": "thetechbubble.info"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 0,
+    "likes": 1,
+    "bookmarks": 0,
+    "quotes": 0,
+    "created_at": "Mon May 20 16:50:45 +0000 2024",
+    "created_timestamp": 1716223845,
+    "possibly_sensitive": false,
+    "views": 57,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.youtube.com/playlist?list=PLCsx_OFEYH6sosqM6P4zrwHbScfFGlR0M",
+      "title": "The Winds of Winter...sort of",
+      "domain": "www.youtube.com",
+      "image": {
+        "width": 270,
+        "height": 270,
+        "url": "https://pbs.twimg.com/card_img/2095154978545352704/YRFqCW28?format=jpg&name=280x280_2"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1792598849883664426"
+}

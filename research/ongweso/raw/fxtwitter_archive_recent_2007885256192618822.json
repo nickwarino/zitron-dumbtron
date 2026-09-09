@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/PEWilliams_/status/2007874543977988223",
+    "id": "2007874543977988223",
+    "text": "Probably the best thing we can do for produce quality and grocery prices in New York City is a massive redevelopment and modernization of Hunts Point Produce Market. \n\nAnd guess what, it's happening!",
+    "raw_text": {
+      "text": "Probably the best thing we can do for produce quality and grocery prices in New York City is a massive redevelopment and modernization of Hunts Point Produce Market. \n\nAnd guess what, it's happening! https://t.co/CGOUpYHvDb",
+      "display_text_range": [
+        0,
+        199
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            200,
+            223
+          ],
+          "id": "2007874163235594240",
+          "display": "pic.x.com/CGOUpYHvDb",
+          "original": "https://t.co/CGOUpYHvDb",
+          "replacement": "https://x.com/PEWilliams_/status/2007874543977988223/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "PEWilliams_",
+      "url": "https://x.com/PEWilliams_",
+      "id": "53348301",
+      "followers": 23574,
+      "following": 2895,
+      "likes": 58502,
+      "media_count": 4581,
+      "name": "Paul E Williams",
+      "description": "Executive director, Center for Public Enterprise (@PubEnterprise)",
+      "raw_description": {
+        "text": "Executive director, Center for Public Enterprise (@PubEnterprise)",
+        "facets": []
+      },
+      "location": "Brooklyn, NY",
+      "banner_url": "https://pbs.twimg.com/profile_banners/53348301/1673965691",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2061680803705245696/oXxy237d_200x200.jpg",
+      "joined": "Fri Jul 03 10:06:22 +0000 2009",
+      "protected": false,
+      "website": {
+        "url": "http://publicenterprise.org",
+        "display_url": "publicenterprise.org"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 9,
+    "retweets": 36,
+    "likes": 333,
+    "bookmarks": 25,
+    "quotes": 2,
+    "created_at": "Sun Jan 04 17:59:30 +0000 2026",
+    "created_timestamp": 1767549570,
+    "possibly_sensitive": false,
+    "views": 25362,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2007874163235594240",
+          "url": "https://pbs.twimg.com/media/G91m6c1XoAAxQVY.jpg?name=orig",
+          "width": 1236,
+          "height": 1358
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2007874163235594240",
+          "url": "https://pbs.twimg.com/media/G91m6c1XoAAxQVY.jpg?name=orig",
+          "width": 1236,
+          "height": 1358
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2007885256192618822"
+}

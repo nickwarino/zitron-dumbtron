@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/NightlifeMingus/status/1879967879120200079",
+    "id": "1879967879120200079",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/SK88nOkaPa",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "1879967875718606850",
+          "display": "pic.x.com/SK88nOkaPa",
+          "original": "https://t.co/SK88nOkaPa",
+          "replacement": "https://x.com/NightlifeMingus/status/1879967879120200079/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "NightlifeMingus",
+      "url": "https://x.com/NightlifeMingus",
+      "id": "4729971553",
+      "followers": 5717,
+      "following": 1011,
+      "likes": 94059,
+      "media_count": 3876,
+      "name": "carl 🥦",
+      "description": "psionic menace carrying alien spores",
+      "raw_description": {
+        "text": "psionic menace carrying alien spores",
+        "facets": []
+      },
+      "location": "CA",
+      "banner_url": "https://pbs.twimg.com/profile_banners/4729971553/1613582949",
+      "avatar_url": "https://pbs.twimg.com/profile_images/940408350524637184/Qy0RgTU2_200x200.jpg",
+      "joined": "Fri Jan 08 20:09:46 +0000 2016",
+      "protected": false,
+      "website": {
+        "url": "http://crouton.net",
+        "display_url": "crouton.net"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 112,
+    "retweets": 3004,
+    "likes": 48686,
+    "bookmarks": 2364,
+    "quotes": 111,
+    "created_at": "Thu Jan 16 19:04:05 +0000 2025",
+    "created_timestamp": 1737054245,
+    "possibly_sensitive": false,
+    "views": 779317,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1879967875718606850",
+          "url": "https://pbs.twimg.com/media/Ghb80o1acAIMVsR.jpg?name=orig",
+          "width": 1290,
+          "height": 1290
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1879967875718606850",
+          "url": "https://pbs.twimg.com/media/Ghb80o1acAIMVsR.jpg?name=orig",
+          "width": 1290,
+          "height": 1290
+        }
+      ]
+    },
+    "source": "Twitter for iPhone",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1880072489344332078"
+}

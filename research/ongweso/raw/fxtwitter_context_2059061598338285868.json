@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/seedmole/status/2059061598338285868",
+    "id": "2059061598338285868",
+    "text": "@EricLevitz It was a public speaking technique that Lincoln used a lot. Learned about this in law school. It works if it's in a speech because the audience can't just zoom past things. You hang on the \"it's not blah blah...... it's not blah blah blah\" and let the words echo. Fails in writing",
+    "raw_text": {
+      "text": "@EricLevitz It was a public speaking technique that Lincoln used a lot. Learned about this in law school. It works if it's in a speech because the audience can't just zoom past things. You hang on the \"it's not blah blah...... it's not blah blah blah\" and let the words echo. Fails in writing https://t.co/kPu1y6tAsX",
+      "display_text_range": [
+        12,
+        292
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            0,
+            11
+          ],
+          "original": "EricLevitz",
+          "id": "825713234"
+        },
+        {
+          "type": "media",
+          "indices": [
+            293,
+            316
+          ],
+          "id": "2059061406776111104",
+          "display": "pic.x.com/kPu1y6tAsX",
+          "original": "https://t.co/kPu1y6tAsX",
+          "replacement": "https://x.com/seedmole/status/2059061598338285868/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "seedmole",
+      "url": "https://x.com/seedmole",
+      "id": "3223965967",
+      "followers": 422,
+      "following": 169,
+      "likes": 91869,
+      "media_count": 738,
+      "name": "seedmole - END ANTIZIONISM",
+      "description": "fuck antisemites, fuck trump, fuck bernie\n-\nsynths, gamedev, outdoors",
+      "raw_description": {
+        "text": "fuck antisemites, fuck trump, fuck bernie\n-\nsynths, gamedev, outdoors",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/3223965967/1690688603",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1633999221262278656/v5Jh3QLD_200x200.jpg",
+      "joined": "Sat May 23 05:20:35 +0000 2015",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 3,
+    "likes": 35,
+    "bookmarks": 13,
+    "quotes": 0,
+    "created_at": "Mon May 25 23:58:35 +0000 2026",
+    "created_timestamp": 1779753515,
+    "possibly_sensitive": false,
+    "views": 2508,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": "EricLevitz",
+    "replying_to_status": "2059024594564984895",
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2059061406776111104",
+          "url": "https://pbs.twimg.com/media/HJNBcKmbMAA0Tbo.png?name=orig",
+          "width": 672,
+          "height": 886
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2059061406776111104",
+          "url": "https://pbs.twimg.com/media/HJNBcKmbMAA0Tbo.png?name=orig",
+          "width": 672,
+          "height": 886
+        }
+      ]
+    },
+    "source": "Twitter Web App",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2059061598338285868"
+}

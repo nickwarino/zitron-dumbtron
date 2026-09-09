@@ -1,0 +1,105 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/justanotherlaw/status/2028197624000729488",
+    "id": "2028197624000729488",
+    "text": "New @slatestarcodex post:\n\"Some alert ACX readers have done a deep dive into national security law to try to untangle the [DoW-OAI] situation... Current laws against domestic mass surveillance and autonomous weapons have wide loopholes in practice.\"\nhttps://www.astralcodexten.com/p/all-lawful-use-much-more-than-you",
+    "raw_text": {
+      "text": "New @slatestarcodex post:\n\"Some alert ACX readers have done a deep dive into national security law to try to untangle the [DoW-OAI] situation... Current laws against domestic mass surveillance and autonomous weapons have wide loopholes in practice.\"\nhttps://t.co/UvvGZj4Z5k",
+      "display_text_range": [
+        0,
+        273
+      ],
+      "facets": [
+        {
+          "type": "mention",
+          "indices": [
+            4,
+            19
+          ],
+          "original": "slatestarcodex",
+          "id": "1526643050"
+        },
+        {
+          "type": "url",
+          "indices": [
+            250,
+            273
+          ],
+          "original": "https://t.co/UvvGZj4Z5k",
+          "replacement": "https://www.astralcodexten.com/p/all-lawful-use-much-more-than-you",
+          "display": "astralcodexten.com/p/all-lawful-u…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "justanotherlaw",
+      "url": "https://x.com/justanotherlaw",
+      "id": "824308056351735809",
+      "followers": 2666,
+      "following": 173,
+      "likes": 41532,
+      "media_count": 104,
+      "name": "Lawrence Chan",
+      "description": "I do AI Alignment Research. Formerly @METR_Evals, @redwood_ai; on leave from my PhD at UC Berkeley’s @CHAI_berkeley. Opinions are my own.",
+      "raw_description": {
+        "text": "I do AI Alignment Research. Formerly @METR_Evals, @redwood_ai; on leave from my PhD at UC Berkeley’s @CHAI_berkeley. Opinions are my own.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1661122679955685384/fsVmF1Rd_200x200.jpg",
+      "joined": "Wed Jan 25 17:28:50 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://chanlawrence.me/",
+        "display_url": "chanlawrence.me"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 1,
+    "retweets": 13,
+    "likes": 73,
+    "bookmarks": 19,
+    "quotes": 2,
+    "created_at": "Sun Mar 01 19:56:10 +0000 2026",
+    "created_timestamp": 1772394970,
+    "possibly_sensitive": false,
+    "views": 4722,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "source": "Twitter Web App",
+    "card": {
+      "url": "https://www.astralcodexten.com/p/all-lawful-use-much-more-than-you",
+      "title": "\"All Lawful Use\": Much More Than You Wanted To Know",
+      "description": "...",
+      "domain": "www.astralcodexten.com",
+      "image": {
+        "width": 800,
+        "height": 419,
+        "url": "https://pbs.twimg.com/card_img/2096827614484643843/7gAHxH4h?format=jpg&name=800x419"
+      }
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/2028241550107357204"
+}

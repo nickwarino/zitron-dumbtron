@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "url": "https://x.com/GalaxyPeaBrain/status/1885801605976490271",
+    "id": "1885801605976490271",
+    "text": "FDA 2015: \"Probably should cut down on eating lunch meats for every meal and avoid taking-\"\n\nFDA 2025:",
+    "raw_text": {
+      "text": "FDA 2015: \"Probably should cut down on eating lunch meats for every meal and avoid taking-\"\n\nFDA 2025: https://t.co/339Io4kPfE",
+      "display_text_range": [
+        0,
+        102
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            103,
+            126
+          ],
+          "id": "1885801603610882050",
+          "display": "pic.x.com/339Io4kPfE",
+          "original": "https://t.co/339Io4kPfE",
+          "replacement": "https://x.com/GalaxyPeaBrain/status/1885801605976490271/photo/1"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "GalaxyPeaBrain",
+      "url": "https://x.com/GalaxyPeaBrain",
+      "id": "826218007957471232",
+      "followers": 34478,
+      "following": 969,
+      "likes": 113567,
+      "media_count": 555,
+      "name": "Isaac",
+      "description": "Harvard Law '19 / Reddit Admin / IGN Freelance Writer",
+      "raw_description": {
+        "text": "Harvard Law '19 / Reddit Admin / IGN Freelance Writer",
+        "facets": []
+      },
+      "location": "Limassol, Cyprus ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/826218007957471232/1592976816",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2003653433341902848/gpAn--ia_200x200.png",
+      "joined": "Mon Jan 30 23:58:18 +0000 2017",
+      "protected": false,
+      "website": {
+        "url": "https://galaxypeabrain.wordpress.com/",
+        "display_url": "galaxypeabrain.wordpress.com"
+      },
+      "verification": {
+        "verified": false,
+        "verified_at": null,
+        "type": null
+      },
+      "avatar_color": null
+    },
+    "replies": 9,
+    "retweets": 1700,
+    "likes": 29827,
+    "bookmarks": 760,
+    "quotes": 11,
+    "created_at": "Sat Feb 01 21:25:14 +0000 2025",
+    "created_timestamp": 1738445114,
+    "possibly_sensitive": false,
+    "views": 363860,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "1885801603610882050",
+          "url": "https://pbs.twimg.com/media/Giu2kSwWsAI5hF1.jpg?name=orig",
+          "width": 1000,
+          "height": 1131
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "1885801603610882050",
+          "url": "https://pbs.twimg.com/media/Giu2kSwWsAI5hF1.jpg?name=orig",
+          "width": 1000,
+          "height": 1131
+        }
+      ]
+    },
+    "source": "Twitter for Android",
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": {
+      "id": "1135622396",
+      "name": "Edward Ongweso Jr",
+      "screen_name": "bigblackjacobin",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2011957105587068928/YhT98X3z_200x200.jpg",
+      "url": "https://x.com/bigblackjacobin"
+    }
+  },
+  "_http_status": 200,
+  "_fetched_url": "https://api.fxtwitter.com/status/1885912631745417726"
+}
