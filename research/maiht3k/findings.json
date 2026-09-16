@@ -1,0 +1,734 @@
+{
+  "sources": {
+    "rag": {
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020)",
+      "url": "https://arxiv.org/abs/2005.11401"
+    },
+    "writing": {
+      "title": "Noy and Zhang, experimental writing study (2023)",
+      "url": "https://doi.org/10.1126/science.adh2586"
+    },
+    "support": {
+      "title": "Brynjolfsson, Li and Raymond, Generative AI at Work (2025; working paper 2023)",
+      "url": "https://doi.org/10.1093/qje/qjae044"
+    },
+    "lama": {
+      "title": "Petroni et al., Language Models as Knowledge Bases? (2019)",
+      "url": "https://arxiv.org/abs/1909.01066"
+    },
+    "othello": {
+      "title": "Li et al., Emergent World Representations (2022 preprint)",
+      "url": "https://arxiv.org/abs/2210.13382"
+    },
+    "fewshot": {
+      "title": "Brown et al., Language Models are Few-Shot Learners (2020)",
+      "url": "https://arxiv.org/abs/2005.14165"
+    },
+    "funsearch": {
+      "title": "Romera-Paredes et al., FunSearch (December 2023 online)",
+      "url": "https://www.nature.com/articles/s41586-023-06924-6"
+    },
+    "votes": {
+      "title": "Voteview: DW-NOMINATE data and method",
+      "url": "https://legacy.voteview.com/dw-nominate_textfile.htm"
+    },
+    "rlhf": {
+      "title": "Ouyang et al., Training language models to follow instructions (2022)",
+      "url": "https://arxiv.org/abs/2203.02155"
+    },
+    "deception": {
+      "title": "Park et al., AI deception: A survey (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11117051/"
+    },
+    "summarize": {
+      "title": "Stiennon et al., Learning to summarize from human feedback (2020)",
+      "url": "https://arxiv.org/abs/2009.01325"
+    },
+    "gpqa": {
+      "title": "Rein et al., GPQA (2023)",
+      "url": "https://arxiv.org/abs/2311.12022"
+    },
+    "arc": {
+      "title": "Chollet, OpenAI o3 breakthrough high score on ARC-AGI (December 2024)",
+      "url": "https://arcprize.org/blog/oai-o3-pub-breakthrough"
+    },
+    "circuits": {
+      "title": "Wang et al., Indirect Object Identification circuit (2022)",
+      "url": "https://arxiv.org/abs/2211.00593"
+    },
+    "anthropic": {
+      "title": "Anthropic, Tracing the thoughts of a large language model (March 2025)",
+      "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+    },
+    "tutor": {
+      "title": "Kestin et al., randomized college tutoring trial (June 2025)",
+      "url": "https://www.nature.com/articles/s41598-025-97652-6"
+    },
+    "ptacek": {
+      "title": "Thomas Ptacek, You are all nuts (the article being criticized)",
+      "url": "https://fly.io/blog/youre-all-nuts/"
+    },
+    "icpc": {
+      "title": "DeepMind, Gemini at the 2025 ICPC World Finals",
+      "url": "https://deepmind.google/blog/gemini-achieves-gold-medal-level-at-the-international-collegiate-programming-contest-world-finals/"
+    },
+    "icpccode": {
+      "title": "OpenAI, published ICPC 2025 solution code",
+      "url": "https://github.com/openai/openai-icpc-2025"
+    },
+    "r1": {
+      "title": "DeepSeek-R1 (January 2025)",
+      "url": "https://arxiv.org/abs/2501.12948"
+    },
+    "index": {
+      "title": "Stanford, AI Index 2025 release, April 7, 2025",
+      "url": "https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts"
+    },
+    "git": {
+      "title": "Pro Git, Basic Branching and Merging",
+      "url": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging"
+    },
+    "alphafold": {
+      "title": "EMBL-EBI, AlphaFold Database expansion (March 2026, updated May)",
+      "url": "https://www.ebi.ac.uk/about/news/technology-and-innovation/first-complexes-alphafold-database/"
+    },
+    "proteins": {
+      "title": "Nature, Site-saturation mutagenesis of 500 human protein domains (2024)",
+      "url": "https://www.nature.com/articles/s41586-024-08370-4"
+    },
+    "metr": {
+      "title": "METR, experienced open-source developer randomized trial (July 2025)",
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+    }
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "episode": 1,
+      "date": "2022-08-31",
+      "speaker": "Emily M. Bender",
+      "title": "Useful output becomes impossible when truth matters",
+      "quote": "it's clear that it can't",
+      "line": 141,
+      "other_lines": [],
+      "timestamp": null,
+      "verdict": "Overstatement",
+      "analysis": "She moves from plausible text being easy to generate to dismissing useful performance whenever truthfulness matters. Those are different propositions. A system can be fallible and still improve a checked workflow. Retrieval-augmented generation already supplied a concrete route to better factual output in 2020; subsequent writing and support studies supplied task-level evidence of utility.",
+      "qualification": "This is not evidence that 2022 models could safely answer arbitrary questions. The strongest charitable reading is a warning against unverified reliance. The wording goes much further.",
+      "evidence": [
+        "rag",
+        "writing",
+        "support"
+      ],
+      "transcript_file": "transcripts/12954384.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/12954384/transcript"
+    },
+    {
+      "id": "F02",
+      "episode": 3,
+      "date": "2022-09-23",
+      "speaker": "Emily M. Bender",
+      "title": "Word prediction rules out knowledge and world representations",
+      "quote": "always and only",
+      "line": 92,
+      "other_lines": [
+        248
+      ],
+      "timestamp": null,
+      "verdict": "Unsupported inference",
+      "analysis": "She treats predicting missing words as exclusively evidence about word-form distributions, and later rejects a world model for LaMDA on that basis. The training objective does not establish what internal information a model learns. Relational-knowledge probes predated this episode; later Othello experiments showed a model trained on move sequences developing a board-state representation.",
+      "qualification": "The Othello evidence came later and concerns a controlled domain, not LaMDA. Neither study proves human understanding, consciousness, or a comprehensive model of reality. The objection is to inferring absence from the objective alone.",
+      "evidence": [
+        "lama",
+        "othello"
+      ],
+      "transcript_file": "transcripts/13068571.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/13068571/transcript"
+    },
+    {
+      "id": "F03",
+      "episode": 6,
+      "date": "2022-11-23",
+      "speaker": "Emily M. Bender",
+      "title": "Being a transformer supposedly excludes reasoning",
+      "quote": "No it's not reasoning. It's a transformer model.",
+      "line": 228,
+      "other_lines": [],
+      "timestamp": null,
+      "verdict": "Unsupported inference",
+      "analysis": "This is a category mistake: an architecture describes how a computation is implemented; reasoning is a proposed capability. Naming the architecture cannot settle whether the system can perform a reasoning task. It requires an operational definition and controlled tests.",
+      "qualification": "Galactica had serious factual and citation failures. Rejecting this argument does not vindicate its release or establish human-like reasoning. Evidence of learned circuits is relevant to the mechanism question, not a proof of every reasoning claim.",
+      "evidence": [
+        "circuits"
+      ],
+      "transcript_file": "transcripts/13237698.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/13237698/transcript"
+    },
+    {
+      "id": "F04",
+      "episode": 9,
+      "date": "2023-02-17",
+      "speaker": "Emily M. Bender",
+      "title": "Foundation models cannot be evaluated",
+      "quote": "You can't evaluate them because they don't actually have a purpose.",
+      "line": 109,
+      "other_lines": [],
+      "timestamp": null,
+      "verdict": "Overstatement",
+      "analysis": "Having multiple possible applications does not make evaluation impossible. Evaluate specific outputs against specified criteria, then investigate transfer and limitations. An undefined deployment objective prevents a meaningful deployment decision; it does not prevent task-specific measurement.",
+      "qualification": "The PubMedGPT announcement she is criticizing may indeed lack a sufficiently specified clinical use. A language benchmark does not establish clinical benefit.",
+      "evidence": [
+        "fewshot",
+        "rag"
+      ],
+      "transcript_file": "transcripts/13365502.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/13365502/transcript"
+    },
+    {
+      "id": "F05",
+      "episode": 16,
+      "date": "2023-08-28",
+      "speaker": "Emily M. Bender",
+      "title": "An exam result tells us nothing interesting about the model",
+      "quote": "doesn't tell us anything interesting",
+      "line": 41,
+      "other_lines": [],
+      "timestamp": null,
+      "verdict": "Overstatement",
+      "analysis": "Correctly answering independently held-out questions provides limited evidence of question-answering capability. An exam designed for humans does not automatically measure the same latent trait in machines, but that does not erase the observable task result. Her conclusion discards more than the construct-validity objection establishes.",
+      "qualification": "She raises a valid concern about a weak verbatim contamination check. This review does not establish that the particular medical evaluation was uncontaminated or that its score predicts safe medical practice.",
+      "evidence": [
+        "gpqa"
+      ],
+      "transcript_file": "transcripts/13675879.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/13675879/transcript"
+    },
+    {
+      "id": "F06",
+      "episode": 18,
+      "date": "2023-10-23",
+      "speaker": "Alex Hanna",
+      "title": "Few-shot and zero-shot are misleading because pretraining exists",
+      "quote": "massive pre-training",
+      "line": 85,
+      "other_lines": [],
+      "timestamp": "22:02 (official video captions)",
+      "verdict": "Qualified criticism",
+      "analysis": "The technical terms count demonstrations supplied for the target task, not all examples ever used to train a model. The GPT-3 paper explicitly distinguishes pretraining from zero-, one-, and few-shot evaluation. Pretraining therefore does not refute the distinction.",
+      "qualification": "She calls the terminology misleading, rather than asserting that researchers deny pretraining. That is an arguable communication complaint. Her warning that pretraining biases persist is sound; this is a weak candidate for a factual-error accusation.",
+      "evidence": [
+        "fewshot"
+      ],
+      "transcript_file": "transcripts/13867500.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/13867500/transcript"
+    },
+    {
+      "id": "F07",
+      "episode": 26,
+      "date": "2024-02-05",
+      "speaker": "Emily M. Bender",
+      "title": "LLMs cannot produce original research",
+      "quote": "Large language models can't do that.",
+      "line": 132,
+      "other_lines": [],
+      "timestamp": null,
+      "verdict": "Qualified criticism",
+      "analysis": "If this means LLMs cannot contribute original discoveries, it was already too broad: FunSearch combined an LLM, program search and evaluation to obtain new mathematical results. A categorical exclusion of research contribution ignores that division of labor.",
+      "qualification": "The immediate context is becoming a researcher and completing a PhD. FunSearch does not demonstrate that an LLM autonomously earns a PhD. Do not turn her sentence into an unambiguous prediction against all AI-assisted science.",
+      "evidence": [
+        "funsearch"
+      ],
+      "transcript_file": "transcripts/14505215.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/14505215/transcript"
+    },
+    {
+      "id": "F08",
+      "episode": 28,
+      "date": "2024-03-04",
+      "speaker": "Alex Hanna",
+      "title": "Misdescribing DW-NOMINATE while assessing LLM ideology estimates",
+      "quote": "the kind of language used in those bills",
+      "line": 26,
+      "other_lines": [],
+      "timestamp": null,
+      "verdict": "Technical error",
+      "analysis": "She describes the established method as working from introduced or co-sponsored bills and their language. DW-NOMINATE estimates ideological positions from roll-call voting behavior. That changes the baseline against which the proposed LLM method is being discussed.",
+      "qualification": "She explicitly warns that she may misremember the method. This is a concrete error in her explanation, not evidence that the LLM alternative is superior.",
+      "evidence": [
+        "votes"
+      ],
+      "transcript_file": "transcripts/14677380.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/14677380/transcript"
+    },
+    {
+      "id": "F09",
+      "episode": 32,
+      "date": "2024-04-29",
+      "speaker": "Emily M. Bender",
+      "title": "RLHF cannot be a safety technique because it is a training setup",
+      "quote": "RLHF is not a safety technique.",
+      "line": 281,
+      "other_lines": [],
+      "timestamp": null,
+      "verdict": "False dichotomy",
+      "analysis": "A training procedure can also be used as a risk-reduction technique. InstructGPT research evaluated changes including toxicity and truthfulness after human-feedback training. Describing the mechanism does not disqualify its safety use.",
+      "qualification": "RLHF is not a safety guarantee and can introduce or leave serious failures. Disputing extravagant claims for it would be justified; excluding it from safety work by definition is not.",
+      "evidence": [
+        "rlhf"
+      ],
+      "transcript_file": "transcripts/15120816.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/15120816/transcript"
+    },
+    {
+      "id": "F10",
+      "episode": 33,
+      "date": "2024-05-20",
+      "speaker": "Emily M. Bender",
+      "title": "Rejecting deception research because the system has no intentions",
+      "quote": "it has no intentions at all",
+      "line": 114,
+      "other_lines": [],
+      "timestamp": null,
+      "verdict": "Misreading the research",
+      "analysis": "The survey being discussed explicitly gives a behavioral definition of deception and states that it does not require literal beliefs or desires. Whether the system is conscious does not settle whether it systematically induces false beliefs in pursuit of an optimized outcome.",
+      "qualification": "She has a reasonable complaint about phrases such as premeditated deception suggesting a human mind. That language can be criticized without dismissing the operational phenomenon. Game behavior does not establish autonomous real-world scheming.",
+      "evidence": [
+        "deception"
+      ],
+      "transcript_file": "transcripts/15180482.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/15180482/transcript"
+    },
+    {
+      "id": "F11",
+      "episode": 37,
+      "date": "2024-07-22",
+      "speaker": "Emily M. Bender",
+      "title": "Integrating current medical information is imagined technology",
+      "quote": "This is imagined technology.",
+      "line": 96,
+      "other_lines": [
+        97
+      ],
+      "timestamp": null,
+      "verdict": "Overstatement",
+      "analysis": "She treats access to current external medical material as lacking a real technical basis. Retrieval and external knowledge stores were already established approaches. A frozen model can receive current material at inference time; its original training cutoff is not a hard cutoff on supplied information.",
+      "qualification": "This does not verify the advertised NVIDIA-linked product, database coverage, or clinical safety. Asking for evidence that a specific integration works is justified. Calling the underlying capability imaginary is the excessive part.",
+      "evidence": [
+        "rag"
+      ],
+      "transcript_file": "transcripts/15517978.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/15517978/transcript"
+    },
+    {
+      "id": "F12",
+      "episode": 39,
+      "date": "2024-08-05",
+      "speaker": "Alex Hanna",
+      "title": "Summarization only looks like summarization",
+      "quote": "I haven't read this in full",
+      "line": 85,
+      "other_lines": [
+        86
+      ],
+      "timestamp": null,
+      "verdict": "Unsupported dismissal",
+      "analysis": "Hanna tentatively endorses an article rejecting ChatGPT summarization before reading it fully; Bender immediately agrees. Summarization is a task whose outputs can be checked for coverage and faithfulness. Human-feedback summarization experiments existed in 2020. In episode 22, Bender herself acknowledged that LLMs can be used for summarization.",
+      "qualification": "Fluent summaries can omit or invent crucial details. A poor or unreliable summary is still an empirical performance problem, not evidence that the task is categorically impossible.",
+      "evidence": [
+        "summarize"
+      ],
+      "transcript_file": "transcripts/15660976.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/15660976/transcript"
+    },
+    {
+      "id": "F13",
+      "episode": 44,
+      "date": "2024-10-28",
+      "speaker": "Emily M. Bender",
+      "title": "The model is not learning anything",
+      "quote": "The model isn't learning anything",
+      "line": 54,
+      "other_lines": [],
+      "timestamp": "4:28",
+      "verdict": "Definitional overreach",
+      "analysis": "Taken in the ordinary machine-learning sense, this is wrong: training changes parameters to improve a measured objective. Rejecting the suggestion of human thought does not justify denying computational learning.",
+      "qualification": "In context she is objecting to anthropomorphic language about thinking and teaching. If she means the model is not learning like a person, the issue becomes terminology rather than a demonstrated factual mistake.",
+      "evidence": [
+        "rlhf"
+      ],
+      "transcript_file": "transcripts/16095327.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/16095327/transcript"
+    },
+    {
+      "id": "F14",
+      "episode": 44,
+      "date": "2024-10-28",
+      "speaker": "Emily M. Bender",
+      "title": "Logarithmic compute axes make improvement unimpressive",
+      "quote": "the other axis on the log scale",
+      "line": 60,
+      "other_lines": [],
+      "timestamp": "5:39",
+      "verdict": "Poor quantitative argument",
+      "analysis": "A log-scaled compute axis makes multiplicative increases readable; it does not create an accuracy gain. Performance improvement and the compute required to purchase it are separate quantities. The informative criticism would report both, then argue about diminishing returns or cost.",
+      "qualification": "Saying a gain is not impressive is a judgment, not a false number. This passage is a weak argument against the existence of improvement, but could reasonably express skepticism about its efficiency.",
+      "evidence": [],
+      "transcript_file": "transcripts/16095327.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/16095327/transcript"
+    },
+    {
+      "id": "F15",
+      "episode": 44,
+      "date": "2024-10-28",
+      "speaker": "Emily M. Bender",
+      "title": "Answering graduate questions is rejected because a PhD is more than an exam",
+      "quote": null,
+      "line": 96,
+      "other_lines": [],
+      "timestamp": "10:04",
+      "verdict": "Mismatched rebuttal",
+      "analysis": "She reads an explicit limitation that the result does not imply superiority to a PhD in all respects, then objects that PhDs involve original research rather than multiple-choice exams. That objection does not rebut the narrower question-answering comparison.",
+      "qualification": "The marketing label can still overstate what GPQA measures. Its authors report performance on difficult subject questions, not the ability to perform every part of a research career.",
+      "evidence": [
+        "gpqa"
+      ],
+      "transcript_file": "transcripts/16095327.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/16095327/transcript"
+    },
+    {
+      "id": "F16",
+      "episode": 47,
+      "date": "2024-12-09",
+      "speaker": "Emily M. Bender",
+      "title": "Many attempts mean the system is not finding solutions",
+      "quote": "it's not actually finding solutions",
+      "line": 501,
+      "other_lines": [],
+      "timestamp": "55:04",
+      "verdict": "Invalid inference",
+      "analysis": "If an output satisfies a programming problem, a solution was found. Extra attempts change the compute budget and the fairness of a human comparison; they do not make a correct solution disappear. Search and verification are computational methods, not disqualifications from solving.",
+      "qualification": "Her concern about comparing radically different submission budgets is legitimate. This finding evaluates the inference, not whether the episode accurately reports the particular 50-versus-10,000 figures.",
+      "evidence": [],
+      "transcript_file": "transcripts/16353749.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/16353749/transcript"
+    },
+    {
+      "id": "F17",
+      "episode": 48,
+      "date": "2025-01-13",
+      "speaker": "Emily M. Bender and Alex Hanna",
+      "title": "Public training examples are treated as evidence of no held-out benchmark",
+      "quote": "not a true benchmark",
+      "line": 90,
+      "other_lines": [
+        87
+      ],
+      "timestamp": "10:09",
+      "verdict": "Misreading the evaluation",
+      "analysis": "The ARC account distinguishes public training examples from a separate semi-private evaluation set. Permitted training on the former does not show exposure to answers in the latter. Hanna also calls collaboration with OpenAI collusion without establishing leakage.",
+      "qualification": "The evaluation was not maximally independent, costs were substantial, and the report itself did not claim AGI. Those are legitimate limitations. They do not establish that the evaluation items were used for training.",
+      "evidence": [
+        "arc"
+      ],
+      "transcript_file": "transcripts/16481095.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/16481095/transcript"
+    },
+    {
+      "id": "F18",
+      "episode": 48,
+      "date": "2025-01-13",
+      "speaker": "Emily M. Bender",
+      "title": "Similar response times prove that no program is being executed",
+      "quote": "not actually executing a program",
+      "line": 99,
+      "other_lines": [
+        102
+      ],
+      "timestamp": "13:22",
+      "verdict": "Invalid inference",
+      "analysis": "Runtime alone cannot establish the absence of an arithmetic algorithm. Fixed-width arithmetic can run in fixed time; a fixed-depth neural computation can implement learned operations. Her timing anecdote also lacks measurements controlling output length, hardware, batching or latency.",
+      "qualification": "This does not prove Chollet's proposed account of LLMs as repositories of vector programs. That account is itself a hypothesis. Hanna follows with a similarly unsupported exclusion based on next-token prediction.",
+      "evidence": [
+        "arc"
+      ],
+      "transcript_file": "transcripts/16481095.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/16481095/transcript"
+    },
+    {
+      "id": "F19",
+      "episode": 49,
+      "date": "2025-01-20",
+      "speaker": "Emily M. Bender",
+      "title": "There is no measurable progress behind AI investment",
+      "quote": "It's not driven by measurable progress",
+      "line": 297,
+      "other_lines": [],
+      "timestamp": "49:16",
+      "verdict": "Unsupported generalization",
+      "analysis": "She attributes investment entirely to hype and says progress cannot even be measured. Task-level measures and workplace experiments already existed. Whether those gains justify a particular valuation or investment scale is a different question.",
+      "qualification": "There is no accepted single scalar for general intelligence, and measured progress does not prove that the investment boom is rational. This audit does not claim to identify investors' actual motives.",
+      "evidence": [
+        "writing",
+        "support"
+      ],
+      "transcript_file": "transcripts/16566739.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/16566739/transcript"
+    },
+    {
+      "id": "F20",
+      "episode": 49,
+      "date": "2025-01-20",
+      "speaker": "Emily M. Bender",
+      "title": "There will probably never be many uses for generated text",
+      "quote": "we will probably never have very many",
+      "line": 363,
+      "other_lines": [],
+      "timestamp": "57:27",
+      "verdict": "Weakly grounded forecast",
+      "analysis": "This prediction sits uneasily with already documented writing and customer-support uses, as well as her own earlier acceptance of a checked writing assistant. It sets no count, threshold or time horizon for what would count as many.",
+      "qualification": "Because probably, many and the future horizon are unspecified, this is not a cleanly falsified prediction. Record it as revealing pessimism, not as a quantitative forecast that has decisively failed.",
+      "evidence": [
+        "writing",
+        "support"
+      ],
+      "transcript_file": "transcripts/16566739.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/16566739/transcript"
+    },
+    {
+      "id": "F21",
+      "episode": 53,
+      "date": "2025-03-17",
+      "speaker": "Emily M. Bender",
+      "title": "Conversational information access has no promise",
+      "quote": "No, they don't.",
+      "line": 660,
+      "other_lines": [],
+      "timestamp": "55:47",
+      "verdict": "Overstatement",
+      "analysis": "She rejects a workshop's claim of promise for conversational information access, including a retrieval-augmented system, by invoking her own papers. RAG research already provided task-level evidence worth evaluating. A categorical denial needs to confront that evidence.",
+      "qualification": "Natural conversation can encourage overtrust; interfaces and citations can mislead. Those risks do not settle whether a bounded, evaluated information-access application can be useful.",
+      "evidence": [
+        "rag"
+      ],
+      "transcript_file": "transcripts/16894001.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/16894001/transcript"
+    },
+    {
+      "id": "F22",
+      "episode": 56,
+      "date": "2025-04-21",
+      "speaker": "Emily M. Bender",
+      "title": "Denying that neural models develop circuits encoding knowledge",
+      "quote": "None of that's true.",
+      "line": 153,
+      "other_lines": [],
+      "timestamp": "15:52",
+      "verdict": "Overbroad denial",
+      "analysis": "Her rejection includes the ordinary empirical claim that trained networks contain internal computations and learned information. Work identifying a GPT-2 indirect-object circuit predated this episode; Anthropic had also published intervention-based investigations in March 2025.",
+      "qualification": "The quoted AI 2027 passage bundles those claims with much more ambitious language. Interpretability evidence does not validate that scenario, prove consciousness, or establish unrestricted author simulation. The error is denying the entire bundle.",
+      "evidence": [
+        "circuits",
+        "anthropic"
+      ],
+      "transcript_file": "transcripts/17153034.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/17153034/transcript"
+    },
+    {
+      "id": "F23",
+      "episode": 59,
+      "date": "2025-07-14",
+      "speaker": "Emily M. Bender",
+      "title": "Educational chatbots are not good for anything in this context",
+      "quote": "I don't think they are.",
+      "line": 51,
+      "other_lines": [],
+      "timestamp": "8:28",
+      "verdict": "Qualified overstatement",
+      "analysis": "She objects to calling these systems tools because that implies educational usefulness. A June 2025 randomized trial had already found learning gains from a carefully designed AI tutor in a college physics setting. That makes a sweeping rejection of educational utility poorly supported.",
+      "qualification": "The trial covered 194 students and two lessons, not a whole education system. It does not validate the institutional procurement being discussed or prove improved long-term critical thinking. A narrow objection to that rollout may remain sound.",
+      "evidence": [
+        "tutor"
+      ],
+      "transcript_file": "transcripts/17583296.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/17583296/transcript"
+    },
+    {
+      "id": "F24",
+      "episode": 59,
+      "date": "2025-07-14",
+      "speaker": "Emily M. Bender",
+      "title": "Improved grounding is rebutted by the absence of guaranteed grounding",
+      "quote": "That's not how it works, right?",
+      "line": 168,
+      "other_lines": [],
+      "timestamp": "21:23",
+      "verdict": "Conflating improvement with perfection",
+      "analysis": "The Soil Sage claim she reads is that restricting information sources improved accuracy. Her rebuttal explains why the model is not guaranteed to stay within those sources. An improvement claim does not imply a guarantee. Existing retrieval research makes the proposed improvement technically plausible.",
+      "qualification": "She even acknowledges that supplied material can shift the output distribution. This audit does not independently validate Soil Sage's accuracy; it establishes that her objection does not refute the reported improvement.",
+      "evidence": [
+        "rag"
+      ],
+      "transcript_file": "transcripts/17583296.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/17583296/transcript"
+    },
+    {
+      "id": "F25",
+      "episode": 60,
+      "date": "2025-07-21",
+      "speaker": "Emily M. Bender and Alex Hanna",
+      "title": "Confusing random code generation with the behavior of the generated program",
+      "quote": "what do you think stochastic means?",
+      "line": 171,
+      "other_lines": [
+        174,
+        183
+      ],
+      "timestamp": "15:53 Bender; 16:22 Hanna",
+      "verdict": "Technical category error",
+      "analysis": "The article explicitly distinguishes a stochastic generator from its inspectable output. A randomly selected program can have entirely deterministic behavior: selecting between `return 1` and `return 2` randomly does not make the chosen function random each time it runs. The hosts treat the acknowledged stochastic generation as a contradiction instead.",
+      "qualification": "Generated programs can contain bugs, randomness or nondeterminism; inspection is costly. Ptacek's broader confidence is not established by this point. The Yacc aside is about readability, not an assertion that compilers are random. The quoted question is Hanna at line 174.",
+      "evidence": [
+        "ptacek"
+      ],
+      "transcript_file": "transcripts/17654723.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/17654723/transcript"
+    },
+    {
+      "id": "F26",
+      "episode": 63,
+      "date": "2025-09-19",
+      "speaker": "Alex Hanna",
+      "title": "Dismissing ICPC results without checking the contest",
+      "quote": "I don't know about this problem contest.",
+      "line": 91,
+      "other_lines": [],
+      "timestamp": null,
+      "verdict": "Premature dismissal",
+      "analysis": "She invokes remembered attempt counts from another event and possible training overlap to dismiss this one. Those are questions to investigate, not evidence that these new results fail. DeepMind reported solving ten of twelve 2025 finals problems within the contest window; OpenAI published solution code for its run.",
+      "qualification": "The performance reports come from the participating companies. Contest conditions and comparison fairness require scrutiny. Published code helps inspection but is not by itself a complete independent replication, and contest success does not prove AGI.",
+      "evidence": [
+        "icpc",
+        "icpccode"
+      ],
+      "transcript_file": "transcripts/17927752.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/17927752/transcript"
+    },
+    {
+      "id": "F27",
+      "episode": 70,
+      "date": "2025-12-15",
+      "speaker": "Emily M. Bender",
+      "title": "The only idea for improvement is more training data",
+      "quote": "the only idea",
+      "line": 60,
+      "other_lines": [],
+      "timestamp": null,
+      "verdict": "False generalization",
+      "analysis": "By this episode, reinforcement learning with verifiable rewards and increased inference-time computation were documented approaches. The paragraph she has just read itself describes additional computation at response time. Reducing the entire approach to sourcing more human training examples omits these mechanisms.",
+      "qualification": "These methods still depend on pretrained models, data and human-designed rewards. This is not a claim that data quality or labor no longer matters.",
+      "evidence": [
+        "r1"
+      ],
+      "transcript_file": "transcripts/18496243.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/18496243/transcript"
+    },
+    {
+      "id": "F28",
+      "episode": 70,
+      "date": "2025-12-15",
+      "speaker": "Emily M. Bender",
+      "title": "A 2025 annual report is faulted for including 2024 Nobel prizes",
+      "quote": "those were the 2024 prizes",
+      "line": 108,
+      "other_lines": [],
+      "timestamp": null,
+      "verdict": "Faulty chronology objection",
+      "analysis": "The AI Index report was released on April 7, 2025 and largely describes the preceding year. Including 2024 awards is normal retrospective reporting, not evidence of padding a full-year 2025 record. At publication, the 2025 Nobel awards had not occurred.",
+      "qualification": "An award does not by itself establish a new capability or practical payoff. That separate criticism is reasonable; the year on the report is not a sound objection.",
+      "evidence": [
+        "index"
+      ],
+      "transcript_file": "transcripts/18496243.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/18496243/transcript"
+    },
+    {
+      "id": "F29",
+      "episode": 76,
+      "date": "2026-04-13",
+      "speaker": "Emily M. Bender",
+      "title": "AI deception research requires spontaneous consciousness",
+      "quote": "combust into consciousness and try to deceive us",
+      "line": 147,
+      "other_lines": [],
+      "timestamp": null,
+      "verdict": "Straw-man characterization",
+      "analysis": "Behavioral deception research explicitly does not require consciousness or literal beliefs and desires. An optimized system can produce systematically misleading behavior without either. Her description substitutes a far more extravagant claim for the research question.",
+      "qualification": "The UN brief itself could not be fully retrieved in this audit (403). The rebuttal establishes that her characterization of the field is wrong, not that every claim in that particular UN brief is correct. Nor does a laboratory example establish a real-world catastrophe.",
+      "evidence": [
+        "deception"
+      ],
+      "transcript_file": "transcripts/19087169.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/19087169/transcript"
+    },
+    {
+      "id": "F30",
+      "episode": 79,
+      "date": "2026-05-11",
+      "speaker": "Alex Hanna",
+      "title": "Misexplaining Git branches during an AI productivity critique",
+      "quote": "if you're trying to fix a bug or something, it's in the main branch",
+      "line": 151,
+      "other_lines": [
+        153
+      ],
+      "timestamp": null,
+      "verdict": "Technical error",
+      "analysis": "Git does not reserve the main branch for bug fixes. Feature work is normally merged into main; fixes may also be developed on their own branches. The distinction she gives cannot support the later inference that feature-branch activity consists only of disposable prototypes.",
+      "qualification": "This does not validate CircleCI's causal attribution of throughput changes to AI. More commits are not automatically more value, and different branch-level counts cannot be interpreted without their definitions.",
+      "evidence": [
+        "git"
+      ],
+      "transcript_file": "transcripts/19387382.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/19387382/transcript"
+    },
+    {
+      "id": "F31",
+      "episode": 83,
+      "date": "2026-08-03",
+      "speaker": "Emily M. Bender",
+      "title": "A reported team reorganization proves AlphaFold has no value",
+      "quote": "It's not actually valuable.",
+      "line": 130,
+      "other_lines": [],
+      "timestamp": null,
+      "verdict": "Invalid inference",
+      "analysis": "An organizational change does not erase the utility of an existing scientific artifact. EMBL-EBI documented a substantial AlphaFold Database expansion in 2026; published research also uses AlphaFold structures. Value requires examining scientific use and outcomes, not inferring worthlessness from corporate staffing decisions.",
+      "qualification": "The reported August reorganization was not independently verified here. Earlier database activity does not prove it never happened. AlphaFold is also not an LLM and has not solved every aspect of protein folding; both distinctions matter.",
+      "evidence": [
+        "alphafold",
+        "proteins"
+      ],
+      "transcript_file": "transcripts/19667703.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/19667703/transcript"
+    },
+    {
+      "id": "F32",
+      "episode": 84,
+      "date": "2026-08-10",
+      "speaker": "Emily M. Bender",
+      "title": "AI is never the real reason fewer workers are needed",
+      "quote": "And it's never true",
+      "line": 74,
+      "other_lines": [],
+      "timestamp": null,
+      "verdict": "Unsupported universal",
+      "analysis": "Her never claim moves from a particular company's self-serving layoff narrative to a universal rule. Measured productivity improvements make labor-saving effects possible, though they do not establish any specific layoff's cause. Neither corporate publicity nor categorical denial substitutes for a causal investigation.",
+      "qualification": "This audit does not establish that Block's layoffs were caused by actual automation. Productivity gains can coexist with higher demand and stable employment. Treat this as an unsupported universal, not a proven false account of that company.",
+      "evidence": [
+        "support"
+      ],
+      "transcript_file": "transcripts/19738984.txt",
+      "transcript_url": "https://www.buzzsprout.com/2126417/19738984/transcript"
+    }
+  ]
+}
