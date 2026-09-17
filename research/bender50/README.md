@@ -1,6 +1,6 @@
 # Emily Bender:50 capability claims
 
-Open [the local HTML report](site/index.html). All50 entries, score breakdowns, context, evidence links and the363-candidate ledger are embedded in the HTML; no server or external assets are needed.
+Open [the local HTML report](site/emily-bender-50-capability-claims.html). All50 entries, score breakdowns, context, evidence links and the363-candidate ledger are embedded in the HTML; no server or external assets are needed.
 
 The report ranks statements about AI/LLM capability, not personal intelligence. Its scope is the complete87-entry MAIHT3k transcript archive plus7 additional public primary sources, not all of Bender's lifetime output. Coauthored statements are labeled.
 

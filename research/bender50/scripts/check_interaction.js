@@ -1,6 +1,6 @@
 // Exercise the report's actual inline script without browser or DOM inspection.
 const fs=require('fs'),vm=require('vm'),assert=require('assert');
-const html=fs.readFileSync(__dirname+'/../site/index.html','utf8');
+const html=fs.readFileSync(__dirname+'/../site/emily-bender-50-capability-claims.html','utf8');
 const decode=s=>s.replaceAll('&quot;','"').replaceAll('&#x27;',"'").replaceAll('&amp;','&').replaceAll('&lt;','<').replaceAll('&gt;','>');
 const claims=[...html.matchAll(/<article class="claim"[^>]+data-topic="([^"]*)" data-search="([^"]*)"/g)].map(m=>({dataset:{topic:decode(m[1]),search:decode(m[2])},hidden:false}));
 assert.equal(claims.length,50);

@@ -84,6 +84,6 @@ function applyFilters(){{const q=search.value.trim().toLowerCase(),t=topic.value
 search.addEventListener('input',applyFilters);topic.addEventListener('change',applyFilters);document.getElementById('print').addEventListener('click',()=>window.print());
 document.querySelectorAll('.rank-nav a').forEach(a=>a.addEventListener('click',()=>{{search.value='';topic.value='';applyFilters();}}));
 </script></body></html>'''
-(R/'site/index.html').write_text(page)
+(R/'site/emily-bender-50-capability-claims.html').write_text(page)
 (R/'ranked50.json').write_text(json.dumps(rows,indent=2,ensure_ascii=False)+'\n')
 print('Built',len(rows),'claims,',len(usedsources),'unique evidence sources;',len(page.encode()),'bytes; max quoted words/source',max(sourcequotes.values()))

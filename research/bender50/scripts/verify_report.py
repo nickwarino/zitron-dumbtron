@@ -13,7 +13,7 @@ class HTML(HTMLParser):
   if 'href' in a:self.hrefs.append(a['href'])
   if 'src' in a:self.external_assets.append(a['src'])
   if tag=='article' and a.get('class')=='claim':self.claims+=1
-page=R/'site/index.html';text=page.read_text();p=HTML();p.feed(text)
+page=R/'site/emily-bender-50-capability-claims.html';text=page.read_text();p=HTML();p.feed(text)
 assert len(p.ids)==len(set(p.ids)),'Duplicate HTML ids'
 assert p.claims==50,p.claims
 assert not p.external_assets,p.external_assets
