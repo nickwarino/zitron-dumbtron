@@ -1,0 +1,332 @@
+{
+  "reviewer": "context",
+  "scope": "Bounded source QA of original selected ranks26-50 plus five replacement IDs; no numerical scores changed.",
+  "reviews": [
+    {
+      "rank": 26,
+      "id": "13068571-C042",
+      "recommendation": "passed",
+      "note": "Original passage rejects an engineering trajectory, not just human autobiographical terminology. Contemporary Memorizing Transformers is a direct relevant counterexample; keep distinction between augmented memory and native human episodic experience.",
+      "strongest_defense": "Could mean mind-like autobiographical memory; added retrieval does not create that.",
+      "flags": [
+        "component_vs_system"
+      ]
+    },
+    {
+      "rank": 27,
+      "id": "14059868-C023",
+      "recommendation": "qualified",
+      "note": "The immediate target is X-risk capability evaluation, and she explicitly distinguishes meaningful work from that target later in the same sentence. Do not title this as a universal denial of all useful worldly tasks. ARC shows a prompted, human-proxied interaction, not autonomous self-replication; SWE-bench is a different operational domain. Overlaps rank49.",
+      "strongest_defense": "Her objection can concern autonomous agency and the index weighting rather than every practical task.",
+      "flags": [
+        "scope",
+        "weak_direct_counterevidence",
+        "duplicate_with_15438320-C009"
+      ]
+    },
+    {
+      "rank": 28,
+      "id": "15517978-C043",
+      "recommendation": "qualified",
+      "note": "Source supports a broad paper-mache account, but the exact clause says scientific-looking artifacts are not science. Explain the error as excluding validated contributions, not claiming that mere scientific prose constitutes research. Medical QA is not itself scientific discovery; FunSearch and co-scientist are compound systems.",
+      "strongest_defense": "Fluent medical output is not validated science or care without external checking.",
+      "flags": [
+        "component_vs_system",
+        "definition"
+      ]
+    },
+    {
+      "rank": 29,
+      "id": "17927752-C034",
+      "recommendation": "qualified",
+      "note": "The same paragraph also says sensible outputs occur by chance. If that proposition already occupies a slot, this is closely overlapping rationale, not a wholly independent error. Shared architecture is literally compatible with progress; target the claimed irrelevance of improvements, not sameness as an architectural statement.",
+      "strongest_defense": "Persistent hallucination risk justifies caution despite improved average performance.",
+      "flags": [
+        "duplicate_risk",
+        "scope"
+      ]
+    },
+    {
+      "rank": 30,
+      "id": "13068571-C019",
+      "recommendation": "passed",
+      "note": "The exclusive always-and-only wording supports the criticism: cloze format does not rule out factual representation. Keep factual retrieval separate from a proof of human comprehension.",
+      "strongest_defense": "A cloze score cannot establish contamination-free knowledge or full grounded understanding.",
+      "flags": [
+        "definition_limit"
+      ]
+    },
+    {
+      "rank": 31,
+      "id": "16990314-C042",
+      "recommendation": "passed",
+      "note": "The transcript explicitly infers absent checking from speedup; that inference is invalid. Other workflow studies rebut necessity, not the safety or accuracy of the particular PwC oncology project.",
+      "strongest_defense": "The marketed oncology workflow itself lacks independent validation and could have inadequate review.",
+      "flags": [
+        "product_scope"
+      ]
+    },
+    {
+      "rank": 32,
+      "id": "17792071-C010",
+      "recommendation": "exclude",
+      "note": "Original paragraph explicitly distinguishes spellings from situated understanding and accepts a different NLP mapping as understanding. This is principally a definition of language, not a clean denial of useful text transformations; too semantic for a scarce top50 slot presented as a clear factual mistake.",
+      "strongest_defense": "She reserves language processing in this passage for grounded communicative understanding.",
+      "flags": [
+        "definition",
+        "replace_recommended"
+      ]
+    },
+    {
+      "rank": 33,
+      "id": "13570555-C012",
+      "recommendation": "qualified",
+      "note": "Attributed correctly, but immediate context is the authors conflating hallucination and stochastic parroting. No basis in reality can mean absent direct grounding. Use only to challenge the stronger no-factual-information reading, with that interpretive qualification visible; overlaps the word-distribution-only family.",
+      "strongest_defense": "Text-only training lacks direct experiential grounding even when it encodes facts.",
+      "flags": [
+        "definition",
+        "duplicate_risk"
+      ]
+    },
+    {
+      "rank": 34,
+      "id": "14597462-C048",
+      "recommendation": "exclude",
+      "note": "The rejected forecast is assistants becoming a better knowledge interface than books, followed by personalized replacement thunks. Useful RAG or a physics tutor does not establish that comparative prediction. Invoking Galactica is weak reasoning, but the response is too underdefined to count as a clearly disproved fact.",
+      "strongest_defense": "A failed predecessor supports skepticism about an expansive replacement claim without proving permanent impossibility.",
+      "flags": [
+        "comparative_claim_not_tested",
+        "replace_recommended"
+      ]
+    },
+    {
+      "rank": 35,
+      "id": "16481095-C038",
+      "recommendation": "qualified",
+      "note": "She rejects Chollets specific proposed internal procedure execution while emphasizing opaque o3 internals. RAG does not establish that internal mechanism, and R1 performance alone does not either. Causal circuits rebut a universal no-computation thesis but do not verify the original mechanism story.",
+      "strongest_defense": "The proposed account of o3 internals is speculative and not proved by correct answers.",
+      "flags": [
+        "component_vs_system",
+        "mechanism_evidence_gap"
+      ]
+    },
+    {
+      "rank": 36,
+      "id": "19227311-C047",
+      "recommendation": "passed",
+      "note": "Original source specifically doubts internal encoding affecting anthropomorphic presentation. Persona and assistant-axis interventions address that mechanism directly; retain the qualification that an ideal presentation level is not guaranteed.",
+      "strongest_defense": "Anthropomorphism also depends on interface and reader; intervention does not create an identity.",
+      "flags": [
+        "bounded_primary_counterevidence"
+      ]
+    },
+    {
+      "rank": 37,
+      "id": "16353749-C084",
+      "recommendation": "passed",
+      "note": "The exact statement denies finding solutions because many samples were tried. Verified solutions still count as finding them; explain that submission budget changes efficiency and human-comparison claims, not existence of solution finding.",
+      "strongest_defense": "Ten thousand permitted submissions are materially different from ordinary contest conditions.",
+      "flags": [
+        "resource_and_comparator_limit"
+      ]
+    },
+    {
+      "rank": 38,
+      "id": "16481095-C047",
+      "recommendation": "passed",
+      "note": "Saturation does not logically imply that tests never measured anything. Keep the target to this inference; do not present all benchmarks or AGI scores as validated.",
+      "strongest_defense": "Ceiling effects and contamination can make a saturated test a poor discriminator of stronger models.",
+      "flags": [
+        "construct_scope"
+      ]
+    },
+    {
+      "rank": 39,
+      "id": "17153034-C009",
+      "recommendation": "qualified",
+      "note": "The adjacent text is about AGI. She says cars are remotely monitored and can be obstructed, both compatible with a real limited service. Rider-only navigation counters a literal denial, but not her rejection of cars as evidence of AGI. Avoid alleging that remote support does not exist.",
+      "strongest_defense": "Restricted domains and human fallback make this different from unrestricted autonomy or AGI.",
+      "flags": [
+        "scope",
+        "provider_evidence"
+      ]
+    },
+    {
+      "rank": 40,
+      "id": "19387382-C002",
+      "recommendation": "qualified",
+      "note": "Exclusivity is clearly implied but softened by maybe and an episode-opening quip; preserve her positive coding concession. Strong counterexamples exist outside programming, but this repeats the broad-utility family and should not displace a concrete technical misstatement.",
+      "strongest_defense": "Conversational rhetoric need not retract her explicit translation and grammar-checking concessions elsewhere.",
+      "flags": [
+        "hedge",
+        "duplicate_risk"
+      ]
+    },
+    {
+      "rank": 41,
+      "id": "16353749-C071",
+      "recommendation": "passed",
+      "note": "Concrete methods misdescription: feasibility was explicitly rated in the v1 study. This is cleaner than broad novelty arguments and deserves retention. Do not turn feasibility ratings into demonstrated implemented science.",
+      "strongest_defense": "Expert plausibility judgments and incentive-limited human ideas do not establish successful experiments.",
+      "flags": [
+        "direct_methods_error"
+      ]
+    },
+    {
+      "rank": 42,
+      "id": "13867500-C035",
+      "recommendation": "qualified",
+      "note": "Preceding passage actually mentions sensors and actuators and then calls them a citation to the future. Existing RT2/Gato strengthen the operational rebuttal. Still distinguish robots from an audio/image modeling paper and digital modalities from biological experience; digital bytes alone do not negate physical connection.",
+      "strongest_defense": "A generic token architecture or audio-model citation does not establish competence in every sensory or motor domain.",
+      "flags": [
+        "source_specificity",
+        "nonhuman_sensation"
+      ]
+    },
+    {
+      "rank": 43,
+      "id": "17459349-C052",
+      "recommendation": "qualified",
+      "note": "The denial concerns frontier apparent fluency versus smaller consented artistic systems, not all useful fluent writing. Writing RCTs establish useful systems but do not isolate fluency as the causal benefit. Phrase as an overbroad usefulness judgment, not a directly experimentally falsified fluency mechanism.",
+      "strongest_defense": "Uncalibrated apparent fluency can conceal errors and its marginal value depends on the task.",
+      "flags": [
+        "causal_feature_not_isolated",
+        "normative_scope"
+      ]
+    },
+    {
+      "rank": 44,
+      "id": "18352083-C023",
+      "recommendation": "qualified",
+      "note": "She explicitly dismisses manipulation capabilities, so measured persuasion is relevant. However controlled attitude shifts are not proof of ideological control, actual vote changes or autonomous intention. December4 voter study postdates December1 statement; distinguish then versus since and preserve the September2026 personalization correction.",
+      "strongest_defense": "Corporate choices remain responsible and an underspecified ideological-manipulation scenario can be overhyped.",
+      "flags": [
+        "chronology",
+        "persuasion_not_total_control"
+      ]
+    },
+    {
+      "rank": 45,
+      "id": "19667703-C061",
+      "recommendation": "qualified",
+      "note": "CASP14 results lacking close known structure templates challenge a center-only account. Center of a distribution is not precisely defined, so avoid claiming all out-of-distribution protein cases are solved. Distinct from value denial, but same episode and source budget.",
+      "strongest_defense": "Disorder, alternate conformations and shifts remain important limits.",
+      "flags": [
+        "distribution_definition",
+        "same_episode"
+      ]
+    },
+    {
+      "rank": 46,
+      "id": "16174384-C021",
+      "recommendation": "passed",
+      "note": "Original passage clearly makes missing personal connection the reason misconception identification cannot occur. The 2024 benchmark appeared December4, after November18 claim, and the 2026 study is later; evidence challenges the principle without validating Khanmigo or showing her wrong on its actual accuracy.",
+      "strongest_defense": "No product-specific misconception-diagnosis or classroom-outcome validation is supplied.",
+      "flags": [
+        "chronology",
+        "product_specificity"
+      ]
+    },
+    {
+      "rank": 47,
+      "id": "17583296-C050",
+      "recommendation": "qualified",
+      "note": "The all-fake formulation is an attributable broad dismissal; custom-tutor evidence is relevant. If a different selected item already says education is inherently incompatible or useless, consolidate the same core proposition. Do not generalize two physics lessons to entire educational systems.",
+      "strongest_defense": "The surrounding institutional rollout and long-term learning gains remain unvalidated.",
+      "flags": [
+        "duplicate_risk",
+        "limited_learning_trial"
+      ]
+    },
+    {
+      "rank": 48,
+      "id": "15020029-C027",
+      "recommendation": "exclude",
+      "note": "The source makes a causal claim about why deans suddenly face adoption pressure, not a claim that no scientific result occurred. AlphaFold and FunSearch do not test that cause; big breakthrough is undefined. Too indirect for this ranking, particularly given concrete alternatives.",
+      "strongest_defense": "Investment and promotion can explain institutional urgency even alongside technical progress.",
+      "flags": [
+        "causal_claim_not_tested",
+        "replace_recommended"
+      ]
+    },
+    {
+      "rank": 49,
+      "id": "15438320-C009",
+      "recommendation": "exclude",
+      "note": "Her sentence trails off and the guest immediately completes the thought as an objection to intent and underlying thoughtfulness. Standalone have-abilities wording overstates a clear universal functional denial. It also duplicates rank27; exclude rather than use robotics and coding to refute a possible moral-agency objection.",
+      "strongest_defense": "Base-model output versus orchestrated action and conscious intent remain distinct.",
+      "flags": [
+        "unfinished_utterance",
+        "guest_continuation",
+        "duplicate_with_14059868-C023",
+        "replace_recommended"
+      ]
+    },
+    {
+      "rank": 50,
+      "id": "15180482-C044",
+      "recommendation": "exclude",
+      "note": "A one-word false rejects a compound claim about strategists reasoning that deception promotes goals. The sole cited CICERO source establishes planning and intent conditioning, not a controlled demonstration of strategic deception as defined in that sentence. Stronger deception evidence would require a new bounded argument; avoid presenting the present citation as decisive.",
+      "strongest_defense": "Operational strategy does not establish conscious reasoning or deceptive desire, and architecture alone does not prove actual strategic lying.",
+      "flags": [
+        "compound_proposition",
+        "counterevidence_mismatch",
+        "replace_recommended"
+      ]
+    }
+  ],
+  "additional_reviews": [
+    {
+      "id": "15180482-C055",
+      "recommendation": "qualified",
+      "note": "Original passage denies new unintended goals while objecting to power-seeking rhetoric. The digital-evolution anecdote supports unintended exploitative behavior under selection, but does not cleanly distinguish acquiring a new goal from pursuing the original objective through an unintended strategy. Retain only with that ambiguity prominent; this replacement remains weaker than a concrete architecture or methods error.",
+      "strongest_defense": "Unintended behavior under a fixed optimization objective is not necessarily a newly formed goal, still less a subjective desire.",
+      "flags": [
+        "goal_definition",
+        "counterevidence_scope"
+      ]
+    },
+    {
+      "id": "15517978-C044",
+      "recommendation": "qualified",
+      "note": "The transcript calls real-time health-source integration imagined technology. Polaris documents curated retrieval architecture, making this a substantially better operational candidate than a general meaning dispute. Do not claim it proves complete real-time coverage of every health database, ongoing trial or conference, or safe clinical autonomy.",
+      "strongest_defense": "A real retrieval component does not validate the grander marketed coverage, freshness or patient outcomes.",
+      "flags": [
+        "product_scope",
+        "retrieval_not_clinical_validation"
+      ]
+    },
+    {
+      "id": "17065555-C052",
+      "recommendation": "qualified",
+      "note": "The context is reports of poor benchmark practice and her 2021 construct-validity argument. Observable issue-resolution tests supply meaningful bounded evidence, but they do not validate broad intelligence constructs. Overlaps retained16481095-C047: distinguish construct validity from the invalid inference that saturation means no measurement.",
+      "strongest_defense": "A narrow task test can be accurate while the psychological or general-intelligence construct attributed to it is invalid.",
+      "flags": [
+        "construct_definition",
+        "duplicate_risk"
+      ]
+    },
+    {
+      "id": "19314168-C065",
+      "recommendation": "passed",
+      "note": "Refreshed Anthropic primary report: numerical-only dosage changes and causal steering extend beyond simply neighboring emotion words; blackmail and coding-workaround rates change under interventions. The report explicitly disclaims subjective feelings, so target her word-associations-only reduction, not an alleged denial of machine feelings. Proprietary single-model findings remain limited.",
+      "strongest_defense": "Causal functional representations do not demonstrate felt emotion, and a broad anthropomorphic interpretation remains disputable.",
+      "flags": [
+        "functional_not_subjective",
+        "primary_refreshed"
+      ],
+      "primary_url": "https://www.anthropic.com/research/emotion-concepts-function"
+    },
+    {
+      "id": "16353749-C073",
+      "recommendation": "passed",
+      "note": "The original paper has AI-only and AI-plus-human-reranking arms. Her statement omits that distinction and misleadingly makes human filtering the explanation of the comparison. Keep separate from C071 because it is a distinct methods error, but both occur in one sentence and require strict aggregate source-quotation budgeting. Do not say all human involvement was absent: task design, prompts and evaluations were human supplied.",
+      "strongest_defense": "One arm was human-reranked, and expert novelty ratings are not implemented scientific discoveries.",
+      "flags": [
+        "direct_methods_error",
+        "same_passage_as_16353749-C071"
+      ],
+      "primary_url": "https://arxiv.org/html/2409.04109v1"
+    }
+  ]
+}

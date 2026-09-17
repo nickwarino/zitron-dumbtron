@@ -1,0 +1,369 @@
+[
+  {
+    "id": "EXT-01",
+    "origin_claim_ids": [],
+    "speaker": "Emily M. Bender (coauthored with Alex Hanna)",
+    "date": "2023-08-04",
+    "episode": "Public writing / interview",
+    "source_url": "https://www.techpolicy.press/ai-hurts-consumers-and-workers-and-isnt-intelligent/",
+    "transcript_file": null,
+    "lines": [],
+    "source_locator": "Paragraph beginning Even within",
+    "quote_fragments": [
+      "cannot complete the tasks set out for them"
+    ],
+    "paraphrase": "Generative AI cannot complete information-economy tasks; people must verify outputs.",
+    "context": "Labor critique immediately followed by a prediction of lower-paid verification work.",
+    "scope": "Use the explicitly bounded claim and defense; do not infer a claim about consciousness or all AI.",
+    "topic": "information-work-completion",
+    "then": "Writing and customer-support studies were already available in 2023.",
+    "since": "Noy–Zhang found productivity and quality gains in assisted professional writing; the later QJE field study found support productivity gains. Verification does not imply zero useful task completion.",
+    "counterargument": "Noy–Zhang found productivity and quality gains in assisted professional writing; the later QJE field study found support productivity gains. Verification does not imply zero useful task completion.",
+    "strongest_defense": "The intended target may be unreviewed end-to-end completion, not any assisted contribution. Human checking really is necessary in many settings.",
+    "evidence_ids": [
+      "root-writing",
+      "root-support"
+    ],
+    "evidence_urls": [],
+    "confidence": 0.9,
+    "eligibility_notes": "Primary source read on 2026-09-16; judge independently. Coauthorship is labeled where applicable.",
+    "claim_family": "information-work-completion",
+    "explorer": "root-external"
+  },
+  {
+    "id": "EXT-02",
+    "origin_claim_ids": [],
+    "speaker": "Emily M. Bender",
+    "date": "2025-11-05",
+    "episode": "Public writing / interview",
+    "source_url": "https://www.chronicle.com/article/how-ai-is-changing-higher-education",
+    "transcript_file": null,
+    "lines": [],
+    "source_locator": "Bender section, paragraph3",
+    "quote_fragments": [
+      "antithetical to the mission of education"
+    ],
+    "paraphrase": "Synthetic-text systems are inherently at odds with education.",
+    "context": "Essay outsourcing and lost human learning opportunities motivate the statement; author recommends not promoting chatbots, but explicitly rejects bans.",
+    "scope": "Use the explicitly bounded claim and defense; do not infer a claim about consciousness or all AI.",
+    "topic": "education-inherent-incompatibility",
+    "then": "A June 2025 randomized study already reported better immediate learning with a custom AI physics tutor.",
+    "since": "The custom-tutor experiment contradicts a blanket pedagogical incompatibility; it does not validate generic chatbots, durable learning or replacing teachers.",
+    "counterargument": "The custom-tutor experiment contradicts a blanket pedagogical incompatibility; it does not validate generic chatbots, durable learning or replacing teachers.",
+    "strongest_defense": "Outsourcing an essay can bypass learning, and community is a real educational value.",
+    "evidence_ids": [
+      "root-tutor"
+    ],
+    "evidence_urls": [],
+    "confidence": 0.9,
+    "eligibility_notes": "Primary source read on 2026-09-16; judge independently. Coauthorship is labeled where applicable.",
+    "claim_family": "education-inherent-incompatibility",
+    "explorer": "root-external"
+  },
+  {
+    "id": "EXT-03",
+    "origin_claim_ids": [],
+    "speaker": "Emily M. Bender",
+    "date": "2025-11-05",
+    "episode": "Public writing / interview",
+    "source_url": "https://www.chronicle.com/article/how-ai-is-changing-higher-education",
+    "transcript_file": null,
+    "lines": [],
+    "source_locator": "Bender section, paragraph1",
+    "quote_fragments": [
+      "isn’t any actual scientific breakthrough"
+    ],
+    "paraphrase": "University messaging about LLMs is driven by investment desperation rather than an actual scientific breakthrough.",
+    "context": "A claim about the reason for institutional promotion, not a precise definition of scientific breakthrough.",
+    "scope": "Use the explicitly bounded claim and defense; do not infer a claim about consciousness or all AI.",
+    "topic": "no-scientific-breakthrough",
+    "then": "Task gains and experimental scientific contributions already existed.",
+    "since": "FunSearch demonstrated new mathematical results through an LLM/search/verifier system, and controlled productivity studies show gains. These challenge dismissing the technical basis, but cannot prove the causal motive behind marketing.",
+    "counterargument": "FunSearch demonstrated new mathematical results through an LLM/search/verifier system, and controlled productivity studies show gains. These challenge dismissing the technical basis, but cannot prove the causal motive behind marketing.",
+    "strongest_defense": "Commercial pressure clearly can drive marketing; technical progress does not establish the motives of every administrator.",
+    "evidence_ids": [
+      "root-funsearch",
+      "root-writing"
+    ],
+    "evidence_urls": [],
+    "confidence": 0.9,
+    "eligibility_notes": "Primary source read on 2026-09-16; judge independently. Coauthorship is labeled where applicable.",
+    "claim_family": "no-scientific-breakthrough",
+    "explorer": "root-external"
+  },
+  {
+    "id": "EXT-04",
+    "origin_claim_ids": [],
+    "speaker": "Emily M. Bender (coauthored with Chirag Shah)",
+    "date": "2022-12-13",
+    "episode": "Public writing / interview",
+    "source_url": "https://iai.tv/articles/all-knowing-machines-are-a-fantasy-auid-2334",
+    "transcript_file": null,
+    "lines": [],
+    "source_locator": "Body paragraph3",
+    "quote_fragments": [
+      "not fit for purpose as information access systems"
+    ],
+    "paraphrase": "ChatGPT, Galactica and LaMDA are unsuitable as information-access systems.",
+    "context": "The article distinguishes information seeking from instant answers and emphasizes provenance.",
+    "scope": "Use the explicitly bounded claim and defense; do not infer a claim about consciousness or all AI.",
+    "topic": "information-access-impossibility",
+    "then": "Factual-relation probing and retrieval-augmented generation already showed bounded information access.",
+    "since": "RAG systems provide a practical way to retrieve and use evidence, with persistent hallucination and provenance weaknesses. A broad impossibility reading is weaker than the 2022-product warning.",
+    "counterargument": "RAG systems provide a practical way to retrieve and use evidence, with persistent hallucination and provenance weaknesses. A broad impossibility reading is weaker than the 2022-product warning.",
+    "strongest_defense": "A sound criticism of treating 2022 chatbots as authoritative sources; no perfect information store exists.",
+    "evidence_ids": [
+      "root-lama",
+      "root-rag"
+    ],
+    "evidence_urls": [],
+    "confidence": 0.9,
+    "eligibility_notes": "Primary source read on 2026-09-16; judge independently. Coauthorship is labeled where applicable.",
+    "claim_family": "information-access-impossibility",
+    "explorer": "root-external"
+  },
+  {
+    "id": "EXT-05",
+    "origin_claim_ids": [],
+    "speaker": "Emily M. Bender (coauthored with Chirag Shah)",
+    "date": "2022-12-13",
+    "episode": "Public writing / interview",
+    "source_url": "https://iai.tv/articles/all-knowing-machines-are-a-fantasy-auid-2334",
+    "transcript_file": null,
+    "lines": [],
+    "source_locator": "Body paragraph5",
+    "quote_fragments": [
+      "any model of the world"
+    ],
+    "paraphrase": "These language models have no model of the world.",
+    "context": "Listed alongside lack of communicative intent and accountability; do not collapse those separate concepts.",
+    "scope": "Use the explicitly bounded claim and defense; do not infer a claim about consciousness or all AI.",
+    "topic": "no-world-representations",
+    "then": "The October2022 Othello work already reported internal board-state representations learned from sequences.",
+    "since": "Controlled state-representation interventions challenge an unrestricted denial of learned world structure. They do not demonstrate human experience or comprehensive world understanding.",
+    "counterargument": "Controlled state-representation interventions challenge an unrestricted denial of learned world structure. They do not demonstrate human experience or comprehensive world understanding.",
+    "strongest_defense": "A world model might mean a grounded human-like representation; Othello is a controlled toy environment, not proof of that.",
+    "evidence_ids": [
+      "root-othello"
+    ],
+    "evidence_urls": [],
+    "confidence": 0.9,
+    "eligibility_notes": "Primary source read on 2026-09-16; judge independently. Coauthorship is labeled where applicable.",
+    "claim_family": "no-world-representations",
+    "explorer": "root-external"
+  },
+  {
+    "id": "EXT-06",
+    "origin_claim_ids": [],
+    "speaker": "Emily M. Bender",
+    "date": "2023-08-03",
+    "episode": "Public writing / interview",
+    "source_url": "https://journal.getabstract.com/en/2023/08/03/if-it-sounds-like-sci-fi-it-probably-is/",
+    "transcript_file": null,
+    "lines": [],
+    "source_locator": "Answer about hallucination, paragraph3",
+    "quote_fragments": [
+      "by chance, not by design"
+    ],
+    "paraphrase": "When generated text is factually correct, it is by chance rather than by design.",
+    "context": "Discussing reliability and term hallucination; she concedes some errors can be reduced through training.",
+    "scope": "Use the explicitly bounded claim and defense; do not infer a claim about consciousness or all AI.",
+    "topic": "accuracy-merely-chance",
+    "then": "Factual probing, instruction tuning and RAG were already established.",
+    "since": "Systematic fact retrieval and reward-driven improvements show correctness can depend on design; probabilistic generation is not the same as accidental accuracy.",
+    "counterargument": "Systematic fact retrieval and reward-driven improvements show correctness can depend on design; probabilistic generation is not the same as accidental accuracy.",
+    "strongest_defense": "Next-token training does not explicitly guarantee truth; intended meaning may be absence of fact validation, rather than literal random success.",
+    "evidence_ids": [
+      "root-lama",
+      "root-rag",
+      "root-r1"
+    ],
+    "evidence_urls": [],
+    "confidence": 0.9,
+    "eligibility_notes": "Primary source read on 2026-09-16; judge independently. Coauthorship is labeled where applicable.",
+    "claim_family": "accuracy-merely-chance",
+    "explorer": "root-external"
+  },
+  {
+    "id": "EXT-07",
+    "origin_claim_ids": [],
+    "speaker": "Emily M. Bender",
+    "date": "2023-08-03",
+    "episode": "Public writing / interview",
+    "source_url": "https://journal.getabstract.com/en/2023/08/03/if-it-sounds-like-sci-fi-it-probably-is/",
+    "transcript_file": null,
+    "lines": [],
+    "source_locator": "Magic Eight Ball analogy",
+    "quote_fragments": [
+      "It’s all on our side."
+    ],
+    "paraphrase": "The sense in chatbot responses comes entirely from the user shaping and interpreting them.",
+    "context": "An analogy about perceived conversation, not an explicit denial of every useful output.",
+    "scope": "Use the explicitly bounded claim and defense; do not infer a claim about consciousness or all AI.",
+    "topic": "all-meaning-user-projection",
+    "then": "Controlled task tests already showed differences attributable to model training and prompting.",
+    "since": "Writing experiments and program-search results have outcomes beyond a reader imagining meaning, weakening an all-user account of functional performance.",
+    "counterargument": "Writing experiments and program-search results have outcomes beyond a reader imagining meaning, weakening an all-user account of functional performance.",
+    "strongest_defense": "Human interpretation and prompt selection matter, and no subjective understanding is established.",
+    "evidence_ids": [
+      "root-writing",
+      "root-funsearch"
+    ],
+    "evidence_urls": [],
+    "confidence": 0.9,
+    "eligibility_notes": "Primary source read on 2026-09-16; judge independently. Coauthorship is labeled where applicable.",
+    "claim_family": "all-meaning-user-projection",
+    "explorer": "root-external"
+  },
+  {
+    "id": "EXT-08",
+    "origin_claim_ids": [],
+    "speaker": "Emily M. Bender",
+    "date": "2023-08-03",
+    "episode": "Public writing / interview",
+    "source_url": "https://journal.getabstract.com/en/2023/08/03/if-it-sounds-like-sci-fi-it-probably-is/",
+    "transcript_file": null,
+    "lines": [],
+    "source_locator": "Answer about walled-garden summarization",
+    "quote_fragments": [
+      "my guess"
+    ],
+    "paraphrase": "A system correct95% of the time may be more dangerous than one correct50% of the time because people trust it.",
+    "context": "Explicitly a guess; she says she has not seen studies.",
+    "scope": "Use the explicitly bounded claim and defense; do not infer a claim about consciousness or all AI.",
+    "topic": "accuracy-trust-risk-hypothesis",
+    "then": "Stated as a hypothesis, with no study claimed.",
+    "since": "This is not decisively falsified by productivity gains. Its validity depends on stakes, calibration and user checking; retain as an exclusion stress test.",
+    "counterargument": "This is not decisively falsified by productivity gains. Its validity depends on stakes, calibration and user checking; retain as an exclusion stress test.",
+    "strongest_defense": "Automation bias can make higher apparent reliability risky; no universal monotonic safety rule follows from accuracy alone.",
+    "evidence_ids": [
+      "root-writing"
+    ],
+    "evidence_urls": [],
+    "confidence": 0.9,
+    "eligibility_notes": "Primary source read on 2026-09-16; judge independently. Coauthorship is labeled where applicable.",
+    "claim_family": "accuracy-trust-risk-hypothesis",
+    "explorer": "root-external"
+  },
+  {
+    "id": "EXT-09",
+    "origin_claim_ids": [],
+    "speaker": "Emily M. Bender (coauthored with Alexander Koller)",
+    "date": "2020-07-05",
+    "episode": "Public writing / interview",
+    "source_url": "https://aclanthology.org/2020.acl-main.463.pdf",
+    "transcript_file": null,
+    "lines": [],
+    "source_locator": "Page5185, introduction",
+    "quote_fragments": [
+      "cannot in principle lead to learning of meaning"
+    ],
+    "paraphrase": "Training only on linguistic form cannot learn meaning.",
+    "context": "The paper defines meaning as form related to communicative intent and expressly allows LMs to be components of a future NLU system.",
+    "scope": "Use the explicitly bounded claim and defense; do not infer a claim about consciousness or all AI.",
+    "topic": "form-meaning-definition",
+    "then": "Paper acknowledges strong NLP task progress.",
+    "since": "Task performance and learned representations challenge expansive popular readings, but do not settle the paper’s own definition of meaning. Do not score as a decisively disproved no-capability claim.",
+    "counterargument": "Task performance and learned representations challenge expansive popular readings, but do not settle the paper’s own definition of meaning. Do not score as a decisively disproved no-capability claim.",
+    "strongest_defense": "This is a definition-bound philosophical thesis, not a prediction that language models will be useless.",
+    "evidence_ids": [
+      "root-othello",
+      "root-lama"
+    ],
+    "evidence_urls": [],
+    "confidence": 0.9,
+    "eligibility_notes": "Primary source read on 2026-09-16; judge independently. Coauthorship is labeled where applicable.",
+    "claim_family": "form-meaning-definition",
+    "explorer": "root-external"
+  },
+  {
+    "id": "EXT-10",
+    "origin_claim_ids": [],
+    "speaker": "Emily M. Bender (coauthored with Alex Hanna)",
+    "date": "2025-06-03",
+    "episode": "Public writing / interview",
+    "source_url": "https://www.techpolicy.press/the-myth-of-agi/",
+    "transcript_file": null,
+    "lines": [],
+    "source_locator": "Opening paragraph",
+    "quote_fragments": [
+      "lacks a precise meaning"
+    ],
+    "paraphrase": "AGI lacks a precise commonly agreed meaning and does not identify a particular imminent technology.",
+    "context": "Article attacks claims about autonomous science, solving climate change and social-policy substitution.",
+    "scope": "Use the explicitly bounded claim and defense; do not infer a claim about consciousness or all AI.",
+    "topic": "agi-definition-ambiguity",
+    "then": "Definitions diverged, as the article illustrates.",
+    "since": "Bounded capability advances do not establish AGI or disprove this semantic criticism. This is a defensible stress test.",
+    "counterargument": "Bounded capability advances do not establish AGI or disprove this semantic criticism. This is a defensible stress test.",
+    "strongest_defense": "There is no universal operational definition or proof of imminent general human replacement.",
+    "evidence_ids": [
+      "root-funsearch",
+      "late-timehorizon"
+    ],
+    "evidence_urls": [],
+    "confidence": 0.9,
+    "eligibility_notes": "Primary source read on 2026-09-16; judge independently. Coauthorship is labeled where applicable.",
+    "claim_family": "agi-definition-ambiguity",
+    "explorer": "root-external"
+  },
+  {
+    "id": "EXT-11",
+    "origin_claim_ids": [],
+    "speaker": "Emily M. Bender",
+    "date": "2026-06-30",
+    "episode": "Public writing / interview",
+    "source_url": "https://spectrum.ieee.org/stochastic-parrot?share_id=9666407",
+    "transcript_file": null,
+    "lines": [],
+    "source_locator": "Answer beginning The message",
+    "quote_fragments": [
+      "it’s because we are making sense of it"
+    ],
+    "paraphrase": "When model text makes sense, the explanatory emphasis is on the reader making sense of it.",
+    "context": "Interview reiterates stochastic-parrot scope and explicitly distinguishes AlphaFold, translation and language-model generation.",
+    "scope": "Use the explicitly bounded claim and defense; do not infer a claim about consciousness or all AI.",
+    "topic": "all-meaning-user-projection",
+    "then": "Many task evaluations already existed.",
+    "since": "Program evaluation and independently rated outcomes show model-side contributions; the statement alone does not deny those. Needs qualification and may be excluded.",
+    "counterargument": "Program evaluation and independently rated outcomes show model-side contributions; the statement alone does not deny those. Needs qualification and may be excluded.",
+    "strongest_defense": "This can be a true observation about interpretation, not an exclusive causal account of capability.",
+    "evidence_ids": [
+      "root-funsearch",
+      "root-writing"
+    ],
+    "evidence_urls": [],
+    "confidence": 0.9,
+    "eligibility_notes": "Primary source read on 2026-09-16; judge independently. Coauthorship is labeled where applicable.",
+    "claim_family": "all-meaning-user-projection",
+    "explorer": "root-external"
+  },
+  {
+    "id": "EXT-12",
+    "origin_claim_ids": [],
+    "speaker": "Emily M. Bender",
+    "date": "2026-06-30",
+    "episode": "Public writing / interview",
+    "source_url": "https://spectrum.ieee.org/stochastic-parrot?share_id=9666407",
+    "transcript_file": null,
+    "lines": [],
+    "source_locator": "Answer on computational linguistics",
+    "quote_fragments": [
+      "valuable and interesting"
+    ],
+    "paraphrase": "Language technology has value independently of an artificial-intelligence project.",
+    "context": "Explicitly lists automatic transcription, translation and spell check.",
+    "scope": "Use the explicitly bounded claim and defense; do not infer a claim about consciousness or all AI.",
+    "topic": "language-technology-concession",
+    "then": "These applications were already longstanding.",
+    "since": "Retain as a supported control; not an error candidate for the top50.",
+    "counterargument": "Retain as a supported control; not an error candidate for the top50.",
+    "strongest_defense": "An affirmative concession contradicts portraying her as denying the usefulness of every technology called AI.",
+    "evidence_ids": [],
+    "evidence_urls": [],
+    "confidence": 0.9,
+    "eligibility_notes": "Primary source read on 2026-09-16; judge independently. Coauthorship is labeled where applicable.",
+    "claim_family": "language-technology-concession",
+    "explorer": "root-external"
+  }
+]

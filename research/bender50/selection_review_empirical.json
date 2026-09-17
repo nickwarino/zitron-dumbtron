@@ -1,0 +1,293 @@
+{
+  "reviewer": "empirical",
+  "scope": "First25 selected entries plus IDs appearing only in first25 raw consensus rows; source QA only, no score changes.",
+  "reviews": [
+    {
+      "id": "15020029-C058",
+      "selected_rank": 1,
+      "raw_consensus_rank": 1,
+      "status": "passed",
+      "note": "The universal wording is her own and the mechanism-based context supports a utility reading; retain the defense that garbage can mean unreliable provenance rather than every statement false.",
+      "recommendation": "root-writing is the cleanest direct counterexample; identify FunSearch and Co-Scientist as compound systems."
+    },
+    {
+      "id": "19667703-C058",
+      "selected_rank": 2,
+      "raw_consensus_rank": 2,
+      "status": "passed",
+      "note": "Direct no-value inference from team reorganization; scientific use contradicts it without deciding staffing continuity or complete protein-folding solution.",
+      "recommendation": "Keep explicit non-LLM label and January2025 date for root-proteins."
+    },
+    {
+      "id": "13237698-C022",
+      "selected_rank": 3,
+      "raw_consensus_rank": 6,
+      "status": "qualified",
+      "note": "The stored strongest_defense is actually the rebuttal. Replace it with: A bare model lacks automatic external fact checking and reliable provenance; encoded recall is not a trustworthy database.",
+      "recommendation": "Keep information-content argument distinct from the selected chance-only repetition; do not imply Othello proves every real-world model."
+    },
+    {
+      "id": "17927752-C035",
+      "selected_rank": 4,
+      "raw_consensus_rank": 8,
+      "status": "passed",
+      "note": "Original paragraph expressly treats sensible answers as chance exceptions. Distinguish probabilistic sampling from unstructured luck, preserving that individual accuracy is not guaranteed.",
+      "recommendation": "Overlap with13237698-C022 is acceptable only if this entry focuses on systematic reliability rather than repeating information denial."
+    },
+    {
+      "id": "15180482-C025",
+      "selected_rank": 5,
+      "raw_consensus_rank": 9,
+      "status": "passed",
+      "note": "Direct architectural contradiction verified in Meta's original CICERO description: board state, planning and controlled dialogue are explicitly combined.",
+      "recommendation": "Planning terminology does not establish felt intention or truthful behavior; the system can still contradict commitments."
+    },
+    {
+      "id": "13867500-C045",
+      "selected_rank": 6,
+      "raw_consensus_rank": 10,
+      "status": "qualified",
+      "note": "Attribution is clear, but the explanation invokes code and mathematical checks while the attached evidence is writing and support studies.",
+      "recommendation": "Replace that sentence with controlled differences in work outcomes, or attach explicit primary code/math evidence. Preserve that the original opposing claim was itself extravagantly broad."
+    },
+    {
+      "id": "13066789-C028",
+      "selected_rank": 7,
+      "raw_consensus_rank": 11,
+      "status": "passed",
+      "note": "Own categorical statement follows dismissal of a controlled reasoning paper; the draft correctly conditions the error on functional inference.",
+      "recommendation": "Separate contemporaneous content-effects evidence from later R1, and retain prompt fragility and consciousness limits."
+    },
+    {
+      "id": "13237698-C016",
+      "selected_rank": 8,
+      "raw_consensus_rank": 12,
+      "status": "passed",
+      "note": "Own explicit impossibility statement; statistical factuality improvement addresses the design-target reading.",
+      "recommendation": "Retain accuracy-versus-guarantee distinction and make clear retrieval adds a component rather than showing a bare model is infallible."
+    },
+    {
+      "id": "15180482-C042",
+      "selected_rank": 9,
+      "raw_consensus_rank": 14,
+      "status": "passed",
+      "note": "The period-ended denial of varied design purposes is explicit, and instruction posttraining is directly relevant by the remark date.",
+      "recommendation": "Use2022InstructGPT as contemporaneous evidence; R1 is a later extension, not evidence she knew inMay2024."
+    },
+    {
+      "id": "16095327-C011",
+      "selected_rank": 10,
+      "raw_consensus_rank": 15,
+      "status": "qualified",
+      "note": "Own wording denies learning while reading an RL announcement, but it is adjacent to a philosophical rejection of thinking.",
+      "recommendation": "Keep the technical definition of learning explicit; R1 demonstrates a separate later model rather than independently auditing o1's proprietary recipe."
+    },
+    {
+      "id": "16894001-C085",
+      "selected_rank": 11,
+      "raw_consensus_rank": 17,
+      "status": "passed",
+      "note": "RAG is explicit in the target workshop and she rejects even promise, so retrieval evidence matches the system-level scope.",
+      "recommendation": "Do not portray promise as established safe deployment or an authoritative oracle."
+    },
+    {
+      "id": "18429157-C051",
+      "selected_rank": 12,
+      "raw_consensus_rank": 18,
+      "status": "qualified",
+      "note": "The statement is clear, but do not silently turn next-word distributions into a claim of a literal bigram lookup table. The stronger criticism is denying recoverable facts and richer latent structure.",
+      "recommendation": "Preserve the defense that a full conditional token distribution is the objective and can contain structure; distinguish objective from learned representation."
+    },
+    {
+      "id": "19387382-C004",
+      "selected_rank": 13,
+      "raw_consensus_rank": 19,
+      "status": "qualified",
+      "note": "She actually says models are not capable while responding to increasingly capable. The current explanation adds verified reasoning, absent from the listed software/GUI evidence.",
+      "recommendation": "Anchor to human-timed software-task trends; distinguish model from scaffolded agent, and mark OSWorld2 as later evidence."
+    },
+    {
+      "id": "19444934-C008",
+      "selected_rank": 14,
+      "raw_consensus_rank": 21,
+      "status": "passed",
+      "note": "Lines19-20 identify all three rejected benefit channels, and the surrounding valuation discussion does not erase that rejection.",
+      "recommendation": "Keep seems hedge, compound-system dependence, and separation of useful tasks from broad welfare or investment value."
+    },
+    {
+      "id": "14282708-C015",
+      "selected_rank": 15,
+      "raw_consensus_rank": 24,
+      "status": "qualified",
+      "note": "The statement is hers and dismisses empirical testing, but it immediately follows financial-QA inadequacy and leads into science.",
+      "recommendation": "Retain meaningful investigative-task scope; do not refute using merely trivial autocomplete. The79percent financial result itself establishes neither adequate deployment nor incapability."
+    },
+    {
+      "id": "EXT-01",
+      "selected_rank": 16,
+      "raw_consensus_rank": null,
+      "status": "qualified",
+      "note": "Primary article checked: Hanna and Bender coauthored this passage, which explicitly follows its task-completion denial with human-verification requirements.",
+      "recommendation": "Human-assisted writing/support studies challenge zero useful contribution, but do not alone refute the strongest end-to-end autonomous-completion reading. Do not describe this as her sole-authored claim."
+    },
+    {
+      "id": "15660976-C019",
+      "selected_rank": 17,
+      "raw_consensus_rank": null,
+      "status": "qualified",
+      "note": "Bender endorses Hanna's only-looks-like-summarizing statement; her follow-up stresses lost journalistic side points. Preserve endorsement attribution and this defense.",
+      "recommendation": "Strong semantic overlap with selected15660976-C023. Prefer consolidating, or sharply distinguish general summarization from the later claim that current-news outputs cannot contain accurate information."
+    },
+    {
+      "id": "15660976-C023",
+      "selected_rank": 18,
+      "raw_consensus_rank": null,
+      "status": "qualified",
+      "note": "Her own explicit denial reaches news summary and any accuracy, but the exact NewsCorp/OpenAI pipeline is not evaluated by generic RAG studies.",
+      "recommendation": "If retained alongside C019, focus this entry on the categorical accuracy denial under fresher licensed sources; do not present Climate Answers as a controlled audit of the NewsCorp deal."
+    },
+    {
+      "id": "13675879-C053",
+      "selected_rank": 19,
+      "raw_consensus_rank": null,
+      "status": "passed",
+      "note": "Line170 plainly broadens policy-brief doubt to meaningful work. Controlled writing assistance is a fitting counterexample to that broad rule.",
+      "recommendation": "Do not imply the later recovered Bank of Italy paper version was available at the August episode or validates all complex policy work."
+    },
+    {
+      "id": "14282708-C033",
+      "selected_rank": 20,
+      "raw_consensus_rank": null,
+      "status": "qualified",
+      "note": "Preserve probably and the preceding contamination discussion; training familiarity is not identical to exact-answer memorization.",
+      "recommendation": "Prefer controlled Othello generalization and verifiable novel results; opaque GPT3 pretraining alone cannot rule out all contamination. Identify search/verifier scaffolding."
+    },
+    {
+      "id": "15438320-C023",
+      "selected_rank": 21,
+      "raw_consensus_rank": null,
+      "status": "passed",
+      "note": "The original explicitly denies instructing or programming, so operational prompt control is relevant.",
+      "recommendation": "Its immediate example is be honest; measurable prompt effects are not enforcement or faithful compliance. Current explanation correctly preserves this."
+    },
+    {
+      "id": "17654723-C066",
+      "selected_rank": 22,
+      "raw_consensus_rank": null,
+      "status": "qualified",
+      "note": "The line is a sarcastic response to a vague fingers-and-thumb metaphor, not a formal impossibility theorem; the surrounding artifact does explicitly pair code with text processing.",
+      "recommendation": "Retain the metaphor-specific defense; counterexamples establish that some compositions work, not that this particular product design or delegation is safe."
+    },
+    {
+      "id": "18496243-C027",
+      "selected_rank": 23,
+      "raw_consensus_rank": null,
+      "status": "passed",
+      "note": "The only-idea claim is explicit and conflicts with already documented RL and inference/search methods, including material she just read.",
+      "recommendation": "Keep pretrained human knowledge and engineering acknowledged; do not imply data-free learning or credit2026follow-up as contemporaneous2025evidence."
+    },
+    {
+      "id": "19087169-C042",
+      "selected_rank": 24,
+      "raw_consensus_rank": null,
+      "status": "qualified",
+      "note": "The preceding question asks whether chess is the same kind of AI. The correct closed-game/open-language distinction is central and should not be omitted.",
+      "recommendation": "The narrower correction is that linguistic-model posttraining can also use outcome rewards; that does not erase the absence of a universal truth oracle for open-ended prose."
+    },
+    {
+      "id": "19314168-C016",
+      "selected_rank": 25,
+      "raw_consensus_rank": null,
+      "status": "passed",
+      "note": "The line explicitly concerns generators connected to software; measured conditional task completion rebuts literal random-action framing.",
+      "recommendation": "Use contemporaneous time-horizon/OSWorld evidence first. The later cyber incident shows structured actions, not broad reliability, and is a different event from blackmail simulations."
+    },
+    {
+      "id": "12954384-C038",
+      "selected_rank": null,
+      "raw_consensus_rank": 3,
+      "status": "qualified",
+      "note": "Correct broad truth-sensitive-utility target, but selected broader utility entries cover much of the same proposition.",
+      "recommendation": "Retain as duplicate evidence or repetition rather than a separate slot unless the consequential-reliance distinction is central."
+    },
+    {
+      "id": "16481095-C067",
+      "selected_rank": null,
+      "raw_consensus_rank": 4,
+      "status": "qualified",
+      "note": "Rhetorical challenge about worthwhile applications is attributable, but worth may mean net social value rather than task utility.",
+      "recommendation": "Already overlaps the selected broad utility claims; productivity trials do not settle aggregate welfare."
+    },
+    {
+      "id": "18101370-C049",
+      "selected_rank": null,
+      "raw_consensus_rank": 5,
+      "status": "qualified",
+      "note": "The final no-solution clause is broad, while the surrounding example concerns reporting standards.",
+      "recommendation": "Avoid a separate slot duplicating universal nonutility; do not claim useful drafting supplies independently reported facts."
+    },
+    {
+      "id": "15554524-C067",
+      "selected_rank": null,
+      "raw_consensus_rank": 7,
+      "status": "qualified",
+      "note": "Direct no-information repetition with a defensible provenance concern; already represented by13237698-C022.",
+      "recommendation": "Best used as chronological repetition rather than an additional rank."
+    },
+    {
+      "id": "EXT-06",
+      "selected_rank": null,
+      "raw_consensus_rank": 13,
+      "status": "qualified",
+      "note": "Chance-not-design claim overlaps selected17927752-C035 almost exactly.",
+      "recommendation": "Concession that training reduces errors belongs in its defense if shown as supporting chronology."
+    },
+    {
+      "id": "16174384-C063",
+      "selected_rank": null,
+      "raw_consensus_rank": 16,
+      "status": "qualified",
+      "note": "A distinctive invalid generalization from internal-probability reporting, but its conclusion duplicates the selected no-information family.",
+      "recommendation": "If retained outside top25, foreground source misinterpretation rather than repeat generic factual-recall evidence."
+    },
+    {
+      "id": "14282708-C014",
+      "selected_rank": null,
+      "raw_consensus_rank": 20,
+      "status": "qualified",
+      "note": "Truth-sensitive-use warning occurs in the same line as selectedC015 and overlaps broad nonutility.",
+      "recommendation": "Avoid extracting two ranks from one closely connected conclusion; financial deployment adequacy remains a valid defense."
+    },
+    {
+      "id": "13237698-C058",
+      "selected_rank": null,
+      "raw_consensus_rank": 22,
+      "status": "qualified",
+      "note": "Architecture-based reasoning denial is clear, but semantically duplicates selected13066789-C028.",
+      "recommendation": "Use as repetition showing the transformer premise; later R1 does not validate Galactica's actual performance."
+    },
+    {
+      "id": "14235115-C029",
+      "selected_rank": null,
+      "raw_consensus_rank": 23,
+      "status": "qualified",
+      "note": "Restricted chatbot utility is attributable, but nearby translation/summarization concessions must travel with it.",
+      "recommendation": "Substantial overlap with universal utility entries; distinguish open unsupervised chat from engineered assistance."
+    },
+    {
+      "id": "19227311-C041",
+      "selected_rank": null,
+      "raw_consensus_rank": 25,
+      "status": "qualified",
+      "note": "Adjacency-only explanation with a no-humanity-context clause overlaps selected18429157-C051.",
+      "recommendation": "No first-person experience is not no measurable human-related information; retain as repetition rather than another slot."
+    }
+  ],
+  "priority_fixes": [
+    "Correct strongest_defense for13237698-C022.",
+    "Align13867500-C045 and19387382-C004 explanatory examples with attached evidence.",
+    "Consolidate or explicitly distinguish the two selected summarization denials15660976-C019/C023.",
+    "Preserve coauthorship and autonomous-completion limitation forEXT-01.",
+    "Preserve chess/open-language context for19087169-C042."
+  ]
+}
