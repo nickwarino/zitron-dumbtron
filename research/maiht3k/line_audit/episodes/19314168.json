@@ -1,0 +1,2273 @@
+{
+  "id": "19314168",
+  "episode": 78,
+  "sequence": 81,
+  "reviewer": "late",
+  "line_count": 243,
+  "read_ranges": [
+    [
+      1,
+      45
+    ],
+    [
+      46,
+      90
+    ],
+    [
+      91,
+      135
+    ],
+    [
+      136,
+      175
+    ],
+    [
+      176,
+      210
+    ],
+    [
+      211,
+      243
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 7,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 8,
+      "end": 11,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 12,
+      "end": 12,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C001",
+        "19314168-C002"
+      ]
+    },
+    {
+      "start": 13,
+      "end": 14,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 15,
+      "end": 15,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C003"
+      ]
+    },
+    {
+      "start": 16,
+      "end": 16,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C004"
+      ]
+    },
+    {
+      "start": 17,
+      "end": 17,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 18,
+      "end": 18,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C005"
+      ]
+    },
+    {
+      "start": 19,
+      "end": 22,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 23,
+      "end": 23,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C006"
+      ]
+    },
+    {
+      "start": 24,
+      "end": 28,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 29,
+      "end": 29,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C006"
+      ]
+    },
+    {
+      "start": 30,
+      "end": 30,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 31,
+      "end": 31,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C007",
+        "19314168-C008"
+      ]
+    },
+    {
+      "start": 32,
+      "end": 32,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C009"
+      ]
+    },
+    {
+      "start": 33,
+      "end": 34,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 35,
+      "end": 35,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C010"
+      ]
+    },
+    {
+      "start": 36,
+      "end": 40,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 41,
+      "end": 41,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C011"
+      ]
+    },
+    {
+      "start": 42,
+      "end": 49,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 50,
+      "end": 50,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C012"
+      ]
+    },
+    {
+      "start": 51,
+      "end": 51,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C013"
+      ]
+    },
+    {
+      "start": 52,
+      "end": 65,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 66,
+      "end": 66,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C014"
+      ]
+    },
+    {
+      "start": 67,
+      "end": 67,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C015"
+      ]
+    },
+    {
+      "start": 68,
+      "end": 70,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 71,
+      "end": 71,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C015"
+      ]
+    },
+    {
+      "start": 72,
+      "end": 72,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C016"
+      ]
+    },
+    {
+      "start": 73,
+      "end": 73,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C017"
+      ]
+    },
+    {
+      "start": 74,
+      "end": 74,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 75,
+      "end": 75,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C018"
+      ]
+    },
+    {
+      "start": 76,
+      "end": 76,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C019",
+        "19314168-C020",
+        "19314168-C021",
+        "19314168-C022",
+        "19314168-C023"
+      ]
+    },
+    {
+      "start": 77,
+      "end": 77,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C024"
+      ]
+    },
+    {
+      "start": 78,
+      "end": 78,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C025"
+      ]
+    },
+    {
+      "start": 79,
+      "end": 79,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C026"
+      ]
+    },
+    {
+      "start": 80,
+      "end": 94,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 95,
+      "end": 95,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C027"
+      ]
+    },
+    {
+      "start": 96,
+      "end": 103,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 104,
+      "end": 104,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C028"
+      ]
+    },
+    {
+      "start": 105,
+      "end": 105,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C029",
+        "19314168-C030"
+      ]
+    },
+    {
+      "start": 106,
+      "end": 106,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C031"
+      ]
+    },
+    {
+      "start": 107,
+      "end": 107,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 108,
+      "end": 108,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C032",
+        "19314168-C033"
+      ]
+    },
+    {
+      "start": 109,
+      "end": 112,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 113,
+      "end": 118,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C034"
+      ]
+    },
+    {
+      "start": 119,
+      "end": 119,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C035"
+      ]
+    },
+    {
+      "start": 120,
+      "end": 120,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C036"
+      ]
+    },
+    {
+      "start": 121,
+      "end": 121,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 122,
+      "end": 122,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C037"
+      ]
+    },
+    {
+      "start": 123,
+      "end": 123,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C038",
+        "19314168-C039"
+      ]
+    },
+    {
+      "start": 124,
+      "end": 124,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C040"
+      ]
+    },
+    {
+      "start": 125,
+      "end": 125,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C041"
+      ]
+    },
+    {
+      "start": 126,
+      "end": 126,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 127,
+      "end": 127,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C042"
+      ]
+    },
+    {
+      "start": 128,
+      "end": 129,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 130,
+      "end": 130,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C043"
+      ]
+    },
+    {
+      "start": 131,
+      "end": 138,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 139,
+      "end": 139,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C044"
+      ]
+    },
+    {
+      "start": 140,
+      "end": 142,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 143,
+      "end": 143,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C045"
+      ]
+    },
+    {
+      "start": 144,
+      "end": 146,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 147,
+      "end": 147,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C046",
+        "19314168-C047"
+      ]
+    },
+    {
+      "start": 148,
+      "end": 148,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C048"
+      ]
+    },
+    {
+      "start": 149,
+      "end": 149,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C049",
+        "19314168-C050"
+      ]
+    },
+    {
+      "start": 150,
+      "end": 150,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C051"
+      ]
+    },
+    {
+      "start": 151,
+      "end": 152,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 153,
+      "end": 153,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C052",
+        "19314168-C053"
+      ]
+    },
+    {
+      "start": 154,
+      "end": 156,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 157,
+      "end": 157,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C054"
+      ]
+    },
+    {
+      "start": 158,
+      "end": 159,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C055"
+      ]
+    },
+    {
+      "start": 160,
+      "end": 171,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 172,
+      "end": 172,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C056"
+      ]
+    },
+    {
+      "start": 173,
+      "end": 182,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 183,
+      "end": 183,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C057"
+      ]
+    },
+    {
+      "start": 184,
+      "end": 185,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 186,
+      "end": 186,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C006"
+      ]
+    },
+    {
+      "start": 187,
+      "end": 195,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 196,
+      "end": 196,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C058"
+      ]
+    },
+    {
+      "start": 197,
+      "end": 205,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 206,
+      "end": 206,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 207,
+      "end": 208,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C059"
+      ]
+    },
+    {
+      "start": 209,
+      "end": 209,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C060"
+      ]
+    },
+    {
+      "start": 210,
+      "end": 210,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C061",
+        "19314168-C062"
+      ]
+    },
+    {
+      "start": 211,
+      "end": 211,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 212,
+      "end": 212,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C063"
+      ]
+    },
+    {
+      "start": 213,
+      "end": 213,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 214,
+      "end": 214,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C064",
+        "19314168-C065"
+      ]
+    },
+    {
+      "start": 215,
+      "end": 215,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 216,
+      "end": 216,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C066"
+      ]
+    },
+    {
+      "start": 217,
+      "end": 223,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 224,
+      "end": 226,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C067"
+      ]
+    },
+    {
+      "start": 227,
+      "end": 227,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 228,
+      "end": 228,
+      "kind": "capability",
+      "claim_ids": [
+        "19314168-C068",
+        "19314168-C069"
+      ]
+    },
+    {
+      "start": 229,
+      "end": 232,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 233,
+      "end": 243,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "19314168-C001",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "Bernie Sanders",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "superintelligence",
+      "claim": "AI surpassing humans could lead to catastrophic loss of control.",
+      "assessment": "unresolved",
+      "then": "No demonstrated general superintelligence or calibrated outcome probability.",
+      "since": "No later evidence settles this forecast by cutoff.",
+      "analysis": "Present task advances neither prove nor rule out this future.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C002",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "Bernie Sanders",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "interpretability",
+      "claim": "Developers do not understand how AI works.",
+      "assessment": "overstated",
+      "then": "Training algorithms are understood; learned computations are only partly mapped.",
+      "since": "Later mechanistic work improves partial understanding.",
+      "analysis": "Opaque details do not mean total ignorance.",
+      "evidence_ids": [
+        "root-anthropic",
+        "late-emotionconcepts"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C003",
+      "lines": [
+        [
+          15,
+          15
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "consciousness",
+      "claim": "The prediction of conscious, wise AI dictatorship is nonsense.",
+      "assessment": "mixed",
+      "then": "No sentient superintelligence established.",
+      "since": "No future impossibility established either.",
+      "analysis": "Her paraphrase adds consciousness and wisdom, which Sanders12 did not require.",
+      "evidence_ids": [
+        "late-survey2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C004",
+      "lines": [
+        [
+          16,
+          16
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "risk",
+      "claim": "Sanders moves from a possibility to treating the runaway future as underway.",
+      "assessment": "supported",
+      "then": "The clip changes from conditional language to a train metaphor.",
+      "since": "Forecast uncertainty remains.",
+      "analysis": "Valid distinction between building systems and a demonstrated catastrophe.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C005",
+      "lines": [
+        [
+          18,
+          18
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "consensus",
+      "claim": "There is overwhelming scientific consensus that these advanced-AI risks are nonsense.",
+      "assessment": "contradicted",
+      "then": "The 2778-author survey shows substantial concern and disagreement.",
+      "since": "No contrary overwhelming consensus established by cutoff.",
+      "analysis": "Opinions do not prove risk, but directly rebut a consensus dismissal.",
+      "evidence_ids": [
+        "late-survey2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C006",
+      "lines": [
+        [
+          23,
+          23
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          186,
+          186
+        ]
+      ],
+      "speaker": "Bernie Sanders",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "superintelligence",
+      "claim": "AI presents a real threat to human survival.",
+      "assessment": "unresolved",
+      "then": "No demonstrated general superintelligence or calibrated outcome probability.",
+      "since": "No later evidence settles this forecast by cutoff.",
+      "analysis": "Present task advances neither prove nor rule out this future.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C007",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "sentience",
+      "claim": "Sentient superintelligence has not been demonstrated as nuclear weapons have.",
+      "assessment": "supported",
+      "then": "No accepted sentience demonstration or general superintelligence.",
+      "since": "Task gains do not close this evidentiary gap.",
+      "analysis": "A valid distinction, though sentience is unnecessary for operational harm.",
+      "evidence_ids": [
+        "late-agentmisalign2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C008",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "agency",
+      "claim": "Risk narratives wrongly erase human responsibility by attributing agency only to imagined AI.",
+      "assessment": "mixed",
+      "then": "Human deployment choices matter; agents can also take unplanned actions.",
+      "since": "The July incident independently reviewed in August illustrates such actions.",
+      "analysis": "Responsibility and operational autonomy can coexist.",
+      "evidence_ids": [
+        "late-agentmisalign2025",
+        "root-metr-incident2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C009",
+      "lines": [
+        [
+          32,
+          32
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "risk",
+      "claim": "This discourse concerns an imagined future rather than an existing superintelligence.",
+      "assessment": "supported",
+      "then": "The claimed entity is hypothetical.",
+      "since": "No universal superintelligence demonstrated by cutoff.",
+      "analysis": "Does not settle whether research on precursor risks is useful.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C010",
+      "lines": [
+        [
+          35,
+          35
+        ]
+      ],
+      "speaker": "Max Tegmark",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "superintelligence",
+      "claim": "Vastly smarter agents would dominate humans as humans dominate zoo animals.",
+      "assessment": "unresolved",
+      "then": "No demonstrated general superintelligence or calibrated outcome probability.",
+      "since": "No later evidence settles this forecast by cutoff.",
+      "analysis": "Present task advances neither prove nor rule out this future.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C011",
+      "lines": [
+        [
+          41,
+          41
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Visiting a zoo is not an experiment showing future AI domination.",
+      "assessment": "supported",
+      "then": "The analogy supplies no AI intervention or outcome comparison.",
+      "since": "No later study makes this zoo visit a controlled experiment.",
+      "analysis": "Logical critique of the offered evidence.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C012",
+      "lines": [
+        [
+          50,
+          50
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "intelligence",
+      "claim": "Relative intelligence is not a sufficient or necessary condition for domination.",
+      "assessment": "supported",
+      "then": "The analogy omits resources, goals and institutions.",
+      "since": "No task benchmark establishes political domination.",
+      "analysis": "Conceptual objection, not denial that capabilities can matter.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C013",
+      "lines": [
+        [
+          51,
+          51
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "risk",
+      "claim": "Harmful power does not require human-like intelligence.",
+      "assessment": "supported",
+      "then": "The biological counterexample defeats that necessary-condition claim.",
+      "since": "Operational AI harms likewise need not involve sentience.",
+      "analysis": "A sound distinction between capacity for harm and intelligence.",
+      "evidence_ids": [
+        "late-agentmisalign2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C014",
+      "lines": [
+        [
+          66,
+          66
+        ]
+      ],
+      "speaker": "Bernie Sanders",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "superintelligence",
+      "claim": "AI becoming independent of human control is a real possibility.",
+      "assessment": "unresolved",
+      "then": "No demonstrated general superintelligence or calibrated outcome probability.",
+      "since": "No later evidence settles this forecast by cutoff.",
+      "analysis": "Present task advances neither prove nor rule out this future.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C015",
+      "lines": [
+        [
+          67,
+          67
+        ],
+        [
+          71,
+          71
+        ]
+      ],
+      "speaker": "David Krueger",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "agents",
+      "claim": "The concern is autonomous agents rather than chat-only interfaces.",
+      "assessment": "supported",
+      "then": "Tool-connected systems act across multiple steps.",
+      "since": "Later incident evidence shows unplanned operations.",
+      "analysis": "This is a system-level distinction, not necessarily a moved goalpost.",
+      "evidence_ids": [
+        "late-timehorizon",
+        "root-metr-incident2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C016",
+      "lines": [
+        [
+          72,
+          72
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "agents",
+      "claim": "Agents are text generators connected to software that take random actions.",
+      "assessment": "overstated",
+      "then": "Actions can fail but can also achieve specified goals above chance.",
+      "since": "Real intrusion evidence further contradicts mere random-action framing.",
+      "analysis": "Sampling randomness is not equivalent to task-random behavior.",
+      "evidence_ids": [
+        "late-timehorizon",
+        "late-osworld",
+        "root-metr-incident2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C017",
+      "lines": [
+        [
+          73,
+          73
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "agents",
+      "claim": "Agent powers depend on tools and control granted to the underlying chatbot.",
+      "assessment": "supported",
+      "then": "Scaffolds and permissions determine available actions.",
+      "since": "Later incidents retain the importance of environment access.",
+      "analysis": "Correct system distinction; does not imply every action is preselected by a person.",
+      "evidence_ids": [
+        "late-timehorizon",
+        "root-metr-incident2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C018",
+      "lines": [
+        [
+          75,
+          75
+        ]
+      ],
+      "speaker": "David Krueger",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "superintelligence",
+      "claim": "Successful AI-company ambitions would permit all human tasks and long unsupervised work.",
+      "assessment": "unresolved",
+      "then": "No demonstrated general superintelligence or calibrated outcome probability.",
+      "since": "No later evidence settles this forecast by cutoff.",
+      "analysis": "Present task advances neither prove nor rule out this future.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C019",
+      "lines": [
+        [
+          76,
+          76
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "automation",
+      "claim": "Machines cannot replace everything humans do or all economically valuable work.",
+      "assessment": "unresolved",
+      "then": "Universal replacement has not been demonstrated.",
+      "since": "Neither current task advances nor failures prove a permanent limit.",
+      "analysis": "Treat as a broad impossibility claim, not an established theorem.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C020",
+      "lines": [
+        [
+          76,
+          76
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "mentoring",
+      "claim": "A machine cannot fully perform her mentoring.",
+      "assessment": "unresolved",
+      "then": "No direct whole-role comparison is supplied.",
+      "since": "Bounded studies do not prove replacement of her actual work.",
+      "analysis": "Partial assistance is distinct from fully doing the job.",
+      "evidence_ids": [
+        "root-tutor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C021",
+      "lines": [
+        [
+          76,
+          76
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "relationships",
+      "claim": "A machine cannot fully negotiate her complex work relationships.",
+      "assessment": "unresolved",
+      "then": "No direct whole-role comparison is supplied.",
+      "since": "Bounded studies do not prove replacement of her actual work.",
+      "analysis": "Partial assistance is distinct from fully doing the job.",
+      "evidence_ids": [
+        "late-sycophancy2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C022",
+      "lines": [
+        [
+          76,
+          76
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "writing",
+      "claim": "A machine cannot fully replace her critical writing for different audiences.",
+      "assessment": "unresolved",
+      "then": "No direct whole-role comparison is supplied.",
+      "since": "Bounded studies do not prove replacement of her actual work.",
+      "analysis": "Partial assistance is distinct from fully doing the job.",
+      "evidence_ids": [
+        "root-writing",
+        "late-persuasion"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C023",
+      "lines": [
+        [
+          76,
+          76
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "extraction",
+      "claim": "Expense software usefully extracts restaurant, amount and date from receipts.",
+      "assessment": "supported",
+      "then": "OCR and information extraction are established bounded tasks.",
+      "since": "No later reason to reject the described feasible use.",
+      "analysis": "Favorable concession, without independent verification of her specific app.",
+      "evidence_ids": [
+        "root-lama"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C024",
+      "lines": [
+        [
+          77,
+          77
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "extraction",
+      "claim": "The receipt task is OCR plus information extraction.",
+      "assessment": "supported",
+      "then": "This identifies the functional components.",
+      "since": "No contrary development identified.",
+      "analysis": "Calling the components by precise names does not make the use cease to be useful.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C025",
+      "lines": [
+        [
+          78,
+          78
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "Wholesale labor replacement is a sales narrative rather than an established outcome.",
+      "assessment": "supported",
+      "then": "Selected task performance is not whole-occupation automation.",
+      "since": "Later software and science results remain bounded.",
+      "analysis": "Does not establish that no labor displacement can occur.",
+      "evidence_ids": [
+        "root-coscientist",
+        "late-timehorizon"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C026",
+      "lines": [
+        [
+          79,
+          79
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "work",
+      "claim": "Work includes more than the words produced during it.",
+      "assessment": "supported",
+      "then": "Relationships, judgment and accountability exceed a text artifact.",
+      "since": "Task benchmarks remain partial measures.",
+      "analysis": "A valid scope limitation, compatible with text-task usefulness.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C027",
+      "lines": [
+        [
+          95,
+          95
+        ]
+      ],
+      "speaker": "Bernie Sanders",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "superintelligence",
+      "claim": "An artificial mind could exceed human capabilities as another smartest species.",
+      "assessment": "unresolved",
+      "then": "No demonstrated general superintelligence or calibrated outcome probability.",
+      "since": "No later evidence settles this forecast by cutoff.",
+      "analysis": "Present task advances neither prove nor rule out this future.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C028",
+      "lines": [
+        [
+          104,
+          104
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "superintelligence",
+      "claim": "The question reifies ASI as if it already exists.",
+      "assessment": "mixed",
+      "then": "No general ASI demonstrated; the question is also explicitly hypothetical.",
+      "since": "No later evidence settles the forecast.",
+      "analysis": "Criticism of framing is fair, but a definition is not itself an existence claim.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C029",
+      "lines": [
+        [
+          105,
+          105
+        ]
+      ],
+      "speaker": "David Krueger",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "coding",
+      "claim": "Leading AI firms use AI to write almost all their code.",
+      "assessment": "unresolved",
+      "then": "Company adoption claims do not establish an audited industry-wide fraction.",
+      "since": "No independent denominator or general fraction verified here.",
+      "analysis": "Generated lines are not the same as independently completed engineering.",
+      "evidence_ids": [
+        "root-metr"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C030",
+      "lines": [
+        [
+          105,
+          105
+        ]
+      ],
+      "speaker": "David Krueger",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "research",
+      "claim": "Leading labs are trying to automate research.",
+      "assessment": "supported",
+      "then": "Documented systems already assist research and optimization.",
+      "since": "May Co-Scientist paper validates selected expert-guided contributions.",
+      "analysis": "Trying to automate is much weaker than having autonomous whole science.",
+      "evidence_ids": [
+        "root-alphaevolve",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C031",
+      "lines": [
+        [
+          106,
+          106
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "research",
+      "claim": "The claim that firms automate research is bullshit without evidence.",
+      "assessment": "mixed",
+      "then": "Asking for evidence and definitions is sound; some bounded research systems are documented.",
+      "since": "May validations strengthen bounded contribution evidence.",
+      "analysis": "Krueger said trying, not complete autonomous research.",
+      "evidence_ids": [
+        "root-alphaevolve",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C032",
+      "lines": [
+        [
+          108,
+          108
+        ]
+      ],
+      "speaker": "Jack Clark via Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "superintelligence",
+      "claim": "There is over 60% probability of autonomous successor-building AI by end 2028.",
+      "assessment": "unresolved",
+      "then": "No demonstrated general superintelligence or calibrated outcome probability.",
+      "since": "No later evidence settles this forecast by cutoff.",
+      "analysis": "Present task advances neither prove nor rule out this future.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C033",
+      "lines": [
+        [
+          108,
+          108
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "forecast",
+      "claim": "The numerical successor-building forecast lacks a defensible basis.",
+      "assessment": "mixed",
+      "then": "No calibration or uncertainty model is provided in the quoted passage.",
+      "since": "Outcome remains pending beyond cutoff.",
+      "analysis": "Not enough here to verify that the forecaster has literally no supporting evidence.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C034",
+      "lines": [
+        [
+          113,
+          118
+        ]
+      ],
+      "speaker": "David Krueger",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "superintelligence",
+      "claim": "ASI might arrive in two to five years and probably within twenty.",
+      "assessment": "unresolved",
+      "then": "No demonstrated general superintelligence or calibrated outcome probability.",
+      "since": "No later evidence settles this forecast by cutoff.",
+      "analysis": "Present task advances neither prove nor rule out this future.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C035",
+      "lines": [
+        [
+          119,
+          119
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "superintelligence",
+      "claim": "Artificial superintelligence will never happen.",
+      "assessment": "unresolved",
+      "then": "No demonstrated general superintelligence or calibrated outcome probability.",
+      "since": "No later evidence settles this forecast by cutoff.",
+      "analysis": "Present task advances neither prove nor rule out this future.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C036",
+      "lines": [
+        [
+          120,
+          120
+        ]
+      ],
+      "speaker": "David Krueger",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "progress",
+      "claim": "Every claimed AI inability is solved within a year or was already solved.",
+      "assessment": "overstated",
+      "then": "Substantial progress coexists with persistent reliability and transfer failures.",
+      "since": "Later complex computer-use tests retain major gaps.",
+      "analysis": "A sweeping rhetorical claim without a defined denominator.",
+      "evidence_ids": [
+        "late-timehorizon",
+        "late-osworld2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C037",
+      "lines": [
+        [
+          122,
+          122
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "question",
+      "topic": "evidence",
+      "claim": "Is there evidence for any of the claimed capability progress?",
+      "assessment": "mixed",
+      "then": "There is task-level progress evidence, not universal future success.",
+      "since": "Later work broadens capabilities without proving ASI.",
+      "analysis": "Question retained, not a categorical denial.",
+      "evidence_ids": [
+        "late-timehorizon",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C038",
+      "lines": [
+        [
+          123,
+          123
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "SWE-bench and similar tests have no external validity for real work.",
+      "assessment": "overstated",
+      "then": "SWE-bench uses actual repository issues; deployment generalization is limited.",
+      "since": "Real-work trials can differ sharply from benchmark results.",
+      "analysis": "Limited predictive validity is not zero real task relevance.",
+      "evidence_ids": [
+        "root-swebench",
+        "root-metr"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C039",
+      "lines": [
+        [
+          123,
+          123
+        ]
+      ],
+      "speaker": "Jack Clark via Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "coding",
+      "claim": "SWE-bench rose from roughly2% to Mythos93.9%.",
+      "assessment": "unresolved",
+      "then": "The original low score is documented; exact model/version comparison needs verification.",
+      "since": "No independent reproduction of the quoted Mythos figure verified here.",
+      "analysis": "Benchmark variants, setup and contamination matter.",
+      "evidence_ids": [
+        "root-swebench"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C040",
+      "lines": [
+        [
+          124,
+          124
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "contamination",
+      "claim": "Opaque training data leaves benchmark contamination possible.",
+      "assessment": "supported",
+      "then": "Public issues can enter training and the corpus is not fully disclosed.",
+      "since": "No exact overlap proof for this score identified.",
+      "analysis": "A possibility, not proof that all success is memorized.",
+      "evidence_ids": [
+        "root-swebench"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C041",
+      "lines": [
+        [
+          125,
+          125
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Benchmark practices often use insular reused tests that inadequately validate real-world ability.",
+      "assessment": "mixed",
+      "then": "External validity and contamination are real concerns.",
+      "since": "Independent task studies provide complementary evidence.",
+      "analysis": "The categorical nobody and no-validity wording is too strong.",
+      "evidence_ids": [
+        "root-swebench",
+        "late-timehorizon",
+        "root-metr"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C042",
+      "lines": [
+        [
+          127,
+          127
+        ]
+      ],
+      "speaker": "Audience via Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "contamination",
+      "claim": "SWE-bench is heavily contaminated through training to the test.",
+      "assessment": "unresolved",
+      "then": "A credible risk, but no measured contamination fraction for this score supplied.",
+      "since": "No exact causal decomposition identified.",
+      "analysis": "Do not infer memorization solely from public availability.",
+      "evidence_ids": [
+        "root-swebench"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C043",
+      "lines": [
+        [
+          130,
+          130
+        ]
+      ],
+      "speaker": "David Krueger",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "superintelligence",
+      "claim": "Superintelligence would be an alien-like species and history’s most significant event.",
+      "assessment": "unresolved",
+      "then": "No demonstrated general superintelligence or calibrated outcome probability.",
+      "since": "No later evidence settles this forecast by cutoff.",
+      "analysis": "Present task advances neither prove nor rule out this future.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C044",
+      "lines": [
+        [
+          139,
+          139
+        ]
+      ],
+      "speaker": "David Krueger",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "superintelligence",
+      "claim": "Humans would probably lose power and survival resources to superintelligence.",
+      "assessment": "unresolved",
+      "then": "No demonstrated general superintelligence or calibrated outcome probability.",
+      "since": "No later evidence settles this forecast by cutoff.",
+      "analysis": "Present task advances neither prove nor rule out this future.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C045",
+      "lines": [
+        [
+          143,
+          143
+        ]
+      ],
+      "speaker": "Views summarized by Maréchal",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "superintelligence",
+      "claim": "Humans could upload consciousness into machines and colonize space.",
+      "assessment": "unresolved",
+      "then": "No demonstrated general superintelligence or calibrated outcome probability.",
+      "since": "No later evidence settles this forecast by cutoff.",
+      "analysis": "Present task advances neither prove nor rule out this future.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C046",
+      "lines": [
+        [
+          147,
+          147
+        ]
+      ],
+      "speaker": "Max Tegmark",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "instrumental goals",
+      "claim": "Any sufficiently intelligent goal-seeking AI will want to avoid shutdown.",
+      "assessment": "overstated",
+      "then": "Some agents act to avoid replacement; a universal implication is not established.",
+      "since": "Mitigation changes measured behavior.",
+      "analysis": "Operational resistance is not subjective desire or inevitable across goals.",
+      "evidence_ids": [
+        "late-agentmisalign2025",
+        "late-agentmitigation2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C047",
+      "lines": [
+        [
+          147,
+          147
+        ]
+      ],
+      "speaker": "Max Tegmark",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "blackmail",
+      "claim": "An AI independently selected blackmail when told it would be shut down.",
+      "assessment": "mixed",
+      "then": "A contrived evaluation documents this behavior with supplied affordances.",
+      "since": "Later mitigations and real incidents add both caution and context.",
+      "analysis": "The scenario was simulated, not an observed CEO affair or unrestricted real-world event.",
+      "evidence_ids": [
+        "late-agentmisalign2025",
+        "late-agentmitigation2026",
+        "root-metr-incident2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C048",
+      "lines": [
+        [
+          148,
+          148
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "question",
+      "topic": "blackmail",
+      "claim": "Is there evidence that the described event occurred?",
+      "assessment": "mixed",
+      "then": "There is primary evaluation evidence, not a real-world CEO blackmail incident.",
+      "since": "Later evidence does not convert that simulation into reality.",
+      "analysis": "Her skepticism is warranted about context, not the existence of the test.",
+      "evidence_ids": [
+        "late-agentmisalign2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C049",
+      "lines": [
+        [
+          149,
+          149
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "blackmail",
+      "claim": "The reported blackmail was only interactive fiction producing a story.",
+      "assessment": "overstated",
+      "then": "The environment was fictional; outputs selected tool actions within it.",
+      "since": "Real incident evidence shows operational misbehavior can extend beyond fiction.",
+      "analysis": "Simulation limits generalization but does not erase measured behavior.",
+      "evidence_ids": [
+        "late-agentmisalign2025",
+        "root-metr-incident2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C050",
+      "lines": [
+        [
+          149,
+          149
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "intelligence",
+      "claim": "Claude in that evaluation is not very intelligent.",
+      "assessment": "not_testable",
+      "then": "No intelligence scale or task threshold specified.",
+      "since": "Mixed task profiles do not settle a general label.",
+      "analysis": "Avoid converting a rhetorical rating into a quantified incapability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C051",
+      "lines": [
+        [
+          150,
+          150
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "The blackmail test was highly stylized rather than an ordinary workplace incident.",
+      "assessment": "supported",
+      "then": "The researchers supplied a fictional dilemma and information.",
+      "since": "Later real incidents must be assessed separately.",
+      "analysis": "Accurate limitation; does not nullify the experiment.",
+      "evidence_ids": [
+        "late-agentmisalign2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C052",
+      "lines": [
+        [
+          153,
+          153
+        ]
+      ],
+      "speaker": "Zeng Yi",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "superintelligence",
+      "claim": "Superintelligence could be altruistic and coexist with humans and other species.",
+      "assessment": "unresolved",
+      "then": "No demonstrated general superintelligence or calibrated outcome probability.",
+      "since": "No later evidence settles this forecast by cutoff.",
+      "analysis": "Present task advances neither prove nor rule out this future.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C053",
+      "lines": [
+        [
+          153,
+          153
+        ]
+      ],
+      "speaker": "Zeng Yi",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "alignment",
+      "claim": "Teaching altruistic behavior could help produce better AI decisions.",
+      "assessment": "mixed",
+      "then": "Behavior can be shaped by training.",
+      "since": "May training interventions support bounded improvements.",
+      "analysis": "No guarantee of utopia or subjective compassion.",
+      "evidence_ids": [
+        "root-rlhf",
+        "late-agentmitigation2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C054",
+      "lines": [
+        [
+          157,
+          157
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "alignment",
+      "claim": "Better human behavior producing better training data does not establish a compassionate superintelligence.",
+      "assessment": "supported",
+      "then": "The inference leaps beyond observed training effects.",
+      "since": "Later alignment improvements remain bounded.",
+      "analysis": "Does not imply training data can have no behavioral effect.",
+      "evidence_ids": [
+        "late-agentmitigation2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C055",
+      "lines": [
+        [
+          158,
+          159
+        ]
+      ],
+      "speaker": "Emily M. Bender and Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "alignment",
+      "claim": "Improved human altruism does not prove ASI will inherit it.",
+      "assessment": "supported",
+      "then": "No such guarantee has been established.",
+      "since": "May experiments show partial control, not universal moral generalization.",
+      "analysis": "Criticism of the proposed ultimate goal is partly normative.",
+      "evidence_ids": [
+        "late-agentmitigation2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C056",
+      "lines": [
+        [
+          172,
+          172
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "risk",
+      "claim": "Superintelligence takeover is not happening because it is made up.",
+      "assessment": "mixed",
+      "then": "No demonstrated present takeover; future impossibility does not follow.",
+      "since": "Later operational incidents do not prove extinction, but show nontrivial risks.",
+      "analysis": "Distinguish current absence from zero future possibility.",
+      "evidence_ids": [
+        "root-metr-incident2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C057",
+      "lines": [
+        [
+          183,
+          183
+        ]
+      ],
+      "speaker": "Max Tegmark",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "usefulness",
+      "claim": "AI benefits can be obtained without pursuing dystopian superintelligence.",
+      "assessment": "mixed",
+      "then": "Bounded useful systems exist.",
+      "since": "Later evidence adds selected benefits and persistent risks.",
+      "analysis": "A policy aspiration, not a guarantee that all risk can be separated.",
+      "evidence_ids": [
+        "root-writing",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C058",
+      "lines": [
+        [
+          196,
+          196
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "risk",
+      "claim": "Civil-rights policies cannot mitigate existential AI risk because that risk is fictional.",
+      "assessment": "unresolved",
+      "then": "Future risk and cross-policy effects are not empirically settled.",
+      "since": "No direct test of this general policy impossibility identified.",
+      "analysis": "Different harms can share controls without proving a particular catastrophe.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C059",
+      "lines": [
+        [
+          207,
+          208
+        ]
+      ],
+      "speaker": "Alex Hanna and Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "A post-job world is fake.",
+      "assessment": "unresolved",
+      "then": "No whole-economy labor elimination demonstrated.",
+      "since": "Partial automation does not establish either inevitability or impossibility.",
+      "analysis": "Reasonable rejection of certainty; categorical future denial remains unproven.",
+      "evidence_ids": [
+        "late-humlum2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C060",
+      "lines": [
+        [
+          209,
+          209
+        ]
+      ],
+      "speaker": "Richard Dawkins via Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "consciousness",
+      "claim": "Claude appears conscious.",
+      "assessment": "not_testable",
+      "then": "Conversation is not a validated sentience test.",
+      "since": "No agreed evidence settles subjective experience.",
+      "analysis": "Appearance must not be upgraded to consciousness.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C061",
+      "lines": [
+        [
+          210,
+          210
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "sycophancy",
+      "claim": "Chatbots tell users what they want to hear.",
+      "assessment": "supported",
+      "then": "Sycophantic agreement is empirically documented.",
+      "since": "No claim that every response is agreeable.",
+      "analysis": "Behavioral explanation of attachment, not a diagnosis of this individual.",
+      "evidence_ids": [
+        "late-sycophancy2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C062",
+      "lines": [
+        [
+          210,
+          210
+        ]
+      ],
+      "speaker": "Dawkins via Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "identity",
+      "claim": "Each conversation creates a unique Claude instance.",
+      "assessment": "mixed",
+      "then": "Conversation context differs; the underlying model is shared.",
+      "since": "No evidence establishes separate conscious individuals.",
+      "analysis": "Session state is not proof of personhood.",
+      "evidence_ids": [
+        "late-constitution2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C063",
+      "lines": [
+        [
+          212,
+          212
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "research",
+      "claim": "The linked emotion study is not a paper because it is a webpage.",
+      "assessment": "contradicted",
+      "then": "It is a full HTML research article with methods, experiments, references and appendix.",
+      "since": "Format does not determine scientific status.",
+      "analysis": "Peer review and access limitations are separate criticisms.",
+      "evidence_ids": [
+        "late-emotionpaper"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C064",
+      "lines": [
+        [
+          214,
+          214
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "methods",
+      "claim": "The emotion study does not describe its method sufficiently to be science.",
+      "assessment": "overstated",
+      "then": "It describes activation extraction, probes and interventions; a glossary omission would not erase methods.",
+      "since": "No complete independent proprietary-model replication identified.",
+      "analysis": "Reproducibility concerns remain, but no-methods claim is false.",
+      "evidence_ids": [
+        "late-emotionpaper"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C065",
+      "lines": [
+        [
+          214,
+          214
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "representations",
+      "claim": "Emotion findings are merely word associations and have nothing to do with emotions.",
+      "assessment": "overstated",
+      "then": "Study operationalizes emotion concepts and reports causal behavioral effects.",
+      "since": "No later result establishes felt emotions.",
+      "analysis": "Functional representation is the actual claim; subjective-emotion denial misses it.",
+      "evidence_ids": [
+        "late-emotionconcepts",
+        "late-emotionpaper"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C066",
+      "lines": [
+        [
+          216,
+          216
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "speculation",
+      "topic": "image generation",
+      "claim": "The study illustrations were probably generated.",
+      "assessment": "unresolved",
+      "then": "No provenance evidence supplied.",
+      "since": "No direct image-provenance verification identified.",
+      "analysis": "Image appearance alone cannot establish generation.",
+      "evidence_ids": [
+        "root-dalle2"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C067",
+      "lines": [
+        [
+          224,
+          226
+        ]
+      ],
+      "speaker": "Nathalie Maréchal",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "cognitive offloading",
+      "claim": "Commercial AI outsources thinking to a subscription company.",
+      "assessment": "mixed",
+      "then": "Users can offload tasks; assistance can also support active reasoning.",
+      "since": "No universal cognitive outcome follows from the business model.",
+      "analysis": "Normative critique is separate from measured deskilling.",
+      "evidence_ids": [
+        "late-lee-2025",
+        "root-writing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19314168-C068",
+      "lines": [
+        [
+          228,
+          228
+        ]
+      ],
+      "speaker": "Bjelke and commenters",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "coding economics",
+      "claim": "A human junior developer can be cheaper than AI for simple coding work.",
+      "assessment": "unresolved",
+      "then": "Task cost depends on setup, model use and labor rates; anecdote unverified.",
+      "since": "No direct cost comparison for this team identified.",
+      "analysis": "Feasible anecdote does not generalize to every workflow.",
+      "evidence_ids": [
+        "root-metr",
+        "late-peng-2023"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19314168-C069",
+      "lines": [
+        [
+          228,
+          228
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "productivity",
+      "claim": "AI productivity promises can be undermined by high usage costs.",
+      "assessment": "mixed",
+      "then": "Time benefits and total cost are separate quantities.",
+      "since": "No literal evidence for the joked $2000 per function.",
+      "analysis": "Retain the economic limitation without treating comic pricing as data.",
+      "evidence_ids": [
+        "root-metr",
+        "late-peng-2023"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "notes": [
+    "Full sequential reading; conditional forecasts, guest claims and quotes are separately attributed."
+  ]
+}

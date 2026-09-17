@@ -1,0 +1,1393 @@
+{
+  "id": "13199202",
+  "episode": 5,
+  "sequence": 5,
+  "reviewer": "early",
+  "line_count": 253,
+  "read_ranges": [
+    [
+      1,
+      65
+    ],
+    [
+      66,
+      130
+    ],
+    [
+      131,
+      195
+    ],
+    [
+      196,
+      253
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 19,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 20,
+      "end": 36,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 37,
+      "end": 38,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C001"
+      ]
+    },
+    {
+      "start": 39,
+      "end": 56,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 57,
+      "end": 59,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C001"
+      ]
+    },
+    {
+      "start": 60,
+      "end": 60,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 61,
+      "end": 61,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C002"
+      ]
+    },
+    {
+      "start": 62,
+      "end": 62,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 63,
+      "end": 63,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C003",
+        "13199202-C004"
+      ]
+    },
+    {
+      "start": 64,
+      "end": 64,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C005",
+        "13199202-C006",
+        "13199202-C007",
+        "13199202-C008"
+      ]
+    },
+    {
+      "start": 65,
+      "end": 65,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 66,
+      "end": 68,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C009"
+      ]
+    },
+    {
+      "start": 69,
+      "end": 78,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 79,
+      "end": 79,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C009"
+      ]
+    },
+    {
+      "start": 80,
+      "end": 80,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C010",
+        "13199202-C011"
+      ]
+    },
+    {
+      "start": 81,
+      "end": 81,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C011",
+        "13199202-C012"
+      ]
+    },
+    {
+      "start": 82,
+      "end": 84,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C011"
+      ]
+    },
+    {
+      "start": 85,
+      "end": 88,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C013"
+      ]
+    },
+    {
+      "start": 89,
+      "end": 107,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 108,
+      "end": 110,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C014"
+      ]
+    },
+    {
+      "start": 111,
+      "end": 111,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C015"
+      ]
+    },
+    {
+      "start": 112,
+      "end": 121,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 122,
+      "end": 123,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C016"
+      ]
+    },
+    {
+      "start": 124,
+      "end": 131,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 132,
+      "end": 132,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C016",
+        "13199202-C017",
+        "13199202-C018"
+      ]
+    },
+    {
+      "start": 133,
+      "end": 136,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C018"
+      ]
+    },
+    {
+      "start": 137,
+      "end": 147,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 148,
+      "end": 148,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C016",
+        "13199202-C017"
+      ]
+    },
+    {
+      "start": 149,
+      "end": 151,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 152,
+      "end": 168,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 169,
+      "end": 169,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C019"
+      ]
+    },
+    {
+      "start": 170,
+      "end": 178,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 179,
+      "end": 179,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C019",
+        "13199202-C020",
+        "13199202-C021"
+      ]
+    },
+    {
+      "start": 180,
+      "end": 182,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C019",
+        "13199202-C022"
+      ]
+    },
+    {
+      "start": 183,
+      "end": 184,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C022"
+      ]
+    },
+    {
+      "start": 185,
+      "end": 185,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C023"
+      ]
+    },
+    {
+      "start": 186,
+      "end": 186,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 187,
+      "end": 188,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C024"
+      ]
+    },
+    {
+      "start": 189,
+      "end": 189,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C025"
+      ]
+    },
+    {
+      "start": 190,
+      "end": 192,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C026"
+      ]
+    },
+    {
+      "start": 193,
+      "end": 193,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 194,
+      "end": 194,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C027"
+      ]
+    },
+    {
+      "start": 195,
+      "end": 196,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C027",
+        "13199202-C028"
+      ]
+    },
+    {
+      "start": 197,
+      "end": 197,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C027"
+      ]
+    },
+    {
+      "start": 198,
+      "end": 202,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C026"
+      ]
+    },
+    {
+      "start": 203,
+      "end": 209,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C029"
+      ]
+    },
+    {
+      "start": 210,
+      "end": 214,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 215,
+      "end": 216,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C030"
+      ]
+    },
+    {
+      "start": 217,
+      "end": 217,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C030",
+        "13199202-C031"
+      ]
+    },
+    {
+      "start": 218,
+      "end": 219,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 220,
+      "end": 220,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C032",
+        "13199202-C033"
+      ]
+    },
+    {
+      "start": 221,
+      "end": 221,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C034",
+        "13199202-C035"
+      ]
+    },
+    {
+      "start": 222,
+      "end": 222,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C036"
+      ]
+    },
+    {
+      "start": 223,
+      "end": 223,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C036",
+        "13199202-C037"
+      ]
+    },
+    {
+      "start": 224,
+      "end": 224,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 225,
+      "end": 226,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C038"
+      ]
+    },
+    {
+      "start": 227,
+      "end": 228,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 229,
+      "end": 231,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C039"
+      ]
+    },
+    {
+      "start": 232,
+      "end": 234,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C040",
+        "13199202-C041"
+      ]
+    },
+    {
+      "start": 235,
+      "end": 235,
+      "kind": "capability",
+      "claim_ids": [
+        "13199202-C041"
+      ]
+    },
+    {
+      "start": 236,
+      "end": 241,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 242,
+      "end": 253,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "13199202-C001",
+      "lines": [
+        [
+          37,
+          38
+        ],
+        [
+          57,
+          59
+        ]
+      ],
+      "speaker": "Quoted Future Fund",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "AGI",
+      "claim": "AI is the development most likely to reshape humanity this century.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Century-long comparative forecast; unspecified capability threshold and causal metric.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C002",
+      "lines": [
+        [
+          61,
+          61
+        ]
+      ],
+      "speaker": "Quoted Future Fund",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reliability",
+      "claim": "Existing systems face interpretability, bias and robustness problems.",
+      "assessment": "supported",
+      "then": "Ouyang 2022 and Sap 2019 establish residual errors and learned bias.",
+      "since": "No direct later test identified.",
+      "analysis": "Existence of limitations, not incapacity in all tasks.",
+      "evidence_ids": [
+        "ouyang-2022-instruct",
+        "sap-2019-bias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C003",
+      "lines": [
+        [
+          63,
+          63
+        ]
+      ],
+      "speaker": "Quoted Future Fund",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "science",
+      "claim": "Advanced AI could soon automate scientific and technological discovery.",
+      "assessment": "mixed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "FunSearch 2023 and Co-Scientist 2026 demonstrate bounded compound-system advances.",
+      "analysis": "Support partial contributions; whole discovery pipeline and soon remain unestablished.",
+      "evidence_ids": [
+        "root-funsearch",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C004",
+      "lines": [
+        [
+          63,
+          63
+        ]
+      ],
+      "speaker": "Quoted Future Fund",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "productivity",
+      "claim": "AI discovery automation could produce annual growth well above 10 percent.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A macroeconomic extrapolation, not implied by any verified task result.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C005",
+      "lines": [
+        [
+          64,
+          64
+        ]
+      ],
+      "speaker": "Quoted Future Fund",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "usefulness",
+      "claim": "Advanced AI could substantially help end global poverty.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Possibility claim with no quantified intervention or horizon; scientific assistance is weaker than these global outcomes.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C006",
+      "lines": [
+        [
+          64,
+          64
+        ]
+      ],
+      "speaker": "Quoted Future Fund",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "usefulness",
+      "claim": "Advanced AI could substantially help end animal suffering.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Possibility claim with no quantified intervention or horizon; scientific assistance is weaker than these global outcomes.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C007",
+      "lines": [
+        [
+          64,
+          64
+        ]
+      ],
+      "speaker": "Quoted Future Fund",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "usefulness",
+      "claim": "Advanced AI could substantially help prevent early death.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Possibility claim with no quantified intervention or horizon; scientific assistance is weaker than these global outcomes.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C008",
+      "lines": [
+        [
+          64,
+          64
+        ]
+      ],
+      "speaker": "Quoted Future Fund",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "usefulness",
+      "claim": "Advanced AI could substantially help eliminate debilitating disease.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Possibility claim with no quantified intervention or horizon; scientific assistance is weaker than these global outcomes.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C009",
+      "lines": [
+        [
+          66,
+          68
+        ],
+        [
+          79,
+          79
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "usefulness",
+      "claim": "No plausible advanced-AI contribution to ending poverty is apparent.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Political distribution matters; neither a global cure nor absence of all instrumental help is empirically established.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C010",
+      "lines": [
+        [
+          80,
+          80
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "science",
+      "claim": "Pattern-based literature analysis can help generate biomedical hypotheses.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Co-Scientist 2026 supplies expert-guided validated examples.",
+      "analysis": "Preserves an explicit positive science concession; system includes retrieval and human validation.",
+      "evidence_ids": [
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C011",
+      "lines": [
+        [
+          80,
+          84
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "science",
+      "claim": "Protein structure prediction is a useful, bounded application built on curated scientific data.",
+      "assessment": "supported",
+      "then": "Jumper 2021 reports blind structural prediction evaluation.",
+      "since": "2024 protein-domain research uses AlphaFold outputs.",
+      "analysis": "Structure prediction and data labor do not imply all biology is solved.",
+      "evidence_ids": [
+        "jumper-2021-alphafold",
+        "root-proteins"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C012",
+      "lines": [
+        [
+          81,
+          81
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "science",
+      "claim": "AI may be highly useful for protein work and drug discovery.",
+      "assessment": "supported",
+      "then": "2022 learned protein design has experimental checks.",
+      "since": "Co-Scientist 2026 reports guided biomedical investigations.",
+      "analysis": "Qualified possibility, not a promise of a clinical cure.",
+      "evidence_ids": [
+        "protein-2022-learned",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C013",
+      "lines": [
+        [
+          85,
+          88
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Narrow benchmark tasks can misrepresent broader real-world problems.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Task validity must be established; solving a proxy does not automatically solve the social problem.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C014",
+      "lines": [
+        [
+          108,
+          110
+        ]
+      ],
+      "speaker": "Quoted Future Fund",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "autonomy",
+      "claim": "Future systems might seek power and eliminate human control.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Behavioral deception studies concern restricted settings, not a completed takeover.",
+      "analysis": "Conditional possibility remains neither demonstrated nor disproven.",
+      "evidence_ids": [
+        "root-deception"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C015",
+      "lines": [
+        [
+          111,
+          111
+        ]
+      ],
+      "speaker": "Quoted Future Fund",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "usefulness",
+      "claim": "People with advanced AI could acquire power and cause durable harm.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Broad sociotechnical forecast; no defined capability or measurable threshold.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C016",
+      "lines": [
+        [
+          122,
+          123
+        ],
+        [
+          132,
+          132
+        ],
+        [
+          148,
+          148
+        ]
+      ],
+      "speaker": "Quoted Future Fund",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "AGI",
+      "claim": "Conditional on AGI by 2070, existential loss is assigned a 15 percent probability.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Subjective forecast, no observed calibration possible for this single future condition.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C017",
+      "lines": [
+        [
+          132,
+          132
+        ],
+        [
+          148,
+          148
+        ]
+      ],
+      "speaker": "Quoted Future Fund",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "AGI",
+      "claim": "AGI by 2043 is assigned a 20 percent probability.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Forecast horizon has not elapsed; task progress alone cannot settle the probability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C018",
+      "lines": [
+        [
+          132,
+          136
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "The stated AGI risk numbers are subjective rather than empirical frequency estimates.",
+      "assessment": "supported",
+      "then": "The quoted fund explanation explicitly calls them fair betting odds.",
+      "since": "No direct later test identified.",
+      "analysis": "Subjective probabilities are legitimate mathematical objects; lack of empirical calibration is the narrower criticism.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C019",
+      "lines": [
+        [
+          169,
+          169
+        ],
+        [
+          179,
+          182
+        ]
+      ],
+      "speaker": "Quoted Argyle et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "simulation",
+      "claim": "Conditioned GPT-3 outputs can proxy some human survey samples.",
+      "assessment": "mixed",
+      "then": "Argyle September 2022 compares generated and actual US survey responses.",
+      "since": "No direct later test identified.",
+      "analysis": "Measured alignment for selected distributions; not a general replacement for human observation.",
+      "evidence_ids": [
+        "argyle-2022-samples"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C020",
+      "lines": [
+        [
+          179,
+          179
+        ]
+      ],
+      "speaker": "Quoted Argyle et al.",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "simulation",
+      "claim": "Simulated surveys could enlarge samples, reduce cost and accelerate iteration.",
+      "assessment": "mixed",
+      "then": "Argyle demonstrates inexpensive model sampling.",
+      "since": "No direct later test identified.",
+      "analysis": "More generated responses do not increase independent information about actual populations.",
+      "evidence_ids": [
+        "argyle-2022-samples"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C021",
+      "lines": [
+        [
+          179,
+          179
+        ]
+      ],
+      "speaker": "Quoted Argyle et al.",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "simulation",
+      "claim": "Models could survey otherwise unreachable populations.",
+      "assessment": "unresolved",
+      "then": "Argyle\u2019s US survey conditioning does not establish access to genuinely unobserved populations.",
+      "since": "No direct later test identified.",
+      "analysis": "Must validate the target population; generating a persona is not observing that population.",
+      "evidence_ids": [
+        "argyle-2022-samples"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C022",
+      "lines": [
+        [
+          180,
+          184
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "simulation",
+      "claim": "What grounds a model of populations absent from the available sample?",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Valid external-validity question; absence is not automatically remedied by prompting.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C023",
+      "lines": [
+        [
+          185,
+          185
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "training data",
+      "claim": "GPT-3\u2019s underlying dataset is completely undocumented.",
+      "assessment": "overstated",
+      "then": "Brown 2020 lists broad datasets and sampling proportions.",
+      "since": "No direct later test identified.",
+      "analysis": "It is not completely undocumented, although precise provenance and population representativeness remain limited.",
+      "evidence_ids": [
+        "brown-2020-gpt3"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C024",
+      "lines": [
+        [
+          187,
+          188
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "simulation",
+      "claim": "Web-derived GPT-3 data are not a representative population sample.",
+      "assessment": "supported",
+      "then": "Brown 2020 describes a web/book mixture, not probability sampling of people.",
+      "since": "No direct later test identified.",
+      "analysis": "Supports representativeness caution, not zero correlation with human behavior.",
+      "evidence_ids": [
+        "brown-2020-gpt3"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C025",
+      "lines": [
+        [
+          189,
+          189
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "social science",
+      "claim": "Language models can analyze what people said within a deliberately sampled corpus.",
+      "assessment": "supported",
+      "then": "Text models already perform classification tasks; the claim is conditional on curation.",
+      "since": "No direct later test identified.",
+      "analysis": "Positive concession of bounded research utility.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C026",
+      "lines": [
+        [
+          190,
+          192
+        ],
+        [
+          198,
+          202
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "simulation",
+      "claim": "Predicting what people would say with GPT-3 is essentially an ungrounded magic-eight-ball exercise.",
+      "assessment": "overstated",
+      "then": "Argyle 2022 supplies measured survey-distribution comparisons.",
+      "since": "No direct later test identified.",
+      "analysis": "Predictive associations are not direct human testimony, but they are stronger evidence than random divination.",
+      "evidence_ids": [
+        "argyle-2022-samples"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C027",
+      "lines": [
+        [
+          194,
+          197
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "simulation",
+      "claim": "The narrow US vote-choice simulation may be interesting.",
+      "assessment": "supported",
+      "then": "Argyle\u2019s restricted evaluation supports investigating that scope.",
+      "since": "No direct later test identified.",
+      "analysis": "Explicit concession should not be omitted when reporting the broader criticism.",
+      "evidence_ids": [
+        "argyle-2022-samples"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C028",
+      "lines": [
+        [
+          195,
+          196
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "simulation",
+      "claim": "Demographics alone reductively model voting and other survey behavior.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Partial covariates leave unobserved variation; not proof they have no predictive value.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C029",
+      "lines": [
+        [
+          203,
+          209
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "simulation",
+      "claim": "GPT-3 will not replace ANES in 2024 and may miss changing attitudes.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Need ANES collection records and longitudinal model validation to adjudicate the specific forecast; not yet checked.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C030",
+      "lines": [
+        [
+          215,
+          217
+        ]
+      ],
+      "speaker": "Quoted Arvind Narayanan",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "moderation",
+      "claim": "AI assistance usually keeps moderation failures low and works well overall.",
+      "assessment": "unresolved",
+      "then": "Sap 2019 documents a concrete failure mode.",
+      "since": "No direct later test identified.",
+      "analysis": "No platform-wide denominator or comparison supplied; neither isolated failures nor lack of news establishes the overall rate.",
+      "evidence_ids": [
+        "sap-2019-bias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C031",
+      "lines": [
+        [
+          217,
+          217
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "moderation",
+      "claim": "There are significant moderation failure reports, contrary to the reassurance.",
+      "assessment": "supported",
+      "then": "Sap 2019 documents biased toxicity behavior.",
+      "since": "No direct later test identified.",
+      "analysis": "Supports concern; not a universal failure-rate estimate.",
+      "evidence_ids": [
+        "sap-2019-bias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C032",
+      "lines": [
+        [
+          220,
+          220
+        ]
+      ],
+      "speaker": "Quoted Arvind Narayanan",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "moderation",
+      "claim": "Automated moderation produces mistaken copyright strikes and suspensions.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific systems, frequencies and primary records not verified here.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C033",
+      "lines": [
+        [
+          220,
+          220
+        ]
+      ],
+      "speaker": "Quoted Arvind Narayanan",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "bias",
+      "claim": "Toxicity models have documented bias against minority identities.",
+      "assessment": "supported",
+      "then": "Sap 2019 directly tests dialect-related bias.",
+      "since": "No direct later test identified.",
+      "analysis": "Deployment outcomes depend on thresholds and human review.",
+      "evidence_ids": [
+        "sap-2019-bias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C034",
+      "lines": [
+        [
+          221,
+          221
+        ]
+      ],
+      "speaker": "Quoted Arvind Narayanan",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "moderation",
+      "claim": "Current systems struggle with nuanced context and humor.",
+      "assessment": "supported",
+      "then": "Sap 2019 shows contextual/dialect sensitivity limits.",
+      "since": "No direct later test identified.",
+      "analysis": "This source supports contextual limits, not every kind of humor incapability.",
+      "evidence_ids": [
+        "sap-2019-bias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C035",
+      "lines": [
+        [
+          221,
+          221
+        ]
+      ],
+      "speaker": "Quoted Arvind Narayanan",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "moderation",
+      "claim": "Context and humor limitations will largely be solved within ten years.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "2032 horizon remains open; no matched definition of solved.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C036",
+      "lines": [
+        [
+          222,
+          223
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "moderation",
+      "claim": "The ten-year moderation prediction is wildly optimistic.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A forecast critique, not adjudicated by the still-open horizon.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C037",
+      "lines": [
+        [
+          223,
+          223
+        ]
+      ],
+      "speaker": "Quoted Arvind Narayanan",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "moderation",
+      "claim": "AI will handle easy policy implementation while humans retain difficult policy-making.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Plausible division of labor; easy/hard operational categories undefined.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C038",
+      "lines": [
+        [
+          225,
+          226
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "moderation",
+      "claim": "Moderation improvements will favor the US and Western Europe and fail badly elsewhere.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Important distributional hypothesis; region/language-specific later validation still needed.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C039",
+      "lines": [
+        [
+          229,
+          231
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "moderation",
+      "claim": "Fluid, context-dependent policies make most moderation cases technically intractable.",
+      "assessment": "overstated",
+      "then": "Sap 2019 shows both bias and annotation interventions.",
+      "since": "No direct later test identified.",
+      "analysis": "Policy complexity implies limits and governance needs, not a general proof that automation or assistance cannot help.",
+      "evidence_ids": [
+        "sap-2019-bias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13199202-C040",
+      "lines": [
+        [
+          232,
+          234
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "moderation",
+      "claim": "NLP can help moderators search, triage and identify likely problematic accounts.",
+      "assessment": "supported",
+      "then": "Existing classification methods provide bounded triage operations.",
+      "since": "No direct later test identified.",
+      "analysis": "Clearly endorses assistive tools rather than fully autonomous governance.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13199202-C041",
+      "lines": [
+        [
+          232,
+          235
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "moderation",
+      "claim": "Many communities lack even basic language tools and contextual moderation expertise.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "No named languages and dated tool inventory verified; plausible distributional concern remains bounded.",
+      "evidence_ids": [],
+      "confidence": "low"
+    }
+  ],
+  "notes": [
+    "All 253 physical lines read in four sequential untruncated chunks.",
+    "Long-horizon forecasts remain unresolved. Positive biomedical, text-analysis and moderation-tool concessions retained.",
+    "Discussion of human superforecasters, philanthropy and non-AI political claims is context."
+  ]
+}

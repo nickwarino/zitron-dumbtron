@@ -1,0 +1,2616 @@
+{
+  "id": "19535278",
+  "episode": 81,
+  "sequence": 84,
+  "reviewer": "late",
+  "line_count": 912,
+  "read_ranges": [
+    [
+      1,
+      100
+    ],
+    [
+      101,
+      200
+    ],
+    [
+      201,
+      300
+    ],
+    [
+      301,
+      400
+    ],
+    [
+      401,
+      500
+    ],
+    [
+      501,
+      600
+    ],
+    [
+      601,
+      700
+    ],
+    [
+      701,
+      800
+    ],
+    [
+      801,
+      912
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 17,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 18,
+      "end": 21,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 22,
+      "end": 38,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 39,
+      "end": 58,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C001"
+      ]
+    },
+    {
+      "start": 59,
+      "end": 62,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C001",
+        "19535278-C002"
+      ]
+    },
+    {
+      "start": 63,
+      "end": 64,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 65,
+      "end": 67,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C003"
+      ]
+    },
+    {
+      "start": 68,
+      "end": 71,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C004"
+      ]
+    },
+    {
+      "start": 72,
+      "end": 74,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 75,
+      "end": 78,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C005",
+        "19535278-C006"
+      ]
+    },
+    {
+      "start": 79,
+      "end": 89,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C007"
+      ]
+    },
+    {
+      "start": 90,
+      "end": 90,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 91,
+      "end": 98,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C008",
+        "19535278-C009",
+        "19535278-C010",
+        "19535278-C011",
+        "19535278-C012",
+        "19535278-C013"
+      ]
+    },
+    {
+      "start": 99,
+      "end": 100,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 101,
+      "end": 106,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C014"
+      ]
+    },
+    {
+      "start": 107,
+      "end": 110,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C015"
+      ]
+    },
+    {
+      "start": 111,
+      "end": 113,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 114,
+      "end": 114,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C016"
+      ]
+    },
+    {
+      "start": 115,
+      "end": 115,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C017"
+      ]
+    },
+    {
+      "start": 116,
+      "end": 116,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C018",
+        "19535278-C020"
+      ]
+    },
+    {
+      "start": 117,
+      "end": 117,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C018",
+        "19535278-C019",
+        "19535278-C020"
+      ]
+    },
+    {
+      "start": 118,
+      "end": 118,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C018",
+        "19535278-C020",
+        "19535278-C021"
+      ]
+    },
+    {
+      "start": 119,
+      "end": 119,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C018",
+        "19535278-C020",
+        "19535278-C022"
+      ]
+    },
+    {
+      "start": 120,
+      "end": 126,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 127,
+      "end": 135,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C023"
+      ]
+    },
+    {
+      "start": 136,
+      "end": 136,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 137,
+      "end": 143,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C024"
+      ]
+    },
+    {
+      "start": 144,
+      "end": 149,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C025",
+        "19535278-C026"
+      ]
+    },
+    {
+      "start": 150,
+      "end": 196,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 197,
+      "end": 207,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C027"
+      ]
+    },
+    {
+      "start": 208,
+      "end": 233,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 234,
+      "end": 238,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C028",
+        "19535278-C029",
+        "19535278-C030",
+        "19535278-C031"
+      ]
+    },
+    {
+      "start": 239,
+      "end": 241,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C028",
+        "19535278-C029",
+        "19535278-C030",
+        "19535278-C031",
+        "19535278-C032"
+      ]
+    },
+    {
+      "start": 242,
+      "end": 244,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C028",
+        "19535278-C029",
+        "19535278-C030",
+        "19535278-C031",
+        "19535278-C033"
+      ]
+    },
+    {
+      "start": 245,
+      "end": 254,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 255,
+      "end": 267,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C034",
+        "19535278-C035"
+      ]
+    },
+    {
+      "start": 268,
+      "end": 272,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C036"
+      ]
+    },
+    {
+      "start": 273,
+      "end": 279,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C037"
+      ]
+    },
+    {
+      "start": 280,
+      "end": 281,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 282,
+      "end": 288,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C038",
+        "19535278-C039"
+      ]
+    },
+    {
+      "start": 289,
+      "end": 300,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 301,
+      "end": 310,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C040"
+      ]
+    },
+    {
+      "start": 311,
+      "end": 312,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C041"
+      ]
+    },
+    {
+      "start": 313,
+      "end": 313,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 314,
+      "end": 316,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C042"
+      ]
+    },
+    {
+      "start": 317,
+      "end": 325,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C043"
+      ]
+    },
+    {
+      "start": 326,
+      "end": 330,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C044",
+        "19535278-C045"
+      ]
+    },
+    {
+      "start": 331,
+      "end": 337,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 338,
+      "end": 344,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C046",
+        "19535278-C047"
+      ]
+    },
+    {
+      "start": 345,
+      "end": 356,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C048"
+      ]
+    },
+    {
+      "start": 357,
+      "end": 394,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 395,
+      "end": 399,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C049"
+      ]
+    },
+    {
+      "start": 400,
+      "end": 408,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 409,
+      "end": 426,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C050",
+        "19535278-C051"
+      ]
+    },
+    {
+      "start": 427,
+      "end": 427,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 428,
+      "end": 437,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C052"
+      ]
+    },
+    {
+      "start": 438,
+      "end": 442,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 443,
+      "end": 451,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C053",
+        "19535278-C054",
+        "19535278-C055"
+      ]
+    },
+    {
+      "start": 452,
+      "end": 452,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 453,
+      "end": 477,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C056"
+      ]
+    },
+    {
+      "start": 478,
+      "end": 486,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C057"
+      ]
+    },
+    {
+      "start": 487,
+      "end": 500,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 501,
+      "end": 509,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C058"
+      ]
+    },
+    {
+      "start": 510,
+      "end": 537,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 538,
+      "end": 541,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C059"
+      ]
+    },
+    {
+      "start": 542,
+      "end": 550,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 551,
+      "end": 561,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C060",
+        "19535278-C061"
+      ]
+    },
+    {
+      "start": 562,
+      "end": 563,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 564,
+      "end": 569,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C062"
+      ]
+    },
+    {
+      "start": 570,
+      "end": 574,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C063"
+      ]
+    },
+    {
+      "start": 575,
+      "end": 576,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 577,
+      "end": 606,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C064",
+        "19535278-C065"
+      ]
+    },
+    {
+      "start": 607,
+      "end": 610,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C066"
+      ]
+    },
+    {
+      "start": 611,
+      "end": 613,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C067"
+      ]
+    },
+    {
+      "start": 614,
+      "end": 624,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 625,
+      "end": 629,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C068"
+      ]
+    },
+    {
+      "start": 630,
+      "end": 631,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 632,
+      "end": 634,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C069",
+        "19535278-C070"
+      ]
+    },
+    {
+      "start": 635,
+      "end": 639,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 640,
+      "end": 645,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C071"
+      ]
+    },
+    {
+      "start": 646,
+      "end": 651,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C071",
+        "19535278-C072"
+      ]
+    },
+    {
+      "start": 652,
+      "end": 658,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C072"
+      ]
+    },
+    {
+      "start": 659,
+      "end": 665,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C073"
+      ]
+    },
+    {
+      "start": 666,
+      "end": 669,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C074"
+      ]
+    },
+    {
+      "start": 670,
+      "end": 675,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 676,
+      "end": 682,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 683,
+      "end": 730,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C075"
+      ]
+    },
+    {
+      "start": 731,
+      "end": 733,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 734,
+      "end": 740,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C076"
+      ]
+    },
+    {
+      "start": 741,
+      "end": 779,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 780,
+      "end": 799,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C077",
+        "19535278-C078",
+        "19535278-C079"
+      ]
+    },
+    {
+      "start": 800,
+      "end": 828,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 829,
+      "end": 846,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C080"
+      ]
+    },
+    {
+      "start": 847,
+      "end": 864,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 865,
+      "end": 869,
+      "kind": "capability",
+      "claim_ids": [
+        "19535278-C081",
+        "19535278-C082"
+      ]
+    },
+    {
+      "start": 870,
+      "end": 880,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 881,
+      "end": 912,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "19535278-C001",
+      "lines": [
+        [
+          39,
+          62
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "emergency care",
+      "claim": "LLMs may streamline emergency workflows and clinical decisions.",
+      "assessment": "mixed",
+      "then": "Simulations motivate investigation but do not establish patient benefit.",
+      "since": "No direct outcome validation of these five models in this workflow identified.",
+      "analysis": "Potential is defensible; deployment efficacy remains unproved.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C002",
+      "lines": [
+        [
+          59,
+          62
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medical knowledge",
+      "claim": "Eighteen models were evaluated on emergency medicine factual questions.",
+      "assessment": "supported",
+      "then": "The paper reports a medical question benchmark.",
+      "since": "This remains evidence of answering performance, not whole clinical competence.",
+      "analysis": "Factual output can be measured without implying subjective knowledge.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C003",
+      "lines": [
+        [
+          65,
+          67
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "knowledge",
+      "claim": "Knowledge belongs to people, not text or language models.",
+      "assessment": "not_testable",
+      "then": "This defines knowledge in terms of human possession or understanding.",
+      "since": "Behavioral tests do not resolve that philosophical definition.",
+      "analysis": "If read as denying reliable factual answering, the claim is too broad.",
+      "evidence_ids": [
+        "root-lama",
+        "late-ed2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C004",
+      "lines": [
+        [
+          68,
+          71
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Multiple-choice scores do not establish relief of emergency-department overload.",
+      "assessment": "supported",
+      "then": "Outcome and workflow links are missing from that benchmark.",
+      "since": "Later bounded benefits elsewhere cannot supply this study’s missing comparison.",
+      "analysis": "Appropriate distinction between proxy tests and clinical impact.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C005",
+      "lines": [
+        [
+          75,
+          78
+        ]
+      ],
+      "speaker": "Jim in chat",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "emergency care",
+      "claim": "The answer to the role of LLMs in emergency care should be none.",
+      "assessment": "overstated",
+      "then": "A blanket exclusion goes beyond evidence for limited documentation assistance.",
+      "since": "No result validates unrestricted clinical delegation either.",
+      "analysis": "Normative refusal is distinct from technical zero-usefulness.",
+      "evidence_ids": [
+        "early-scribe2025",
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C006",
+      "lines": [
+        [
+          75,
+          78
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "endorsement",
+      "topic": "emergency care",
+      "claim": "Agrees that LLMs should have no role in emergency care.",
+      "assessment": "overstated",
+      "then": "A total nonutility reading exceeds bounded administrative evidence.",
+      "since": "Clinical decision safety remains unresolved.",
+      "analysis": "Record separately from the quoted audience remark.",
+      "evidence_ids": [
+        "early-scribe2025",
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C007",
+      "lines": [
+        [
+          79,
+          89
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "The initial medical evaluation uses multiple-choice questions.",
+      "assessment": "supported",
+      "then": "Accurately identifies the first arm.",
+      "since": "The paper also has a second simulated-case arm.",
+      "analysis": "She subsequently acknowledges that additional design.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C008",
+      "lines": [
+        [
+          91,
+          98
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "summarization",
+      "claim": "Models generated patient summaries for physician assessment.",
+      "assessment": "supported",
+      "then": "The reported evaluation includes this task.",
+      "since": "No real-patient outcome conclusion follows.",
+      "analysis": "Task generation and expert ratings do not establish safe autonomous care.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C009",
+      "lines": [
+        [
+          91,
+          98
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "triage",
+      "claim": "Models assigned emergency severity scores in simulated cases.",
+      "assessment": "supported",
+      "then": "The reported evaluation includes this task.",
+      "since": "No real-patient outcome conclusion follows.",
+      "analysis": "Task generation and expert ratings do not establish safe autonomous care.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C010",
+      "lines": [
+        [
+          91,
+          98
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "questioning",
+      "claim": "Models proposed investigative questions.",
+      "assessment": "supported",
+      "then": "The reported evaluation includes this task.",
+      "since": "No real-patient outcome conclusion follows.",
+      "analysis": "Task generation and expert ratings do not establish safe autonomous care.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C011",
+      "lines": [
+        [
+          91,
+          98
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "management",
+      "claim": "Models proposed management steps.",
+      "assessment": "supported",
+      "then": "The reported evaluation includes this task.",
+      "since": "No real-patient outcome conclusion follows.",
+      "analysis": "Task generation and expert ratings do not establish safe autonomous care.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C012",
+      "lines": [
+        [
+          91,
+          98
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "diagnosis",
+      "claim": "Models generated differential diagnoses.",
+      "assessment": "supported",
+      "then": "The reported evaluation includes this task.",
+      "since": "No real-patient outcome conclusion follows.",
+      "analysis": "Task generation and expert ratings do not establish safe autonomous care.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C013",
+      "lines": [
+        [
+          91,
+          98
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "evaluation",
+      "claim": "The study goes beyond multiple-choice testing.",
+      "assessment": "supported",
+      "then": "Its second arm uses physician-rated outputs.",
+      "since": "Still a small simulation.",
+      "analysis": "Preserves the favorable methodological concession.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C014",
+      "lines": [
+        [
+          101,
+          106
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "The cases are simulated rather than actual patient encounters.",
+      "assessment": "supported",
+      "then": "The paper states the vignettes are synthetic.",
+      "since": "No later patient outcome study identified for this setup.",
+      "analysis": "Correct limit on external validity.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C015",
+      "lines": [
+        [
+          107,
+          110
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "The statistical analysis is mostly inter-rater reliability.",
+      "assessment": "mixed",
+      "then": "Agreement is reported, but explicit between-model performance tests also appear.",
+      "since": "No later result changes the paper’s design.",
+      "analysis": "A qualified characterization, not a categorical claim that no other analysis exists.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C016",
+      "lines": [
+        [
+          114,
+          114
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "triage",
+      "claim": "Models generally undertriaged, except initial overtriage by Claude3.5.",
+      "assessment": "supported",
+      "then": "The paper reports this observed error direction.",
+      "since": "No deployment safety conclusion follows.",
+      "analysis": "Important unfavorable finding preserved.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C017",
+      "lines": [
+        [
+          115,
+          115
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "triage",
+      "claim": "The models are not doing triage.",
+      "assessment": "mixed",
+      "then": "They assign scores in simulations, not real patients in an emergency department.",
+      "since": "Actual safe deployment remains unestablished.",
+      "analysis": "True for real clinical triage; too broad if denying the operational scoring task.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C018",
+      "lines": [
+        [
+          116,
+          119
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reasoning",
+      "claim": "GPT5 performed best in the evaluated clinical reasoning tasks.",
+      "assessment": "mixed",
+      "then": "Physician ratings support the bounded comparison.",
+      "since": "Small selected cases limit generalization.",
+      "analysis": "Operational inference performance is not evidence of subjective reasoning.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C019",
+      "lines": [
+        [
+          117,
+          117
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reasoning",
+      "claim": "There is no reasoning.",
+      "assessment": "overstated",
+      "then": "Categorical operational denial exceeds the measured task behavior.",
+      "since": "Other reasoning successes coexist with systematic failures.",
+      "analysis": "No inference to consciousness or human mental processes.",
+      "evidence_ids": [
+        "root-r1",
+        "root-gsm-symbolic",
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C020",
+      "lines": [
+        [
+          116,
+          119
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "recall",
+      "claim": "Llama models performed best on factual recall.",
+      "assessment": "supported",
+      "then": "The benchmark reports stronger question-answer accuracy.",
+      "since": "The result remains task-specific.",
+      "analysis": "Recall is an operational label, not a claim of autobiographical memory.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C021",
+      "lines": [
+        [
+          118,
+          118
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "recall",
+      "claim": "There is no factual recall.",
+      "assessment": "overstated",
+      "then": "Models can retrieve learned factual associations through their parameters.",
+      "since": "Reliability is imperfect and does not equal a database.",
+      "analysis": "Mechanistic and subjective senses should not erase answer accuracy.",
+      "evidence_ids": [
+        "root-lama",
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C022",
+      "lines": [
+        [
+          119,
+          119
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "clinical support",
+      "claim": "Results show a generational reasoning leap and support GPT5 as a potential ED decision aid.",
+      "assessment": "mixed",
+      "then": "Potential merits investigation; the breadth of the leap exceeds this small test.",
+      "since": "No confirmed real-world benefit for this exact deployment identified.",
+      "analysis": "Separate bounded ranking from broad generational rhetoric.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C023",
+      "lines": [
+        [
+          127,
+          135
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "workflow",
+      "claim": "An overload claim requires identifying the actual bottleneck a model would address.",
+      "assessment": "supported",
+      "then": "Benchmark scoring alone does not identify staffing or workflow constraints.",
+      "since": "Documentation assistance may help a specific bottleneck without solving capacity.",
+      "analysis": "Appropriate demand for a causal workflow account.",
+      "evidence_ids": [
+        "early-scribe2025",
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C024",
+      "lines": [
+        [
+          137,
+          143
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "clinical care",
+      "claim": "Clinical care includes more than symptom-to-decision processing, although that is part of it.",
+      "assessment": "supported",
+      "then": "The evaluated tasks cover only parts of practice.",
+      "since": "Later task gains do not establish whole-clinician replacement.",
+      "analysis": "Includes her explicit concession that such decisions matter.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C025",
+      "lines": [
+        [
+          144,
+          149
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "clinical ML",
+      "claim": "Structured-data machine learning could identify patterns useful for clinical decisions.",
+      "assessment": "supported",
+      "then": "Sepsis modeling provides an example of the proposed approach.",
+      "since": "Updated sepsis systems show measurable predictive performance with limits.",
+      "analysis": "Prediction is distinct from proved patient benefit.",
+      "evidence_ids": [
+        "late-trews-adoption",
+        "late-epic2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C026",
+      "lines": [
+        [
+          144,
+          149
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "transparency",
+      "claim": "A chatbot in this workflow would be a disaster because it lacks transparency.",
+      "assessment": "mixed",
+      "then": "Opacity and safety concerns are real; inevitable disaster is not demonstrated.",
+      "since": "Retrieval and audit logs can improve inspection but do not ensure clinical safety.",
+      "analysis": "Treat this as a warning, not a universal impossibility theorem.",
+      "evidence_ids": [
+        "root-rag",
+        "root-hallucinations2026",
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C027",
+      "lines": [
+        [
+          197,
+          207
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "structural limits",
+      "claim": "LLMs cannot by themselves fix emergency staffing, funding and access problems.",
+      "assessment": "supported",
+      "then": "A predictive or text system does not supply staff or beds.",
+      "since": "Task assistance can coexist with persistent structural shortages.",
+      "analysis": "The structural point does not imply zero marginal benefit.",
+      "evidence_ids": [
+        "early-scribe2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C028",
+      "lines": [
+        [
+          234,
+          244
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "triage",
+      "claim": "AI has potential to improve triage accuracy.",
+      "assessment": "unresolved",
+      "then": "The cited simulation does not establish this deployment outcome.",
+      "since": "No direct trial of this asserted benefit for the evaluated setup identified.",
+      "analysis": "A hypothesis rather than a demonstrated system-level result.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C029",
+      "lines": [
+        [
+          234,
+          244
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "allocation",
+      "claim": "AI has potential to improve resource allocation.",
+      "assessment": "unresolved",
+      "then": "The cited simulation does not establish this deployment outcome.",
+      "since": "No direct trial of this asserted benefit for the evaluated setup identified.",
+      "analysis": "A hypothesis rather than a demonstrated system-level result.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C030",
+      "lines": [
+        [
+          234,
+          244
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "equity",
+      "claim": "AI could make emergency care more equitable.",
+      "assessment": "unresolved",
+      "then": "The cited simulation does not establish this deployment outcome.",
+      "since": "No direct trial of this asserted benefit for the evaluated setup identified.",
+      "analysis": "A hypothesis rather than a demonstrated system-level result.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C031",
+      "lines": [
+        [
+          234,
+          244
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "clinical decisions",
+      "claim": "AI could support real-time clinical decisions.",
+      "assessment": "unresolved",
+      "then": "The cited simulation does not establish this deployment outcome.",
+      "since": "No direct trial of this asserted benefit for the evaluated setup identified.",
+      "analysis": "A hypothesis rather than a demonstrated system-level result.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C032",
+      "lines": [
+        [
+          239,
+          241
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "equity",
+      "claim": "Claimed equity gains do not follow from the paper’s tests.",
+      "assessment": "supported",
+      "then": "No distributional outcome test is supplied.",
+      "since": "No later validation of this equity claim identified.",
+      "analysis": "Strong critique of an unsupported benefit, not proof all interventions worsen equity.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C033",
+      "lines": [
+        [
+          242,
+          244
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Evaluation must ask whether to integrate AI, not assume integration is beneficial.",
+      "assessment": "supported",
+      "then": "A useful comparator includes existing practice and alternative interventions.",
+      "since": "No later benchmark resolves that policy choice alone.",
+      "analysis": "Methodological recommendation grounded in the study’s limits.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C034",
+      "lines": [
+        [
+          255,
+          267
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "deployment",
+      "claim": "Future clinical studies and electronic-record integration could support adaptive, context-aware triage.",
+      "assessment": "unresolved",
+      "then": "Proposed integration is not a clinical outcome finding.",
+      "since": "No direct validation of this particular proposed system identified.",
+      "analysis": "Data access is technically possible; safe useful adaptation needs testing.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C035",
+      "lines": [
+        [
+          255,
+          267
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "triage calibration",
+      "claim": "Undertriage and overtriage may indicate unsuitable technology rather than merely a calibration fix.",
+      "assessment": "mixed",
+      "then": "The error pattern warrants investigation, but does not settle irreparability.",
+      "since": "No tested calibration intervention for these cases identified.",
+      "analysis": "A reasonable alternative hypothesis rather than a categorical inability claim.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C036",
+      "lines": [
+        [
+          268,
+          272
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "sample size",
+      "claim": "With no people involved, the authors could easily evaluate more than twelve cases.",
+      "assessment": "mixed",
+      "then": "Human subjects are absent, but physician review requires labor.",
+      "since": "Hanna immediately supplies that correction.",
+      "analysis": "Do not count an on-air corrected oversight as an uncorrected categorical error.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C037",
+      "lines": [
+        [
+          273,
+          279
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Physicians evaluate the outputs, limiting easy scaling of the case sample.",
+      "assessment": "supported",
+      "then": "The paper describes physician scoring.",
+      "since": "No later evidence removes that evaluation cost.",
+      "analysis": "Corrects the preceding remark and preserves the practical concession.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C038",
+      "lines": [
+        [
+          282,
+          288
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "hybrid systems",
+      "claim": "Combining models with rules and other safeguards could improve safety and auditability.",
+      "assessment": "mixed",
+      "then": "External constraints can help inspect or limit outputs.",
+      "since": "No guarantee follows for this specific clinical proposal.",
+      "analysis": "Compound systems should be evaluated as such.",
+      "evidence_ids": [
+        "root-rag",
+        "root-tool-thinking",
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C039",
+      "lines": [
+        [
+          282,
+          288
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "hybrid systems",
+      "claim": "Adding other components mainly buries an opaque system under more layers.",
+      "assessment": "mixed",
+      "then": "Added complexity can obscure failures, but external constraints can also help.",
+      "since": "Tool and retrieval evidence rejects categorical futility.",
+      "analysis": "No evidence here proves a safe emergency system.",
+      "evidence_ids": [
+        "root-rag",
+        "root-tool-thinking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C040",
+      "lines": [
+        [
+          301,
+          310
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "sampling",
+      "claim": "A high-acuity case set does not represent the overall emergency-department patient distribution.",
+      "assessment": "supported",
+      "then": "The selected task intentionally emphasizes high-acuity presentations.",
+      "since": "No general population outcome extrapolation is justified.",
+      "analysis": "It may still be valid for a narrowly defined high-acuity target.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C041",
+      "lines": [
+        [
+          311,
+          312
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "triage utility",
+      "claim": "Prioritizing the obviously urgent cases will not help anything.",
+      "assessment": "overstated",
+      "then": "Zero benefit does not follow from a narrow sample.",
+      "since": "No direct outcome estimate for this intervention is available.",
+      "analysis": "Hanna immediately points out possible marginal help; do not infer proved benefit either.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C042",
+      "lines": [
+        [
+          314,
+          316
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "triage utility",
+      "claim": "Triage assistance might help at the margins, including urgent cases and vitals.",
+      "assessment": "mixed",
+      "then": "A plausible limited benefit, not an observed patient outcome.",
+      "since": "No direct trial for these models identified.",
+      "analysis": "Retains a favorable conditional concession.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C043",
+      "lines": [
+        [
+          317,
+          325
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "evaluation",
+      "claim": "Cases cover varied triage acuity and draw on established medical teaching resources.",
+      "assessment": "supported",
+      "then": "The methods describe those criteria.",
+      "since": "Coverage of twelve cases remains limited.",
+      "analysis": "Established source material does not automatically establish model generalization.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C044",
+      "lines": [
+        [
+          326,
+          330
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "contamination",
+      "claim": "Could the case materials have been in model training?",
+      "assessment": "unresolved",
+      "then": "Training overlap is a reasonable question; actual inclusion is not verified.",
+      "since": "No corpus-level audit identified.",
+      "analysis": "A question is not a confirmed leakage finding.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C045",
+      "lines": [
+        [
+          326,
+          330
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "contamination",
+      "claim": "There is a very low bar against training on the test in this design.",
+      "assessment": "mixed",
+      "then": "Public educational source material creates a risk.",
+      "since": "Adaptation and claimed unseen vignettes reduce certainty, not all risk.",
+      "analysis": "Retains her correction from very huge to very low; do not assert demonstrated contamination.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C046",
+      "lines": [
+        [
+          338,
+          344
+        ]
+      ],
+      "speaker": "Naderi et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "scope",
+      "claim": "Rare toxicology and obstetric cases were excluded from the vignette set.",
+      "assessment": "supported",
+      "then": "The paper discloses those exclusions.",
+      "since": "No result covers the omitted clinical tasks.",
+      "analysis": "The medical-question arm separately contains alcohol intoxication questions.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C047",
+      "lines": [
+        [
+          338,
+          344
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "selection",
+      "claim": "The authors excluded topics because they lacked suitable scraped training examples.",
+      "assessment": "unresolved",
+      "then": "That causal explanation is not established by the disclosed exclusion.",
+      "since": "No training-corpus evidence identified.",
+      "analysis": "Mark as an inference about data availability, not a demonstrated mechanism.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C048",
+      "lines": [
+        [
+          345,
+          356
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "equity",
+      "claim": "Omitting substance-related and obstetric cases weakens sweeping equity claims.",
+      "assessment": "mixed",
+      "then": "Omitted clinical categories limit the vignette conclusions.",
+      "since": "No measured equity gain has been established.",
+      "analysis": "Do not infer the entire study omitted every substance-related question.",
+      "evidence_ids": [
+        "late-ed2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C049",
+      "lines": [
+        [
+          395,
+          399
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "laboratory automation",
+      "claim": "Automated laboratory tests can have legitimate medical roles.",
+      "assessment": "supported",
+      "then": "Clinical laboratory automation is an established distinct technology.",
+      "since": "This does not validate a generative clinical assistant.",
+      "analysis": "Preserves the correction of an earlier guess about the company’s business.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C050",
+      "lines": [
+        [
+          409,
+          426
+        ]
+      ],
+      "speaker": "Seattle reporting / Corti",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "dispatch",
+      "claim": "Corti processes emergency calls and prompts dispatchers about triage.",
+      "assessment": "mixed",
+      "then": "Speech-based decision support is technically demonstrated.",
+      "since": "No independent evaluation of this exact Seattle rollout identified.",
+      "analysis": "The dispatcher remains involved; the Denmark cardiac-arrest trial is not direct Seattle validation.",
+      "evidence_ids": [
+        "late-cortiRCT2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C051",
+      "lines": [
+        [
+          409,
+          426
+        ]
+      ],
+      "speaker": "Seattle reporting",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "routing",
+      "claim": "A nurse line can receive calls classified as less urgent.",
+      "assessment": "unresolved",
+      "then": "The reported workflow is plausible.",
+      "since": "No primary local outcome or delay audit identified.",
+      "analysis": "Routing feasibility does not demonstrate safe selection or timely follow-up.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C052",
+      "lines": [
+        [
+          428,
+          437
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "speech recognition",
+      "claim": "Emergency ASR needs testing across accents, speech differences and distressed speech.",
+      "assessment": "supported",
+      "then": "Published recognition disparities establish the need for subgroup evaluation.",
+      "since": "No Corti-specific subgroup audit identified here.",
+      "analysis": "General disparity evidence is not a measured Corti failure rate.",
+      "evidence_ids": [
+        "root-asr-disparity",
+        "late-cortiRCT2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C053",
+      "lines": [
+        [
+          443,
+          451
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "listening",
+      "claim": "Corti processes recorded signal rather than listening as a person does.",
+      "assessment": "not_testable",
+      "then": "The contrast concerns subjective perception.",
+      "since": "Functional speech processing is demonstrable without subjective listening.",
+      "analysis": "Do not turn a terminology dispute into denial of ASR.",
+      "evidence_ids": [
+        "root-whisper"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C054",
+      "lines": [
+        [
+          443,
+          451
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "speculation",
+      "topic": "architecture",
+      "claim": "The system may transcribe calls and then infer urgency or distress.",
+      "assessment": "mixed",
+      "then": "The earlier trial uses speech recognition and an alerting model.",
+      "since": "Exact Seattle 2026 implementation is not established here.",
+      "analysis": "Do not present her alternative guesses as an asserted architecture.",
+      "evidence_ids": [
+        "late-cortiRCT2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C055",
+      "lines": [
+        [
+          443,
+          451
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "signal validity",
+      "claim": "The caller may not be the patient, so voice distress need not track patient urgency.",
+      "assessment": "supported",
+      "then": "The trial explicitly records caller relationship and access to the patient.",
+      "since": "No general equivalence between caller emotion and patient condition is demonstrated.",
+      "analysis": "Valid measurement concern; not proof language content has no predictive value.",
+      "evidence_ids": [
+        "late-cortiRCT2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C056",
+      "lines": [
+        [
+          453,
+          477
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "context",
+      "claim": "Descriptions differ between trained dispatchers, distressed callers and bystanders, and can omit important context.",
+      "assessment": "supported",
+      "then": "The task’s caller and access variation makes this a real validity issue.",
+      "since": "No direct assurance for every caller subgroup identified.",
+      "analysis": "A limitation to evaluate, not categorical inability.",
+      "evidence_ids": [
+        "late-cortiRCT2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C057",
+      "lines": [
+        [
+          478,
+          486
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "training data",
+      "claim": "Was the system trained on actual emergency calls rather than ordinary speech?",
+      "assessment": "mixed",
+      "then": "The earlier research uses emergency-call data.",
+      "since": "No detailed current Seattle training set audit identified.",
+      "analysis": "The question is partly answered for the historical model; not an assertion that no such data exists.",
+      "evidence_ids": [
+        "late-cortiRCT2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C058",
+      "lines": [
+        [
+          501,
+          509
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "routing",
+      "claim": "Corti is handling the calls and routing them.",
+      "assessment": "mixed",
+      "then": "The report concerns decision support with human routing.",
+      "since": "Bender corrects this distinction at538–541.",
+      "analysis": "Do not count a locally corrected description as a categorical uncorrected error.",
+      "evidence_ids": [
+        "late-cortiRCT2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C059",
+      "lines": [
+        [
+          538,
+          541
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "automation bias",
+      "claim": "Dispatchers still choose the routing, but may defer to automated advice.",
+      "assessment": "mixed",
+      "then": "Human involvement is explicit; deference is a plausible hazard.",
+      "since": "The historical trial shows model advantage did not automatically become human advantage.",
+      "analysis": "Neither full automation nor guaranteed human safeguard.",
+      "evidence_ids": [
+        "late-cortiRCT2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C060",
+      "lines": [
+        [
+          551,
+          561
+        ]
+      ],
+      "speaker": "Johns Hopkins release",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "sepsis detection",
+      "claim": "TREWS detects sepsis hours earlier than clinicians.",
+      "assessment": "mixed",
+      "then": "Lead-time evidence exists in the evaluated setting.",
+      "since": "No universal lead time applies to every patient or institution.",
+      "analysis": "Earlier alerting must be linked to useful intervention.",
+      "evidence_ids": [
+        "late-trews2022",
+        "late-trews-adoption",
+        "late-sepsispr2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C061",
+      "lines": [
+        [
+          551,
+          561
+        ]
+      ],
+      "speaker": "Johns Hopkins release",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mortality",
+      "claim": "The system has reduced deaths by nearly20%.",
+      "assessment": "overstated",
+      "then": "Reported adjusted association concerns selected cases and confirmation timing.",
+      "since": "No randomized universal causal reduction is established by the cited papers.",
+      "analysis": "Relative mortality difference is not all hospital deaths reduced.",
+      "evidence_ids": [
+        "late-trews2022",
+        "late-trews-adoption",
+        "late-sepsispr2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C062",
+      "lines": [
+        [
+          564,
+          569
+        ]
+      ],
+      "speaker": "Suchi Saria",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "sepsis timing",
+      "claim": "Detecting sepsis before clinical suspicion can create time for beneficial earlier treatment.",
+      "assessment": "mixed",
+      "then": "Clinically plausible and associated with better outcomes in the study.",
+      "since": "Magnitude and causality of system-specific benefit remain uncertain.",
+      "analysis": "A plausible mechanism does not validate a precise intervention effect.",
+      "evidence_ids": [
+        "late-trews2022",
+        "late-trews-adoption"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C063",
+      "lines": [
+        [
+          570,
+          574
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "A mortality measure alone does not capture all workflow harms or benefits.",
+      "assessment": "supported",
+      "then": "Patient selection and false alarms affect the intervention’s overall value.",
+      "since": "No single endpoint supplies a comprehensive deployment assessment.",
+      "analysis": "Companion adoption and performance analyses do exist; not literally no other measurement.",
+      "evidence_ids": [
+        "late-trews2022",
+        "late-trews-adoption"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C064",
+      "lines": [
+        [
+          577,
+          606
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "mortality denominator",
+      "claim": "The quoted mortality comparison selects flagged sepsis cases and excludes false alarms and missed cases from that comparison.",
+      "assessment": "supported",
+      "then": "The mortality subgroup differs from all screened patients.",
+      "since": "Companion performance analyses do not turn it into an all-patient randomized trial.",
+      "analysis": "Correct denominator critique; distinguish separate studies’ cohort counts.",
+      "evidence_ids": [
+        "late-trews2022",
+        "late-trews-adoption"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C065",
+      "lines": [
+        [
+          577,
+          606
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "causality",
+      "claim": "The evidence does not justify presenting a20%death reduction as a settled causal result.",
+      "assessment": "supported",
+      "then": "Observational confirmation timing can be confounded.",
+      "since": "No direct randomized mortality demonstration identified.",
+      "analysis": "This does not establish zero benefit or refute the observed association.",
+      "evidence_ids": [
+        "late-trews2022",
+        "late-trews-adoption"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C066",
+      "lines": [
+        [
+          607,
+          610
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "evaluation",
+      "claim": "Studying real clinical context and clinician behavior is valuable beyond multiple-choice testing.",
+      "assessment": "supported",
+      "then": "TREWS studies include deployment and provider interaction.",
+      "since": "Real-world observation still needs causal and safety interpretation.",
+      "analysis": "Retains explicit favorable concession.",
+      "evidence_ids": [
+        "late-trews2022",
+        "late-trews-adoption"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C067",
+      "lines": [
+        [
+          611,
+          613
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "selection",
+      "claim": "Researchers narrowed the analysis to the part making the system look best.",
+      "assessment": "mixed",
+      "then": "The subgroup narrows the conclusion; intent to maximize appearances is not established.",
+      "since": "No direct evidence of deceptive selection identified.",
+      "analysis": "Distinguish methodological limitation from motive attribution.",
+      "evidence_ids": [
+        "late-trews2022",
+        "late-trews-adoption"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C068",
+      "lines": [
+        [
+          625,
+          629
+        ]
+      ],
+      "speaker": "TREWS paper / Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "sepsis performance",
+      "claim": "A prior Epic system had33%sensitivity and2.4%precision.",
+      "assessment": "mixed",
+      "then": "The figures correspond to reported metrics, but precision changes with prediction horizon.",
+      "since": "Newer Epic versions perform differently.",
+      "analysis": "Hospitalization-level precision was12%;2.4%is the24-hour horizon, so metric definitions matter.",
+      "evidence_ids": [
+        "late-epic2021",
+        "late-epic2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C069",
+      "lines": [
+        [
+          632,
+          634
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "sepsis evaluation",
+      "claim": "The TREWS paper does not present data to measure sensitivity.",
+      "assessment": "mixed",
+      "then": "The hosts subsequently find the sensitivity and false-positive analysis.",
+      "since": "The published research supplies these metrics.",
+      "analysis": "Explicitly corrected on air at640–651; not an uncorrected error.",
+      "evidence_ids": [
+        "late-trews-adoption"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C070",
+      "lines": [
+        [
+          632,
+          634
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "sepsis evaluation",
+      "claim": "Agrees that sensitivity data are not presented.",
+      "assessment": "mixed",
+      "then": "She later acknowledges the relevant data and companion paper.",
+      "since": "Sensitivity evidence exists.",
+      "analysis": "Preserve correction and avoid counting this as lasting categorical denial.",
+      "evidence_ids": [
+        "late-trews-adoption"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C071",
+      "lines": [
+        [
+          640,
+          651
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "correction",
+      "topic": "sepsis evaluation",
+      "claim": "The appendix does include sensitivity and ROC or false-positive information.",
+      "assessment": "supported",
+      "then": "The published system evaluation reports predictive performance.",
+      "since": "Those metrics remain distinct from causal clinical benefit.",
+      "analysis": "On-air correction is materially relevant.",
+      "evidence_ids": [
+        "late-trews-adoption"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C072",
+      "lines": [
+        [
+          646,
+          658
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "correction",
+      "topic": "sepsis evaluation",
+      "claim": "The dataset apparently contains false-positive cases and a second paper supplies evaluation.",
+      "assessment": "supported",
+      "then": "The companion studies assess predictive performance and adoption.",
+      "since": "This does not settle holistic harms.",
+      "analysis": "Preserve the hosts’ recovery from initial uncertainty.",
+      "evidence_ids": [
+        "late-trews-adoption"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C073",
+      "lines": [
+        [
+          659,
+          665
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "model type",
+      "claim": "TREWS appears to be statistical prediction from health records rather than an LLM.",
+      "assessment": "supported",
+      "then": "The described system is a specialized clinical predictor.",
+      "since": "Its evidence does not directly validate general chatbots.",
+      "analysis": "Useful distinction between different technologies.",
+      "evidence_ids": [
+        "late-trews-adoption"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C074",
+      "lines": [
+        [
+          666,
+          669
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "alert fatigue",
+      "claim": "The Epic evaluation seems not to discuss nursing alert fatigue, or only in an appendix.",
+      "assessment": "mixed",
+      "then": "Alert fatigue is explicit in the abstract and main discussion.",
+      "since": "Updated evaluations also discuss predictive burden.",
+      "analysis": "Tentative on-air impression, not an unqualified asserted absence.",
+      "evidence_ids": [
+        "late-epic2021",
+        "late-epic2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C075",
+      "lines": [
+        [
+          683,
+          730
+        ]
+      ],
+      "speaker": "Alex Hanna and Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "dispatch failure",
+      "claim": "An imagined chatbot misroutes a fire with serious injury while following its script.",
+      "assessment": "not_testable",
+      "then": "This is a comic hypothetical, not a reported incident.",
+      "since": "No actual failure is established by the skit.",
+      "analysis": "Illustrates a plausible context failure without estimating its frequency.",
+      "evidence_ids": [
+        "late-cortiRCT2021"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C076",
+      "lines": [
+        [
+          734,
+          740
+        ]
+      ],
+      "speaker": "Key Lime business notice",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "customer support",
+      "claim": "Shipping chatbots failed this business’s needs and contributed to stopping shipping.",
+      "assessment": "unresolved",
+      "then": "A quoted customer experience is not independently corroborated here.",
+      "since": "No direct primary incident record identified.",
+      "analysis": "General support studies neither erase nor establish this particular failure.",
+      "evidence_ids": [
+        "root-support"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C077",
+      "lines": [
+        [
+          780,
+          799
+        ]
+      ],
+      "speaker": "Learned Hand / CalMatters",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "legal drafting",
+      "claim": "An AI law-clerk system can draft orders and research memoranda.",
+      "assessment": "mixed",
+      "then": "Text drafting is feasible; legal accuracy of this product is not established here.",
+      "since": "No public independent evaluation of these pilots identified.",
+      "analysis": "Generating a plausible draft is weaker than dependable judicial assistance.",
+      "evidence_ids": [
+        "root-writing",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C078",
+      "lines": [
+        [
+          780,
+          799
+        ]
+      ],
+      "speaker": "Learned Hand",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "legal evaluation",
+      "claim": "The system has been tested for accuracy and bias.",
+      "assessment": "unresolved",
+      "then": "The reported evaluations are unpublished.",
+      "since": "No direct accessible validation identified.",
+      "analysis": "A claim that tests exist is distinct from proving satisfactory results.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C079",
+      "lines": [
+        [
+          780,
+          799
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "legal reliability",
+      "claim": "Combining providers leaves the same unreliable technology underneath.",
+      "assessment": "mixed",
+      "then": "Combining models does not guarantee legal correctness.",
+      "since": "Compound systems can improve performance but require direct validation.",
+      "analysis": "A strong reliability warning; too broad if understood to deny any improvement.",
+      "evidence_ids": [
+        "root-rag",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19535278-C080",
+      "lines": [
+        [
+          829,
+          846
+        ]
+      ],
+      "speaker": "Jensen Huang",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "companions",
+      "claim": "A future computer could resemble a responsive science-fiction companion.",
+      "assessment": "unresolved",
+      "then": "This is an aspiration with unspecified capability and deadline.",
+      "since": "No demonstration establishes the whole imagined system.",
+      "analysis": "Responsive interfaces do not establish personhood or subjective friendship.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C081",
+      "lines": [
+        [
+          865,
+          869
+        ]
+      ],
+      "speaker": "Ninna.pro marketing",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "love",
+      "claim": "A virtual child truly loves its user.",
+      "assessment": "not_testable",
+      "then": "No operational test establishes subjective love.",
+      "since": "Behavioral conversation does not settle felt attachment.",
+      "analysis": "Anthropomorphic marketing should not be treated as demonstrated emotion.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19535278-C082",
+      "lines": [
+        [
+          865,
+          869
+        ]
+      ],
+      "speaker": "Ninna.pro marketing",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "personalization",
+      "claim": "The virtual child learns and develops a distinctive personality through conversation.",
+      "assessment": "mixed",
+      "then": "State tracking and adaptive persona generation are technically possible.",
+      "since": "No independent longitudinal validation of this product identified.",
+      "analysis": "Behavioral personalization does not imply childhood development or conscious identity.",
+      "evidence_ids": [
+        "late-personavectors",
+        "late-assistantaxis"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "notes": [
+    "All912physical transcript lines read sequentially. Corrected on-air slips remain linked to the corrections. Medical evaluations distinguish simulated scoring, predictive discrimination, observational association and causal patient benefit. Normative policy, privacy and funding commentary without a capability proposition remains context."
+  ]
+}

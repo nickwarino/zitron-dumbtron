@@ -1,0 +1,1350 @@
+{
+  "id": "14059868",
+  "episode": 21,
+  "sequence": 21,
+  "reviewer": "early",
+  "line_count": 163,
+  "read_ranges": [
+    [
+      1,
+      55
+    ],
+    [
+      56,
+      110
+    ],
+    [
+      111,
+      163
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 3,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 4,
+      "end": 4,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 5,
+      "end": 8,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 9,
+      "end": 10,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 11,
+      "end": 11,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C001",
+        "14059868-C002",
+        "14059868-C003",
+        "14059868-C004",
+        "14059868-C005",
+        "14059868-C006",
+        "14059868-C007",
+        "14059868-C008"
+      ]
+    },
+    {
+      "start": 12,
+      "end": 12,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C009",
+        "14059868-C010"
+      ]
+    },
+    {
+      "start": 13,
+      "end": 17,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 18,
+      "end": 18,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C011",
+        "14059868-C012",
+        "14059868-C013",
+        "14059868-C014"
+      ]
+    },
+    {
+      "start": 19,
+      "end": 20,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C014"
+      ]
+    },
+    {
+      "start": 21,
+      "end": 22,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C015",
+        "14059868-C016"
+      ]
+    },
+    {
+      "start": 23,
+      "end": 24,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C016"
+      ]
+    },
+    {
+      "start": 25,
+      "end": 36,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 37,
+      "end": 37,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C017"
+      ]
+    },
+    {
+      "start": 38,
+      "end": 52,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 53,
+      "end": 53,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C018"
+      ]
+    },
+    {
+      "start": 54,
+      "end": 54,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C019"
+      ]
+    },
+    {
+      "start": 55,
+      "end": 70,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 71,
+      "end": 72,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C020"
+      ]
+    },
+    {
+      "start": 73,
+      "end": 74,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 75,
+      "end": 77,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C021"
+      ]
+    },
+    {
+      "start": 78,
+      "end": 78,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C022",
+        "14059868-C023"
+      ]
+    },
+    {
+      "start": 79,
+      "end": 80,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 81,
+      "end": 82,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C024"
+      ]
+    },
+    {
+      "start": 83,
+      "end": 91,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 92,
+      "end": 94,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C025"
+      ]
+    },
+    {
+      "start": 95,
+      "end": 97,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 98,
+      "end": 98,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C026"
+      ]
+    },
+    {
+      "start": 99,
+      "end": 101,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 102,
+      "end": 102,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C027"
+      ]
+    },
+    {
+      "start": 103,
+      "end": 110,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 111,
+      "end": 115,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 116,
+      "end": 118,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C028"
+      ]
+    },
+    {
+      "start": 119,
+      "end": 123,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 124,
+      "end": 124,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C029"
+      ]
+    },
+    {
+      "start": 125,
+      "end": 125,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 126,
+      "end": 126,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C030"
+      ]
+    },
+    {
+      "start": 127,
+      "end": 129,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 130,
+      "end": 130,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C031"
+      ]
+    },
+    {
+      "start": 131,
+      "end": 132,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 133,
+      "end": 133,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C032",
+        "14059868-C033"
+      ]
+    },
+    {
+      "start": 134,
+      "end": 134,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 135,
+      "end": 135,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C034"
+      ]
+    },
+    {
+      "start": 136,
+      "end": 136,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 137,
+      "end": 137,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C028"
+      ]
+    },
+    {
+      "start": 138,
+      "end": 138,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 139,
+      "end": 139,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C034",
+        "14059868-C035"
+      ]
+    },
+    {
+      "start": 140,
+      "end": 141,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 142,
+      "end": 143,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C036"
+      ]
+    },
+    {
+      "start": 144,
+      "end": 144,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 145,
+      "end": 145,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C037"
+      ]
+    },
+    {
+      "start": 146,
+      "end": 147,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C036",
+        "14059868-C038"
+      ]
+    },
+    {
+      "start": 148,
+      "end": 148,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 149,
+      "end": 149,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C039"
+      ]
+    },
+    {
+      "start": 150,
+      "end": 150,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C036",
+        "14059868-C040"
+      ]
+    },
+    {
+      "start": 151,
+      "end": 151,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C040"
+      ]
+    },
+    {
+      "start": 152,
+      "end": 152,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 153,
+      "end": 153,
+      "kind": "capability",
+      "claim_ids": [
+        "14059868-C041"
+      ]
+    },
+    {
+      "start": 154,
+      "end": 154,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 155,
+      "end": 163,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "14059868-C001",
+      "lines": [
+        [
+          11,
+          11
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "translation",
+      "claim": "AI translates hundreds of languages.",
+      "assessment": "supported",
+      "then": "NLLB evaluated 200 languages.",
+      "since": "No direct later test identified.",
+      "analysis": "Capability is application-specific; neither all AI nor language models inherit every listed result.",
+      "evidence_ids": [
+        "early-nllb2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C002",
+      "lines": [
+        [
+          11,
+          11
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "traffic",
+      "claim": "AI reduces traffic collisions.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Capability is application-specific; neither all AI nor language models inherit every listed result.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C003",
+      "lines": [
+        [
+          11,
+          11
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "diagnosis",
+      "claim": "AI detects tumors in X-rays and MRIs.",
+      "assessment": "mixed",
+      "then": "Imaging models perform selected diagnostic tasks, but this unspecified general claim lacks a matched study.",
+      "since": "No direct later test identified.",
+      "analysis": "Capability is application-specific; neither all AI nor language models inherit every listed result.",
+      "evidence_ids": [
+        "early-medpalmm"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C004",
+      "lines": [
+        [
+          11,
+          11
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "imaging",
+      "claim": "AI accelerates MRI exams fourfold.",
+      "assessment": "mixed",
+      "then": "FastMRI demonstrated fourfold data reduction in knee imaging.",
+      "since": "No direct later test identified.",
+      "analysis": "Capability is application-specific; neither all AI nor language models inherit every listed result.",
+      "evidence_ids": [
+        "early-fastmri2020"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C005",
+      "lines": [
+        [
+          11,
+          11
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "drug discovery",
+      "claim": "AI discovers new drugs.",
+      "assessment": "mixed",
+      "then": "Protein and molecule design supplies candidates; clinical drug success is a further hurdle.",
+      "since": "No direct later test identified.",
+      "analysis": "Capability is application-specific; neither all AI nor language models inherit every listed result.",
+      "evidence_ids": [
+        "root-rfdiffusion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C006",
+      "lines": [
+        [
+          11,
+          11
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "materials",
+      "claim": "AI designs new materials.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Capability is application-specific; neither all AI nor language models inherit every listed result.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C007",
+      "lines": [
+        [
+          11,
+          11
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "weather",
+      "claim": "AI predicts weather.",
+      "assessment": "supported",
+      "then": "Generative nowcasting was evaluated before the episode.",
+      "since": "No direct later test identified.",
+      "analysis": "Capability is application-specific; neither all AI nor language models inherit every listed result.",
+      "evidence_ids": [
+        "early-nowcast2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C008",
+      "lines": [
+        [
+          11,
+          11
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "accessibility",
+      "claim": "AI assists visually impaired people.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Capability is application-specific; neither all AI nor language models inherit every listed result.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C009",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "usefulness",
+      "claim": "Some listed applications are likely appropriate and real uses of machine learning.",
+      "assessment": "supported",
+      "then": "Weather forecasting and MRI reconstruction give concrete examples.",
+      "since": "No direct later test identified.",
+      "analysis": "Retains the favorable concession rather than presenting wholesale rejection.",
+      "evidence_ids": [
+        "early-nowcast2021",
+        "early-fastmri2020"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C010",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "safety",
+      "claim": "Social values shape tools that defend against harmful content.",
+      "assessment": "mixed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A design-level proposition, not demonstrated complete protection.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C011",
+      "lines": [
+        [
+          18,
+          18
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "bias",
+      "claim": "Meta has processes to detect and mitigate some statistical bias.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Limited existence claim does not say discrimination is solved; effectiveness needs outcome testing.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C012",
+      "lines": [
+        [
+          18,
+          18
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "critique",
+      "topic": "bias",
+      "claim": "The testimony makes bias mitigation sound solved.",
+      "assessment": "mixed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A rhetorical reading; quoted wording explicitly limits itself to certain forms and processes.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C013",
+      "lines": [
+        [
+          18,
+          18
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "robustness",
+      "claim": "Red teaming ensures safe intended behavior even under attack.",
+      "assessment": "overstated",
+      "then": "Testing can find vulnerabilities, not certify all adversarial inputs.",
+      "since": "Reliability research continues to show failures.",
+      "analysis": "An absolute assurance is unsupported by finite testing.",
+      "evidence_ids": [
+        "zhou-2024-reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C014",
+      "lines": [
+        [
+          18,
+          20
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Adversarial testing cannot substitute for demonstrating basic functionality and safety.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Logical limitation of adversarial testing; does not make red teaming useless.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C015",
+      "lines": [
+        [
+          21,
+          22
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "qualified recollection",
+      "topic": "moderation",
+      "claim": "LeCun says AI handles around ninety percent of moderation, while performance is poor, especially beyond English.",
+      "assessment": "unresolved",
+      "then": "Exact claim, denominator and multilingual error rates not verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Hanna explicitly hedges the number and language assumption; proactive detection rate is not overall accuracy.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C016",
+      "lines": [
+        [
+          21,
+          24
+        ]
+      ],
+      "speaker": "Alex Hanna / Sarah West",
+      "speaker_role": "host_and_guest",
+      "speech_act": "assertion",
+      "topic": "bias",
+      "claim": "Meta advertising can discriminate in access to job opportunities.",
+      "assessment": "unresolved",
+      "then": "Specific discrimination evidence not newly verified here.",
+      "since": "No direct later test identified.",
+      "analysis": "Distinct from language-model capability; avoid treating unrelated embedding bias as direct ad-system proof.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C017",
+      "lines": [
+        [
+          37,
+          37
+        ]
+      ],
+      "speaker": "Andreas Liesenfeld",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "reproducibility",
+      "claim": "Released Llama2 weights do not allow replication of its original training.",
+      "assessment": "mixed",
+      "then": "Training data and full process are not supplied.",
+      "since": "No direct later test identified.",
+      "analysis": "Reproducing training differs from running, inspecting or fine-tuning available weights; those remain possible.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C018",
+      "lines": [
+        [
+          53,
+          53
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "adaptation",
+      "claim": "LLMs can be fine-tuned for different tasks.",
+      "assessment": "supported",
+      "then": "Instruction tuning demonstrated task adaptation before the episode.",
+      "since": "No direct later test identified.",
+      "analysis": "This concession is separate from whether infrastructure is the right economic metaphor.",
+      "evidence_ids": [
+        "ouyang-2022-instruct"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C019",
+      "lines": [
+        [
+          54,
+          54
+        ]
+      ],
+      "speaker": "Quoted FMTI authors",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Opacity makes it harder to assess safe reliance and understand limitations.",
+      "assessment": "supported",
+      "then": "Unavailable training and testing information restricts independent investigation.",
+      "since": "No direct later test identified.",
+      "analysis": "Not a claim that transparency alone guarantees safety.",
+      "evidence_ids": [
+        "early-fmti2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C020",
+      "lines": [
+        [
+          71,
+          72
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "inference",
+      "topic": "evaluation",
+      "claim": "GPT4 capability-transparency credit must mostly reflect fanciful autonomy and CAPTCHA tests.",
+      "assessment": "overstated",
+      "then": "FMTI defines capabilities as basic functionality and published evaluation, not solely dangerous autonomy.",
+      "since": "No direct later test identified.",
+      "analysis": "She marks the attribution as inference; ordinary exams and language benchmarks also exist.",
+      "evidence_ids": [
+        "early-fmti2023",
+        "early-gpt4launch"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C021",
+      "lines": [
+        [
+          75,
+          77
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "tentative inference",
+      "topic": "evaluation",
+      "claim": "External-reproduction credit probably comes from ARC asking whether GPT4 could escape.",
+      "assessment": "unresolved",
+      "then": "Exact scoring justification not inspected; ARC did bounded tool-proxy experiments.",
+      "since": "No direct later test identified.",
+      "analysis": "The guessing language matters; do not turn it into a categorical false statement.",
+      "evidence_ids": [
+        "early-arc2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C022",
+      "lines": [
+        [
+          78,
+          78
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Capabilities in this index specifically means speculative existential-risk powers.",
+      "assessment": "contradicted",
+      "then": "The index explicitly covers basic functionality, demonstrations and ordinary evaluation.",
+      "since": "No direct later test identified.",
+      "analysis": "A concrete misdescription of the category, independent of arguments about index weighting.",
+      "evidence_ids": [
+        "early-fmti2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C023",
+      "lines": [
+        [
+          78,
+          78
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "agency",
+      "claim": "A next-word model cannot demonstrate other capabilities in the world.",
+      "assessment": "overstated",
+      "then": "ARC documented a supervised worker interaction; language systems performed other bounded tasks.",
+      "since": "Tool systems later perform measured software work.",
+      "analysis": "Base generation needs interfaces to act; the training objective does not imply functional incapacity.",
+      "evidence_ids": [
+        "early-arc2023",
+        "root-swebench"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C024",
+      "lines": [
+        [
+          81,
+          82
+        ]
+      ],
+      "speaker": "Sarah West",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "A broad documentation index may repeat provider claims without independently validating performance.",
+      "assessment": "supported",
+      "then": "FMTI measures disclosures and is not a capability benchmark.",
+      "since": "No direct later test identified.",
+      "analysis": "A real limitation of what the index establishes; it does not purport to reproduce every experiment.",
+      "evidence_ids": [
+        "early-fmti2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C025",
+      "lines": [
+        [
+          92,
+          94
+        ]
+      ],
+      "speaker": "Sarah West / Alex Hanna",
+      "speaker_role": "host_and_guest",
+      "speech_act": "assertion",
+      "topic": "security",
+      "claim": "Open code does not automatically ensure sufficient security review without resources.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Access enables inspection but does not logically entail that inspection happens or succeeds.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C026",
+      "lines": [
+        [
+          98,
+          98
+        ]
+      ],
+      "speaker": "Andreas Liesenfeld",
+      "speaker_role": "guest",
+      "speech_act": "qualified concession",
+      "topic": "education",
+      "claim": "Some users find text generators useful in education and classrooms.",
+      "assessment": "supported",
+      "then": "Contemporaneous user interest is weaker than outcome evidence.",
+      "since": "Controlled teacher-planning and tutoring studies identify bounded benefits.",
+      "analysis": "Guest describes perceived usefulness, not universal educational effectiveness.",
+      "evidence_ids": [
+        "early-teacher2024",
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C027",
+      "lines": [
+        [
+          102,
+          102
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "qualified concession",
+      "topic": "usefulness",
+      "claim": "An open version of technology users value could be useful, despite doubts about synthetic-text volume.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Conditional value judgment, not an incapability claim.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C028",
+      "lines": [
+        [
+          116,
+          118
+        ],
+        [
+          137,
+          137
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "coding",
+      "claim": "LLM-generated code makes maintenance hellish and is fake code.",
+      "assessment": "mixed",
+      "then": "Code models generate functioning and flawed programs.",
+      "since": "Software benchmarks and productivity experiments show heterogeneous outcomes.",
+      "analysis": "A joke about review burden should not be counted as categorical inability; fake-code wording is broad.",
+      "evidence_ids": [
+        "root-codex2021",
+        "root-swebench",
+        "root-metr"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C029",
+      "lines": [
+        [
+          124,
+          124
+        ]
+      ],
+      "speaker": "Quoted Anil Dash",
+      "speaker_role": "third_party",
+      "speech_act": "joke",
+      "topic": "reliability",
+      "claim": "OpenAI outputs plausible statements that may be untrue.",
+      "assessment": "supported",
+      "then": "The provider already acknowledged plausible false answers.",
+      "since": "No direct later test identified.",
+      "analysis": "Humorous analogy preserves a real failure mode.",
+      "evidence_ids": [
+        "chatgpt-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C030",
+      "lines": [
+        [
+          126,
+          126
+        ]
+      ],
+      "speaker": "Quoted Eric Schmidt",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "usefulness",
+      "claim": "Billions will benefit from Altman\u2019s future work.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Indefinite population and outcome; no matched causal evaluation.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C031",
+      "lines": [
+        [
+          130,
+          130
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "hope",
+      "topic": "adoption",
+      "claim": "ChatGPT may eventually be remembered as a passing phase.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Explicit hope is not a dated forecast of technical failure.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C032",
+      "lines": [
+        [
+          133,
+          133
+        ]
+      ],
+      "speaker": "Quoted Ilya Sutskever",
+      "speaker_role": "third_party",
+      "speech_act": "possibility",
+      "topic": "consciousness",
+      "claim": "ChatGPT might be conscious.",
+      "assessment": "unresolved",
+      "then": "2023 indicator review found no existing systems it judged conscious.",
+      "since": "No direct later test identified.",
+      "analysis": "Theory-dependent absence of affirmative evidence does not prove impossibility.",
+      "evidence_ids": [
+        "early-butlin2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C033",
+      "lines": [
+        [
+          133,
+          133
+        ]
+      ],
+      "speaker": "Quoted Ilya Sutskever",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "augmentation",
+      "claim": "Some people will merge with machines.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Underspecified future forecast; routine assistive technology is not necessarily the envisioned merger.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C034",
+      "lines": [
+        [
+          135,
+          135
+        ],
+        [
+          139,
+          139
+        ]
+      ],
+      "speaker": "Quoted OpenAI discourse",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "AGI",
+      "claim": "AGI is close.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "No operational definition or deadline; benchmark gains alone cannot adjudicate AGI.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C035",
+      "lines": [
+        [
+          139,
+          139
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Opacity helps companies maintain illusions about emergent capabilities.",
+      "assessment": "mixed",
+      "then": "Missing training details complicates contamination and mechanism audits.",
+      "since": "Controlled external tests can still measure function.",
+      "analysis": "Opacity does not make all observed performance illusory.",
+      "evidence_ids": [
+        "early-mirage2023",
+        "root-swebench"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C036",
+      "lines": [
+        [
+          142,
+          143
+        ],
+        [
+          146,
+          147
+        ],
+        [
+          150,
+          150
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "reported allegation",
+      "topic": "medical prediction",
+      "claim": "UnitedHealth used an AI model with a ninety-percent error rate to deny care.",
+      "assessment": "overstated",
+      "then": "Hosts explicitly begin with a lawsuit allegation.",
+      "since": "2025 court record describes alleged reversal rates among appealed denials, not all model predictions.",
+      "analysis": "Do not equate a selected appeal denominator with model-wide accuracy; allegations are not adjudicated performance findings.",
+      "evidence_ids": [
+        "early-lokken2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C037",
+      "lines": [
+        [
+          145,
+          145
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "tentative guess",
+      "topic": "medical prediction",
+      "claim": "The insurer may be using an untested complicated logistic regression branded AI.",
+      "assessment": "unresolved",
+      "then": "Hanna explicitly says details are missing.",
+      "since": "No direct later test identified.",
+      "analysis": "No verified architecture or testing history; not a settled assertion.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C038",
+      "lines": [
+        [
+          146,
+          147
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question and critique",
+      "topic": "medical prediction",
+      "claim": "Population-level statistics may be fundamentally mismatched to individual care prediction.",
+      "assessment": "overstated",
+      "then": "Statistical models can estimate conditional individual risks; exact nH accuracy unverified.",
+      "since": "No direct later test identified.",
+      "analysis": "A population-derived estimate is uncertain, not necessarily useless. Automatic denial despite clinical context is a different issue.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C039",
+      "lines": [
+        [
+          149,
+          149
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "risk assertion",
+      "topic": "bias",
+      "claim": "Historical medical records can introduce bias into individualized care allocation.",
+      "assessment": "supported",
+      "then": "Medical measurement disparities already documented.",
+      "since": "No direct later test identified.",
+      "analysis": "Establishes a risk mechanism, not a measured nH Predict discrimination result.",
+      "evidence_ids": [
+        "early-oximetry2020"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14059868-C040",
+      "lines": [
+        [
+          150,
+          151
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "locally corrected inference",
+      "topic": "evaluation",
+      "claim": "A rare-event majority baseline might beat this model; Bender notes the task is care-duration prediction.",
+      "assessment": "mixed",
+      "then": "The mathematical classification observation is true but task applicability is questioned immediately.",
+      "since": "No direct later test identified.",
+      "analysis": "Record the correction; do not attribute rare-event classification as their final agreed description.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14059868-C041",
+      "lines": [
+        [
+          153,
+          153
+        ]
+      ],
+      "speaker": "Quoted Ed Newton-Rex / Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "creative work",
+      "claim": "Generative models produce works competing with their training-source creators.",
+      "assessment": "mixed",
+      "then": "Image generation demonstrates substitute outputs.",
+      "since": "Writing experiments show useful production assistance.",
+      "analysis": "Economic competition is plausible; this alone cannot determine legal fair use or quantify displacement.",
+      "evidence_ids": [
+        "root-dalle2",
+        "root-writing"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "notes": [
+    "All lines read. Pure governance and licensing positions are context. Preserve questions, satire and lawsuit-allegation status."
+  ]
+}

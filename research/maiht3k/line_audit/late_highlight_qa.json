@@ -1,0 +1,69 @@
+{
+  "reviewer": "early",
+  "date": "2026-09-16",
+  "scope": "Independent bounded review; no episode files edited. Transcript context read in full at the ranges below. Cited primary sources inspected, including original Ptacek text, PNAS methods (previous QA), Science indexed abstract after direct-access403, NBER author working-paper abstract, and Nature Co-Scientist abstract.",
+  "checks": [
+    {
+      "claim_id": "17654723-C037",
+      "transcript_read": [
+        [
+          133,
+          192
+        ]
+      ],
+      "recommendation": "revise",
+      "suggested_assessment": "mixed",
+      "suggested_claim": "Bender challenges Ptacek\u2019s distinction between stochastic generation and inspectable code, also correctly noting that Yacc is deterministic.",
+      "reason": "The existing verdict bundles two propositions. Her factual claim about deterministic compilation is correct, and probabilistic can reasonably describe an artifact\u2019s provenance. Ptacek explicitly acknowledges stochastic generation and means the produced program can be inspected; treating his paragraph as ignorance of stochastic generation misreads that distinction. But it is too strong to call Bender\u2019s whole technical statement false or imply she explicitly claimed the program re-samples itself at execution. Line183 further clarifies she is talking about probabilistic production.",
+      "guide_use": "Use as a disagreement/confusion over generation versus artifact, not a clean empirical impossibility error. Yacc contrast in Ptacek is about readability, not a claim Yacc is random.",
+      "evidence_ids": [
+        "root-ptacek"
+      ],
+      "primary_locator": "Article section But you have no idea what the code is, especially paragraph beginning People complain; compare transcript159,171,174,183."
+    },
+    {
+      "claim_id": "18101370-C049",
+      "transcript_read": [
+        [
+          97,
+          115
+        ]
+      ],
+      "recommendation": "retain_literal_verdict_with_context",
+      "suggested_assessment": "contradicted",
+      "suggested_claim": "While rejecting ChatGPT-based journalism, Bender says it cannot be a solution to anything and that a story requiring it cannot be written.",
+      "reason": "This is explicit categorical language, with no immediate withdrawal. The local target is a financial-document journalism method, not every imaginable task; retain that context in the guide. Controlled ChatGPT writing and human-referenced text classification provide contemporaneous counterexamples to the universal wording. They do not establish that the FT analysis was valid or that journalism should depend on unverified generation.",
+      "guide_use": "A strong example of overgeneralization from methodological criticism. Do not claim the cited studies prove a particular story was impossible without ChatGPT or independently validate the FT results.",
+      "evidence_ids": [
+        "late-annotation2023",
+        "root-writing",
+        "root-coscientist"
+      ],
+      "primary_locator": "PNAS Results/Evaluation Metrics; Science2023 abstract. Co-Scientist is later Gemini-based compound-system evidence, not a direct ChatGPT test, and is unnecessary for this specific counterexample."
+    },
+    {
+      "claim_id": "18496243-C030",
+      "transcript_read": [
+        [
+          20,
+          35
+        ],
+        [
+          57,
+          75
+        ]
+      ],
+      "recommendation": "revise_scope_and_calibrate",
+      "suggested_assessment": "overstated",
+      "suggested_claim": "Hanna denies Turley\u2019s claimed transition from a conversational ChatGPT to one that can go do real work for the user.",
+      "reason": "Her last sentence is broad, but the immediate antecedent is a claimed transition toward delegated work, not merely assisted writing. Human-assisted task benefits refute the broad no-usefulness reading; they do not by themselves validate the particular ChatGPT agent capability Turley invokes. The current literal categorical framing suppresses that distinction. No immediate qualification retracts the denial, but the agentic context warrants overstated rather than an unqualified contradicted headline.",
+      "guide_use": "Explain that measurable useful assistance already existed while the claimed breadth/reliability of autonomous work needs its own evaluation. Keep line26\u2019s valid warning that code volume does not prove usefulness separate.",
+      "evidence_ids": [
+        "root-writing",
+        "root-support",
+        "root-coscientist"
+      ],
+      "primary_locator": "Science writing experiment and NBER support study involve human workers; Nature2026 Co-Scientist uses Gemini with expert guidance, not the exact ChatGPT product or fully autonomous labor."
+    }
+  ]
+}

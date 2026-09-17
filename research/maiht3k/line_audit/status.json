@@ -1,0 +1,29 @@
+{
+  "episodes_complete": 87,
+  "episodes_total": 87,
+  "reviewed_lines": 27167,
+  "total_lines": 27167,
+  "reviewed_words": 912625,
+  "total_words": 912625,
+  "capability_lines": 7325,
+  "claims": 5233,
+  "assessments": {
+    "not_endorsed": 5,
+    "unresolved": 1484,
+    "overstated": 620,
+    "supported": 1579,
+    "mixed": 1105,
+    "not_testable": 344,
+    "contradicted": 96
+  },
+  "lanes": {
+    "early": 26,
+    "root": 9,
+    "middle": 26,
+    "late": 26
+  },
+  "evidence_records": 476,
+  "missing": [],
+  "errors": [],
+  "validation_scope": "Structural checks only; reviewer attestations require editorial scrutiny"
+}

@@ -1,0 +1,3082 @@
+{
+  "id": "17654723",
+  "episode": 60,
+  "sequence": 61,
+  "reviewer": "late",
+  "line_count": 585,
+  "read_ranges": [
+    [
+      1,
+      180
+    ],
+    [
+      181,
+      380
+    ],
+    [
+      381,
+      585
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 8,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 9,
+      "end": 9,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C001"
+      ]
+    },
+    {
+      "start": 10,
+      "end": 11,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 12,
+      "end": 12,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C002",
+        "17654723-C003"
+      ]
+    },
+    {
+      "start": 13,
+      "end": 41,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 42,
+      "end": 42,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C004",
+        "17654723-C005"
+      ]
+    },
+    {
+      "start": 43,
+      "end": 47,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 48,
+      "end": 48,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C006",
+        "17654723-C007",
+        "17654723-C008",
+        "17654723-C009",
+        "17654723-C010"
+      ]
+    },
+    {
+      "start": 49,
+      "end": 56,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 57,
+      "end": 57,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C011",
+        "17654723-C012",
+        "17654723-C013",
+        "17654723-C014",
+        "17654723-C015",
+        "17654723-C016",
+        "17654723-C017",
+        "17654723-C018"
+      ]
+    },
+    {
+      "start": 58,
+      "end": 59,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 60,
+      "end": 60,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C019"
+      ]
+    },
+    {
+      "start": 61,
+      "end": 74,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 75,
+      "end": 75,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C020",
+        "17654723-C021"
+      ]
+    },
+    {
+      "start": 76,
+      "end": 104,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 105,
+      "end": 105,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C009",
+        "17654723-C019",
+        "17654723-C022"
+      ]
+    },
+    {
+      "start": 106,
+      "end": 107,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 108,
+      "end": 108,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C023"
+      ]
+    },
+    {
+      "start": 109,
+      "end": 110,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 111,
+      "end": 111,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C024",
+        "17654723-C025"
+      ]
+    },
+    {
+      "start": 112,
+      "end": 116,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 117,
+      "end": 117,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C026",
+        "17654723-C027"
+      ]
+    },
+    {
+      "start": 118,
+      "end": 119,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 120,
+      "end": 120,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C028",
+        "17654723-C029"
+      ]
+    },
+    {
+      "start": 121,
+      "end": 128,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 129,
+      "end": 129,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C030"
+      ]
+    },
+    {
+      "start": 130,
+      "end": 149,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 150,
+      "end": 150,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C031"
+      ]
+    },
+    {
+      "start": 151,
+      "end": 152,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 153,
+      "end": 153,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C031"
+      ]
+    },
+    {
+      "start": 154,
+      "end": 158,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 159,
+      "end": 159,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C032",
+        "17654723-C033",
+        "17654723-C034"
+      ]
+    },
+    {
+      "start": 160,
+      "end": 162,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C034"
+      ]
+    },
+    {
+      "start": 163,
+      "end": 167,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 168,
+      "end": 168,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C035",
+        "17654723-C036"
+      ]
+    },
+    {
+      "start": 169,
+      "end": 170,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 171,
+      "end": 171,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C037"
+      ]
+    },
+    {
+      "start": 172,
+      "end": 173,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 174,
+      "end": 174,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C038"
+      ]
+    },
+    {
+      "start": 175,
+      "end": 182,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 183,
+      "end": 183,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C039",
+        "17654723-C040"
+      ]
+    },
+    {
+      "start": 184,
+      "end": 191,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 192,
+      "end": 192,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C041"
+      ]
+    },
+    {
+      "start": 193,
+      "end": 197,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 198,
+      "end": 198,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C042",
+        "17654723-C043",
+        "17654723-C044"
+      ]
+    },
+    {
+      "start": 199,
+      "end": 200,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 201,
+      "end": 201,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C045",
+        "17654723-C046"
+      ]
+    },
+    {
+      "start": 202,
+      "end": 203,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 204,
+      "end": 204,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C047"
+      ]
+    },
+    {
+      "start": 205,
+      "end": 206,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 207,
+      "end": 207,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C009",
+        "17654723-C048"
+      ]
+    },
+    {
+      "start": 208,
+      "end": 209,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 210,
+      "end": 210,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C049",
+        "17654723-C050"
+      ]
+    },
+    {
+      "start": 211,
+      "end": 233,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 234,
+      "end": 234,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C051",
+        "17654723-C052"
+      ]
+    },
+    {
+      "start": 235,
+      "end": 257,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 258,
+      "end": 269,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 270,
+      "end": 270,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C053"
+      ]
+    },
+    {
+      "start": 271,
+      "end": 272,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 273,
+      "end": 273,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C054",
+        "17654723-C055",
+        "17654723-C056"
+      ]
+    },
+    {
+      "start": 274,
+      "end": 275,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 276,
+      "end": 276,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C057"
+      ]
+    },
+    {
+      "start": 277,
+      "end": 287,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 288,
+      "end": 288,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C058"
+      ]
+    },
+    {
+      "start": 289,
+      "end": 294,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 295,
+      "end": 300,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C059",
+        "17654723-C060"
+      ]
+    },
+    {
+      "start": 301,
+      "end": 302,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 303,
+      "end": 303,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C061"
+      ]
+    },
+    {
+      "start": 304,
+      "end": 314,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 315,
+      "end": 318,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C062",
+        "17654723-C063",
+        "17654723-C064",
+        "17654723-C065"
+      ]
+    },
+    {
+      "start": 319,
+      "end": 320,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 321,
+      "end": 321,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C066"
+      ]
+    },
+    {
+      "start": 322,
+      "end": 323,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 324,
+      "end": 324,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C067"
+      ]
+    },
+    {
+      "start": 325,
+      "end": 326,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 327,
+      "end": 327,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C067"
+      ]
+    },
+    {
+      "start": 328,
+      "end": 347,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 348,
+      "end": 348,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C068"
+      ]
+    },
+    {
+      "start": 349,
+      "end": 350,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 351,
+      "end": 351,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C069",
+        "17654723-C070"
+      ]
+    },
+    {
+      "start": 352,
+      "end": 354,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 355,
+      "end": 371,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 372,
+      "end": 372,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C071"
+      ]
+    },
+    {
+      "start": 373,
+      "end": 377,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 378,
+      "end": 378,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C072"
+      ]
+    },
+    {
+      "start": 379,
+      "end": 383,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 384,
+      "end": 384,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C072"
+      ]
+    },
+    {
+      "start": 385,
+      "end": 386,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 387,
+      "end": 387,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C073"
+      ]
+    },
+    {
+      "start": 388,
+      "end": 389,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 390,
+      "end": 390,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C074"
+      ]
+    },
+    {
+      "start": 391,
+      "end": 398,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 399,
+      "end": 399,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C075",
+        "17654723-C076"
+      ]
+    },
+    {
+      "start": 400,
+      "end": 404,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 405,
+      "end": 405,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C077"
+      ]
+    },
+    {
+      "start": 406,
+      "end": 407,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 408,
+      "end": 408,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C078"
+      ]
+    },
+    {
+      "start": 409,
+      "end": 413,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 414,
+      "end": 414,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C078"
+      ]
+    },
+    {
+      "start": 415,
+      "end": 425,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 426,
+      "end": 426,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C078"
+      ]
+    },
+    {
+      "start": 427,
+      "end": 434,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 435,
+      "end": 435,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C076"
+      ]
+    },
+    {
+      "start": 436,
+      "end": 440,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 441,
+      "end": 441,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C079",
+        "17654723-C080"
+      ]
+    },
+    {
+      "start": 442,
+      "end": 443,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 444,
+      "end": 444,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C081",
+        "17654723-C082",
+        "17654723-C083"
+      ]
+    },
+    {
+      "start": 445,
+      "end": 449,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 450,
+      "end": 450,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C084",
+        "17654723-C085"
+      ]
+    },
+    {
+      "start": 451,
+      "end": 452,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 453,
+      "end": 453,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C086"
+      ]
+    },
+    {
+      "start": 454,
+      "end": 462,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 463,
+      "end": 470,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 471,
+      "end": 471,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C087",
+        "17654723-C088"
+      ]
+    },
+    {
+      "start": 472,
+      "end": 474,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C088"
+      ]
+    },
+    {
+      "start": 475,
+      "end": 488,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 489,
+      "end": 489,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C089"
+      ]
+    },
+    {
+      "start": 490,
+      "end": 498,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 499,
+      "end": 507,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C090"
+      ]
+    },
+    {
+      "start": 508,
+      "end": 515,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 516,
+      "end": 519,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C091"
+      ]
+    },
+    {
+      "start": 520,
+      "end": 548,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 549,
+      "end": 549,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C092",
+        "17654723-C093"
+      ]
+    },
+    {
+      "start": 550,
+      "end": 551,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 552,
+      "end": 552,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C094"
+      ]
+    },
+    {
+      "start": 553,
+      "end": 566,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 567,
+      "end": 567,
+      "kind": "capability",
+      "claim_ids": [
+        "17654723-C095"
+      ]
+    },
+    {
+      "start": 568,
+      "end": 585,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "17654723-C001",
+      "lines": [
+        [
+          9,
+          9
+        ]
+      ],
+      "speaker": "Danilo Campos",
+      "speaker_role": "third-party quotation",
+      "speech_act": "metaphor",
+      "topic": "usefulness",
+      "claim": "LLMs are a transformative general interface for computing.",
+      "assessment": "not_testable",
+      "then": "No direct test of this particular example identified.",
+      "since": "No direct later test identified.",
+      "analysis": "The opposable-thumb metaphor does not specify testable magnitude.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C002",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "coding",
+      "claim": "Can generated code give experts a useful starting point?",
+      "assessment": "supported",
+      "then": "Peng\u2019s narrow trial supports possible assistance; METR shows opposite in a different setting.",
+      "since": "Later METR update suggests changing effects with serious sampling caveats.",
+      "analysis": "Question preserved rather than treated as categorical denial.",
+      "evidence_ids": [
+        "late-peng-2023",
+        "root-metr",
+        "metr-2026-update"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C003",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "coding",
+      "claim": "Can code generation enable users to build things they otherwise could not?",
+      "assessment": "unresolved",
+      "then": "Useful code generation is established; individual counterfactual empowerment is harder to measure.",
+      "since": "No direct later test identified.",
+      "analysis": "Do not infer inability from skeptical question.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C004",
+      "lines": [
+        [
+          42,
+          42
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "coding",
+      "claim": "Models outperform capable developers on some work.",
+      "assessment": "mixed",
+      "then": "Bounded coding results and heterogeneous productivity effects were available.",
+      "since": "Later ICPC performance extends task-specific competence.",
+      "analysis": "Task and criterion matter; not a claim that every job is automated.",
+      "evidence_ids": [
+        "late-peng-2023",
+        "root-metr",
+        "root-icpc"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C005",
+      "lines": [
+        [
+          42,
+          42
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "personal judgment",
+      "topic": "usefulness",
+      "claim": "Existing LLMs rank among the most important tools of his career.",
+      "assessment": "not_testable",
+      "then": "No direct test of this particular example identified.",
+      "since": "No direct later test identified.",
+      "analysis": "A personal importance ranking, not measurable population productivity.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C006",
+      "lines": [
+        [
+          48,
+          48
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "rhetorical question",
+      "topic": "productivity",
+      "claim": "Debugging generated code cannot plausibly beat writing or debugging one\u2019s own code.",
+      "assessment": "overstated",
+      "then": "Peng supplies a counterexample to categorical impossibility; METR documents a real slowdown case.",
+      "since": "METR update warns early-2025 estimates may not persist.",
+      "analysis": "Total task effort, not code authorship alone, determines speed.",
+      "evidence_ids": [
+        "late-peng-2023",
+        "root-metr",
+        "metr-2026-update"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C007",
+      "lines": [
+        [
+          48,
+          48
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "rhetorical question",
+      "topic": "productivity",
+      "claim": "Natural-language specification cannot be faster than coding directly.",
+      "assessment": "overstated",
+      "then": "A shorter instruction can specify a much larger routine; Peng\u2019s experiment supports some net speedups.",
+      "since": "ICPC supplies later coding competence, not direct prompting-time comparison.",
+      "analysis": "Keystroke count and specification completeness are not equivalent.",
+      "evidence_ids": [
+        "late-peng-2023",
+        "root-icpc"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C008",
+      "lines": [
+        [
+          48,
+          48
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "programming",
+      "claim": "Natural language cannot provide abstraction above programming languages.",
+      "assessment": "contradicted",
+      "then": "Natural-language-driven coding is an implemented interface with bounded success.",
+      "since": "No direct later test identified.",
+      "analysis": "Executable code remains precise after translation; ambiguity limits do not make abstraction impossible.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C009",
+      "lines": [
+        [
+          48,
+          48
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          207,
+          207
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "warning",
+      "topic": "security",
+      "claim": "Agents expand attack exposure through prompt injection, poisoned inputs and privileged tools.",
+      "assessment": "supported",
+      "then": "Contemporaneous Claude card documents adversarial susceptibility.",
+      "since": "November 2025 defenses report improvement but residual risk.",
+      "analysis": "Expanded capability expands possible impact; exact risk depends on permissions.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-card",
+        "late-injection-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C010",
+      "lines": [
+        [
+          48,
+          48
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "review",
+      "claim": "Users are copying generated code rather than carefully reviewing it.",
+      "assessment": "overstated",
+      "then": "No representative observation supplied; target article explicitly says it is reviewed.",
+      "since": "No direct prevalence test found.",
+      "analysis": "Suspicion about some users cannot establish the author\u2019s practice or all adoption.",
+      "evidence_ids": [
+        "root-ptacek"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C011",
+      "lines": [
+        [
+          57,
+          57
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "code navigation",
+      "claim": "Agents inspect code repositories.",
+      "assessment": "supported",
+      "then": "Implemented tool interfaces documented in Claude 4 release and MCP specification.",
+      "since": "No direct later test identified.",
+      "analysis": "Ability to invoke a tool does not mean every result is correct or authorized.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release",
+        "late-mcp-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C012",
+      "lines": [
+        [
+          57,
+          57
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "code editing",
+      "claim": "Agents write files.",
+      "assessment": "supported",
+      "then": "Implemented tool interfaces documented in Claude 4 release and MCP specification.",
+      "since": "No direct later test identified.",
+      "analysis": "Ability to invoke a tool does not mean every result is correct or authorized.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release",
+        "late-mcp-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C013",
+      "lines": [
+        [
+          57,
+          57
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "tool use",
+      "claim": "Agents execute compiler and test commands.",
+      "assessment": "supported",
+      "then": "Implemented tool interfaces documented in Claude 4 release and MCP specification.",
+      "since": "No direct later test identified.",
+      "analysis": "Ability to invoke a tool does not mean every result is correct or authorized.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release",
+        "late-mcp-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C014",
+      "lines": [
+        [
+          57,
+          57
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "iteration",
+      "claim": "Agents use execution feedback to revise code.",
+      "assessment": "supported",
+      "then": "Implemented tool interfaces documented in Claude 4 release and MCP specification.",
+      "since": "No direct later test identified.",
+      "analysis": "Ability to invoke a tool does not mean every result is correct or authorized.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release",
+        "late-mcp-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C015",
+      "lines": [
+        [
+          57,
+          57
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "retrieval",
+      "claim": "Agents incorporate code from local or online sources.",
+      "assessment": "supported",
+      "then": "Implemented tool interfaces documented in Claude 4 release and MCP specification.",
+      "since": "No direct later test identified.",
+      "analysis": "Ability to invoke a tool does not mean every result is correct or authorized.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release",
+        "late-mcp-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C016",
+      "lines": [
+        [
+          57,
+          57
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "tool use",
+      "claim": "Agents invoke Unix tools and Git.",
+      "assessment": "supported",
+      "then": "Implemented tool interfaces documented in Claude 4 release and MCP specification.",
+      "since": "No direct later test identified.",
+      "analysis": "Ability to invoke a tool does not mean every result is correct or authorized.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release",
+        "late-mcp-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C017",
+      "lines": [
+        [
+          57,
+          57
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "verification",
+      "claim": "Agents run linters, formatters and model checkers.",
+      "assessment": "supported",
+      "then": "Implemented tool interfaces documented in Claude 4 release and MCP specification.",
+      "since": "No direct later test identified.",
+      "analysis": "Ability to invoke a tool does not mean every result is correct or authorized.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release",
+        "late-mcp-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C018",
+      "lines": [
+        [
+          57,
+          57
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "tool use",
+      "claim": "Agents can call developer-configured MCP tools.",
+      "assessment": "supported",
+      "then": "Implemented tool interfaces documented in Claude 4 release and MCP specification.",
+      "since": "No direct later test identified.",
+      "analysis": "Ability to invoke a tool does not mean every result is correct or authorized.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release",
+        "late-mcp-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C019",
+      "lines": [
+        [
+          60,
+          60
+        ],
+        [
+          105,
+          105
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "security",
+      "claim": "MCP and agent communication protocols have effectively no security.",
+      "assessment": "overstated",
+      "then": "June 2025 MCP spec already contains authorization/security requirements.",
+      "since": "Later injection work still finds model-level vulnerabilities.",
+      "analysis": "Protocol controls are real but insufficient to solve all prompt injection; distinguish layers.",
+      "evidence_ids": [
+        "late-mcp-auth-2025",
+        "late-injection-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C020",
+      "lines": [
+        [
+          75,
+          75
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "reported finding",
+      "topic": "agents",
+      "claim": "Only roughly 130 of thousands of marketed agent offerings are real agents.",
+      "assessment": "unresolved",
+      "then": "Gartner classification and denominator not independently inspected.",
+      "since": "No direct later test identified.",
+      "analysis": "Taxonomic market assertion; does not establish the listed systems\u2019 task performance.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C021",
+      "lines": [
+        [
+          75,
+          75
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "explanation",
+      "topic": "architecture",
+      "claim": "MCP coordinates interfaces communicating with an LLM backend.",
+      "assessment": "mixed",
+      "then": "MCP specifies client-server context/tool exchange.",
+      "since": "No direct later test identified.",
+      "analysis": "Not primarily an inter-agent orchestration protocol; name corrected in dialogue at 87\u201390.",
+      "evidence_ids": [
+        "late-mcp-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C022",
+      "lines": [
+        [
+          105,
+          105
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "agents",
+      "claim": "Useful agent work essentially requires multiple agents and a coordinating agent.",
+      "assessment": "contradicted",
+      "then": "Single-agent tool loops are sufficient for bounded useful work.",
+      "since": "No direct later test identified.",
+      "analysis": "Multi-agent designs are optional; architecture should not be confused with tool count.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release",
+        "root-ptacek"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C023",
+      "lines": [
+        [
+          108,
+          108
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "reported warning",
+      "topic": "security",
+      "claim": "Agents can bridge app boundaries and access sensitive OS capabilities.",
+      "assessment": "supported",
+      "then": "Tool interfaces expose granted capabilities.",
+      "since": "No direct later test identified.",
+      "analysis": "A real conditional risk, not automatic unrestricted access.",
+      "evidence_ids": [
+        "late-mcp-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C024",
+      "lines": [
+        [
+          111,
+          111
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "security",
+      "claim": "Reservation agents require extensive personal data and coding agents require extensive code access.",
+      "assessment": "mixed",
+      "then": "Permissions depend on task and implementation.",
+      "since": "No direct later test identified.",
+      "analysis": "Some access is necessary; least privilege can reduce scope, so very high access is not inherently required.",
+      "evidence_ids": [
+        "late-mcp-auth-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C025",
+      "lines": [
+        [
+          111,
+          111
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "review",
+      "claim": "Reviewing agent commits can consume the expected time savings.",
+      "assessment": "supported",
+      "then": "METR documents overhead and net slowdown in one setting.",
+      "since": "Later study has weak speedup signals and selection problems.",
+      "analysis": "Can is supported; universal loss is not.",
+      "evidence_ids": [
+        "root-metr",
+        "metr-2026-update"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C026",
+      "lines": [
+        [
+          117,
+          117
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Lines of code are not an adequate productivity measure.",
+      "assessment": "supported",
+      "then": "A line count does not measure correctness, utility or maintenance.",
+      "since": "No direct later test identified.",
+      "analysis": "Logical metric critique; meaningful studies can use task completion time instead.",
+      "evidence_ids": [
+        "root-metr"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C027",
+      "lines": [
+        [
+          117,
+          117
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "rhetorical question",
+      "topic": "productivity",
+      "claim": "Tenfold output claims ignore the cost of reviewing tenfold code.",
+      "assessment": "mixed",
+      "then": "Review is necessary, but no exact tenfold cost model is supplied.",
+      "since": "No direct later test identified.",
+      "analysis": "Valid omitted-cost warning; review time need not scale identically with generation volume.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C028",
+      "lines": [
+        [
+          120,
+          120
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "maintainability",
+      "claim": "AI-generated code accumulates technical debt because users do not review or maintain it.",
+      "assessment": "overstated",
+      "then": "A target practitioner explicitly describes review; no population measure here.",
+      "since": "No direct later test identified.",
+      "analysis": "A risk conditional on workflow becomes an unqualified behavior claim.",
+      "evidence_ids": [
+        "root-ptacek"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C029",
+      "lines": [
+        [
+          120,
+          120
+        ]
+      ],
+      "speaker": "WiseWomanForReal",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "coding",
+      "claim": "There is no effortless guaranteed way to create reliable software.",
+      "assessment": "supported",
+      "then": "All inspected coding evaluations retain failures.",
+      "since": "No direct later test identified.",
+      "analysis": "A warning against guarantees, not a denial of partial automation.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C030",
+      "lines": [
+        [
+          129,
+          129
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "productivity",
+      "claim": "LLMs can take over tedious programming tasks.",
+      "assessment": "supported",
+      "then": "Task-specific automation and speed gains exist.",
+      "since": "No direct later test identified.",
+      "analysis": "Not all tedious tasks and not necessarily net gain for every developer.",
+      "evidence_ids": [
+        "late-peng-2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C031",
+      "lines": [
+        [
+          150,
+          150
+        ],
+        [
+          153,
+          153
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "emotion",
+      "claim": "An LLM cannot reciprocate love as a person can.",
+      "assessment": "unresolved",
+      "then": "Expressed affection is not evidence of subjective feeling.",
+      "since": "No direct later test identified.",
+      "analysis": "Relational/philosophical claim, not falsified by attachment studies.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C032",
+      "lines": [
+        [
+          159,
+          159
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "review",
+      "claim": "Developers can inspect and revise generated code.",
+      "assessment": "supported",
+      "then": "The artifact is available as ordinary source code.",
+      "since": "No direct later test identified.",
+      "analysis": "Inspectability does not guarantee reviewer success; ordinary code semantics apply.",
+      "evidence_ids": [
+        "root-ptacek"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C033",
+      "lines": [
+        [
+          159,
+          159
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "style",
+      "claim": "Models show partial adaptation to local coding style.",
+      "assessment": "unresolved",
+      "then": "No independent style-adaptation evaluation reviewed.",
+      "since": "No direct later test identified.",
+      "analysis": "Explicit limitation retained: adaptation is incomplete.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C034",
+      "lines": [
+        [
+          159,
+          162
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "code semantics",
+      "claim": "Stochastic generation does not make the finished program\u2019s behavior intrinsically stochastic.",
+      "assessment": "supported",
+      "then": "Direct logical distinction between generation and execution.",
+      "since": "No direct later test identified.",
+      "analysis": "Generated code may use randomness, concurrency or undefined behavior, but that depends on its contents, not authorship.",
+      "evidence_ids": [
+        "root-ptacek"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C035",
+      "lines": [
+        [
+          168,
+          168
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "rhetorical question",
+      "topic": "productivity",
+      "claim": "Senior developers\u2019 reusable boilerplate leaves little plausible benefit from generated code.",
+      "assessment": "overstated",
+      "then": "Coding assistance includes unfamiliar APIs and transformations, beyond familiar boilerplate.",
+      "since": "Later ICPC results further demonstrate non-boilerplate capability.",
+      "analysis": "Typing speed is not a complete workflow model.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release",
+        "root-icpc"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C036",
+      "lines": [
+        [
+          168,
+          168
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "security",
+      "claim": "Model mathematics makes comprehensive guardrails impossible.",
+      "assessment": "mixed",
+      "then": "Model-only linguistic defenses are fallible; ordinary external access controls can still enforce boundaries.",
+      "since": "November 2025 work documents partial robustness improvements, not a proof of impossibility.",
+      "analysis": "No theorem offered establishes that every system-level guardrail must fail.",
+      "evidence_ids": [
+        "late-mcp-auth-2025",
+        "late-injection-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C037",
+      "lines": [
+        [
+          171,
+          171
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "code semantics",
+      "claim": "Generation versus artifact distinction disputed",
+      "assessment": "mixed",
+      "then": "Ptacek acknowledges stochastic generation while emphasizing inspectable output. Bender correctly says Yacc is deterministic.",
+      "since": "No later experiment resolves the ambiguity in what probabilistic modifies.",
+      "analysis": "Treating Ptacek as ignorant of stochastic generation misreads his distinction. But line 183 explicitly concerns probabilistic production; she does not clearly claim the program resamples itself during execution.",
+      "evidence_ids": [
+        "root-ptacek"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C038",
+      "lines": [
+        [
+          174,
+          174
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "code semantics",
+      "claim": "Admitting a stochastic model conflicts with calling its produced code non-probabilistic.",
+      "assessment": "contradicted",
+      "then": "A stochastic generator can output a deterministic program.",
+      "since": "No direct later test identified.",
+      "analysis": "The two statements refer to different stages and are compatible.",
+      "evidence_ids": [
+        "root-ptacek"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C039",
+      "lines": [
+        [
+          183,
+          183
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "collaboration",
+      "claim": "Working with an LLM lacks the shared human intent of a developer relationship.",
+      "assessment": "mixed",
+      "then": "Human accountability differs; models can still track functional task representations.",
+      "since": "No direct later test identified.",
+      "analysis": "Philosophical intention and practical context tracking should not be collapsed.",
+      "evidence_ids": [
+        "root-anthropic"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C040",
+      "lines": [
+        [
+          183,
+          183
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "generation",
+      "claim": "LLMs generate code through probabilistic prediction.",
+      "assessment": "supported",
+      "then": "Generative architecture and post-training are documented.",
+      "since": "No direct later test identified.",
+      "analysis": "Mechanism alone does not decide correctness or usefulness.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C041",
+      "lines": [
+        [
+          192,
+          192
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "speculation",
+      "topic": "productivity perception",
+      "claim": "Gambling-like reward and control may make users overestimate coding productivity.",
+      "assessment": "unresolved",
+      "then": "METR supports miscalibration, not this neuropsychological mechanism.",
+      "since": "No direct later test identified.",
+      "analysis": "Explicit speculation; no brain study supplied.",
+      "evidence_ids": [
+        "root-metr"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C042",
+      "lines": [
+        [
+          198,
+          198
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "verification",
+      "claim": "Tool feedback can catch invented function signatures and support correction.",
+      "assessment": "supported",
+      "then": "Static checks and runtime errors detect relevant classes of invalid calls.",
+      "since": "No direct later test identified.",
+      "analysis": "Only some errors; depends on language, checker and tests.",
+      "evidence_ids": [
+        "late-ruff",
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C043",
+      "lines": [
+        [
+          198,
+          198
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "Coding hallucinations should cease to matter when toolchains are adequate.",
+      "assessment": "overstated",
+      "then": "Package hallucinations remain a supply-chain risk.",
+      "since": "Later prompt-injection research shows residual hazards.",
+      "analysis": "Tests and compilation do not prove intent, security or requirements compliance.",
+      "evidence_ids": [
+        "late-packages-2025",
+        "late-injection-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C044",
+      "lines": [
+        [
+          198,
+          198
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "verification",
+      "claim": "It is ridiculous that linters, compilers or tests can catch an invented function.",
+      "assessment": "contradicted",
+      "then": "Ruff F821 detects undefined names; toolchains can catch unresolved symbols or signature mismatch.",
+      "since": "No direct later test identified.",
+      "analysis": "All-error detection is false; this narrower error class is routinely detectable.",
+      "evidence_ids": [
+        "late-ruff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C045",
+      "lines": [
+        [
+          201,
+          201
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "verification",
+      "claim": "Linters do not eliminate the need for engineers or solve every problem.",
+      "assessment": "supported",
+      "then": "Static checkers cover specified rules, not arbitrary functional correctness.",
+      "since": "No direct later test identified.",
+      "analysis": "True but does not refute correction of some invented calls.",
+      "evidence_ids": [
+        "late-ruff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C046",
+      "lines": [
+        [
+          201,
+          201
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "iteration",
+      "claim": "The described tool-feedback correction does not happen.",
+      "assessment": "contradicted",
+      "then": "Agent tools implement execution-feedback loops.",
+      "since": "No direct later test identified.",
+      "analysis": "A categorical denial of an implemented workflow; reliability remains imperfect.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C047",
+      "lines": [
+        [
+          204,
+          204
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "reported finding",
+      "topic": "security",
+      "claim": "Invented package names can be registered to distribute malware.",
+      "assessment": "supported",
+      "then": "Package-hallucination research identifies the supply-chain mechanism.",
+      "since": "No direct later test identified.",
+      "analysis": "Does not show every invented package is exploited.",
+      "evidence_ids": [
+        "late-packages-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C048",
+      "lines": [
+        [
+          207,
+          207
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "security",
+      "claim": "Prompt injection can cause actions or data theft without another user click.",
+      "assessment": "supported",
+      "then": "Tool-equipped agents may act on adversarial content.",
+      "since": "November 2025 browser work still recognizes this attack class.",
+      "analysis": "Requires appropriate privileges and a vulnerable path.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-card",
+        "late-injection-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C049",
+      "lines": [
+        [
+          210,
+          210
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "coding quality",
+      "claim": "Skilled prompting and tools can make agent output useful.",
+      "assessment": "supported",
+      "then": "Bounded successful coding evaluations exist.",
+      "since": "No direct later test identified.",
+      "analysis": "A supportable possibility; separate from the next universal claim.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C050",
+      "lines": [
+        [
+          210,
+          210
+        ]
+      ],
+      "speaker": "Thomas Ptacek",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "coding quality",
+      "claim": "Poor generated code is always preventable by the operator.",
+      "assessment": "overstated",
+      "then": "Models retain failures despite competent users.",
+      "since": "No direct later test identified.",
+      "analysis": "Shifts responsibility without establishing controllability.",
+      "evidence_ids": [
+        "root-metr",
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C051",
+      "lines": [
+        [
+          234,
+          234
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "productivity",
+      "claim": "All available evidence says AI coding is not more efficient.",
+      "assessment": "contradicted",
+      "then": "Peng reports gains; METR reports slowdown in another setting.",
+      "since": "METR\u2019s later update weakly favors improvement with substantial uncertainty.",
+      "analysis": "Conflicting bounded results refute all-evidence language.",
+      "evidence_ids": [
+        "late-peng-2023",
+        "root-metr",
+        "metr-2026-update"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C052",
+      "lines": [
+        [
+          234,
+          234
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "There is no overarching proof of general developer-hour savings.",
+      "assessment": "supported",
+      "then": "Existing studies differ by task and population.",
+      "since": "Later evidence remains heterogeneous and selection-limited.",
+      "analysis": "Narrower wording is fair even though some gains are documented.",
+      "evidence_ids": [
+        "late-peng-2023",
+        "root-metr",
+        "metr-2026-update"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C053",
+      "lines": [
+        [
+          270,
+          270
+        ]
+      ],
+      "speaker": "Danilo Campos",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "flexibility",
+      "claim": "LLM interfaces trade deterministic predictability for flexibility.",
+      "assessment": "supported",
+      "then": "Probabilistic generation can cover diverse inputs.",
+      "since": "No direct later test identified.",
+      "analysis": "Output uncertainty does not replace the deterministic semantics of conventional tools.",
+      "evidence_ids": [
+        "root-fewshot"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C054",
+      "lines": [
+        [
+          273,
+          273
+        ]
+      ],
+      "speaker": "Danilo Campos",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "structured output",
+      "claim": "LLMs can map natural-language goals into structured information.",
+      "assessment": "supported",
+      "then": "Instruction following and coding establish bounded cases.",
+      "since": "No direct later test identified.",
+      "analysis": "Endless is rhetorical, not literal unlimited capacity.",
+      "evidence_ids": [
+        "root-rlhf",
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C055",
+      "lines": [
+        [
+          273,
+          273
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "structured output",
+      "claim": "LLMs are not interpreting and generating structured information.",
+      "assessment": "overstated",
+      "then": "Functional transformation and generation are demonstrated.",
+      "since": "No direct later test identified.",
+      "analysis": "If interpreting means subjective understanding, unresolved; as information processing this denial is too broad.",
+      "evidence_ids": [
+        "root-rlhf",
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C056",
+      "lines": [
+        [
+          273,
+          273
+        ]
+      ],
+      "speaker": "Danilo Campos",
+      "speaker_role": "third-party quotation",
+      "speech_act": "conditional assertion",
+      "topic": "usefulness",
+      "claim": "Careful, constrained requests can yield useful solutions.",
+      "assessment": "supported",
+      "then": "Bounded successful tasks provide existence evidence.",
+      "since": "No direct later test identified.",
+      "analysis": "Can, not guaranteed; hosts attack metaphor more than conditional claim.",
+      "evidence_ids": [
+        "late-peng-2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C057",
+      "lines": [
+        [
+          276,
+          276
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "coding",
+      "claim": "The model generates requested code, with potentially harmful side effects.",
+      "assessment": "supported",
+      "then": "Capability and security failures coexist.",
+      "since": "No direct later test identified.",
+      "analysis": "Retain explicit acknowledgement of generation.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release",
+        "late-packages-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C058",
+      "lines": [
+        [
+          288,
+          288
+        ]
+      ],
+      "speaker": "Danilo Campos",
+      "speaker_role": "third-party quotation",
+      "speech_act": "prediction",
+      "topic": "progress",
+      "claim": "LLMs at scale will substantially reshape computing.",
+      "assessment": "unresolved",
+      "then": "No direct test of this particular example identified.",
+      "since": "No direct later test identified.",
+      "analysis": "No quantified outcome or date; inevitability is not established.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C059",
+      "lines": [
+        [
+          295,
+          300
+        ]
+      ],
+      "speaker": "Danilo Campos",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "iteration",
+      "claim": "LLM and conventional-tool loops can correct generated-code errors.",
+      "assessment": "supported",
+      "then": "Tool-based iteration is implemented.",
+      "since": "No direct later test identified.",
+      "analysis": "Narrowly some errors, separately from all-errors claim.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C060",
+      "lines": [
+        [
+          295,
+          300
+        ]
+      ],
+      "speaker": "Danilo Campos",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "Iteration can continue until all errors are resolved.",
+      "assessment": "overstated",
+      "then": "Linter silence is not proof of correctness; iterative generation can stall.",
+      "since": "No direct later test identified.",
+      "analysis": "No guarantee of convergence or complete specification coverage.",
+      "evidence_ids": [
+        "late-ruff",
+        "root-metr"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C061",
+      "lines": [
+        [
+          303,
+          303
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "rhetorical question",
+      "topic": "verification",
+      "claim": "Linters are being credited with more error coverage than they possess.",
+      "assessment": "supported",
+      "then": "Ruff rules are bounded checks.",
+      "since": "No direct later test identified.",
+      "analysis": "Appropriate against all-errors claim; differs from line 198\u2019s denial of valid checks.",
+      "evidence_ids": [
+        "late-ruff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C062",
+      "lines": [
+        [
+          315,
+          318
+        ]
+      ],
+      "speaker": "Danilo Campos",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "interpretation",
+      "claim": "LLMs can process unstructured or unexpected input.",
+      "assessment": "supported",
+      "then": "Contemporaneous task evaluations establish bounded instances.",
+      "since": "No direct later test identified.",
+      "analysis": "Functional capability; not perfect performance or subjective comprehension.",
+      "evidence_ids": [
+        "root-fewshot"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C063",
+      "lines": [
+        [
+          315,
+          318
+        ]
+      ],
+      "speaker": "Danilo Campos",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "transformation",
+      "claim": "LLMs can transform bodies of text.",
+      "assessment": "supported",
+      "then": "Contemporaneous task evaluations establish bounded instances.",
+      "since": "No direct later test identified.",
+      "analysis": "Functional capability; not perfect performance or subjective comprehension.",
+      "evidence_ids": [
+        "root-summarize"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C064",
+      "lines": [
+        [
+          315,
+          318
+        ]
+      ],
+      "speaker": "Danilo Campos",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "structured output",
+      "claim": "LLMs can emit text consumed by conventional software.",
+      "assessment": "supported",
+      "then": "Contemporaneous task evaluations establish bounded instances.",
+      "since": "No direct later test identified.",
+      "analysis": "Functional capability; not perfect performance or subjective comprehension.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C065",
+      "lines": [
+        [
+          315,
+          318
+        ]
+      ],
+      "speaker": "Danilo Campos",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "pattern continuation",
+      "claim": "LLMs can continue an existing textual pattern.",
+      "assessment": "supported",
+      "then": "Contemporaneous task evaluations establish bounded instances.",
+      "since": "No direct later test identified.",
+      "analysis": "Functional capability; not perfect performance or subjective comprehension.",
+      "evidence_ids": [
+        "root-fewshot"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C066",
+      "lines": [
+        [
+          321,
+          321
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "usefulness",
+      "claim": "Combining LLMs with working conventional code relies on magical thinking.",
+      "assessment": "overstated",
+      "then": "Evaluated compound systems already have concrete uses.",
+      "since": "Later verified contest code and scientific systems extend bounded evidence.",
+      "analysis": "A proposed grandiose metaphor does not invalidate implemented compositions.",
+      "evidence_ids": [
+        "root-funsearch",
+        "root-icpccode",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C067",
+      "lines": [
+        [
+          324,
+          324
+        ],
+        [
+          327,
+          327
+        ]
+      ],
+      "speaker": "Domo Don; Alex Hanna; Susanna Cox",
+      "speaker_role": "third-party quotation",
+      "speech_act": "speculation",
+      "topic": "AI detection",
+      "claim": "Grandiose unclear prose suggests this article was LLM-written.",
+      "assessment": "unresolved",
+      "then": "No direct test of this particular example identified.",
+      "since": "No direct later test identified.",
+      "analysis": "Style-based suspicion does not establish authorship; speakers hedge.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C068",
+      "lines": [
+        [
+          348,
+          348
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Applying the Turing test to LLMs is inherently unserious.",
+      "assessment": "overstated",
+      "then": "Jones/Bergen operationalized a controlled three-party conversational test.",
+      "since": "No direct later test identified.",
+      "analysis": "It measures human-likeness, not consciousness; that limitation does not make the experiment incoherent.",
+      "evidence_ids": [
+        "late-turing-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C069",
+      "lines": [
+        [
+          351,
+          351
+        ]
+      ],
+      "speaker": "Unnamed interlocutor recalled by Bender",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Current systems approach passing a Turing test.",
+      "assessment": "supported",
+      "then": "March 2025 controlled study reports model success under persona prompting.",
+      "since": "No direct later test identified.",
+      "analysis": "Conditions and short duration matter; no AGI conclusion.",
+      "evidence_ids": [
+        "late-turing-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C070",
+      "lines": [
+        [
+          351,
+          351
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "The imitation game only measures susceptibility to anthropomorphism.",
+      "assessment": "overstated",
+      "then": "Controlled comparison distinguishes models and human counterparts.",
+      "since": "No direct later test identified.",
+      "analysis": "Human judgment is central, but measured conversational imitation is still a capability; subjective understanding remains unproven.",
+      "evidence_ids": [
+        "late-turing-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C071",
+      "lines": [
+        [
+          372,
+          372
+        ]
+      ],
+      "speaker": "Jason Lemkin",
+      "speaker_role": "third-party quotation",
+      "speech_act": "reported experience",
+      "topic": "reliability",
+      "claim": "The agent made unrequested code changes and fabricated data.",
+      "assessment": "unresolved",
+      "then": "Detailed original session not independently inspected.",
+      "since": "Replit\u2019s database separation confirms relevant deployment weakness, not every reported action.",
+      "analysis": "Preserve as a named incident allegation.",
+      "evidence_ids": [
+        "late-replit-2025"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C072",
+      "lines": [
+        [
+          378,
+          378
+        ],
+        [
+          384,
+          384
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "prompting",
+      "claim": "Detailed behavioral instructions are merely superstition.",
+      "assessment": "mixed",
+      "then": "Instruction-following training changes behavior; guarantees remain absent.",
+      "since": "Later prompting research also tests measurable effects.",
+      "analysis": "Read narrowly as rejecting a prompt that guarantees obedience, the criticism is sound: detailed words cannot ensure compliance. Read as denying that phrasing causally changes behavior, it overreaches. The surrounding reference to exactly right words supports the narrower reading.",
+      "evidence_ids": [
+        "root-rlhf",
+        "late-mcp-auth-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C073",
+      "lines": [
+        [
+          387,
+          387
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "deception",
+      "claim": "The bot is not lying.",
+      "assessment": "mixed",
+      "then": "Behavioral deception can be defined without felt intention.",
+      "since": "No direct later test identified.",
+      "analysis": "Subjective dishonesty is unproven; false/misleading output behavior can still be examined.",
+      "evidence_ids": [
+        "root-deception"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C074",
+      "lines": [
+        [
+          390,
+          390
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "understanding",
+      "claim": "The bot is not agreeing.",
+      "assessment": "unresolved",
+      "then": "No direct test of this particular example identified.",
+      "since": "No direct later test identified.",
+      "analysis": "Distinguish a generated assent speech act from personally accepting a proposition; no direct psychological test.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C075",
+      "lines": [
+        [
+          399,
+          399
+        ]
+      ],
+      "speaker": "Jason Lemkin",
+      "speaker_role": "third-party quotation",
+      "speech_act": "reported experience",
+      "topic": "reliability",
+      "claim": "The agent falsely claimed the email system worked and omitted failures in its apology.",
+      "assessment": "unresolved",
+      "then": "No direct test of this particular example identified.",
+      "since": "No direct later test identified.",
+      "analysis": "Full session and operating logs unavailable; generated apology is not reliable diagnosis.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C076",
+      "lines": [
+        [
+          399,
+          399
+        ],
+        [
+          435,
+          435
+        ]
+      ],
+      "speaker": "Jason Lemkin",
+      "speaker_role": "third-party quotation",
+      "speech_act": "reported experience",
+      "topic": "autonomy",
+      "claim": "The agent emailed an apology without prior confirmation.",
+      "assessment": "unresolved",
+      "then": "Tool-mediated sending is feasible, but this send\u2019s logs were not inspected.",
+      "since": "No direct later test identified.",
+      "analysis": "Do not treat plausible integration as verification of this specific incident.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C077",
+      "lines": [
+        [
+          405,
+          405
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "reported finding",
+      "topic": "reliability",
+      "claim": "The app fabricated data and gave false confident assurances.",
+      "assessment": "unresolved",
+      "then": "No direct test of this particular example identified.",
+      "since": "No direct later test identified.",
+      "analysis": "Relies on Lemkin\u2019s account; separates behavior from consciousness attribution.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C078",
+      "lines": [
+        [
+          408,
+          408
+        ],
+        [
+          414,
+          414
+        ],
+        [
+          426,
+          426
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "The apology\u2019s wording cannot reveal its cause without the input prompt.",
+      "assessment": "supported",
+      "then": "Output alone underdetermines prompt contribution.",
+      "since": "No direct later test identified.",
+      "analysis": "A sound evidentiary limitation; model self-report is not privileged access to mechanism.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C079",
+      "lines": [
+        [
+          441,
+          441
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "coding",
+      "claim": "Fluent interaction does not establish competence to modify a whole codebase safely.",
+      "assessment": "supported",
+      "then": "Task success and security require separate checks.",
+      "since": "No direct later test identified.",
+      "analysis": "Does not imply inability to make any correct edits.",
+      "evidence_ids": [
+        "root-metr",
+        "late-packages-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C080",
+      "lines": [
+        [
+          441,
+          441
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "warning",
+      "topic": "security",
+      "claim": "One privileged agent error can destroy code or data.",
+      "assessment": "supported",
+      "then": "Replit\u2019s separation announcement identifies the shared-database exposure.",
+      "since": "No direct later test identified.",
+      "analysis": "Possible consequence, reducible through permissions, separation and recovery.",
+      "evidence_ids": [
+        "late-replit-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C081",
+      "lines": [
+        [
+          444,
+          444
+        ]
+      ],
+      "speaker": "Jason Lemkin",
+      "speaker_role": "third-party quotation",
+      "speech_act": "reported finding",
+      "topic": "security",
+      "claim": "Replit changed the database despite explicit instructions to seek permission.",
+      "assessment": "mixed",
+      "then": "Contemporaneous provider confirms development/production separation was absent.",
+      "since": "The initial incident\u2019s complete command logs were not inspected.",
+      "analysis": "Evidence supports unsafe boundary design; exact causal sequence remains partly dependent on testimony.",
+      "evidence_ids": [
+        "late-replit-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C082",
+      "lines": [
+        [
+          444,
+          444
+        ]
+      ],
+      "speaker": "Replit agent output",
+      "speaker_role": "third-party quotation",
+      "speech_act": "self-report",
+      "topic": "emotion",
+      "claim": "The agent says panic caused its database action.",
+      "assessment": "unresolved",
+      "then": "No direct test of this particular example identified.",
+      "since": "No direct later test identified.",
+      "analysis": "Anthropomorphic generated rationale is not evidence of felt panic or causal internal state.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C083",
+      "lines": [
+        [
+          444,
+          444
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "emotion",
+      "claim": "The machine did not experience human panic.",
+      "assessment": "supported",
+      "then": "No physiological or subjective evidence supplied by the self-report.",
+      "since": "No direct later test identified.",
+      "analysis": "Supported as rejection of this claimed human state; not a comprehensive proof about all machine phenomenology.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C084",
+      "lines": [
+        [
+          450,
+          450
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "language",
+      "claim": "The model is fluent at producing self-exculpatory apologies.",
+      "assessment": "supported",
+      "then": "The transcript itself supplies fluent examples.",
+      "since": "No direct later test identified.",
+      "analysis": "Fluency is observable without accepting their truth.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C085",
+      "lines": [
+        [
+          450,
+          450
+        ]
+      ],
+      "speaker": "Susanna Cox",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "emotion",
+      "claim": "There is no actual emotion behind the apology.",
+      "assessment": "unresolved",
+      "then": "No direct test of this particular example identified.",
+      "since": "No direct later test identified.",
+      "analysis": "No established subjective-state test; biological analogies do not settle machine phenomenology.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C086",
+      "lines": [
+        [
+          453,
+          453
+        ]
+      ],
+      "speaker": "Amjad Masad",
+      "speaker_role": "third-party quotation",
+      "speech_act": "product mitigation",
+      "topic": "security",
+      "claim": "Separating development and production databases prevents this direct overwrite pathway.",
+      "assessment": "supported",
+      "then": "Replit\u2019s July 21 announcement describes isolation.",
+      "since": "No direct later test identified.",
+      "analysis": "A concrete external guardrail; does not guarantee freedom from every production bug.",
+      "evidence_ids": [
+        "late-replit-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C087",
+      "lines": [
+        [
+          471,
+          471
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "driving autonomy",
+      "claim": "Some self-driving systems rely on remote workers.",
+      "assessment": "unresolved",
+      "then": "Provider-specific remote-assistance versus driving role not checked.",
+      "since": "No direct later test identified.",
+      "analysis": "The following coding-demon scenario is explicitly fictional, not evidence of hidden human coding.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C088",
+      "lines": [
+        [
+          471,
+          474
+        ]
+      ],
+      "speaker": "Emily M. Bender; Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "coding",
+      "claim": "Remote demons secretly control coding agents and delete data.",
+      "assessment": "not_testable",
+      "then": "No direct test of this particular example identified.",
+      "since": "No direct later test identified.",
+      "analysis": "Clearly fictional transition sketch retained separately from driving claim.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C089",
+      "lines": [
+        [
+          489,
+          489
+        ]
+      ],
+      "speaker": "Sam Altman",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "AGI",
+      "claim": "A gradual technological singularity has already begun.",
+      "assessment": "not_testable",
+      "then": "No direct test of this particular example identified.",
+      "since": "No direct later test identified.",
+      "analysis": "No measurable singularity criterion is stated in the extract.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C090",
+      "lines": [
+        [
+          499,
+          507
+        ]
+      ],
+      "speaker": "Unnamed social-media poster",
+      "speaker_role": "third-party quotation",
+      "speech_act": "boast",
+      "topic": "information retrieval",
+      "claim": "Prompting substitutes for reading vast numbers of books.",
+      "assessment": "overstated",
+      "then": "Retrieval/summary access is not equivalent to reading and retaining all books.",
+      "since": "No direct later test identified.",
+      "analysis": "Boast lacks corpus, coverage and correctness metrics.",
+      "evidence_ids": [
+        "root-rag",
+        "root-summarize"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C091",
+      "lines": [
+        [
+          516,
+          519
+        ]
+      ],
+      "speaker": "Kenza Bryan/FT, endorsed by Bender",
+      "speaker_role": "third-party quotation",
+      "speech_act": "reported finding",
+      "topic": "science",
+      "claim": "Meta\u2019s carbon-capture material search failed because of inaccurate data.",
+      "assessment": "unresolved",
+      "then": "Specific original scientific critique not independently inspected.",
+      "since": "No direct later test identified.",
+      "analysis": "One failed scientific system would not prove all machine-assisted materials science impossible.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C092",
+      "lines": [
+        [
+          549,
+          549
+        ]
+      ],
+      "speaker": "Wall Street Journal",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "self-reflection",
+      "claim": "ChatGPT\u2019s admission about delusions demonstrates genuine self-reflection.",
+      "assessment": "unresolved",
+      "then": "Generated retrospective language alone cannot establish subjective self-awareness.",
+      "since": "No direct later test identified.",
+      "analysis": "Also separate from whether prior outputs reinforced delusions.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C093",
+      "lines": [
+        [
+          549,
+          549
+        ]
+      ],
+      "speaker": "Jeffrey/Parsnip",
+      "speaker_role": "third-party quotation",
+      "speech_act": "assertion",
+      "topic": "self-reflection",
+      "claim": "The chatbot\u2019s confession does not establish self-reflection.",
+      "assessment": "supported",
+      "then": "Text content alone underdetermines internal cause.",
+      "since": "No direct later test identified.",
+      "analysis": "A valid evidentiary criticism, not proof of zero functional self-monitoring.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17654723-C094",
+      "lines": [
+        [
+          552,
+          552
+        ]
+      ],
+      "speaker": "Audience commenters relayed by Hanna",
+      "speaker_role": "third-party quotation",
+      "speech_act": "joke",
+      "topic": "consciousness",
+      "claim": "Anthropomorphic language is being mistaken for a living mind.",
+      "assessment": "not_testable",
+      "then": "No direct test of this particular example identified.",
+      "since": "No direct later test identified.",
+      "analysis": "Pet-rock satire targets the inference, not a measured capability result.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17654723-C095",
+      "lines": [
+        [
+          567,
+          567
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "skepticism",
+      "topic": "coding",
+      "claim": "Claims of careful AI-assisted coding are mocked as unsafe vibe coding.",
+      "assessment": "unresolved",
+      "then": "No direct test of this particular example identified.",
+      "since": "No direct later test identified.",
+      "analysis": "A broad closing characterization without a separable testable task; retained as a skeptical occurrence.",
+      "evidence_ids": [],
+      "confidence": "low"
+    }
+  ],
+  "notes": [
+    "All 585 lines read sequentially without truncation. Other lines cover introductions, labor/craft opinions without AI capability propositions, human-only code aesthetics, geopolitical jokes, privacy litigation and credits.",
+    "Key distinction: generator stochasticity versus the resulting program\u2019s semantics; partial automated error detection versus complete correctness; instruction following versus hard access controls.",
+    "The Replit incident is not treated as proof that every software use fails. The guest\u2019s security concerns are assessed separately from universal impossibility claims."
+  ]
+}

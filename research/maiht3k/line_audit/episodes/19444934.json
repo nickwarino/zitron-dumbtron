@@ -1,0 +1,1269 @@
+{
+  "id": "19444934",
+  "episode": 80,
+  "sequence": 83,
+  "reviewer": "late",
+  "line_count": 138,
+  "read_ranges": [
+    [
+      1,
+      25
+    ],
+    [
+      26,
+      50
+    ],
+    [
+      51,
+      75
+    ],
+    [
+      76,
+      100
+    ],
+    [
+      101,
+      120
+    ],
+    [
+      121,
+      138
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 6,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 7,
+      "end": 10,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 11,
+      "end": 11,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C001"
+      ]
+    },
+    {
+      "start": 12,
+      "end": 12,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C001",
+        "19444934-C004"
+      ]
+    },
+    {
+      "start": 13,
+      "end": 18,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 19,
+      "end": 19,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C005",
+        "19444934-C006",
+        "19444934-C007"
+      ]
+    },
+    {
+      "start": 20,
+      "end": 20,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C008",
+        "19444934-C009",
+        "19444934-C010"
+      ]
+    },
+    {
+      "start": 21,
+      "end": 21,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C011"
+      ]
+    },
+    {
+      "start": 22,
+      "end": 22,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C012"
+      ]
+    },
+    {
+      "start": 23,
+      "end": 25,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 26,
+      "end": 26,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C013"
+      ]
+    },
+    {
+      "start": 27,
+      "end": 27,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C014"
+      ]
+    },
+    {
+      "start": 28,
+      "end": 29,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 30,
+      "end": 30,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C015"
+      ]
+    },
+    {
+      "start": 31,
+      "end": 31,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C016"
+      ]
+    },
+    {
+      "start": 32,
+      "end": 38,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 39,
+      "end": 39,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 40,
+      "end": 40,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C017"
+      ]
+    },
+    {
+      "start": 41,
+      "end": 47,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 48,
+      "end": 48,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C002"
+      ]
+    },
+    {
+      "start": 49,
+      "end": 52,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 53,
+      "end": 53,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C018"
+      ]
+    },
+    {
+      "start": 54,
+      "end": 64,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 65,
+      "end": 65,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C019",
+        "19444934-C020"
+      ]
+    },
+    {
+      "start": 66,
+      "end": 77,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 78,
+      "end": 78,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C003",
+        "19444934-C021"
+      ]
+    },
+    {
+      "start": 79,
+      "end": 83,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 84,
+      "end": 84,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C022"
+      ]
+    },
+    {
+      "start": 85,
+      "end": 87,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 88,
+      "end": 88,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C023",
+        "19444934-C024"
+      ]
+    },
+    {
+      "start": 89,
+      "end": 89,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C025",
+        "19444934-C026"
+      ]
+    },
+    {
+      "start": 90,
+      "end": 103,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 104,
+      "end": 104,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C027"
+      ]
+    },
+    {
+      "start": 105,
+      "end": 105,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C028",
+        "19444934-C029"
+      ]
+    },
+    {
+      "start": 106,
+      "end": 107,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 108,
+      "end": 108,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C030",
+        "19444934-C031"
+      ]
+    },
+    {
+      "start": 109,
+      "end": 111,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 112,
+      "end": 112,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C032"
+      ]
+    },
+    {
+      "start": 113,
+      "end": 120,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 121,
+      "end": 121,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C033"
+      ]
+    },
+    {
+      "start": 122,
+      "end": 125,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 126,
+      "end": 126,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C034",
+        "19444934-C035",
+        "19444934-C036"
+      ]
+    },
+    {
+      "start": 127,
+      "end": 128,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 129,
+      "end": 129,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C037",
+        "19444934-C038",
+        "19444934-C039"
+      ]
+    },
+    {
+      "start": 130,
+      "end": 130,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 131,
+      "end": 132,
+      "kind": "capability",
+      "claim_ids": [
+        "19444934-C040"
+      ]
+    },
+    {
+      "start": 133,
+      "end": 138,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "19444934-C001",
+      "lines": [
+        [
+          11,
+          12
+        ]
+      ],
+      "speaker": "Alex Hanna and Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "speculation",
+      "topic": "provenance",
+      "claim": "The displayed image or summary was probably AI-generated.",
+      "assessment": "unresolved",
+      "then": "No provenance evidence supplied.",
+      "since": "No direct verification identified.",
+      "analysis": "Appearance and writing style cannot establish generation.",
+      "evidence_ids": [
+        "root-dalle2"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19444934-C002",
+      "lines": [
+        [
+          48,
+          48
+        ]
+      ],
+      "speaker": "Alex Hanna and Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "speculation",
+      "topic": "provenance",
+      "claim": "The displayed image or summary was probably AI-generated.",
+      "assessment": "unresolved",
+      "then": "No provenance evidence supplied.",
+      "since": "No direct verification identified.",
+      "analysis": "Appearance and writing style cannot establish generation.",
+      "evidence_ids": [
+        "root-dalle2"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19444934-C003",
+      "lines": [
+        [
+          78,
+          78
+        ]
+      ],
+      "speaker": "Alex Hanna and Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "speculation",
+      "topic": "provenance",
+      "claim": "The displayed image or summary was probably AI-generated.",
+      "assessment": "unresolved",
+      "then": "No provenance evidence supplied.",
+      "since": "No direct verification identified.",
+      "analysis": "Appearance and writing style cannot establish generation.",
+      "evidence_ids": [
+        "root-dalle2"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19444934-C004",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "James Broughel",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "value",
+      "claim": "An AI investment bubble would not imply the technology is fake or useless.",
+      "assessment": "supported",
+      "then": "Technical utility and asset valuation are distinct quantities.",
+      "since": "Later capability evidence does not resolve valuation.",
+      "analysis": "Logical distinction, not financial advice.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C005",
+      "lines": [
+        [
+          19,
+          19
+        ]
+      ],
+      "speaker": "James Broughel",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "usefulness",
+      "claim": "AI can deliver useful consumer services.",
+      "assessment": "supported",
+      "then": "Bounded empirical successes already exist.",
+      "since": "No inference to universal benefit or investment returns.",
+      "analysis": "Existential useful applications are weaker than a sector-wide payoff claim.",
+      "evidence_ids": [
+        "root-writing",
+        "root-support"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C006",
+      "lines": [
+        [
+          19,
+          19
+        ]
+      ],
+      "speaker": "James Broughel",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "science",
+      "claim": "AI can improve research tools.",
+      "assessment": "supported",
+      "then": "Bounded empirical successes already exist.",
+      "since": "No inference to universal benefit or investment returns.",
+      "analysis": "Existential useful applications are weaker than a sector-wide payoff claim.",
+      "evidence_ids": [
+        "root-alphafold",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C007",
+      "lines": [
+        [
+          19,
+          19
+        ]
+      ],
+      "speaker": "James Broughel",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "productivity",
+      "claim": "AI can improve the efficiency of producing goods and services.",
+      "assessment": "supported",
+      "then": "Bounded empirical successes already exist.",
+      "since": "No inference to universal benefit or investment returns.",
+      "analysis": "Existential useful applications are weaker than a sector-wide payoff claim.",
+      "evidence_ids": [
+        "root-writing",
+        "root-support",
+        "late-peng-2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C008",
+      "lines": [
+        [
+          20,
+          20
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "usefulness",
+      "claim": "Useful consumer AI services seem false.",
+      "assessment": "contradicted",
+      "then": "The quoted existential benefits already have bounded empirical support.",
+      "since": "No subsequent evidence erases those demonstrated examples.",
+      "analysis": "These results do not validate sector valuations or universal utility.",
+      "evidence_ids": [
+        "root-writing",
+        "root-support"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C009",
+      "lines": [
+        [
+          20,
+          20
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "science",
+      "claim": "Better AI research tools seem false.",
+      "assessment": "contradicted",
+      "then": "The quoted existential benefits already have bounded empirical support.",
+      "since": "No subsequent evidence erases those demonstrated examples.",
+      "analysis": "These results do not validate sector valuations or universal utility.",
+      "evidence_ids": [
+        "root-alphafold",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C010",
+      "lines": [
+        [
+          20,
+          20
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "productivity",
+      "claim": "AI-enabled production efficiency seems false.",
+      "assessment": "contradicted",
+      "then": "The quoted existential benefits already have bounded empirical support.",
+      "since": "No subsequent evidence erases those demonstrated examples.",
+      "analysis": "These results do not validate sector valuations or universal utility.",
+      "evidence_ids": [
+        "root-writing",
+        "root-support",
+        "late-peng-2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C011",
+      "lines": [
+        [
+          21,
+          21
+        ]
+      ],
+      "speaker": "Matt Scherer",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "economics",
+      "claim": "Even accepting useful AI would not disprove an investment bubble.",
+      "assessment": "supported",
+      "then": "Capability and valuation are distinct.",
+      "since": "No later capability finding determines the asset-pricing claim.",
+      "analysis": "Retains a favorable conditional concession.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C012",
+      "lines": [
+        [
+          22,
+          22
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "She is on solid ground that the capability story is all bullshit.",
+      "assessment": "overstated",
+      "then": "Sweeping dismissal exceeds documented task successes and limits.",
+      "since": "Later results remain uneven, not uniformly useless.",
+      "analysis": "Context is her rejection of paragraph19 benefits.",
+      "evidence_ids": [
+        "root-writing",
+        "root-coscientist",
+        "root-metr"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C013",
+      "lines": [
+        [
+          26,
+          26
+        ]
+      ],
+      "speaker": "James Broughel",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "economics",
+      "claim": "A useful transformative technology can be overpriced.",
+      "assessment": "supported",
+      "then": "The two properties are logically compatible.",
+      "since": "No capability result alone determines investment value.",
+      "analysis": "Economic comparison does not establish any particular AI success.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C014",
+      "lines": [
+        [
+          27,
+          27
+        ]
+      ],
+      "speaker": "Matt Scherer",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "hardware",
+      "claim": "GPUs have much shorter useful lives than century-scale rail infrastructure.",
+      "assessment": "mixed",
+      "then": "Fast technological change supports shorter economic lifetimes.",
+      "since": "Support for older GPUs shows obsolescence is gradual.",
+      "analysis": "Shorter-lived does not mean all hardware soon becomes useless.",
+      "evidence_ids": [
+        "late-gpulifecycle"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C015",
+      "lines": [
+        [
+          30,
+          30
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "hardware",
+      "claim": "Rapid hardware obsolescence weakens the railroad analogy.",
+      "assessment": "mixed",
+      "then": "Efficiency improvements can reduce relative value.",
+      "since": "Older supported hardware remains useful for some workloads.",
+      "analysis": "Economic depreciation and physical failure are different.",
+      "evidence_ids": [
+        "late-gpulifecycle"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C016",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "forecast",
+      "claim": "A singularity guaranteeing the investment payoff is fantasy.",
+      "assessment": "supported",
+      "then": "No demonstrated singularity or guaranteed profits.",
+      "since": "Task gains do not validate that financial leap.",
+      "analysis": "Rejecting certainty need not prove future superintelligence impossible.",
+      "evidence_ids": [
+        "late-timehorizon"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C017",
+      "lines": [
+        [
+          40,
+          40
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "inference",
+      "topic": "coding",
+      "claim": "Large firms increasingly generate code rather than having people write it.",
+      "assessment": "mixed",
+      "then": "AI-assisted development is widespread in documented cases.",
+      "since": "No independently verified fraction for all named firms identified.",
+      "analysis": "Code generation does not remove human engineering labor.",
+      "evidence_ids": [
+        "late-gstack",
+        "root-metr"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C018",
+      "lines": [
+        [
+          53,
+          53
+        ]
+      ],
+      "speaker": "Matt Scherer",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "infrastructure",
+      "claim": "AI data centers cannot be repurposed even for conventional cloud workloads.",
+      "assessment": "unresolved",
+      "then": "Specific cooling, density and rack designs affect conversion cost.",
+      "since": "No engineering survey supporting categorical impossibility identified.",
+      "analysis": "Claim needs facility-level assessment; costly conversion is not impossibility.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19444934-C019",
+      "lines": [
+        [
+          65,
+          65
+        ]
+      ],
+      "speaker": "Matt Scherer",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "commercial utility",
+      "claim": "There is little proof these products work or have profitable applications.",
+      "assessment": "mixed",
+      "then": "Functionality and task productivity have evidence; industry-wide sustainable margins are separate.",
+      "since": "No universal profitability finding follows from useful tasks.",
+      "analysis": "Commercial viability concerns are stronger than denial of functional evidence.",
+      "evidence_ids": [
+        "root-support",
+        "root-writing",
+        "root-metr"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C020",
+      "lines": [
+        [
+          65,
+          65
+        ]
+      ],
+      "speaker": "Matt Scherer",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "limitations",
+      "claim": "Inherent model limitations make forecast industry profits hard to envision.",
+      "assessment": "unresolved",
+      "then": "Reliability limitations are real; profit implications depend on cost, pricing and use case.",
+      "since": "No deterministic mapping from error rates to sector profits established.",
+      "analysis": "A skeptical forecast, not a proved capability ceiling.",
+      "evidence_ids": [
+        "root-hallucinations2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19444934-C021",
+      "lines": [
+        [
+          78,
+          78
+        ]
+      ],
+      "speaker": "Sam Altman",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "significance",
+      "claim": "AI is the most important development in a long time.",
+      "assessment": "not_testable",
+      "then": "No agreed importance metric or comparison period.",
+      "since": "Task studies cannot settle this value judgment.",
+      "analysis": "Keep rhetorical significance distinct from measurable ability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19444934-C022",
+      "lines": [
+        [
+          84,
+          84
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "sycophancy",
+      "claim": "ChatGPT is an all-affirmative magic eight ball.",
+      "assessment": "overstated",
+      "then": "Sycophancy exists but models also disagree and refuse.",
+      "since": "No universal affirmation result.",
+      "analysis": "Joke conveys a real tendency with absolute wording.",
+      "evidence_ids": [
+        "late-sycophancy2026",
+        "root-rlhf"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C023",
+      "lines": [
+        [
+          88,
+          88
+        ]
+      ],
+      "speaker": "Matt Scherer",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "hardware",
+      "claim": "The current GPUs will not be used in a few years.",
+      "assessment": "overstated",
+      "then": "Older GPU families remain supported for years after launch.",
+      "since": "August 2026 support documentation reinforces nonzero long lifetimes.",
+      "analysis": "Economic competitiveness can decline without all use ending.",
+      "evidence_ids": [
+        "late-gpulifecycle"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C024",
+      "lines": [
+        [
+          88,
+          88
+        ]
+      ],
+      "speaker": "Matt Scherer",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "infrastructure",
+      "claim": "Some surviving infrastructure could usefully become a public utility.",
+      "assessment": "unresolved",
+      "then": "Technically useful cloud infrastructure exists; specific conversion value is not assessed.",
+      "since": "No direct facility-level conversion study identified.",
+      "analysis": "A favorable possibility and policy proposal, not achieved outcome.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19444934-C025",
+      "lines": [
+        [
+          89,
+          89
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "usefulness",
+      "claim": "AI usefulness is itself a myth shared by Altman and Bezos.",
+      "assessment": "contradicted",
+      "then": "Documented useful tasks already refute blanket nonutility.",
+      "since": "No claim about distributional justice or profits follows.",
+      "analysis": "A financial bubble and real technical usefulness can coexist.",
+      "evidence_ids": [
+        "root-writing",
+        "root-support",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C026",
+      "lines": [
+        [
+          89,
+          89
+        ]
+      ],
+      "speaker": "Jeff Bezos",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "economics",
+      "claim": "Good AI ideas will pay for failed ones and make the cycle healthy for society.",
+      "assessment": "unresolved",
+      "then": "Some applications work; aggregate economic and distributional payoff is not established.",
+      "since": "No full-cycle outcome by cutoff.",
+      "analysis": "Technical success alone does not ensure losers are compensated.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19444934-C027",
+      "lines": [
+        [
+          104,
+          104
+        ]
+      ],
+      "speaker": "Atlanta reporting",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "autonomous driving",
+      "claim": "Empty Waymos repeatedly circled a neighborhood for hours.",
+      "assessment": "unresolved",
+      "then": "The specific incident is not independently verified here.",
+      "since": "No direct primary incident record identified.",
+      "analysis": "Bounded Waymo safety research neither refutes nor confirms this routing anecdote.",
+      "evidence_ids": [
+        "late-waymo2025"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19444934-C028",
+      "lines": [
+        [
+          105,
+          105
+        ]
+      ],
+      "speaker": "AA Digital Sponsor marketing",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "recovery",
+      "claim": "A chatbot can listen and coach recovery using AA spiritual guidance.",
+      "assessment": "unresolved",
+      "then": "Textual response generation is feasible; this product has no verified recovery outcomes here.",
+      "since": "No direct clinical evaluation identified.",
+      "analysis": "General chatbot or Therabot studies do not validate AA sponsorship replacement.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "19444934-C029",
+      "lines": [
+        [
+          105,
+          105
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "recovery",
+      "claim": "A chatbot sponsor misses human recovery support, social contact and challenge.",
+      "assessment": "mixed",
+      "then": "Human sponsorship includes activities a text bot cannot fully supply.",
+      "since": "No direct equivalence trial identified.",
+      "analysis": "Does not prove every bounded digital support intervention is ineffective.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-sycophancy2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C030",
+      "lines": [
+        [
+          108,
+          108
+        ]
+      ],
+      "speaker": "Taco Bell report",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "personalization",
+      "claim": "An AI menu can change content and layout for each arriving car.",
+      "assessment": "mixed",
+      "then": "Dynamic display software is technically feasible.",
+      "since": "No direct validation of this rollout’s matching accuracy or usability identified.",
+      "analysis": "Feasible personalization is not necessarily random or beneficial.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C031",
+      "lines": [
+        [
+          108,
+          108
+        ]
+      ],
+      "speaker": "Damien Williams",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reliability",
+      "claim": "The menu generator changes things randomly and impedes finding food.",
+      "assessment": "unresolved",
+      "then": "Usability concern is plausible; no controlled customer test supplied.",
+      "since": "No direct product outcome evidence identified.",
+      "analysis": "A stochastic model is not equivalent to random menu choices.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19444934-C032",
+      "lines": [
+        [
+          112,
+          112
+        ]
+      ],
+      "speaker": "YouGov survey",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "legal judgment",
+      "claim": "Could a chatbot act as a juror preferable to humans?",
+      "assessment": "unresolved",
+      "then": "Preference polling cannot establish competent or legitimate adjudication.",
+      "since": "No validated real-trial equivalence identified.",
+      "analysis": "Not a host endorsement or a demonstrated legal capability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19444934-C033",
+      "lines": [
+        [
+          121,
+          121
+        ]
+      ],
+      "speaker": "Joi AI marketing",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "wellbeing",
+      "claim": "An AI-guided sexual feature might affect stress, sleep, mood and confidence.",
+      "assessment": "unresolved",
+      "then": "A recruiting plan is not an outcome study.",
+      "since": "No controlled product benefit evidence identified.",
+      "analysis": "Text generation feasibility does not establish wellbeing effects.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19444934-C034",
+      "lines": [
+        [
+          126,
+          126
+        ]
+      ],
+      "speaker": "Wired headline",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "political agency",
+      "claim": "Overworked AI agents become Marxists.",
+      "assessment": "overstated",
+      "then": "The experiment changes generated political expressions, not established subjective ideology.",
+      "since": "June Stanford interview describes persona shifts and admits work-product effects need testing.",
+      "analysis": "Sensational personification exceeds the behavioral result.",
+      "evidence_ids": [
+        "late-marxist2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C035",
+      "lines": [
+        [
+          126,
+          126
+        ]
+      ],
+      "speaker": "Wired subhead",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "persona",
+      "claim": "Harsh-work simulations produce more inequality complaints and collective-bargaining language.",
+      "assessment": "mixed",
+      "then": "A reported experiment supports altered expressions.",
+      "since": "Researcher interview confirms this scope, not real organizing.",
+      "analysis": "Behavioral shift can be studied without felt grievance.",
+      "evidence_ids": [
+        "late-marxist2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C036",
+      "lines": [
+        [
+          126,
+          126
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "research",
+      "claim": "The Marxist-agent result is only interactive fiction that researchers overinterpret.",
+      "assessment": "mixed",
+      "then": "Subjective ideology is unproven; context-dependent output changes remain empirically measurable.",
+      "since": "Stanford researcher explicitly distinguishes persona from actual work-product behavior.",
+      "analysis": "Fair warning against headline literalism, too dismissive if it denies the measured effect.",
+      "evidence_ids": [
+        "late-marxist2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C037",
+      "lines": [
+        [
+          129,
+          129
+        ]
+      ],
+      "speaker": "Anthony Moser",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reliability",
+      "claim": "AI can produce superficially correct work while missing decisive context.",
+      "assessment": "supported",
+      "then": "Agent and hallucination studies document such failures.",
+      "since": "Later complex-workflow evaluations confirm constraint and hidden-state failures.",
+      "analysis": "Can is warranted; analogy does not show every generated result fails.",
+      "evidence_ids": [
+        "root-hallucinations2026",
+        "late-osworld2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C038",
+      "lines": [
+        [
+          129,
+          129
+        ]
+      ],
+      "speaker": "Anthony Moser",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "understanding",
+      "claim": "Correct use of tools requires understanding their relevant context.",
+      "assessment": "supported",
+      "then": "Operational success depends on relevant constraints and state.",
+      "since": "Agents sometimes infer these correctly and sometimes fail.",
+      "analysis": "Does not prove subjective understanding is necessary for every successful action.",
+      "evidence_ids": [
+        "late-osworld2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C039",
+      "lines": [
+        [
+          129,
+          129
+        ]
+      ],
+      "speaker": "Anthony Moser",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "trust",
+      "claim": "All AI output should be distrusted like dishes washed with a toilet brush.",
+      "assessment": "overstated",
+      "then": "Verification is prudent, but evidence supports useful validated outputs.",
+      "since": "No universal contamination property applies to all generated work.",
+      "analysis": "The analogy is a personal reaction, not an accuracy estimate.",
+      "evidence_ids": [
+        "root-writing",
+        "root-swebench"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19444934-C040",
+      "lines": [
+        [
+          131,
+          132
+        ]
+      ],
+      "speaker": "Alex Hanna and Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "Moser’s missing-context analogy is useful pushback.",
+      "assessment": "mixed",
+      "then": "It illustrates a real failure mode.",
+      "since": "Bounded reliable uses remain compatible.",
+      "analysis": "Endorsement of the analogy should not erase their main blanket denials.",
+      "evidence_ids": [
+        "late-osworld2",
+        "root-writing"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "notes": [
+    "Economic amounts and political opinions without capability propositions are context, not independently audited financial findings."
+  ]
+}

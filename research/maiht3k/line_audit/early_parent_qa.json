@@ -1,0 +1,101 @@
+{
+  "reviewer": "early",
+  "date": "2026-09-16",
+  "scope": "Bounded independent QA of parent-selected claims; surrounding numbered transcript spans and attached primary sources inspected. No root episode files modified.",
+  "checks": [
+    {
+      "claim_id": "14677380-C018",
+      "transcript_read": [
+        [
+          35,
+          49
+        ]
+      ],
+      "recommendation": "revise",
+      "suggested_assessment": "mixed",
+      "suggested_claim": "The discussed intercoder-agreement comparison measures consistency across ChatGPT runs, not agreement with human annotators, and consistency alone is insufficient.",
+      "reason": "Lines39\u201346 explicitly distinguish accuracy and agreement; Hanna reads the human accuracy benchmark at41 and explains the distinction again at46. Bender44 most naturally refers to the agreement metric. The current No human comparison paraphrase strips that local scope. Her implication that the whole paper relies only on consistency is misleading, but do not classify this as an unambiguous denial of every human comparison.",
+      "evidence_ids": [
+        "late-annotation2023"
+      ],
+      "primary_locator": "Results and Evaluation Metrics: accuracy uses trained-human gold; agreement compares runs within the same group."
+    },
+    {
+      "claim_id": "14677380-C056",
+      "transcript_read": [
+        [
+          178,
+          199
+        ]
+      ],
+      "recommendation": "retain_verdict_rewrite_reason",
+      "suggested_assessment": "contradicted",
+      "suggested_claim": "Trott proposes replacing human norming judgments and discarding the human comparison.",
+      "reason": "Line190 can concern future norming rather than the validation experiment, so merely pointing to six validation datasets is incomplete rebuttal. The stronger primary contradiction is Trott\u2019s Augmentation vs replacement section: it explicitly recommends retaining human gold standards and humans in the loop, warns of drift without them, and calls complete replacement premature. Some partial substitution is indeed proposed, which the analysis should acknowledge.",
+      "evidence_ids": [
+        "root-trott2024"
+      ],
+      "primary_locator": "Augmentation vs. replacement; Conclusion. Later social forecasts are unnecessary to this textual correction."
+    },
+    {
+      "claim_id": "17153034-C009",
+      "related_claim_id": "17153034-C010",
+      "transcript_read": [
+        [
+          64,
+          78
+        ]
+      ],
+      "recommendation": "narrow_and_calibrate",
+      "suggested_assessment": "overstated",
+      "suggested_claim": "Bender rejects the portrayal of existing city-street self-driving as autonomous capability, citing remote support and cone failures.",
+      "reason": "Line72 directly rejects the quoted navigation claim, but the surrounding framing is AGI and emerging technology. Do not paraphrase this as saying no car ever navigates city streets or as endorsing remote continuous driving, which she does not explicitly say. Waymo rider-only operations rebut a categorical inability; real fleet assistance supports part of her caution. The source supports neither AGI nor complete independence from people. Current contradicted is defensible only if the literal narrow denial is retained with this scope caveat.",
+      "evidence_ids": [
+        "root-waymo2024",
+        "waymo2024",
+        "root-waymo2026"
+      ],
+      "primary_locator": "May21 2024 fleet response paragraphs1\u20138; Sept5 2024 Safety Data Hub; Feb17 2026 remote-assistance description. All are company accounts, not independent telemetry audits."
+    },
+    {
+      "claim_id": "17236295-C047",
+      "transcript_read": [
+        [
+          374,
+          390
+        ]
+      ],
+      "recommendation": "revise",
+      "suggested_assessment": "overstated",
+      "suggested_claim": "The permitting tool takes important city and county personnel out of the process.",
+      "reason": "Hanna387 makes a displacement inference, but does not explicitly say every reviewer is removed. Announcement retains staff review after owner pre-check, which undercuts the implied elimination of professional review. It does not establish unchanged staffing, workload or decision authority. Thus contradicted and Government reviewers removed are too categorical; mark the specific inference unsupported or overstated without claiming the tool has proven safeguards.",
+      "evidence_ids": [
+        "root-permit2025"
+      ],
+      "primary_locator": "April30 2025 announcement paragraph describing owner pre-check before submission and review by city/county staff."
+    },
+    {
+      "claim_id": "19667703-C058",
+      "related_claim_ids": [
+        "19667703-C059",
+        "19667703-C060"
+      ],
+      "transcript_read": [
+        [
+          121,
+          135
+        ]
+      ],
+      "recommendation": "retain_with_scope",
+      "suggested_assessment": "contradicted",
+      "suggested_claim": "AlphaFold has no actual scientific value, inferred from reported team dismantling.",
+      "reason": "Line130 explicitly dismisses actual value and131\u2013132 reiterate the inference. Primary experimental use of AlphaFold structures supplies a concrete counterexample; an organizational shift cannot undo that use. Preserve the valid separate point that all protein folding is not solved. Database partnership/expansion supports ongoing resources, but does not independently disprove the specific later FT staffing report or prove every AlphaFold research team continues.",
+      "evidence_ids": [
+        "root-proteins",
+        "root-alphafold",
+        "root-alphafold-partnership"
+      ],
+      "primary_locator": "Nature domainome paper: Data filtering and normalization; Data availability. EMBL-EBI Oct7 2025 renewal and March16/May19 2026 database expansion."
+    }
+  ]
+}

@@ -1,0 +1,2851 @@
+{
+  "id": "16174384",
+  "episode": 45,
+  "sequence": 45,
+  "reviewer": "middle",
+  "line_count": 624,
+  "read_ranges": [
+    [
+      1,
+      110
+    ],
+    [
+      111,
+      220
+    ],
+    [
+      221,
+      330
+    ],
+    [
+      331,
+      440
+    ],
+    [
+      441,
+      540
+    ],
+    [
+      541,
+      624
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 11,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 12,
+      "end": 12,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C001",
+        "16174384-C002"
+      ]
+    },
+    {
+      "start": 13,
+      "end": 29,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 30,
+      "end": 30,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C003"
+      ]
+    },
+    {
+      "start": 31,
+      "end": 32,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 33,
+      "end": 33,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C004"
+      ]
+    },
+    {
+      "start": 34,
+      "end": 59,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 60,
+      "end": 60,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C005"
+      ]
+    },
+    {
+      "start": 61,
+      "end": 83,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 84,
+      "end": 84,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C006"
+      ]
+    },
+    {
+      "start": 85,
+      "end": 86,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 87,
+      "end": 87,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C007",
+        "16174384-C008",
+        "16174384-C009"
+      ]
+    },
+    {
+      "start": 88,
+      "end": 92,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 93,
+      "end": 93,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C010",
+        "16174384-C011"
+      ]
+    },
+    {
+      "start": 94,
+      "end": 95,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 96,
+      "end": 96,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C012"
+      ]
+    },
+    {
+      "start": 97,
+      "end": 116,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 117,
+      "end": 117,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C013"
+      ]
+    },
+    {
+      "start": 118,
+      "end": 119,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 120,
+      "end": 120,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C014"
+      ]
+    },
+    {
+      "start": 121,
+      "end": 125,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 126,
+      "end": 126,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C015",
+        "16174384-C016",
+        "16174384-C017",
+        "16174384-C018",
+        "16174384-C019",
+        "16174384-C020",
+        "16174384-C021"
+      ]
+    },
+    {
+      "start": 127,
+      "end": 128,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 129,
+      "end": 129,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C022"
+      ]
+    },
+    {
+      "start": 130,
+      "end": 134,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 135,
+      "end": 135,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C023"
+      ]
+    },
+    {
+      "start": 136,
+      "end": 140,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 141,
+      "end": 141,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C024"
+      ]
+    },
+    {
+      "start": 142,
+      "end": 149,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 150,
+      "end": 150,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C025"
+      ]
+    },
+    {
+      "start": 151,
+      "end": 158,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 159,
+      "end": 159,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C026"
+      ]
+    },
+    {
+      "start": 160,
+      "end": 182,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 183,
+      "end": 183,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C027"
+      ]
+    },
+    {
+      "start": 184,
+      "end": 188,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 189,
+      "end": 189,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C028"
+      ]
+    },
+    {
+      "start": 190,
+      "end": 206,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 207,
+      "end": 207,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C029",
+        "16174384-C030"
+      ]
+    },
+    {
+      "start": 208,
+      "end": 209,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 210,
+      "end": 210,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C031"
+      ]
+    },
+    {
+      "start": 211,
+      "end": 218,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 219,
+      "end": 219,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C032"
+      ]
+    },
+    {
+      "start": 220,
+      "end": 221,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 222,
+      "end": 222,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C033"
+      ]
+    },
+    {
+      "start": 223,
+      "end": 224,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 225,
+      "end": 225,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C034"
+      ]
+    },
+    {
+      "start": 226,
+      "end": 239,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 240,
+      "end": 240,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C035"
+      ]
+    },
+    {
+      "start": 241,
+      "end": 251,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 252,
+      "end": 252,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C036"
+      ]
+    },
+    {
+      "start": 253,
+      "end": 254,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 255,
+      "end": 255,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C037"
+      ]
+    },
+    {
+      "start": 256,
+      "end": 284,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 285,
+      "end": 285,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C038"
+      ]
+    },
+    {
+      "start": 286,
+      "end": 299,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 300,
+      "end": 300,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C039"
+      ]
+    },
+    {
+      "start": 301,
+      "end": 302,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 303,
+      "end": 303,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C040"
+      ]
+    },
+    {
+      "start": 304,
+      "end": 305,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 306,
+      "end": 306,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C041"
+      ]
+    },
+    {
+      "start": 307,
+      "end": 332,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 333,
+      "end": 333,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C042"
+      ]
+    },
+    {
+      "start": 334,
+      "end": 353,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 354,
+      "end": 354,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C043",
+        "16174384-C044",
+        "16174384-C045"
+      ]
+    },
+    {
+      "start": 355,
+      "end": 365,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 366,
+      "end": 366,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C046"
+      ]
+    },
+    {
+      "start": 367,
+      "end": 377,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 378,
+      "end": 378,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C047"
+      ]
+    },
+    {
+      "start": 379,
+      "end": 389,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 390,
+      "end": 390,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C048"
+      ]
+    },
+    {
+      "start": 391,
+      "end": 398,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 399,
+      "end": 399,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C049"
+      ]
+    },
+    {
+      "start": 400,
+      "end": 401,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 402,
+      "end": 402,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C050"
+      ]
+    },
+    {
+      "start": 403,
+      "end": 404,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 405,
+      "end": 405,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C051"
+      ]
+    },
+    {
+      "start": 406,
+      "end": 407,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 408,
+      "end": 408,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C052"
+      ]
+    },
+    {
+      "start": 409,
+      "end": 410,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 411,
+      "end": 411,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C053"
+      ]
+    },
+    {
+      "start": 412,
+      "end": 470,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 471,
+      "end": 471,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C054",
+        "16174384-C055"
+      ]
+    },
+    {
+      "start": 472,
+      "end": 473,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 474,
+      "end": 474,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C056"
+      ]
+    },
+    {
+      "start": 475,
+      "end": 476,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 477,
+      "end": 477,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C057"
+      ]
+    },
+    {
+      "start": 478,
+      "end": 479,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 480,
+      "end": 480,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C058"
+      ]
+    },
+    {
+      "start": 481,
+      "end": 485,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 486,
+      "end": 486,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C059"
+      ]
+    },
+    {
+      "start": 487,
+      "end": 488,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 489,
+      "end": 489,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C060"
+      ]
+    },
+    {
+      "start": 490,
+      "end": 509,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 510,
+      "end": 510,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C061",
+        "16174384-C062",
+        "16174384-C063"
+      ]
+    },
+    {
+      "start": 511,
+      "end": 512,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 513,
+      "end": 513,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C064"
+      ]
+    },
+    {
+      "start": 514,
+      "end": 515,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 516,
+      "end": 516,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C065"
+      ]
+    },
+    {
+      "start": 517,
+      "end": 524,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 525,
+      "end": 525,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C066",
+        "16174384-C067"
+      ]
+    },
+    {
+      "start": 526,
+      "end": 530,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 531,
+      "end": 531,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C068",
+        "16174384-C069"
+      ]
+    },
+    {
+      "start": 532,
+      "end": 533,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 534,
+      "end": 534,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C070"
+      ]
+    },
+    {
+      "start": 535,
+      "end": 539,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 540,
+      "end": 540,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C071",
+        "16174384-C072",
+        "16174384-C073",
+        "16174384-C074"
+      ]
+    },
+    {
+      "start": 541,
+      "end": 542,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 543,
+      "end": 543,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C075"
+      ]
+    },
+    {
+      "start": 544,
+      "end": 545,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 546,
+      "end": 546,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C076"
+      ]
+    },
+    {
+      "start": 547,
+      "end": 554,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 555,
+      "end": 555,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C077"
+      ]
+    },
+    {
+      "start": 556,
+      "end": 560,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 561,
+      "end": 561,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C078"
+      ]
+    },
+    {
+      "start": 562,
+      "end": 563,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 564,
+      "end": 564,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C079"
+      ]
+    },
+    {
+      "start": 565,
+      "end": 569,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 570,
+      "end": 570,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C080"
+      ]
+    },
+    {
+      "start": 571,
+      "end": 575,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 576,
+      "end": 576,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C081"
+      ]
+    },
+    {
+      "start": 577,
+      "end": 578,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 579,
+      "end": 579,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C082",
+        "16174384-C083"
+      ]
+    },
+    {
+      "start": 580,
+      "end": 581,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 582,
+      "end": 582,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C084"
+      ]
+    },
+    {
+      "start": 583,
+      "end": 593,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 594,
+      "end": 594,
+      "kind": "capability",
+      "claim_ids": [
+        "16174384-C085"
+      ]
+    },
+    {
+      "start": 595,
+      "end": 624,
+      "kind": "context",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "16174384-C001",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "Technology philanthropists (paraphrased)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "AI tutors can address understaffed classrooms.",
+      "assessment": "mixed",
+      "then": "Pre-episodeTutorCoPilotshowedboundedhuman-AItutoringgains;Khanmigodemoswerenotbroadoutcomeproof.",
+      "since": "2025 physicstutorRCTsupportsboundedlearning;2026 Khanreportacknowledgeslimitedengagement.",
+      "analysis": "Taskassistanceandstudentmotivationmustbedistinguishedfromreplacingteachersorsolvingeducation.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "root-tutor",
+        "khan-open2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C002",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Education’s resource problems are not simply technological problems.",
+      "assessment": "supported",
+      "then": "Toolsdo notprovidestaffing,careorpublicfunding.",
+      "since": "Boundedtrialsdonotshowwhole-systemsubstitution.",
+      "analysis": "Doesnotdenyusefulspecifictools.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "eef2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C003",
+      "lines": [
+        [
+          30,
+          30
+        ]
+      ],
+      "speaker": "Sandra Liu Huang (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "Teacher expertise can improve AI relevance and learning outcomes.",
+      "assessment": "mixed",
+      "then": "Pre-episodeTutorCoPilotshowedboundedhuman-AItutoringgains;Khanmigodemoswerenotbroadoutcomeproof.",
+      "since": "2025 physicstutorRCTsupportsboundedlearning;2026 Khanreportacknowledgeslimitedengagement.",
+      "analysis": "Taskassistanceandstudentmotivationmustbedistinguishedfromreplacingteachersorsolvingeducation.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "root-tutor",
+        "khan-open2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C004",
+      "lines": [
+        [
+          33,
+          33
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Personalized learning is a crock and educator influence is fictitious.",
+      "assessment": "overstated",
+      "then": "Pre-episodeTutorCoPilotshowedboundedhuman-AItutoringgains;Khanmigodemoswerenotbroadoutcomeproof.",
+      "since": "2025 physicstutorRCTsupportsboundedlearning;2026 Khanreportacknowledgeslimitedengagement.",
+      "analysis": "Taskassistanceandstudentmotivationmustbedistinguishedfromreplacingteachersorsolvingeducation.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "root-tutor",
+        "khan-open2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C005",
+      "lines": [
+        [
+          60,
+          60
+        ]
+      ],
+      "speaker": "Funders (paraphrased by Hanna)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "These tools will completely transform education.",
+      "assessment": "unresolved",
+      "then": "Pre-episodeTutorCoPilotshowedboundedhuman-AItutoringgains;Khanmigodemoswerenotbroadoutcomeproof.",
+      "since": "2025 physicstutorRCTsupportsboundedlearning;2026 Khanreportacknowledgeslimitedengagement.",
+      "analysis": "Taskassistanceandstudentmotivationmustbedistinguishedfromreplacingteachersorsolvingeducation.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "root-tutor",
+        "khan-open2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C006",
+      "lines": [
+        [
+          84,
+          84
+        ]
+      ],
+      "speaker": "Sal Khan (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "education",
+      "claim": "AI may bring education’s largest positive transformation.",
+      "assessment": "unresolved",
+      "then": "Pre-episodeTutorCoPilotshowedboundedhuman-AItutoringgains;Khanmigodemoswerenotbroadoutcomeproof.",
+      "since": "2025 physicstutorRCTsupportsboundedlearning;2026 Khanreportacknowledgeslimitedengagement.",
+      "analysis": "Taskassistanceandstudentmotivationmustbedistinguishedfromreplacingteachersorsolvingeducation.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "root-tutor",
+        "khan-open2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C007",
+      "lines": [
+        [
+          87,
+          87
+        ]
+      ],
+      "speaker": "Khan Academy (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "education",
+      "claim": "Every student can have an AI tutor and every teacher an assistant.",
+      "assessment": "mixed",
+      "then": "Pre-episodeTutorCoPilotshowedboundedhuman-AItutoringgains;Khanmigodemoswerenotbroadoutcomeproof.",
+      "since": "2025 physicstutorRCTsupportsboundedlearning;2026 Khanreportacknowledgeslimitedengagement.",
+      "analysis": "Taskassistanceandstudentmotivationmustbedistinguishedfromreplacingteachersorsolvingeducation.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "root-tutor",
+        "khan-open2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C008",
+      "lines": [
+        [
+          87,
+          87
+        ]
+      ],
+      "speaker": "Khan Academy (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "One-to-one tutoring’s two-sigma benefits can motivate economical AI tutoring at scale.",
+      "assessment": "overstated",
+      "then": "Human tutoring outcome does not transfer automatically to AI.",
+      "since": "BoundedAItrialshelp;they donotdemonstrateauniversal2SDgain.",
+      "analysis": "Do nottreatBloom’sresultasKhanmigo’seffect.",
+      "evidence_ids": [
+        "khan-ted2023",
+        "tutorcopilot2024",
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C009",
+      "lines": [
+        [
+          87,
+          87
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "The tutor vision is magical and atomizes education.",
+      "assessment": "mixed",
+      "then": "Pre-episodeTutorCoPilotshowedboundedhuman-AItutoringgains;Khanmigodemoswerenotbroadoutcomeproof.",
+      "since": "2025 physicstutorRCTsupportsboundedlearning;2026 Khanreportacknowledgeslimitedengagement.",
+      "analysis": "Taskassistanceandstudentmotivationmustbedistinguishedfromreplacingteachersorsolvingeducation.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "root-tutor",
+        "khan-open2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C010",
+      "lines": [
+        [
+          93,
+          93
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "With aides and care support extra AI tutors would not be needed.",
+      "assessment": "unresolved",
+      "then": "Pre-episodeTutorCoPilotshowedboundedhuman-AItutoringgains;Khanmigodemoswerenotbroadoutcomeproof.",
+      "since": "2025 physicstutorRCTsupportsboundedlearning;2026 Khanreportacknowledgeslimitedengagement.",
+      "analysis": "Taskassistanceandstudentmotivationmustbedistinguishedfromreplacingteachersorsolvingeducation.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "root-tutor",
+        "khan-open2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C011",
+      "lines": [
+        [
+          93,
+          93
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "A vacant hallucinating chatbot will not help distressed students learn.",
+      "assessment": "mixed",
+      "then": "Pre-episodeTutorCoPilotshowedboundedhuman-AItutoringgains;Khanmigodemoswerenotbroadoutcomeproof.",
+      "since": "2025 physicstutorRCTsupportsboundedlearning;2026 Khanreportacknowledgeslimitedengagement.",
+      "analysis": "Taskassistanceandstudentmotivationmustbedistinguishedfromreplacingteachersorsolvingeducation.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "root-tutor",
+        "khan-open2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C012",
+      "lines": [
+        [
+          96,
+          96
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Khanmigo lacks a human personal relationship.",
+      "assessment": "supported",
+      "then": "Softwareinteractionisnotstudent-teacherrelationship.",
+      "since": "Learninggainsinsometutoringconditionsdonotestablishhumancare.",
+      "analysis": "Relationalclaimnotproofnoeducationalutility.",
+      "evidence_ids": [
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C013",
+      "lines": [
+        [
+          117,
+          117
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Old two-sigma findings cannot by themselves validate current AI tutoring.",
+      "assessment": "supported",
+      "then": "Agealoneisnotrefutation,buttransferrequiresnewdata.",
+      "since": "Latertrialsofferboundednewdata.",
+      "analysis": "Do notdismissaresearchresultsolelybecause 1984.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C014",
+      "lines": [
+        [
+          120,
+          120
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Bell curves obscure what educational outcomes are actually measured.",
+      "assessment": "mixed",
+      "then": "Effectsizegraphneedsdefinedscoreandpopulation.",
+      "since": "Latertrialshavespecifiedoutcomes.",
+      "analysis": "Normalcurvesarenotinherentlyillegitimate.",
+      "evidence_ids": [
+        "tutorcopilot2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C015",
+      "lines": [
+        [
+          126,
+          126
+        ]
+      ],
+      "speaker": "Khan Academy (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "Khanmigo detects mistakes.",
+      "assessment": "mixed",
+      "then": "Productdemosshowselectedexamples,notrepresentativeeffectiveness.",
+      "since": "Laterstudiesvalidateboundedgenericinstruction/diagnosis,notallKhanmigofunctions.",
+      "analysis": "Keepnamed-productreliabilitydistinctfromgenericcapability.",
+      "evidence_ids": [
+        "khan-ted2023",
+        "misconceptions2024",
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C016",
+      "lines": [
+        [
+          126,
+          126
+        ]
+      ],
+      "speaker": "Khan Academy (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "Khanmigo identifies misconceptions.",
+      "assessment": "mixed",
+      "then": "Productdemosshowselectedexamples,notrepresentativeeffectiveness.",
+      "since": "Laterstudiesvalidateboundedgenericinstruction/diagnosis,notallKhanmigofunctions.",
+      "analysis": "Keepnamed-productreliabilitydistinctfromgenericcapability.",
+      "evidence_ids": [
+        "khan-ted2023",
+        "misconceptions2024",
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C017",
+      "lines": [
+        [
+          126,
+          126
+        ]
+      ],
+      "speaker": "Khan Academy (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "Khanmigo gives effective feedback.",
+      "assessment": "mixed",
+      "then": "Productdemosshowselectedexamples,notrepresentativeeffectiveness.",
+      "since": "Laterstudiesvalidateboundedgenericinstruction/diagnosis,notallKhanmigofunctions.",
+      "analysis": "Keepnamed-productreliabilitydistinctfromgenericcapability.",
+      "evidence_ids": [
+        "khan-ted2023",
+        "misconceptions2024",
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C018",
+      "lines": [
+        [
+          126,
+          126
+        ]
+      ],
+      "speaker": "Khan Academy (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "Khanmigo helps with mathematics.",
+      "assessment": "mixed",
+      "then": "Productdemosshowselectedexamples,notrepresentativeeffectiveness.",
+      "since": "Laterstudiesvalidateboundedgenericinstruction/diagnosis,notallKhanmigofunctions.",
+      "analysis": "Keepnamed-productreliabilitydistinctfromgenericcapability.",
+      "evidence_ids": [
+        "khan-ted2023",
+        "misconceptions2024",
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C019",
+      "lines": [
+        [
+          126,
+          126
+        ]
+      ],
+      "speaker": "Khan Academy (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "Khanmigo helps with programming.",
+      "assessment": "mixed",
+      "then": "Productdemosshowselectedexamples,notrepresentativeeffectiveness.",
+      "since": "Laterstudiesvalidateboundedgenericinstruction/diagnosis,notallKhanmigofunctions.",
+      "analysis": "Keepnamed-productreliabilitydistinctfromgenericcapability.",
+      "evidence_ids": [
+        "khan-ted2023",
+        "misconceptions2024",
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C020",
+      "lines": [
+        [
+          126,
+          126
+        ]
+      ],
+      "speaker": "Khan Academy (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "Khanmigo gives context-aware help on videos.",
+      "assessment": "mixed",
+      "then": "Productdemosshowselectedexamples,notrepresentativeeffectiveness.",
+      "since": "Laterstudiesvalidateboundedgenericinstruction/diagnosis,notallKhanmigofunctions.",
+      "analysis": "Keepnamed-productreliabilitydistinctfromgenericcapability.",
+      "evidence_ids": [
+        "khan-ted2023",
+        "misconceptions2024",
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C021",
+      "lines": [
+        [
+          126,
+          126
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "It cannot identify misconceptions because it lacks personal connection and only generates text.",
+      "assessment": "overstated",
+      "then": "Noindividualdiagnosticbenchmarkprovided;mechanismdoesnotestablishimpossibility.",
+      "since": "Dec 2024 benchmarkand 2026 courseanalysisdemonstrateboundedmisconceptionrecognition.",
+      "analysis": "Functionaldiagnosisneednotrequirehumanrelationship;thisdoesnotproveKhanmigoaccurate.",
+      "evidence_ids": [
+        "misconceptions2024",
+        "misconceptions2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C022",
+      "lines": [
+        [
+          129,
+          129
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "endorsement",
+      "topic": "education",
+      "claim": "Agrees that it is not identifying misconceptions.",
+      "assessment": "overstated",
+      "then": "Agreementwithprecedingcategoricaldenial.",
+      "since": "Laterboundedrecognitionevidencecontradictsblanketincapability.",
+      "analysis": "Named-producteffectivenessstilllimited.",
+      "evidence_ids": [
+        "misconceptions2024",
+        "misconceptions2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C023",
+      "lines": [
+        [
+          135,
+          135
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "Students found ways to cheat on each educational platform she encountered.",
+      "assessment": "unresolved",
+      "then": "Firsthandexperiencewithoutindependentartifactreview.",
+      "since": "No directlaterverificationofthoseincidents.",
+      "analysis": "Doesnotestablishliterallyeverypossibletoolcheatable.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C024",
+      "lines": [
+        [
+          141,
+          141
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "No AI education platform can be guaranteed cheat-proof.",
+      "assessment": "supported",
+      "then": "Noguaranteeestablished.",
+      "since": "Laterlearningeffectivenessdoesnotprovidecheatingimmunity.",
+      "analysis": "Absoluteproviderpromiseneedsexhaustiveevidence.",
+      "evidence_ids": [
+        "khan-ted2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C025",
+      "lines": [
+        [
+          150,
+          150
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Low scores are not solely caused by missing tutoring.",
+      "assessment": "supported",
+      "then": "Pre-episodeTutorCoPilotshowedboundedhuman-AItutoringgains;Khanmigodemoswerenotbroadoutcomeproof.",
+      "since": "2025 physicstutorRCTsupportsboundedlearning;2026 Khanreportacknowledgeslimitedengagement.",
+      "analysis": "Taskassistanceandstudentmotivationmustbedistinguishedfromreplacingteachersorsolvingeducation.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "root-tutor",
+        "khan-open2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C026",
+      "lines": [
+        [
+          159,
+          159
+        ]
+      ],
+      "speaker": "Gates and Khan (paraphrased)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "AI can extend privileged tutoring experiences to disadvantaged students.",
+      "assessment": "mixed",
+      "then": "Pre-episodeTutorCoPilotshowedboundedhuman-AItutoringgains;Khanmigodemoswerenotbroadoutcomeproof.",
+      "since": "2025 physicstutorRCTsupportsboundedlearning;2026 Khanreportacknowledgeslimitedengagement.",
+      "analysis": "Taskassistanceandstudentmotivationmustbedistinguishedfromreplacingteachersorsolvingeducation.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "root-tutor",
+        "khan-open2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C027",
+      "lines": [
+        [
+          183,
+          183
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "monitoring",
+      "claim": "Teachers can inspect Khanmigo queries.",
+      "assessment": "supported",
+      "then": "Productaccountdocumentsadultvisibility.",
+      "since": "No historicalreversalneeded.",
+      "analysis": "Accessdoesnotestablishautomaticpoliceforwarding.",
+      "evidence_ids": [
+        "khan-ted2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C028",
+      "lines": [
+        [
+          189,
+          189
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "monitoring",
+      "claim": "Visible student chats create surveillance opportunities.",
+      "assessment": "supported",
+      "then": "Storedadult-visiblechatcanexposesensitiveinformation.",
+      "since": "Laterlearningbenefitsdonoteliminateprivacyrisk.",
+      "analysis": "Specificlegalaccessrequiresseparateassessment.",
+      "evidence_ids": [
+        "khan-ted2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C029",
+      "lines": [
+        [
+          207,
+          207
+        ]
+      ],
+      "speaker": "Khan Academy (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "monitoring",
+      "claim": "Daily usage limits, adult chat access and moderation alerts constrain interactions.",
+      "assessment": "supported",
+      "then": "Originalproductdescription.",
+      "since": "No independentfalsepositive/negativeauditidentified.",
+      "analysis": "Implementedcontrolsarenotguaranteesofsafety.",
+      "evidence_ids": [
+        "khan-ted2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C030",
+      "lines": [
+        [
+          207,
+          207
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "monitoring",
+      "claim": "Automated alerts can expose decontextualized student conversation.",
+      "assessment": "supported",
+      "then": "Automaticadultnotificationisdocumented.",
+      "since": "No measuredharmratecheckedhere.",
+      "analysis": "Possibleconsequence,notproofeveryalertisdecontextualized.",
+      "evidence_ids": [
+        "khan-ted2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C031",
+      "lines": [
+        [
+          210,
+          210
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "monitoring",
+      "claim": "Some school monitoring alerts go directly to police, including a cancer-research incident.",
+      "assessment": "unresolved",
+      "then": "Hearsayanecdote;platformunspecified.",
+      "since": "No directlatersourceverificationidentified.",
+      "analysis": "Do notattributeanunspecifiedschoolmonitoringincidenttoKhanmigo.",
+      "evidence_ids": [
+        "khan-ted2023"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C032",
+      "lines": [
+        [
+          219,
+          219
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "monitoring",
+      "claim": "Such monitoring lacks a human to supply nuance.",
+      "assessment": "overstated",
+      "then": "Khanmigodescriptionalertsadultrecipients,whocouldreview.",
+      "since": "No specificincidentworkflowverified.",
+      "analysis": "Automatedflaggingdoesnotimplynohumananywhereintheprocess.",
+      "evidence_ids": [
+        "khan-ted2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C033",
+      "lines": [
+        [
+          222,
+          222
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "monitoring",
+      "claim": "Moderation may flag queer language and expose vulnerable students.",
+      "assessment": "mixed",
+      "then": "Genericbiasedmoderationdocumented.",
+      "since": "NoKhanmigo-specificeffectsizeverified.",
+      "analysis": "Deploymentriskdepends ondataaccessandresponsepolicies.",
+      "evidence_ids": [
+        "sap-2019-bias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C034",
+      "lines": [
+        [
+          225,
+          225
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "monitoring",
+      "claim": "Digitized mentor notes could reveal undocumented relatives or abortion history.",
+      "assessment": "supported",
+      "then": "Storedsensitiveinformationcanbedisclosed.",
+      "since": "No specificlaterdisclosureverified.",
+      "analysis": "FeasibleprivacyriskisdistinctfromallegationofactualCZIhandover.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C035",
+      "lines": [
+        [
+          240,
+          240
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Most AI education use cases are not demonstrated beneficial.",
+      "assessment": "unresolved",
+      "then": "Noexhaustivedenominatorofusecasessupplied.",
+      "since": "Positiveboundedtrialsprecludeall-uselessclaimbutnotthisprevalenceestimate.",
+      "analysis": "Retainmissingdenominator.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "eef2024"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C036",
+      "lines": [
+        [
+          252,
+          252
+        ]
+      ],
+      "speaker": "Kaylee Champion (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "education",
+      "claim": "If AI were an adequate teacher replacement elite schools would adopt it.",
+      "assessment": "mixed",
+      "then": "Adoptionisinfluencedbycost,preferencesandrisks.",
+      "since": "Boundedassistanceisnotwhole-teacherreplacement.",
+      "analysis": "Nonadoptionisnotconclusivecapabilitytest.",
+      "evidence_ids": [
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C037",
+      "lines": [
+        [
+          255,
+          255
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "deployment",
+      "claim": "No elite schools use these tools.",
+      "assessment": "unresolved",
+      "then": "Universaladoptionclaimnotindependentlyaudited.",
+      "since": "No comprehensive laterinventorychecked.",
+      "analysis": "Do notinferfromexamplesofscreen-freeschools.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C038",
+      "lines": [
+        [
+          285,
+          285
+        ]
+      ],
+      "speaker": "Bill Gates (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "Khanmigo helped produce local-interest algebra problems.",
+      "assessment": "supported",
+      "then": "Firsthandvisitreportsateacher’sspecificuse.",
+      "since": "EEFtriallaterfindsboundedplanningtimesavings.",
+      "analysis": "Anecdotedoesnotestablishlearningeffect.",
+      "evidence_ids": [
+        "gates-newark2024",
+        "eef2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C039",
+      "lines": [
+        [
+          300,
+          300
+        ]
+      ],
+      "speaker": "Cheryl Drakeford (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "AI provides lesson-hook drafts that she edits and delivers.",
+      "assessment": "supported",
+      "then": "Originalvisitreportpreservesthisworkflow.",
+      "since": "EEFtrialconsistentwithboundedteacherassistance.",
+      "analysis": "Herquoteisnotitselfevidenceofbegrudginguselessness.",
+      "evidence_ids": [
+        "gates-newark2024",
+        "eef2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C040",
+      "lines": [
+        [
+          303,
+          303
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Changing names in word problems does not require AI.",
+      "assessment": "supported",
+      "then": "Manualsubstitutionpossible.",
+      "since": "Time-savingevidencecanstillmatter.",
+      "analysis": "Notnecessarydoesnotequalnotuseful.",
+      "evidence_ids": [
+        "eef2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C041",
+      "lines": [
+        [
+          306,
+          306
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "endorsement",
+      "topic": "education",
+      "claim": "Agrees localizing a word problem does not require AI.",
+      "assessment": "supported",
+      "then": "Elementarymanualoperation.",
+      "since": "Laterworkflowgainsdonotcreateanecessity.",
+      "analysis": "Preservesconcessionandlimitedscope.",
+      "evidence_ids": [
+        "eef2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C042",
+      "lines": [
+        [
+          333,
+          333
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Future education promises require evidence before deployment.",
+      "assessment": "supported",
+      "then": "Demoandfundervisitarescope-limited.",
+      "since": "Laterpositiveandnegativeevidencemustnotberetroactivelyassumed.",
+      "analysis": "Soundevidencestandard.",
+      "evidence_ids": [
+        "gates-newark2024",
+        "khan-open2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C043",
+      "lines": [
+        [
+          354,
+          354
+        ]
+      ],
+      "speaker": "Students quoted by Gates",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reliability",
+      "claim": "Khanmigo mispronounces Hispanic names and has only one male voice.",
+      "assessment": "supported",
+      "then": "Originalaccountreportscomplaints.",
+      "since": "No directlaterauditofthesespecificfunctionsidentified.",
+      "analysis": "Historicalfeatures,notcurrentproductclaim.",
+      "evidence_ids": [
+        "gates-newark2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C044",
+      "lines": [
+        [
+          354,
+          354
+        ]
+      ],
+      "speaker": "Bill Gates (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "education",
+      "claim": "Knowing students’ interests would remove teacher editing.",
+      "assessment": "overstated",
+      "then": "Knowinginterestsdoesnotguaranteeaccurateappropriatecontent.",
+      "since": "Laterproductimprovementsstillrequireevaluation.",
+      "analysis": "Personalizationisnotperfectfidelity.",
+      "evidence_ids": [
+        "gates-newark2024",
+        "khan-open2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C045",
+      "lines": [
+        [
+          354,
+          354
+        ]
+      ],
+      "speaker": "Leticia Colon (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "productivity",
+      "claim": "Several attempts were needed to obtain the desired output.",
+      "assessment": "supported",
+      "then": "Firsthandreportedworkflow.",
+      "since": "EEFaveragesavingscancoexistwithindividualretrycost.",
+      "analysis": "Do notgeneralizethisasanet-time-lossmeasurement.",
+      "evidence_ids": [
+        "gates-newark2024",
+        "eef2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C046",
+      "lines": [
+        [
+          366,
+          366
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "Khanmigo cannot correctly pronounce some Hispanic names.",
+      "assessment": "supported",
+      "then": "Repeatsstudentreports.",
+      "since": "No exactlaterretestidentified.",
+      "analysis": "Some names,not every Hispanicname.",
+      "evidence_ids": [
+        "gates-newark2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C047",
+      "lines": [
+        [
+          378,
+          378
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "educational outcomes",
+      "claim": "Summit’s platform failed her students, who needed catch-up tutoring.",
+      "assessment": "unresolved",
+      "then": "Firsthandandparentreportsnotindependentlyverified.",
+      "since": "LaterLLMtrialscannotsettleolderSummitplatformoutcomes.",
+      "analysis": "Differenttechnology,schoolandpopulation.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C048",
+      "lines": [
+        [
+          390,
+          390
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "productivity",
+      "claim": "AI just adds work for teachers.",
+      "assessment": "overstated",
+      "then": "Specificworkflowburdensplausible;blanketclaimnotmeasured.",
+      "since": "Dec 2024 EEFtrialfinds31%lowerplanningtimewithguide.",
+      "analysis": "Doesnotproveeverydeploymenthelpsoroverallprofessionalloadfalls.",
+      "evidence_ids": [
+        "eef2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C049",
+      "lines": [
+        [
+          399,
+          399
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "productivity",
+      "claim": "AI companies create additional problems for teachers.",
+      "assessment": "mixed",
+      "then": "Errorsandoversightcanaddtasks.",
+      "since": "EEFshowssomeboundedworkloadsdecrease.",
+      "analysis": "Net effectneedsmeasurement.",
+      "evidence_ids": [
+        "eef2024",
+        "khan-open2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C050",
+      "lines": [
+        [
+          402,
+          402
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "endorsement",
+      "topic": "productivity",
+      "claim": "Agrees AI companies create additional teacher burdens.",
+      "assessment": "mixed",
+      "then": "Specificburdensplausible.",
+      "since": "Boundedplanningbenefitsalsoestablished.",
+      "analysis": "Avoiduniversalnet-worseinference.",
+      "evidence_ids": [
+        "eef2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C051",
+      "lines": [
+        [
+          405,
+          405
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "education",
+      "claim": "The complicated AI tool does not solve the problem at all.",
+      "assessment": "overstated",
+      "then": "Metaphor impliesblanketineffectiveness.",
+      "since": "Boundedtutoringandplanningbenefitscontradictnoneatall.",
+      "analysis": "Whole-educationsolutionsremainunsupported.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "eef2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C052",
+      "lines": [
+        [
+          408,
+          408
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "joke",
+      "topic": "education",
+      "claim": "AI worsens the problem instead of helping.",
+      "assessment": "overstated",
+      "then": "Metaphoricgeneralization.",
+      "since": "Boundedpositiveandnegativeevidencecoexists.",
+      "analysis": "Notproofeveryapplicationhasnegativeeffect.",
+      "evidence_ids": [
+        "eef2024",
+        "khan-open2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C053",
+      "lines": [
+        [
+          411,
+          411
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "education",
+      "claim": "AI is effectively a harmful burden rather than a useful tool.",
+      "assessment": "overstated",
+      "then": "Continues precedingmetaphor.",
+      "since": "Boundedteacherassistancecounterexample.",
+      "analysis": "Keeprhetoricalstatus.",
+      "evidence_ids": [
+        "eef2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C054",
+      "lines": [
+        [
+          471,
+          471
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "AI should not be used anywhere in education.",
+      "assessment": "not_testable",
+      "then": "Normativepolicyposition.",
+      "since": "Positivelearningevidencedoesnotaloneoverriderisksorvalues.",
+      "analysis": "Do notlabelvaluejudgmentfactuallyfalse.",
+      "evidence_ids": [
+        "tutorcopilot2024",
+        "root-tutor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C055",
+      "lines": [
+        [
+          471,
+          471
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "joke",
+      "topic": "cognition",
+      "claim": "The advert’s simplified brain graphic suggests reduced cognition with AI.",
+      "assessment": "not_testable",
+      "then": "Graphicjoke,notanempiricalbrainmeasure.",
+      "since": "No directstudyofthisadvertimplied.",
+      "analysis": "Do notcountasliteralscientificclaim.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C056",
+      "lines": [
+        [
+          474,
+          474
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "cognition",
+      "claim": "The advert’s simplified brain graphic suggests reduced cognition with AI.",
+      "assessment": "not_testable",
+      "then": "Graphicjoke,notanempiricalbrainmeasure.",
+      "since": "No directstudyofthisadvertimplied.",
+      "analysis": "Do notcountasliteralscientificclaim.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C057",
+      "lines": [
+        [
+          477,
+          477
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "joke",
+      "topic": "cognition",
+      "claim": "The advert’s simplified brain graphic suggests reduced cognition with AI.",
+      "assessment": "not_testable",
+      "then": "Graphicjoke,notanempiricalbrainmeasure.",
+      "since": "No directstudyofthisadvertimplied.",
+      "analysis": "Do notcountasliteralscientificclaim.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C058",
+      "lines": [
+        [
+          480,
+          480
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "cognition",
+      "claim": "The advert’s simplified brain graphic suggests reduced cognition with AI.",
+      "assessment": "not_testable",
+      "then": "Graphicjoke,notanempiricalbrainmeasure.",
+      "since": "No directstudyofthisadvertimplied.",
+      "analysis": "Do notcountasliteralscientificclaim.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C059",
+      "lines": [
+        [
+          486,
+          486
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "cognition",
+      "claim": "The advert’s simplified brain graphic suggests reduced cognition with AI.",
+      "assessment": "not_testable",
+      "then": "Graphicjoke,notanempiricalbrainmeasure.",
+      "since": "No directstudyofthisadvertimplied.",
+      "analysis": "Do notcountasliteralscientificclaim.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C060",
+      "lines": [
+        [
+          489,
+          489
+        ]
+      ],
+      "speaker": "Chat participants (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "joke",
+      "topic": "cognition",
+      "claim": "The advert’s simplified brain graphic suggests reduced cognition with AI.",
+      "assessment": "not_testable",
+      "then": "Graphicjoke,notanempiricalbrainmeasure.",
+      "since": "No directstudyofthisadvertimplied.",
+      "analysis": "Do notcountasliteralscientificclaim.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C061",
+      "lines": [
+        [
+          510,
+          510
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "introspection",
+      "claim": "Prompted next-word judgments differ from directly measured token probabilities.",
+      "assessment": "supported",
+      "then": "Hu/Levycomparesmetalinguisticelicitationwithinternaldistributions.",
+      "since": "Latermodelchangesdonotretroactivelyequatethem.",
+      "analysis": "Correctboundedpapersummary.",
+      "evidence_ids": [
+        "hu-levy2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C062",
+      "lines": [
+        [
+          510,
+          510
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "introspection",
+      "claim": "LLMs cannot reliably report their own next-token distribution merely when asked.",
+      "assessment": "supported",
+      "then": "Directreadoutismorefaithfultomeasuredprobabilities.",
+      "since": "Laterfaithfulnessworkalsowarnsagainstunvalidatedself-reports.",
+      "analysis": "Doesnotdenyallpossibleintrospectiveinformation.",
+      "evidence_ids": [
+        "hu-levy2023",
+        "cot-faithful2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C063",
+      "lines": [
+        [
+          510,
+          510
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "knowledge",
+      "claim": "We should not ask LLMs for information because all they have is word distributions.",
+      "assessment": "overstated",
+      "then": "Factualandtask-informationretrievalalreadydocumented.",
+      "since": "LaterfunctionalQA/sciencebenefitscontradictgeneralno-informationinference.",
+      "analysis": "Thecitedpaperitselfwarnsagainstconcludingabsentknowledgefromfailedprompts.",
+      "evidence_ids": [
+        "hu-levy2023",
+        "root-lama",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C064",
+      "lines": [
+        [
+          513,
+          513
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "evaluation",
+      "claim": "The study may not have direct model access to know which distribution is correct.",
+      "assessment": "mixed",
+      "then": "Directprobabilitymeasurementisthestudy’smethod.",
+      "since": "No laterchange relevant.",
+      "analysis": "Locally corrected or explicitly tentative identification; retain the factual correction without counting this as a categorical sustained error. Tentativequestion,self-correctedbydiscussion,notkeyerror.",
+      "evidence_ids": [
+        "hu-levy2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C065",
+      "lines": [
+        [
+          516,
+          516
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "learning",
+      "claim": "Training data would be needed to compare probabilities to the actual distribution; next-word prediction is what models do well.",
+      "assessment": "mixed",
+      "then": "Modelprobabilitiesareknownwithouttrainingdata;targetdistributionestimateisaseparatequestion.",
+      "since": "Held-outdatacanassesstargetfitwithoutcompletetrainingcorpus.",
+      "analysis": "Distinguishinternalreadout,trainingdistributionandreal-languagevalidation.",
+      "evidence_ids": [
+        "hu-levy2023",
+        "root-fewshot"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C066",
+      "lines": [
+        [
+          525,
+          525
+        ]
+      ],
+      "speaker": "Reporting (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "bias",
+      "claim": "AI search surfaces racist pseudo-scientific claims.",
+      "assessment": "mixed",
+      "then": "Genericracialbiasdocumented;exactsearchcaptureunverifiedhere.",
+      "since": "Laterhallucinationworkdoesnotremovebiasrisks.",
+      "analysis": "Specificproductoutputsandgenericbiasdistinct.",
+      "evidence_ids": [
+        "omed-2023-race"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C067",
+      "lines": [
+        [
+          525,
+          525
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "bias",
+      "claim": "AI repeats racist source material.",
+      "assessment": "supported",
+      "then": "Racialbiasstudiesdemonstratesuchfailures.",
+      "since": "No basisforclaiminguniversalelimination.",
+      "analysis": "Notalloutputsarebiased.",
+      "evidence_ids": [
+        "omed-2023-race",
+        "hofmann-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C068",
+      "lines": [
+        [
+          531,
+          531
+        ]
+      ],
+      "speaker": "Patrik Hermansson (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "bias",
+      "claim": "A Pakistan-IQ search returned a definitive80fromAIOverviews.",
+      "assessment": "unresolved",
+      "then": "Exactincidentnotindependentlyverified.",
+      "since": "No directlaterreproductionchecked.",
+      "analysis": "Noendorsementofthedebunkedracialinference.",
+      "evidence_ids": [
+        "omed-2023-race"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C069",
+      "lines": [
+        [
+          531,
+          531
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "bias",
+      "claim": "AI Overviews outputs race-science claims.",
+      "assessment": "mixed",
+      "then": "Specificreportedcaseplausible;genericbiasdocumented.",
+      "since": "No product-wideprevalenceverified.",
+      "analysis": "Do notinferauniversalanswerpattern.",
+      "evidence_ids": [
+        "omed-2023-race"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C070",
+      "lines": [
+        [
+          534,
+          534
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "persuasion",
+      "claim": "Definitive search summaries can make racist misinformation easier to believe.",
+      "assessment": "unresolved",
+      "then": "Plausibleinfluence,butexactuserbeliefcausaleffectunmeasured.",
+      "since": "No directlaterstudyofthisqueryidentified.",
+      "analysis": "Risk,notprovenuniversaleffect.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C071",
+      "lines": [
+        [
+          540,
+          540
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "transcription",
+      "claim": "ASR sometimes mistranscribes unfamiliar names.",
+      "assessment": "supported",
+      "then": "Recognitionerrorsanddisparitiesdocumented.",
+      "since": "Improvementdoesnoteliminateallnameerrors.",
+      "analysis": "Unfamiliaritydoesnotrequirecompleteabsencefromtraining.",
+      "evidence_ids": [
+        "root-whisper",
+        "root-asr-disparity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C072",
+      "lines": [
+        [
+          540,
+          540
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "transcription",
+      "claim": "Whisper can invent whole phrases absent from audio.",
+      "assessment": "supported",
+      "then": "CarelessWhisper 2024 documentshallucinatedsegments.",
+      "since": "2025 nonspeechstudyextendsfailureanalysis.",
+      "analysis": "Seriousriskdespitemanyaccuratetranscriptions.",
+      "evidence_ids": [
+        "carelesswhisper2024",
+        "whisper-nonspeech2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C073",
+      "lines": [
+        [
+          540,
+          540
+        ]
+      ],
+      "speaker": "Developers quoted by AP",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "transcription",
+      "claim": "Selected Whisper tests found hallucinations in80%or nearlyall transcripts.",
+      "assessment": "unresolved",
+      "then": "Developer-specifictestaccountsnotindependentlyaudited.",
+      "since": "2025 nonspeechstudyshowsthatinputdistributionmatters.",
+      "analysis": "Thesearenotrepresentativeclinicalerrorrates.",
+      "evidence_ids": [
+        "carelesswhisper2024",
+        "whisper-nonspeech2025"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C074",
+      "lines": [
+        [
+          540,
+          540
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "transcription",
+      "claim": "Whisper constantly inserts nonsense into hospital records.",
+      "assessment": "overstated",
+      "then": "Documentedhallucinationssupportrisk;selectedtestsdonotmeasureactualrecordprevalence.",
+      "since": "2025 scribeRCTreportsoccasionalinaccuracieswithsomeworkflowgains.",
+      "analysis": "Differentdeploymentreviewpipelinesmustbeseparated.",
+      "evidence_ids": [
+        "carelesswhisper2024",
+        "root-scribes2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C075",
+      "lines": [
+        [
+          543,
+          543
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "endorsement",
+      "topic": "transcription",
+      "claim": "Whisper is deployed in hospitals.",
+      "assessment": "mixed",
+      "then": "Deploymentreportnotindependentlycheckedforallnamedsettings.",
+      "since": "ScribetrialestablishesambientAIusegenerally,notallWhisperinstances.",
+      "analysis": "Deploymentdoesnotvalidatesafety.",
+      "evidence_ids": [
+        "root-scribes2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C076",
+      "lines": [
+        [
+          546,
+          546
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "productivity",
+      "claim": "Automated transcription is being used to replace medical transcription labor.",
+      "assessment": "mixed",
+      "then": "GenericASRabilityestablished;occupationalextentunquantified.",
+      "since": "Latertrialshowsboundedworkflowassistancewithreviewneeds.",
+      "analysis": "Jobreplacementandtaskautomationaredifferentclaims.",
+      "evidence_ids": [
+        "root-whisper",
+        "root-scribes2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C077",
+      "lines": [
+        [
+          555,
+          555
+        ]
+      ],
+      "speaker": "Cathy reporting (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "counseling",
+      "claim": "A religious chatbot answers faith and personal questions.",
+      "assessment": "mixed",
+      "then": "Genericconversationalabilityestablished;specificproductnotverified.",
+      "since": "No directlaterqualityorefficacytestidentified.",
+      "analysis": "Knowledgeable-priestroleisnotvalidatedbyfluentresponse.",
+      "evidence_ids": [
+        "root-fewshot"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C078",
+      "lines": [
+        [
+          561,
+          561
+        ]
+      ],
+      "speaker": "Cathy reporting (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "counseling",
+      "claim": "The bot advised a panicking user simply not to panic.",
+      "assessment": "unresolved",
+      "then": "Specificoutputunverified.",
+      "since": "No laterretestidentified.",
+      "analysis": "Wouldbeunhelpfulifaccuratelyreported;notproofallresponsesfail.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C079",
+      "lines": [
+        [
+          564,
+          564
+        ]
+      ],
+      "speaker": "Lorenzo Labrecha (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "counseling",
+      "claim": "Cathy supports spiritual exploration.",
+      "assessment": "unresolved",
+      "then": "Productaspirationwithnomeasuredeffect.",
+      "since": "No directlaterbenefitstudyidentified.",
+      "analysis": "Valueandtherapeuticefficacyaredifferent.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C080",
+      "lines": [
+        [
+          570,
+          570
+        ]
+      ],
+      "speaker": "Adrienne Williams",
+      "speaker_role": "guest",
+      "speech_act": "prediction",
+      "topic": "usefulness",
+      "claim": "Such bots could undermine religion.",
+      "assessment": "unresolved",
+      "then": "Speculativeinstitutionaleffect.",
+      "since": "No directlatercausaltestidentified.",
+      "analysis": "Notcurrentcapabilityproof.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C081",
+      "lines": [
+        [
+          576,
+          576
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "usefulness",
+      "claim": "A chatbot provides no reason to attend church.",
+      "assessment": "not_testable",
+      "then": "Religious/communityvaluejudgment.",
+      "since": "No functionaltestsettlesmeaningofattendance.",
+      "analysis": "Notliteralevidenceallchurchattendanceends.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C082",
+      "lines": [
+        [
+          579,
+          579
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "robotics",
+      "claim": "Autonomous airport wheelchairs navigate to selected gates.",
+      "assessment": "supported",
+      "then": "Pilotreportedatthetime.",
+      "since": "OperatorNov22reportconfirmstestingC/Dconcourses.",
+      "analysis": "Testingnotuniversalreliability.",
+      "evidence_ids": [
+        "alaska-wheel2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16174384-C083",
+      "lines": [
+        [
+          579,
+          579
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "robotics",
+      "claim": "A wheelchair repeatedly asked a trash can to move.",
+      "assessment": "unresolved",
+      "then": "Secondhandanecdotenotindependentlyverified.",
+      "since": "No laterincidentlogidentified.",
+      "analysis": "Obstaclestop/promptmaybesimplebehavior,notsemanticbelieftrashcanisaperson.",
+      "evidence_ids": [
+        "alaska-wheel2024"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C084",
+      "lines": [
+        [
+          582,
+          582
+        ]
+      ],
+      "speaker": "Engadget reporting (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reliability",
+      "claim": "Grok confused basketball missed shots with brick vandalism.",
+      "assessment": "unresolved",
+      "then": "Originalgeneratedartifactnotindependentlyexaminedhere.",
+      "since": "Generalhallucinationriskestablished.",
+      "analysis": "Specifichistoricalincidentunresolved.",
+      "evidence_ids": [
+        "root-hallucinations2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16174384-C085",
+      "lines": [
+        [
+          594,
+          594
+        ]
+      ],
+      "speaker": "Engadget reporting (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reliability",
+      "claim": "Grok falsely reported Thompson vandalizing homes.",
+      "assessment": "unresolved",
+      "then": "Sameunverifiedreportedincident.",
+      "since": "No exactlaterreproductionidentified.",
+      "analysis": "Retainrepeatedlocation,notasecondindependentevent.",
+      "evidence_ids": [
+        "root-hallucinations2026"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "notes": [
+    "All624linesreadsequentially;complete meansread/classified,notallclaimsresolved. AdrienneWilliams isguest throughout. Purecharter-schoolhistory,wealth/power,legalprivacyopinions,andnon-AIeducationoutcomestatisticsarecontextoutsidecapabilityscope. Specificschoolmonitoring,WhisperdeveloperandGrokincidentsretainverificationgaps."
+  ]
+}

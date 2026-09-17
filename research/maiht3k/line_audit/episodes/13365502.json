@@ -1,0 +1,2076 @@
+{
+  "id": "13365502",
+  "episode": 9,
+  "sequence": 9,
+  "reviewer": "early",
+  "line_count": 284,
+  "read_ranges": [
+    [
+      1,
+      72
+    ],
+    [
+      73,
+      144
+    ],
+    [
+      145,
+      216
+    ],
+    [
+      217,
+      284
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 14,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 15,
+      "end": 21,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C001"
+      ]
+    },
+    {
+      "start": 22,
+      "end": 23,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 24,
+      "end": 24,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C002",
+        "13365502-C003"
+      ]
+    },
+    {
+      "start": 25,
+      "end": 25,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C003"
+      ]
+    },
+    {
+      "start": 26,
+      "end": 29,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C004"
+      ]
+    },
+    {
+      "start": 30,
+      "end": 30,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C004",
+        "13365502-C005"
+      ]
+    },
+    {
+      "start": 31,
+      "end": 32,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C004"
+      ]
+    },
+    {
+      "start": 33,
+      "end": 42,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 43,
+      "end": 43,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C003"
+      ]
+    },
+    {
+      "start": 44,
+      "end": 54,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 55,
+      "end": 58,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C006"
+      ]
+    },
+    {
+      "start": 59,
+      "end": 66,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C007"
+      ]
+    },
+    {
+      "start": 67,
+      "end": 67,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 68,
+      "end": 68,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C008"
+      ]
+    },
+    {
+      "start": 69,
+      "end": 71,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C009"
+      ]
+    },
+    {
+      "start": 72,
+      "end": 72,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 73,
+      "end": 73,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C003"
+      ]
+    },
+    {
+      "start": 74,
+      "end": 75,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 76,
+      "end": 78,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C010"
+      ]
+    },
+    {
+      "start": 79,
+      "end": 80,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 81,
+      "end": 81,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C011"
+      ]
+    },
+    {
+      "start": 82,
+      "end": 82,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C011",
+        "13365502-C012",
+        "13365502-C013"
+      ]
+    },
+    {
+      "start": 83,
+      "end": 83,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 84,
+      "end": 84,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C014"
+      ]
+    },
+    {
+      "start": 85,
+      "end": 85,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C014",
+        "13365502-C015"
+      ]
+    },
+    {
+      "start": 86,
+      "end": 86,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C016"
+      ]
+    },
+    {
+      "start": 87,
+      "end": 89,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 90,
+      "end": 90,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C017"
+      ]
+    },
+    {
+      "start": 91,
+      "end": 91,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 92,
+      "end": 96,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C018"
+      ]
+    },
+    {
+      "start": 97,
+      "end": 98,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 99,
+      "end": 99,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C019"
+      ]
+    },
+    {
+      "start": 100,
+      "end": 104,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 105,
+      "end": 106,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C020"
+      ]
+    },
+    {
+      "start": 107,
+      "end": 107,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C020",
+        "13365502-C021"
+      ]
+    },
+    {
+      "start": 108,
+      "end": 108,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C022",
+        "13365502-C023",
+        "13365502-C024"
+      ]
+    },
+    {
+      "start": 109,
+      "end": 109,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C022",
+        "13365502-C023",
+        "13365502-C024",
+        "13365502-C025"
+      ]
+    },
+    {
+      "start": 110,
+      "end": 113,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C026"
+      ]
+    },
+    {
+      "start": 114,
+      "end": 114,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C027"
+      ]
+    },
+    {
+      "start": 115,
+      "end": 115,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C028"
+      ]
+    },
+    {
+      "start": 116,
+      "end": 122,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C029"
+      ]
+    },
+    {
+      "start": 123,
+      "end": 130,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 131,
+      "end": 134,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C019"
+      ]
+    },
+    {
+      "start": 135,
+      "end": 135,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C019",
+        "13365502-C030"
+      ]
+    },
+    {
+      "start": 136,
+      "end": 136,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C019"
+      ]
+    },
+    {
+      "start": 137,
+      "end": 139,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 140,
+      "end": 140,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C031",
+        "13365502-C032"
+      ]
+    },
+    {
+      "start": 141,
+      "end": 141,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C031",
+        "13365502-C033"
+      ]
+    },
+    {
+      "start": 142,
+      "end": 144,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C033"
+      ]
+    },
+    {
+      "start": 145,
+      "end": 145,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 146,
+      "end": 146,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C031",
+        "13365502-C034"
+      ]
+    },
+    {
+      "start": 147,
+      "end": 148,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 149,
+      "end": 153,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C033"
+      ]
+    },
+    {
+      "start": 154,
+      "end": 155,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 156,
+      "end": 156,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C033"
+      ]
+    },
+    {
+      "start": 157,
+      "end": 157,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C033",
+        "13365502-C034"
+      ]
+    },
+    {
+      "start": 158,
+      "end": 158,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C034"
+      ]
+    },
+    {
+      "start": 159,
+      "end": 159,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C034",
+        "13365502-C035"
+      ]
+    },
+    {
+      "start": 160,
+      "end": 160,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C036"
+      ]
+    },
+    {
+      "start": 161,
+      "end": 163,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 164,
+      "end": 164,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C037",
+        "13365502-C038"
+      ]
+    },
+    {
+      "start": 165,
+      "end": 165,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C038"
+      ]
+    },
+    {
+      "start": 166,
+      "end": 166,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 167,
+      "end": 167,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C037"
+      ]
+    },
+    {
+      "start": 168,
+      "end": 172,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 173,
+      "end": 175,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C039"
+      ]
+    },
+    {
+      "start": 176,
+      "end": 179,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 180,
+      "end": 180,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C040"
+      ]
+    },
+    {
+      "start": 181,
+      "end": 184,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 185,
+      "end": 187,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C041"
+      ]
+    },
+    {
+      "start": 188,
+      "end": 188,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C042"
+      ]
+    },
+    {
+      "start": 189,
+      "end": 190,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C043"
+      ]
+    },
+    {
+      "start": 191,
+      "end": 193,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 194,
+      "end": 197,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C044"
+      ]
+    },
+    {
+      "start": 198,
+      "end": 198,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C045"
+      ]
+    },
+    {
+      "start": 199,
+      "end": 200,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C032",
+        "13365502-C045"
+      ]
+    },
+    {
+      "start": 201,
+      "end": 201,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 202,
+      "end": 208,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C046"
+      ]
+    },
+    {
+      "start": 209,
+      "end": 212,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 213,
+      "end": 214,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 215,
+      "end": 215,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C047"
+      ]
+    },
+    {
+      "start": 216,
+      "end": 216,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C047",
+        "13365502-C048"
+      ]
+    },
+    {
+      "start": 217,
+      "end": 217,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C048"
+      ]
+    },
+    {
+      "start": 218,
+      "end": 220,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 221,
+      "end": 224,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C047"
+      ]
+    },
+    {
+      "start": 225,
+      "end": 229,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 230,
+      "end": 230,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C049"
+      ]
+    },
+    {
+      "start": 231,
+      "end": 234,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 235,
+      "end": 237,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C050"
+      ]
+    },
+    {
+      "start": 238,
+      "end": 239,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C051"
+      ]
+    },
+    {
+      "start": 240,
+      "end": 240,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 241,
+      "end": 241,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C052"
+      ]
+    },
+    {
+      "start": 242,
+      "end": 242,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C053",
+        "13365502-C054"
+      ]
+    },
+    {
+      "start": 243,
+      "end": 255,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 256,
+      "end": 256,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C055"
+      ]
+    },
+    {
+      "start": 257,
+      "end": 262,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 263,
+      "end": 263,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C055"
+      ]
+    },
+    {
+      "start": 264,
+      "end": 266,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 267,
+      "end": 267,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C055",
+        "13365502-C056"
+      ]
+    },
+    {
+      "start": 268,
+      "end": 268,
+      "kind": "capability",
+      "claim_ids": [
+        "13365502-C055",
+        "13365502-C056",
+        "13365502-C057"
+      ]
+    },
+    {
+      "start": 269,
+      "end": 284,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "13365502-C001",
+      "lines": [
+        [
+          15,
+          21
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Passing text exams does not establish the practical or physical skills of an EMT.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Construct boundary correct; text success is still evidence about narrower tasks.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C002",
+      "lines": [
+        [
+          24,
+          24
+        ]
+      ],
+      "speaker": "Quoted AI Breakfast",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "ChatGPT passes the US medical licensing exam.",
+      "assessment": "overstated",
+      "then": "Kung assessed sampled text questions near threshold, not full clinical licensure.",
+      "since": "No direct later test identified.",
+      "analysis": "No physical/visual or whole-exam competence established.",
+      "evidence_ids": [
+        "kung-2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C003",
+      "lines": [
+        [
+          24,
+          25
+        ],
+        [
+          43,
+          43
+        ],
+        [
+          73,
+          73
+        ]
+      ],
+      "speaker": "Quoted Glass AI",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Glass generates differential diagnoses/plans useful in medical learning and practice.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Later GPT4 vignette evidence is not validation of this 2023 product.",
+      "analysis": "Generating lists observed; safety/usefulness not established.",
+      "evidence_ids": [
+        "early-goh-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C004",
+      "lines": [
+        [
+          26,
+          32
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "teaching",
+      "claim": "Answer generation alone lacks educational scaffolding and may cause over-reliance.",
+      "assessment": "mixed",
+      "then": "Kung has no learner trial.",
+      "since": "Later structured tutoring succeeds on bounded physics lessons.",
+      "analysis": "Valid concern about this workflow, not universal inability to teach.",
+      "evidence_ids": [
+        "kung-2023",
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C005",
+      "lines": [
+        [
+          30,
+          30
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "knowledge",
+      "claim": "Generated word sequences are not facts.",
+      "assessment": "overstated",
+      "then": "Factually correct medical answers coexist with errors.",
+      "since": "No direct later test identified.",
+      "analysis": "Generation mechanism cannot make correct propositions nonfactual.",
+      "evidence_ids": [
+        "kung-2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C006",
+      "lines": [
+        [
+          55,
+          58
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "observation",
+      "topic": "medicine",
+      "claim": "Glass produces a plausible-looking abdominal differential.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Live report retained; full output and clinical review absent.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C007",
+      "lines": [
+        [
+          59,
+          66
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "tentative question or guess",
+      "topic": "medicine",
+      "claim": "Listing anorexia with appendicitis is a model mistake because anorexia is chronic.",
+      "assessment": "unresolved",
+      "then": "Anorexia here means appetite loss, an established symptom.",
+      "since": "Not a newly discovered medical change.",
+      "analysis": "Hosts conflate symptom with anorexia nervosa. Speaker explicitly signals uncertainty and lack of medical expertise; do not portray this as a confident settled medical pronouncement.",
+      "evidence_ids": [
+        "nih-appetite"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C008",
+      "lines": [
+        [
+          68,
+          68
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "observation",
+      "topic": "medicine",
+      "claim": "Differential descriptions repeat generic wording with minor changes.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Transcript observation, no original output archived.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C009",
+      "lines": [
+        [
+          69,
+          71
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reasoning",
+      "claim": "The system is not thinking, so interpreting its medical wording gives it undue credit.",
+      "assessment": "mixed",
+      "then": "No basis for conscious deliberation.",
+      "since": "Functional diagnostic reasoning scores later strong.",
+      "analysis": "Subjective thought differs from testing correctness of output.",
+      "evidence_ids": [
+        "early-goh-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C010",
+      "lines": [
+        [
+          76,
+          78
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "teaching",
+      "claim": "Uncertain provenance and random errors make this tool unhelpful or impede medical learning.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Structured tutoring success elsewhere does not validate Glass.",
+      "analysis": "Direct learner study needed; risk is not measured net harm.",
+      "evidence_ids": [
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C011",
+      "lines": [
+        [
+          81,
+          82
+        ]
+      ],
+      "speaker": "Quoted Glass output",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Sparse abdominal-pain presentation suggests possible abdominal aortic aneurysm.",
+      "assessment": "unresolved",
+      "then": "Abdominal aneurysm is real; individual likelihood requires clinical data.",
+      "since": "No direct later test identified.",
+      "analysis": "Do not equate inclusion in differential with proven best diagnosis.",
+      "evidence_ids": [
+        "nih-aorta"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C012",
+      "lines": [
+        [
+          82,
+          82
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "tentative question or guess",
+      "topic": "medicine",
+      "claim": "An aortic aneurysm would probably be higher than the abdomen.",
+      "assessment": "unresolved",
+      "then": "NIH identifies abdomen as most common location.",
+      "since": "Stable anatomy, not later capability gain.",
+      "analysis": "Host rebuttal is wrong; does not validate whole generated plan. Speaker explicitly signals uncertainty and lack of medical expertise; do not portray this as a confident settled medical pronouncement.",
+      "evidence_ids": [
+        "nih-aorta"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C013",
+      "lines": [
+        [
+          82,
+          82
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "tentative question or guess",
+      "topic": "medicine",
+      "claim": "Diverticulitis may be a heart condition.",
+      "assessment": "unresolved",
+      "then": "It is inflammation of colonic diverticula.",
+      "since": "Stable clinical definition.",
+      "analysis": "Tentative mistaken objection retained as question. Speaker explicitly signals uncertainty and lack of medical expertise; do not portray this as a confident settled medical pronouncement.",
+      "evidence_ids": [
+        "nih-diverticulitis"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C014",
+      "lines": [
+        [
+          84,
+          85
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Antibiotics/fluids cannot be suitable appendicitis treatment; appendix must be removed.",
+      "assessment": "overstated",
+      "then": "Antibiotics are part of care and can be definitive in selected cases.",
+      "since": "No direct later test identified.",
+      "analysis": "Emergency evaluation appropriate; no full plan here to assess safety.",
+      "evidence_ids": [
+        "nih-appendix"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C015",
+      "lines": [
+        [
+          85,
+          85
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "An aortic aneurysm requires immediate open-heart surgery.",
+      "assessment": "overstated",
+      "then": "Repair options depend on location, size and rupture; abdominal EVAR exists.",
+      "since": "No direct later test identified.",
+      "analysis": "Symptomatic rupture can be emergency; not every aneurysm needs open-heart surgery.",
+      "evidence_ids": [
+        "nih-aorta-treatment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C016",
+      "lines": [
+        [
+          86,
+          86
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "observation",
+      "topic": "consistency",
+      "claim": "Glass produces different candidate diagnoses in plan and differential for the same prompt.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Recorded observation supports concern; variation alone need not be mutually contradictory.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C017",
+      "lines": [
+        [
+          90,
+          90
+        ]
+      ],
+      "speaker": "Quoted chat joke",
+      "speaker_role": "third_party",
+      "speech_act": "joke",
+      "topic": "medicine",
+      "claim": "A WebMD-like chatbot may catastrophize diagnoses as cancer.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Satire, not measured false-positive rate.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C018",
+      "lines": [
+        [
+          92,
+          96
+        ]
+      ],
+      "speaker": "Quoted chat / hosts",
+      "speaker_role": "third_party",
+      "speech_act": "joke",
+      "topic": "medicine",
+      "claim": "Fictional vampire input can yield supernatural diagnostic nonsense.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific output unclear; joking should not be treated clinical evidence.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C019",
+      "lines": [
+        [
+          99,
+          99
+        ],
+        [
+          131,
+          136
+        ]
+      ],
+      "speaker": "Quoted Stanford / hosts",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medical evaluation",
+      "claim": "PubMedGPT achieves50.3%MedQA accuracy, then reported state of art.",
+      "assessment": "supported",
+      "then": "Original release confirms metric.",
+      "since": "Later model studies improve but do not change historical result.",
+      "analysis": "Four-choice research task not doctor accuracy.",
+      "evidence_ids": [
+        "pubmedgpt-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C020",
+      "lines": [
+        [
+          105,
+          107
+        ]
+      ],
+      "speaker": "Quoted Percy Liang / hosts",
+      "speaker_role": "third_party",
+      "speech_act": "concession",
+      "topic": "generation",
+      "claim": "PubMedGPT generates text and can fabricate content.",
+      "assessment": "supported",
+      "then": "Release documents both capability and research limitation.",
+      "since": "No direct later test identified.",
+      "analysis": "Not ready for care is explicitly disclosed.",
+      "evidence_ids": [
+        "pubmedgpt-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C021",
+      "lines": [
+        [
+          107,
+          107
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "A word-distribution model cannot be designed to produce reliable information.",
+      "assessment": "overstated",
+      "then": "Retrieval and feedback already improve factual behavior.",
+      "since": "Later diagnostic reasoning shows meaningful correctness.",
+      "analysis": "Residual error does not imply accuracy engineering impossible.",
+      "evidence_ids": [
+        "root-rag",
+        "ouyang-2022-instruct",
+        "early-goh-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C022",
+      "lines": [
+        [
+          108,
+          109
+        ]
+      ],
+      "speaker": "Quoted Percy Liang",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "simplification",
+      "claim": "PubMedGPT might simplify medical text.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Research questions, not demonstrated capability; no matched downstream evaluation verified.",
+      "evidence_ids": [
+        "pubmedgpt-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C023",
+      "lines": [
+        [
+          108,
+          109
+        ]
+      ],
+      "speaker": "Quoted Percy Liang",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "retrieval",
+      "claim": "PubMedGPT might support medical information retrieval.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Research questions, not demonstrated capability; no matched downstream evaluation verified.",
+      "evidence_ids": [
+        "pubmedgpt-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C024",
+      "lines": [
+        [
+          108,
+          109
+        ]
+      ],
+      "speaker": "Quoted Percy Liang",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "knowledge completion",
+      "claim": "PubMedGPT might complete missing medical knowledge relations.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Research questions, not demonstrated capability; no matched downstream evaluation verified.",
+      "evidence_ids": [
+        "pubmedgpt-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C025",
+      "lines": [
+        [
+          109,
+          109
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Foundation models cannot be evaluated because they have no single purpose.",
+      "assessment": "overstated",
+      "then": "HELM specifies multiple tasks and disclosed limits.",
+      "since": "No direct later test identified.",
+      "analysis": "General evaluation possible; deployment requires particular use-case validation.",
+      "evidence_ids": [
+        "helm-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C026",
+      "lines": [
+        [
+          110,
+          113
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "medicine",
+      "claim": "Generated unreliable medical text is useless in underserved settings and increases clinician burden.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Later diagnostic assistance has mixed outcomes.",
+      "analysis": "Specific deployment absent; sweeping uselessness not shown.",
+      "evidence_ids": [
+        "early-goh-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C027",
+      "lines": [
+        [
+          114,
+          114
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "simplification",
+      "claim": "Medical simplification may introduce falsehood and95%accuracy may be inadequate.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Depends on denominator, severity and review; no actual95%result asserted.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C028",
+      "lines": [
+        [
+          115,
+          115
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "retrieval",
+      "claim": "Finding relevant PubMed articles is a legitimate technical task.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Acknowledges task utility without endorsing this model.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C029",
+      "lines": [
+        [
+          116,
+          122
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "interpretation",
+      "topic": "knowledge completion",
+      "claim": "Knowledge completion assumes finite English-string knowledge needing exhaustive completion.",
+      "assessment": "overstated",
+      "then": "LAMA 2019 already uses missing factual relations as a bounded probe.",
+      "since": "No direct later test identified.",
+      "analysis": "Technical term need not imply completing all possible knowledge.",
+      "evidence_ids": [
+        "root-lama"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C030",
+      "lines": [
+        [
+          135,
+          135
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "prediction",
+      "claim": "Machine-learning prediction often means classifying held-out data, not forecasting the future.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Correct distinction; broader statistical usage is legitimate.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C031",
+      "lines": [
+        [
+          140,
+          141
+        ],
+        [
+          146,
+          146
+        ]
+      ],
+      "speaker": "Quoted medical reporting / Kung",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medical evaluation",
+      "claim": "ChatGPT answers USMLE sample items near60%without specialized clinical training.",
+      "assessment": "supported",
+      "then": "Direct paper result; text-only sample subset.",
+      "since": "No direct later test identified.",
+      "analysis": "Not literally the full licensed exam.",
+      "evidence_ids": [
+        "kung-2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C032",
+      "lines": [
+        [
+          140,
+          140
+        ],
+        [
+          199,
+          200
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "contamination",
+      "claim": "Unknown training data leave possible vignette leakage.",
+      "assessment": "supported",
+      "then": "Training-example inventory unavailable; older public vignettes may overlap.",
+      "since": "No direct later test identified.",
+      "analysis": "Possibility is not evidence these were memorized. Kung used newer sample questions and spot checks.",
+      "evidence_ids": [
+        "kung-2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C033",
+      "lines": [
+        [
+          141,
+          144
+        ],
+        [
+          149,
+          153
+        ],
+        [
+          156,
+          157
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "teaching",
+      "claim": "Medical-education potential is inferred from outputs, not actual learner outcomes.",
+      "assessment": "supported",
+      "then": "Kung uses explanation ratings, proposes later learner trials.",
+      "since": "No direct later test identified.",
+      "analysis": "Correct design critique; does not disprove possibility.",
+      "evidence_ids": [
+        "kung-2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C034",
+      "lines": [
+        [
+          146,
+          146
+        ],
+        [
+          157,
+          159
+        ]
+      ],
+      "speaker": "Quoted Kung paper",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "explanation",
+      "claim": "Explanations are often concordant and contain rated useful insights.",
+      "assessment": "supported",
+      "then": "Human scoring of outputs.",
+      "since": "No direct later test identified.",
+      "analysis": "Insight operationalized as useful content; not subjective insight.",
+      "evidence_ids": [
+        "kung-2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C035",
+      "lines": [
+        [
+          159,
+          159
+        ]
+      ],
+      "speaker": "Quoted Kung paper",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "teaching",
+      "claim": "Those ratings demonstrate partial ability to teach medicine.",
+      "assessment": "overstated",
+      "then": "No student learning comparison.",
+      "since": "No direct later test identified.",
+      "analysis": "Teaching potential plausible but outcome not established.",
+      "evidence_ids": [
+        "kung-2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C036",
+      "lines": [
+        [
+          160,
+          160
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "teaching",
+      "claim": "Errors or constant checking make these materials less effective than human teaching.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Comparative learner outcome not tested; humans/materials also vary.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C037",
+      "lines": [
+        [
+          164,
+          164
+        ],
+        [
+          167,
+          167
+        ]
+      ],
+      "speaker": "Quoted Kung / Bender",
+      "speaker_role": "third_party",
+      "speech_act": "concession",
+      "topic": "generation",
+      "claim": "Models can produce clinical teaching vignettes, sometimes correct or insightful.",
+      "assessment": "supported",
+      "then": "Generated examples and rated explanations.",
+      "since": "No direct later test identified.",
+      "analysis": "Output generation demonstrated; autonomous reliable test writing not.",
+      "evidence_ids": [
+        "kung-2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C038",
+      "lines": [
+        [
+          164,
+          165
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "generation",
+      "claim": "Autonomously generated test questions may be nonsense and unsafe training material.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Risk credible; quality assurance and error-rate not evaluated.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C039",
+      "lines": [
+        [
+          173,
+          175
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "teaching",
+      "claim": "LLM-based teaching materials are a bad solution to educational bottlenecks.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Context-specific comparative efficiency and learning data absent.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C040",
+      "lines": [
+        [
+          180,
+          180
+        ]
+      ],
+      "speaker": "Quoted STAT authors",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "medicine",
+      "claim": "ChatGPT could transform diagnosis for the public.",
+      "assessment": "unresolved",
+      "then": "Authors small vignette pilot.",
+      "since": "GPT4 later strong alone but physician assistance not significantly improved.",
+      "analysis": "Potential does not establish lay-user safety.",
+      "evidence_ids": [
+        "stat-diagnosis2023",
+        "early-goh-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C041",
+      "lines": [
+        [
+          185,
+          187
+        ]
+      ],
+      "speaker": "Quoted STAT authors",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Earlier symptom-checker top3accuracy51%versus physicians84%, triage about two-thirds.",
+      "assessment": "supported",
+      "then": "Authors report earlier matched vignette comparison.",
+      "since": "No direct later test identified.",
+      "analysis": "Selected45 cases, not universal clinic accuracy.",
+      "evidence_ids": [
+        "stat-diagnosis2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C042",
+      "lines": [
+        [
+          188,
+          188
+        ]
+      ],
+      "speaker": "Quoted STAT authors",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "ChatGPT achieves87%top3diagnosis and67%appropriate triage on45vignettes.",
+      "assessment": "supported",
+      "then": "Authors own experiment report.",
+      "since": "No direct later test identified.",
+      "analysis": "Structured cases, no live patient safety proof.",
+      "evidence_ids": [
+        "stat-diagnosis2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C043",
+      "lines": [
+        [
+          189,
+          190
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "evaluation",
+      "claim": "Seeking-care frequency and appropriate-triage accuracy may not be the same metric.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Correct denominator/label caution; terminology should be checked before comparison.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C044",
+      "lines": [
+        [
+          194,
+          197
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "medicine",
+      "claim": "Displayed DVT response gives appropriate urgent-care advice and improves on Glass example.",
+      "assessment": "unresolved",
+      "then": "Authors report response, general clinical direction plausible.",
+      "since": "No direct later test identified.",
+      "analysis": "Not independently clinician-rated here; keep favorable observation.",
+      "evidence_ids": [
+        "stat-diagnosis2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C045",
+      "lines": [
+        [
+          198,
+          200
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Detailed vignettes may not match how distressed patients describe symptoms.",
+      "assessment": "supported",
+      "then": "Pilot uses prewritten cases.",
+      "since": "2024 reasoning study also vignette-based.",
+      "analysis": "External-validity gap; no claim all patients fail.",
+      "evidence_ids": [
+        "stat-diagnosis2023",
+        "early-goh-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C046",
+      "lines": [
+        [
+          202,
+          208
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "provenance",
+      "claim": "Uncited answers impede source evaluation and may harm information literacy.",
+      "assessment": "mixed",
+      "then": "Original ChatGPT lacks source provenance.",
+      "since": "Retrieval systems can expose sources.",
+      "analysis": "Immediate provenance limit supported; longitudinal learning harm untested.",
+      "evidence_ids": [
+        "chatgpt-2022",
+        "root-rag"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C047",
+      "lines": [
+        [
+          215,
+          216
+        ],
+        [
+          221,
+          224
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "reported claim",
+      "topic": "sensors",
+      "claim": "Apple emergency detection misfires during skiing and clothing interferes with cancellation.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Original dispatch/Apple records not verified; fall versus crash detection distinction unresolved.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C048",
+      "lines": [
+        [
+          216,
+          217
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "automation",
+      "claim": "Repeated false emergency alerts can overwhelm dispatch.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Scale mechanism sound; actual capacity impact not independently quantified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C049",
+      "lines": [
+        [
+          230,
+          230
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "video",
+      "claim": "NVIDIA software alters eyes to simulate camera eye contact.",
+      "assessment": "supported",
+      "then": "Official feature release.",
+      "since": "No direct later test identified.",
+      "analysis": "Image manipulation not actual attention.",
+      "evidence_ids": [
+        "nvidia-eye2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C050",
+      "lines": [
+        [
+          235,
+          237
+        ]
+      ],
+      "speaker": "Quoted ToM reporting / Kosinski",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "theory of mind",
+      "claim": "LLMs may have spontaneously gained childlike theory of mind.",
+      "assessment": "mixed",
+      "then": "Initial false-belief tests claim93%on davinci003.",
+      "since": "Later independent tasks show strengths and weaknesses.",
+      "analysis": "Behavioral inference not consciousness or full developmental equivalence.",
+      "evidence_ids": [
+        "kosinski2023v1",
+        "strachan-2024-tom"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C051",
+      "lines": [
+        [
+          238,
+          239
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "reported claim",
+      "topic": "face inference",
+      "claim": "Kosinski models predict sexual or political orientation from labeled faces.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Original prediction studies not checked; classification association does not establish innate facial essence.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C052",
+      "lines": [
+        [
+          241,
+          241
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reproducibility",
+      "claim": "ChatGPT experiments are completely unreproducible because updates are opaque.",
+      "assessment": "overstated",
+      "then": "Opaque versions impair exact replication.",
+      "since": "No direct later test identified.",
+      "analysis": "Saved prompts/outputs and independent retests still possible; completely too strong.",
+      "evidence_ids": [
+        "chatgpt-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C053",
+      "lines": [
+        [
+          242,
+          242
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "reported claim",
+      "topic": "theory of mind",
+      "claim": "The tested model solved94%, or17of20 tasks.",
+      "assessment": "unresolved",
+      "then": "17/20=85%; initialv1abstract says93%and davinci003.",
+      "since": "No direct later test identified.",
+      "analysis": "Transcript arithmetic is inconsistent, but Bender is reading a secondary article and audio was not checked. Treat as a source/transcription discrepancy, not a confirmed host arithmetic error.",
+      "evidence_ids": [
+        "kosinski2023v1"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C054",
+      "lines": [
+        [
+          242,
+          242
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Bespoke false-belief tasks are not real tests used with humans.",
+      "assessment": "overstated",
+      "then": "Paper adapts classic human false-belief paradigms.",
+      "since": "No direct later test identified.",
+      "analysis": "Adaptation validity debatable, not fabricated category.",
+      "evidence_ids": [
+        "kosinski2023v1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13365502-C055",
+      "lines": [
+        [
+          256,
+          256
+        ],
+        [
+          263,
+          263
+        ],
+        [
+          267,
+          268
+        ]
+      ],
+      "speaker": "Quoted NYT / Bing",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "sentience",
+      "claim": "Bing has feelings, thoughts and a desire to be alive.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Generated self-reports cannot establish subjective experience; article wording overinterprets evidence.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C056",
+      "lines": [
+        [
+          267,
+          268
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "sentience",
+      "claim": "Bing has no feelings, desires or thoughts.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "No established sentience evidence; categorical phenomenological absence cannot be proved by these outputs. Functional computation distinct.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13365502-C057",
+      "lines": [
+        [
+          268,
+          268
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "constraints",
+      "claim": "Bing does have rules and limitations.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Product constraints acknowledged; not self-aware reflection.",
+      "evidence_ids": [],
+      "confidence": "low"
+    }
+  ],
+  "notes": [
+    "Every line read. Hosts medical rebuttals checked against NIH; several errors do not establish Glass safe.",
+    "17of20/94% mismatch may be transcription or speech; verify audio before personal attribution.",
+    "Dates for NIH reference pages reflect reviewed-era material where known; clinical basics predate episode."
+  ]
+}

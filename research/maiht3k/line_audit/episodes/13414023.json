@@ -1,0 +1,1708 @@
+{
+  "id": "13414023",
+  "episode": 10,
+  "sequence": 10,
+  "reviewer": "early",
+  "line_count": 303,
+  "read_ranges": [
+    [
+      1,
+      76
+    ],
+    [
+      77,
+      152
+    ],
+    [
+      153,
+      228
+    ],
+    [
+      229,
+      303
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 5,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 6,
+      "end": 6,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C001"
+      ]
+    },
+    {
+      "start": 7,
+      "end": 51,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 52,
+      "end": 52,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C001"
+      ]
+    },
+    {
+      "start": 53,
+      "end": 54,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 55,
+      "end": 55,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C002",
+        "13414023-C003"
+      ]
+    },
+    {
+      "start": 56,
+      "end": 58,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C002"
+      ]
+    },
+    {
+      "start": 59,
+      "end": 59,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 60,
+      "end": 61,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C004"
+      ]
+    },
+    {
+      "start": 62,
+      "end": 64,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 65,
+      "end": 74,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C005"
+      ]
+    },
+    {
+      "start": 75,
+      "end": 76,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 77,
+      "end": 79,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C004"
+      ]
+    },
+    {
+      "start": 80,
+      "end": 81,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C003",
+        "13414023-C004"
+      ]
+    },
+    {
+      "start": 82,
+      "end": 83,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C004"
+      ]
+    },
+    {
+      "start": 84,
+      "end": 85,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 86,
+      "end": 91,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C004"
+      ]
+    },
+    {
+      "start": 92,
+      "end": 95,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 96,
+      "end": 97,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C002",
+        "13414023-C004"
+      ]
+    },
+    {
+      "start": 98,
+      "end": 99,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C004"
+      ]
+    },
+    {
+      "start": 100,
+      "end": 100,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C006"
+      ]
+    },
+    {
+      "start": 101,
+      "end": 102,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 103,
+      "end": 103,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C007"
+      ]
+    },
+    {
+      "start": 104,
+      "end": 109,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 110,
+      "end": 112,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C008"
+      ]
+    },
+    {
+      "start": 113,
+      "end": 115,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 116,
+      "end": 123,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C009"
+      ]
+    },
+    {
+      "start": 124,
+      "end": 124,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C010"
+      ]
+    },
+    {
+      "start": 125,
+      "end": 128,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 129,
+      "end": 129,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C011"
+      ]
+    },
+    {
+      "start": 130,
+      "end": 130,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C012"
+      ]
+    },
+    {
+      "start": 131,
+      "end": 135,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 136,
+      "end": 136,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C013"
+      ]
+    },
+    {
+      "start": 137,
+      "end": 147,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 148,
+      "end": 155,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C013"
+      ]
+    },
+    {
+      "start": 156,
+      "end": 156,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 157,
+      "end": 157,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C002"
+      ]
+    },
+    {
+      "start": 158,
+      "end": 158,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C002",
+        "13414023-C003"
+      ]
+    },
+    {
+      "start": 159,
+      "end": 159,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C002"
+      ]
+    },
+    {
+      "start": 160,
+      "end": 170,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 171,
+      "end": 171,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C014"
+      ]
+    },
+    {
+      "start": 172,
+      "end": 172,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C015"
+      ]
+    },
+    {
+      "start": 173,
+      "end": 174,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 175,
+      "end": 175,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C016"
+      ]
+    },
+    {
+      "start": 176,
+      "end": 176,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 177,
+      "end": 178,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C017"
+      ]
+    },
+    {
+      "start": 179,
+      "end": 186,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C018"
+      ]
+    },
+    {
+      "start": 187,
+      "end": 187,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C018",
+        "13414023-C019"
+      ]
+    },
+    {
+      "start": 188,
+      "end": 190,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C018"
+      ]
+    },
+    {
+      "start": 191,
+      "end": 192,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C020"
+      ]
+    },
+    {
+      "start": 193,
+      "end": 193,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C017"
+      ]
+    },
+    {
+      "start": 194,
+      "end": 195,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 196,
+      "end": 196,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C017"
+      ]
+    },
+    {
+      "start": 197,
+      "end": 197,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C021"
+      ]
+    },
+    {
+      "start": 198,
+      "end": 198,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C022",
+        "13414023-C023"
+      ]
+    },
+    {
+      "start": 199,
+      "end": 199,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C023"
+      ]
+    },
+    {
+      "start": 200,
+      "end": 200,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 201,
+      "end": 201,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C024"
+      ]
+    },
+    {
+      "start": 202,
+      "end": 202,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C025"
+      ]
+    },
+    {
+      "start": 203,
+      "end": 203,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C025",
+        "13414023-C026"
+      ]
+    },
+    {
+      "start": 204,
+      "end": 204,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 205,
+      "end": 205,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C027"
+      ]
+    },
+    {
+      "start": 206,
+      "end": 217,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 218,
+      "end": 219,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C013"
+      ]
+    },
+    {
+      "start": 220,
+      "end": 222,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 223,
+      "end": 224,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C028"
+      ]
+    },
+    {
+      "start": 225,
+      "end": 225,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 226,
+      "end": 226,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C029"
+      ]
+    },
+    {
+      "start": 227,
+      "end": 228,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 229,
+      "end": 232,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C030"
+      ]
+    },
+    {
+      "start": 233,
+      "end": 233,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C030",
+        "13414023-C031"
+      ]
+    },
+    {
+      "start": 234,
+      "end": 239,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C031"
+      ]
+    },
+    {
+      "start": 240,
+      "end": 241,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C032"
+      ]
+    },
+    {
+      "start": 242,
+      "end": 245,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 246,
+      "end": 246,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C033",
+        "13414023-C034"
+      ]
+    },
+    {
+      "start": 247,
+      "end": 249,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C035"
+      ]
+    },
+    {
+      "start": 250,
+      "end": 250,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 251,
+      "end": 252,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C036"
+      ]
+    },
+    {
+      "start": 253,
+      "end": 255,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 256,
+      "end": 256,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C037"
+      ]
+    },
+    {
+      "start": 257,
+      "end": 262,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 263,
+      "end": 264,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C038"
+      ]
+    },
+    {
+      "start": 265,
+      "end": 265,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C039"
+      ]
+    },
+    {
+      "start": 266,
+      "end": 271,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C040"
+      ]
+    },
+    {
+      "start": 272,
+      "end": 272,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C040",
+        "13414023-C041"
+      ]
+    },
+    {
+      "start": 273,
+      "end": 273,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 274,
+      "end": 276,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C042"
+      ]
+    },
+    {
+      "start": 277,
+      "end": 280,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 281,
+      "end": 284,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C043"
+      ]
+    },
+    {
+      "start": 285,
+      "end": 285,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 286,
+      "end": 287,
+      "kind": "capability",
+      "claim_ids": [
+        "13414023-C044"
+      ]
+    },
+    {
+      "start": 288,
+      "end": 303,
+      "kind": "context",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "13414023-C001",
+      "lines": [
+        [
+          6,
+          6
+        ],
+        [
+          52,
+          52
+        ]
+      ],
+      "speaker": "Quoted AI claims via hosts",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "legal exams",
+      "claim": "GPT4 might pass the bar exam.",
+      "assessment": "supported",
+      "then": "GPT3.5practice results below overall threshold.",
+      "since": "March 15GPT4simulated UBE result supports forecast.",
+      "analysis": "Simulation not licensed practitioner.",
+      "evidence_ids": [
+        "bar2022",
+        "bar2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C002",
+      "lines": [
+        [
+          55,
+          58
+        ],
+        [
+          96,
+          97
+        ],
+        [
+          157,
+          159
+        ]
+      ],
+      "speaker": "Kendra Albert",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "legal exams",
+      "claim": "The cited study did not pass the whole bar and tested only multiple choice.",
+      "assessment": "supported",
+      "then": "Original study restricted MBE and50.3%headline.",
+      "since": "No direct later test identified.",
+      "analysis": "Historical claim correct despite later progress.",
+      "evidence_ids": [
+        "bar2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C003",
+      "lines": [
+        [
+          55,
+          55
+        ],
+        [
+          80,
+          81
+        ],
+        [
+          158,
+          158
+        ]
+      ],
+      "speaker": "Kendra Albert",
+      "speaker_role": "guest",
+      "speech_act": "prediction",
+      "topic": "legal exams",
+      "claim": "An LLM passing bar essays or parts of the exam is plausible.",
+      "assessment": "supported",
+      "then": "Contemporaneous capability forecast.",
+      "since": "GPT4simulated UBE then achieved passing score.",
+      "analysis": "Favorable forecast retained.",
+      "evidence_ids": [
+        "bar2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C004",
+      "lines": [
+        [
+          60,
+          61
+        ],
+        [
+          77,
+          83
+        ],
+        [
+          86,
+          91
+        ],
+        [
+          96,
+          99
+        ]
+      ],
+      "speaker": "Kendra Albert / Emily M. Bender",
+      "speaker_role": "host_and_guest",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Bar performance mostly measures memorized general law/form and poorly captures practice.",
+      "assessment": "mixed",
+      "then": "Study cannot establish whole-practice competence.",
+      "since": "Legal workflow experiments separately required.",
+      "analysis": "Memorization-only characterization exceeds demonstrated causal explanation; some application tested.",
+      "evidence_ids": [
+        "bar2022",
+        "choi-2023-lawyering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C005",
+      "lines": [
+        [
+          65,
+          74
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna / Kendra Albert",
+      "speaker_role": "host_and_guest",
+      "speech_act": "observation",
+      "topic": "images",
+      "claim": "Midjourney article image has distorted hands/scales and garbled writing.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Displayed artifacts not independently inspected; no blanket image incapacity.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C006",
+      "lines": [
+        [
+          100,
+          100
+        ]
+      ],
+      "speaker": "Quoted chat via Bender",
+      "speaker_role": "third_party",
+      "speech_act": "interpretation",
+      "topic": "evaluation",
+      "claim": "A model test success may show poor testing rather than human equivalence.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Valid alternative; these are not exhaustive possibilities and useful partial competence can coexist.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C007",
+      "lines": [
+        [
+          103,
+          103
+        ]
+      ],
+      "speaker": "Quoted article via Alex",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "legal exams",
+      "claim": "GPT3.5 reaches passing performance in evidence and torts categories.",
+      "assessment": "supported",
+      "then": "Primary abstract confirms.",
+      "since": "No direct later test identified.",
+      "analysis": "Subscores not whole bar pass.",
+      "evidence_ids": [
+        "bar2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C008",
+      "lines": [
+        [
+          110,
+          112
+        ]
+      ],
+      "speaker": "Kendra Albert",
+      "speaker_role": "guest",
+      "speech_act": "speculation",
+      "topic": "reasoning",
+      "claim": "Evidence scores may reflect tight lexical rule associations and autocomplete guessing.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Explicit speculation; no mechanistic intervention isolates this cause.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C009",
+      "lines": [
+        [
+          116,
+          123
+        ]
+      ],
+      "speaker": "Emily M. Bender / Kendra Albert",
+      "speaker_role": "host_and_guest",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Top2accuracy inflates the appearance of competence relative to single-answer scoring.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Metrics answer different questions; comparing top2against human top1misleads. Exact graph not reconstructed.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C010",
+      "lines": [
+        [
+          124,
+          124
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "legal",
+      "claim": "Even passing a valid bar exam would not make GPT a lawyer.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "One test cannot establish entire regulated role or responsibility.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C011",
+      "lines": [
+        [
+          129,
+          129
+        ]
+      ],
+      "speaker": "Quoted study authors",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "legal exams",
+      "claim": "GPT3.5performance exceeded authors expectations with little optimization.",
+      "assessment": "unresolved",
+      "then": "Authors report performance and subjective surprise.",
+      "since": "No direct later test identified.",
+      "analysis": "Expectation not independently testable; score already captured.",
+      "evidence_ids": [
+        "bar2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C012",
+      "lines": [
+        [
+          130,
+          130
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reasoning",
+      "claim": "The result is just predicting predictable legal text.",
+      "assessment": "overstated",
+      "then": "Task prediction objective does not identify solved-task mechanism.",
+      "since": "No direct later test identified.",
+      "analysis": "Neither memorization nor reasoning follows from description alone.",
+      "evidence_ids": [
+        "bar2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C013",
+      "lines": [
+        [
+          136,
+          136
+        ],
+        [
+          148,
+          155
+        ],
+        [
+          218,
+          219
+        ]
+      ],
+      "speaker": "Quoted Onion / hosts",
+      "speaker_role": "third_party",
+      "speech_act": "joke",
+      "topic": "sentience",
+      "claim": "ChatGPT dreams of making art and reluctantly practices law.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Explicit satire, not literal host belief or evidence of desire.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C014",
+      "lines": [
+        [
+          171,
+          171
+        ]
+      ],
+      "speaker": "Quoted Sasha Rao",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "legal knowledge",
+      "claim": "AI can read the entire legal corpus and identify relevant issues.",
+      "assessment": "overstated",
+      "then": "Corpus access and scope unspecified.",
+      "since": "Later assisted tasks work but retrieval errors remain.",
+      "analysis": "Some legal text processing does not establish exhaustive law competence.",
+      "evidence_ids": [
+        "choi-2023-lawyering",
+        "legal-rag-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C015",
+      "lines": [
+        [
+          172,
+          172
+        ]
+      ],
+      "speaker": "Quoted Sasha Rao",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "legal drafting",
+      "claim": "Legally trained AI can generate original content from supplied facts.",
+      "assessment": "mixed",
+      "then": "Generation already feasible.",
+      "since": "Controlled legal drafting tasks yield faster human output.",
+      "analysis": "Original drafting does not require fabrication of evidence.",
+      "evidence_ids": [
+        "choi-2023-lawyering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C016",
+      "lines": [
+        [
+          175,
+          175
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "interpretation",
+      "topic": "legal drafting",
+      "claim": "Generating original legal content means inventing evidence.",
+      "assessment": "overstated",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Can draft arguments from supplied facts; hallucination risk is distinct from necessary fabrication.",
+      "evidence_ids": [
+        "choi-2023-lawyering",
+        "legal-rag-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C017",
+      "lines": [
+        [
+          177,
+          178
+        ],
+        [
+          193,
+          193
+        ],
+        [
+          196,
+          196
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "understanding",
+      "claim": "Computer text processing is not automatically humanlike reading or understanding.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Semantic caution correct; functional comprehension must be assessed separately.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C018",
+      "lines": [
+        [
+          179,
+          190
+        ]
+      ],
+      "speaker": "Kendra Albert",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "legal knowledge",
+      "claim": "Accessing text alone cannot supply every relevant fact or guarantee correct lawyering.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Missing witness investigation and jurisdiction-specific facts are genuine scope limits.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C019",
+      "lines": [
+        [
+          187,
+          187
+        ]
+      ],
+      "speaker": "Quoted Sasha Rao",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "understanding",
+      "claim": "Legal documents are readily understood because they use language.",
+      "assessment": "overstated",
+      "then": "Text accessibility not correctness guarantee.",
+      "since": "Legal-RAG error studies confirm remaining challenges.",
+      "analysis": "Language format alone insufficient.",
+      "evidence_ids": [
+        "legal-rag-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C020",
+      "lines": [
+        [
+          191,
+          192
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "speculation",
+      "topic": "retrieval",
+      "claim": "Models probably cannot adequately identify relevant documents without human intervention.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Task assistance supported generally.",
+      "analysis": "Specific retrieval dataset or required accuracy unspecified.",
+      "evidence_ids": [
+        "choi-2023-lawyering",
+        "legal-rag-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C021",
+      "lines": [
+        [
+          197,
+          197
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "legal drafting",
+      "claim": "With supervised examples, useful legal narrative generation may work to some degree.",
+      "assessment": "supported",
+      "then": "General instruction models show task adaptation.",
+      "since": "Legal-writing trial supports useful assistance.",
+      "analysis": "No need to establish human mental states.",
+      "evidence_ids": [
+        "choi-2023-lawyering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C022",
+      "lines": [
+        [
+          198,
+          198
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "adaptation",
+      "claim": "Training is fixed in the past so systems are unprepared for changing circumstances.",
+      "assessment": "overstated",
+      "then": "RAG already conditions answers on new documents.",
+      "since": "No direct later test identified.",
+      "analysis": "Frozen weights need not mean fixed available information; retrieval system not base model alone.",
+      "evidence_ids": [
+        "root-rag"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C023",
+      "lines": [
+        [
+          198,
+          199
+        ]
+      ],
+      "speaker": "Emily M. Bender / quoted chat",
+      "speaker_role": "host_and_third_party",
+      "speech_act": "assertion",
+      "topic": "forecasting",
+      "claim": "Future predictions cannot be synthesized from historical facts and LLM data.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Forecast target/model unspecified; probabilistic forecasting differs from certainty.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C024",
+      "lines": [
+        [
+          201,
+          201
+        ]
+      ],
+      "speaker": "Kendra Albert",
+      "speaker_role": "guest",
+      "speech_act": "speculation",
+      "topic": "learning",
+      "claim": "Using client precedent and inputs as training data could improve legal tools.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Plausible task-specific training, no matched effect estimate.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C025",
+      "lines": [
+        [
+          202,
+          203
+        ]
+      ],
+      "speaker": "Kendra Albert",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "memorization",
+      "claim": "LLMs can reproduce training data, threatening client confidentiality if used for training.",
+      "assessment": "supported",
+      "then": "Carlini 2020 direct extraction demonstrates risk.",
+      "since": "No direct later test identified.",
+      "analysis": "Conditional risk, not proof every client input is learned/shared.",
+      "evidence_ids": [
+        "carlini2020"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C026",
+      "lines": [
+        [
+          203,
+          203
+        ]
+      ],
+      "speaker": "Kendra Albert",
+      "speaker_role": "guest",
+      "speech_act": "prediction",
+      "topic": "privacy",
+      "claim": "Opposing lawyers might query a shared model to extract confidential material.",
+      "assessment": "unresolved",
+      "then": "Extraction demonstrated generally.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific legal deployment needs attack/access/training details.",
+      "evidence_ids": [
+        "carlini2020"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C027",
+      "lines": [
+        [
+          205,
+          205
+        ]
+      ],
+      "speaker": "Kendra Albert",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "legal usefulness",
+      "claim": "These tools do not work.",
+      "assessment": "overstated",
+      "then": "Early reliability problems substantial.",
+      "since": "2023 randomized legal workflow shows speed benefits with limited quality gains.",
+      "analysis": "Blanket aside exceeds valid confidentiality caution.",
+      "evidence_ids": [
+        "choi-2023-lawyering",
+        "legal-rag-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C028",
+      "lines": [
+        [
+          223,
+          224
+        ]
+      ],
+      "speaker": "Quoted ChatGPT",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "authorship",
+      "claim": "ChatGPT can be cited under an assistant name as author/creator.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Citation convention not proof of legal authorship or accountability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C029",
+      "lines": [
+        [
+          226,
+          226
+        ]
+      ],
+      "speaker": "Quoted Perlman via Kendra",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "writing",
+      "claim": "Prompts generated most of a legal scholarship paper in about an hour.",
+      "assessment": "supported",
+      "then": "Author primary account confirms.",
+      "since": "No direct later test identified.",
+      "analysis": "Generation time not quality or legal correctness.",
+      "evidence_ids": [
+        "perlman2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C030",
+      "lines": [
+        [
+          229,
+          233
+        ]
+      ],
+      "speaker": "Kendra Albert",
+      "speaker_role": "guest",
+      "speech_act": "observation",
+      "topic": "legal reliability",
+      "claim": "Generated complaint names a Massachusetts court that no longer exists.",
+      "assessment": "supported",
+      "then": "Official record says court ended1859, not1860.",
+      "since": "Legal-tool error studies support broader risk.",
+      "analysis": "Specific court error meaningful; one-year host date correction.",
+      "evidence_ids": [
+        "mass-commonpleas",
+        "perlman2022",
+        "legal-rag-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C031",
+      "lines": [
+        [
+          233,
+          239
+        ]
+      ],
+      "speaker": "Kendra Albert / Alex Hanna",
+      "speaker_role": "host_and_guest",
+      "speech_act": "prediction",
+      "topic": "legal reliability",
+      "claim": "Plausible legal form may fool unrepresented users and cause harm.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Legal hallucinations confirmed.",
+      "analysis": "Individual harm magnitude not established in cited example.",
+      "evidence_ids": [
+        "legal-rag-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C032",
+      "lines": [
+        [
+          240,
+          241
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "legal usefulness",
+      "claim": "An access-to-justice gap does not prove a chatbot is better than no assistance.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Correct burden-of-evidence distinction; direct comparative outcomes required.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C033",
+      "lines": [
+        [
+          246,
+          246
+        ]
+      ],
+      "speaker": "Quoted hypothetical advocate",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "productivity",
+      "claim": "Drafting assistance can free lawyer time for client interaction.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Drafting speed gains shown 2023.",
+      "analysis": "Freed time allocation to clients not measured.",
+      "evidence_ids": [
+        "choi-2023-lawyering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C034",
+      "lines": [
+        [
+          246,
+          246
+        ]
+      ],
+      "speaker": "Quoted Perlman",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "drafting",
+      "claim": "Models may soon draft complex legal instruments in a firms style using its knowledge.",
+      "assessment": "mixed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Legal task assistance demonstrated.",
+      "analysis": "Exact firm adaptation/complex instrument reliability not verified.",
+      "evidence_ids": [
+        "choi-2023-lawyering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C035",
+      "lines": [
+        [
+          247,
+          249
+        ]
+      ],
+      "speaker": "Kendra Albert",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "verification",
+      "claim": "Editing generated drafts demands different checks because errors differ from human trainee errors.",
+      "assessment": "supported",
+      "then": "Obsolete court example illustrates unfamiliar failure mode.",
+      "since": "Later hallucinations persist.",
+      "analysis": "Does not establish editing always unproductive.",
+      "evidence_ids": [
+        "legal-rag-2024",
+        "mass-commonpleas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C036",
+      "lines": [
+        [
+          251,
+          252
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "learning",
+      "claim": "Correcting model output does not match how students learn.",
+      "assessment": "overstated",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "No direct pedagogical experiment; structured corrective work can have varied outcomes. Do not infer universal learning incapacity.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C037",
+      "lines": [
+        [
+          256,
+          256
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "productivity",
+      "claim": "AI speeds legal document work and improves the job.",
+      "assessment": "mixed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Later selected legal tasks become faster.",
+      "analysis": "Improvised satirical song, not endorsement.",
+      "evidence_ids": [
+        "choi-2023-lawyering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C038",
+      "lines": [
+        [
+          263,
+          264
+        ]
+      ],
+      "speaker": "Kendra Albert / quoted Ann Lipton",
+      "speaker_role": "guest_and_third_party",
+      "speech_act": "reported claim",
+      "topic": "hallucination",
+      "claim": "ChatGPT invented shareholder precedent cases and settlements.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Independent legal audits substantiate general failure class.",
+      "analysis": "Specific post/cases not independently recovered.",
+      "evidence_ids": [
+        "legal-rag-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C039",
+      "lines": [
+        [
+          265,
+          265
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "productivity",
+      "claim": "Fabricated cases create extra work rather than help.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "For this error-remediation scenario; not all legal assistance net negative.",
+      "evidence_ids": [
+        "legal-rag-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C040",
+      "lines": [
+        [
+          266,
+          272
+        ]
+      ],
+      "speaker": "Alex Hanna / Kendra Albert / Emily M. Bender",
+      "speaker_role": "host_and_guest",
+      "speech_act": "reported claim",
+      "topic": "privacy",
+      "claim": "ChatGPT invented a Signal integration and gave a journalists real number.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Incident not independently verified; Bender correctly leaves memorization versus coincidental number open.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C041",
+      "lines": [
+        [
+          272,
+          272
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "generation",
+      "claim": "ChatGPT can reproduce telephone-number formatting.",
+      "assessment": "supported",
+      "then": "General pattern generation established.",
+      "since": "No direct later test identified.",
+      "analysis": "Valid format not verified identity.",
+      "evidence_ids": [
+        "brown-2020-gpt3"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13414023-C042",
+      "lines": [
+        [
+          274,
+          276
+        ]
+      ],
+      "speaker": "Emily M. Bender / Kendra Albert",
+      "speaker_role": "host_and_guest",
+      "speech_act": "reported claim",
+      "topic": "writing",
+      "claim": "Generated sympathy text can resemble conventional institutional statements.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Reported email and stylistic judgment; emotional sincerity not measured.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C043",
+      "lines": [
+        [
+          281,
+          284
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "reported claim",
+      "topic": "scale",
+      "claim": "AI story submissions overwhelmed Clarkesworld and forced temporary closure.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Contemporaneous reports found but editor primary post not yet verified; retain sourcing gap.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13414023-C044",
+      "lines": [
+        [
+          286,
+          287
+        ]
+      ],
+      "speaker": "Kendra Albert",
+      "speaker_role": "guest",
+      "speech_act": "reported claim",
+      "topic": "legal",
+      "claim": "DoNotPay exaggerated AI use and proposed chatbot courtroom representation.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "FTC 2024 later challenged unsubstantiated lawyer-substitution claims.",
+      "analysis": "Specific product stack may differ; regulator evidence supports exaggeration concern.",
+      "evidence_ids": [
+        "ftc-2024-donotpay"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "notes": [
+    "Every physical line read. Bar-exam passing forecast explicitly accepted by guest before GPT4 release; do not falsely attribute blanket denial.",
+    "Common Pleas end year1859 per Massachusetts court archive; guest said1860.",
+    "Perlman current abstract admits imperfections; early version required to judge absence of warning."
+  ]
+}

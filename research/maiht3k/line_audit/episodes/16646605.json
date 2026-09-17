@@ -1,0 +1,1452 @@
+{
+  "id": "16646605",
+  "episode": 50,
+  "sequence": 50,
+  "reviewer": "middle",
+  "line_count": 399,
+  "read_ranges": [
+    [
+      1,
+      100
+    ],
+    [
+      101,
+      200
+    ],
+    [
+      201,
+      300
+    ],
+    [
+      301,
+      399
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 17,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 18,
+      "end": 18,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C001"
+      ]
+    },
+    {
+      "start": 19,
+      "end": 26,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 27,
+      "end": 27,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C002",
+        "16646605-C003"
+      ]
+    },
+    {
+      "start": 28,
+      "end": 29,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 30,
+      "end": 30,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C004",
+        "16646605-C005"
+      ]
+    },
+    {
+      "start": 31,
+      "end": 38,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 39,
+      "end": 39,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C006",
+        "16646605-C007"
+      ]
+    },
+    {
+      "start": 40,
+      "end": 44,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 45,
+      "end": 45,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C008"
+      ]
+    },
+    {
+      "start": 46,
+      "end": 53,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 54,
+      "end": 54,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C009"
+      ]
+    },
+    {
+      "start": 55,
+      "end": 68,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 69,
+      "end": 69,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C010"
+      ]
+    },
+    {
+      "start": 70,
+      "end": 74,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 75,
+      "end": 75,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C011"
+      ]
+    },
+    {
+      "start": 76,
+      "end": 83,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 84,
+      "end": 84,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C012"
+      ]
+    },
+    {
+      "start": 85,
+      "end": 89,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 90,
+      "end": 90,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C013"
+      ]
+    },
+    {
+      "start": 91,
+      "end": 98,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 99,
+      "end": 99,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C014"
+      ]
+    },
+    {
+      "start": 100,
+      "end": 110,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 111,
+      "end": 111,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C015",
+        "16646605-C016"
+      ]
+    },
+    {
+      "start": 112,
+      "end": 119,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 120,
+      "end": 120,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C017"
+      ]
+    },
+    {
+      "start": 121,
+      "end": 122,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 123,
+      "end": 123,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C018",
+        "16646605-C019"
+      ]
+    },
+    {
+      "start": 124,
+      "end": 125,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 126,
+      "end": 126,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C020"
+      ]
+    },
+    {
+      "start": 127,
+      "end": 128,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 129,
+      "end": 129,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C021"
+      ]
+    },
+    {
+      "start": 130,
+      "end": 140,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 141,
+      "end": 141,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C022"
+      ]
+    },
+    {
+      "start": 142,
+      "end": 173,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 174,
+      "end": 174,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C023",
+        "16646605-C024"
+      ]
+    },
+    {
+      "start": 175,
+      "end": 194,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 195,
+      "end": 195,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C025"
+      ]
+    },
+    {
+      "start": 196,
+      "end": 200,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 201,
+      "end": 201,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C026"
+      ]
+    },
+    {
+      "start": 202,
+      "end": 257,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 258,
+      "end": 258,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C027",
+        "16646605-C028"
+      ]
+    },
+    {
+      "start": 259,
+      "end": 272,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 273,
+      "end": 273,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C029"
+      ]
+    },
+    {
+      "start": 274,
+      "end": 287,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 288,
+      "end": 288,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C030"
+      ]
+    },
+    {
+      "start": 289,
+      "end": 293,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 294,
+      "end": 294,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C031"
+      ]
+    },
+    {
+      "start": 295,
+      "end": 317,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 318,
+      "end": 318,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C032"
+      ]
+    },
+    {
+      "start": 319,
+      "end": 320,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 321,
+      "end": 321,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C033"
+      ]
+    },
+    {
+      "start": 322,
+      "end": 329,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 330,
+      "end": 330,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C034"
+      ]
+    },
+    {
+      "start": 331,
+      "end": 332,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 333,
+      "end": 333,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C035"
+      ]
+    },
+    {
+      "start": 334,
+      "end": 338,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 339,
+      "end": 339,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C036"
+      ]
+    },
+    {
+      "start": 340,
+      "end": 341,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 342,
+      "end": 342,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C037"
+      ]
+    },
+    {
+      "start": 343,
+      "end": 347,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 348,
+      "end": 348,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C038"
+      ]
+    },
+    {
+      "start": 349,
+      "end": 353,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 354,
+      "end": 354,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C039"
+      ]
+    },
+    {
+      "start": 355,
+      "end": 356,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 357,
+      "end": 357,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C040"
+      ]
+    },
+    {
+      "start": 358,
+      "end": 359,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 360,
+      "end": 360,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C041"
+      ]
+    },
+    {
+      "start": 361,
+      "end": 377,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 378,
+      "end": 378,
+      "kind": "capability",
+      "claim_ids": [
+        "16646605-C042"
+      ]
+    },
+    {
+      "start": 379,
+      "end": 399,
+      "kind": "context",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "16646605-C001",
+      "lines": [
+        [
+          18,
+          18
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "criticism",
+      "topic": "energy",
+      "claim": "Fusion remains speculative as a near-term solution to AI electricity growth.",
+      "assessment": "supported",
+      "then": "No commercial fusion electricity supply established.",
+      "since": "Helion 2026 reports plasma advances, not grid-scale net power.",
+      "analysis": "Longstanding delays do not prove fusion impossible.",
+      "evidence_ids": [
+        "llnl-ignition2022",
+        "helion2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C002",
+      "lines": [
+        [
+          27,
+          27
+        ]
+      ],
+      "speaker": "Lonestar coverage, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "infrastructure",
+      "claim": "A lunar data center will offer unparalleled security and environmental benefits.",
+      "assessment": "unresolved",
+      "then": "No comparative threat model or lifecycle analysis supplied.",
+      "since": "March 2025 in-space data tests support feasibility, not superiority.",
+      "analysis": "Storage demonstration and environmental payoff are distinct.",
+      "evidence_ids": [
+        "lonestar2025"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16646605-C003",
+      "lines": [
+        [
+          27,
+          27
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "criticism",
+      "topic": "infrastructure",
+      "claim": "Those lunar security and environmental promises are unsupported.",
+      "assessment": "supported",
+      "then": "No comparative evidence accompanies the claim.",
+      "since": "Later tests do not establish the promised net benefits.",
+      "analysis": "Does not imply no storage device can function in space.",
+      "evidence_ids": [
+        "lonestar2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C004",
+      "lines": [
+        [
+          30,
+          30
+        ]
+      ],
+      "speaker": "Lonestar coverage, quoted by Kneese",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "infrastructure",
+      "claim": "The payload will use solar power and naturally cooled solid-state storage.",
+      "assessment": "unresolved",
+      "then": "Proposed configuration not independently engineering-audited.",
+      "since": "Data operations demonstrated; exact thermal performance not verified here.",
+      "analysis": "Vacuum still requires thermal design and heat rejection.",
+      "evidence_ids": [
+        "lonestar2025"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16646605-C005",
+      "lines": [
+        [
+          30,
+          30
+        ]
+      ],
+      "speaker": "Tamara Kneese",
+      "speaker_role": "guest",
+      "speech_act": "criticism",
+      "topic": "environment",
+      "claim": "Launch, construction and maintenance costs must be included before calling lunar storage environmentally friendly.",
+      "assessment": "supported",
+      "then": "Lifecycle comparison cannot omit transportation and support infrastructure.",
+      "since": "Later functioning tests do not supply that comparison.",
+      "analysis": "Valid boundary-of-analysis objection.",
+      "evidence_ids": [
+        "lonestar2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C006",
+      "lines": [
+        [
+          39,
+          39
+        ]
+      ],
+      "speaker": "Article, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "infrastructure",
+      "claim": "Launch and recovery are risky, and an Earth-based backup remains necessary.",
+      "assessment": "supported",
+      "then": "Remote payload recovery and access are materially constrained.",
+      "since": "Small payload tests do not eliminate those engineering risks.",
+      "analysis": "Risk is not proof of technical impossibility.",
+      "evidence_ids": [
+        "nasa-moon",
+        "lonestar2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C007",
+      "lines": [
+        [
+          39,
+          39
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "environment",
+      "claim": "Lunar storage has no environmental benefits and Earth backup erases any possible ones.",
+      "assessment": "overstated",
+      "then": "No lifecycle numbers or counterfactual redundancy comparison supplied.",
+      "since": "No later comparative lifecycle assessment checked.",
+      "analysis": "Backups add cost but do not mathematically prove zero benefit; marketing also remains unproven.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C008",
+      "lines": [
+        [
+          45,
+          45
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "infrastructure",
+      "claim": "The Moon data center is93million miles away, making communications impractical.",
+      "assessment": "contradicted",
+      "then": "Mean Moon distance is about239,000miles;93million is approximately Earth-Sun distance.",
+      "since": "Stable physical correction.",
+      "analysis": "The latency concern is real, but distance magnitude is wrong; peripheral infrastructure error, not an LLM assessment.",
+      "evidence_ids": [
+        "nasa-moon"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C009",
+      "lines": [
+        [
+          54,
+          54
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "infrastructure",
+      "claim": "The Moon is not geostationary, so communications must account for its orbit.",
+      "assessment": "supported",
+      "then": "Correct orbital fact.",
+      "since": "No later change.",
+      "analysis": "Engineering requirement, not insurmountability.",
+      "evidence_ids": [
+        "nasa-moon"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C010",
+      "lines": [
+        [
+          69,
+          69
+        ]
+      ],
+      "speaker": "Sam Altman, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "AGI",
+      "claim": "AGI ambition recruited uniquely talented original researchers.",
+      "assessment": "unresolved",
+      "then": "Recruitment and talent-selection causal claims not independently evaluated.",
+      "since": "Later task success does not prove the recruitment explanation.",
+      "analysis": "Historical self-narrative, not direct AGI evidence.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16646605-C011",
+      "lines": [
+        [
+          75,
+          75
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "research",
+      "claim": "People working on AI or AGI should still not be taken seriously.",
+      "assessment": "overstated",
+      "then": "A broad dismissal excludes useful established machine-learning research.",
+      "since": "Later bounded scientific and clinical contributions add counterevidence.",
+      "analysis": "AGI hype skepticism does not warrant dismissing every AI study.",
+      "evidence_ids": [
+        "root-alphafold",
+        "masai-2023",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C012",
+      "lines": [
+        [
+          84,
+          84
+        ]
+      ],
+      "speaker": "Sam Altman, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "fusion",
+      "claim": "Fusion will work.",
+      "assessment": "unresolved",
+      "then": "Fusion reactions and target gain existed; scalable commercial electricity was not established.",
+      "since": "Helion 2026 milestones do not demonstrate net grid power.",
+      "analysis": "Ambiguous endpoint: physics works, commercial delivery remains unproven.",
+      "evidence_ids": [
+        "llnl-ignition2022",
+        "helion2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16646605-C013",
+      "lines": [
+        [
+          90,
+          90
+        ]
+      ],
+      "speaker": "Sam Altman, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "fusion",
+      "claim": "Helion will soon show fusion net gain, followed by years of engineering and regulatory work.",
+      "assessment": "unresolved",
+      "then": "Company-specific forecast, with acknowledged deployment hurdles.",
+      "since": "Feb 2026 report demonstrates narrower physics milestones, not the stated net-gain power endpoint.",
+      "analysis": "Do not erase his explicit distinction between prototype and rollout.",
+      "evidence_ids": [
+        "helion2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16646605-C014",
+      "lines": [
+        [
+          99,
+          99
+        ]
+      ],
+      "speaker": "Sam Altman, quoted by Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "energy",
+      "claim": "Rapidly permitting fusion is the best near-term way to sustain AI growth without harming climate goals.",
+      "assessment": "overstated",
+      "then": "Permits alone do not supply an unproven commercial power source.",
+      "since": "Later physics milestones do not establish near-term delivered decarbonization.",
+      "analysis": "Comparative best claim lacks evaluated alternatives and timelines.",
+      "evidence_ids": [
+        "helion2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C015",
+      "lines": [
+        [
+          111,
+          111
+        ]
+      ],
+      "speaker": "Tamara Kneese",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "fusion",
+      "claim": "Fusion has not reached the scale needed for world energy supply, despite laboratory breakthroughs.",
+      "assessment": "supported",
+      "then": "Target ignition is not commercial plant output.",
+      "since": "Later Helion milestones remain narrower.",
+      "analysis": "Correctly includes the breakthrough concession.",
+      "evidence_ids": [
+        "llnl-ignition2022",
+        "helion2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C016",
+      "lines": [
+        [
+          111,
+          111
+        ]
+      ],
+      "speaker": "Tamara Kneese",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "energy",
+      "claim": "Oklo and fusion agreements rely on speculative unproven deployment rather than a ready solution.",
+      "assessment": "mixed",
+      "then": "Commercial delivery was unproven; Oklo fission must not be conflated with fusion physics.",
+      "since": "No direct Oklo deployment audit performed here.",
+      "analysis": "Technology-specific scope matters; contracts are not operation.",
+      "evidence_ids": [
+        "helion2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C017",
+      "lines": [
+        [
+          120,
+          120
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "scaling",
+      "claim": "Scaling was never good science toward AGI but always only a business model.",
+      "assessment": "overstated",
+      "then": "AGI endpoint is unclear, but scale-dependent task performance is empirically testable.",
+      "since": "R1 also demonstrates algorithmic gains beyond simple scale.",
+      "analysis": "Invalid AGI extrapolation does not make every scaling observation non-scientific.",
+      "evidence_ids": [
+        "root-fewshot",
+        "root-r1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C018",
+      "lines": [
+        [
+          123,
+          123
+        ]
+      ],
+      "speaker": "Marc Andreessen, paraphrased by Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "economy",
+      "claim": "AGI will create unlimited productivity and drive consumer-goods prices to zero.",
+      "assessment": "overstated",
+      "then": "No evidence removes physical, distributional and scarcity constraints.",
+      "since": "Later task productivity gains do not establish unlimited output.",
+      "analysis": "Economic extrapolation far exceeds bounded automation.",
+      "evidence_ids": [
+        "root-writing",
+        "root-support"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C019",
+      "lines": [
+        [
+          123,
+          123
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "criticism",
+      "topic": "economy",
+      "claim": "Cognitive automation does not automatically grow food or remove physical production needs.",
+      "assessment": "supported",
+      "then": "Digital task gains do not entail unlimited material goods.",
+      "since": "Later robot and science advances remain bounded.",
+      "analysis": "Valid task-to-material-economy distinction.",
+      "evidence_ids": [
+        "root-rt2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C020",
+      "lines": [
+        [
+          126,
+          126
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "care",
+      "claim": "The post-scarcity story fails to explain care work.",
+      "assessment": "supported",
+      "then": "No care-work mechanism supplied.",
+      "since": "Later conversational assistance is not whole care substitution.",
+      "analysis": "Question of scope rather than blanket no-assistance claim.",
+      "evidence_ids": [
+        "getson-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C021",
+      "lines": [
+        [
+          129,
+          129
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "criticism",
+      "topic": "economy",
+      "claim": "Unlimited energy does not by itself establish a post-scarcity society.",
+      "assessment": "supported",
+      "then": "Energy is one constraint among institutions, materials and labor.",
+      "since": "Later bounded automation does not establish the missing causal chain.",
+      "analysis": "Sound logical objection.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C022",
+      "lines": [
+        [
+          141,
+          141
+        ]
+      ],
+      "speaker": "Sam Altman, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "AGI",
+      "claim": "AGI will probably be developed during the 2025–2029 presidential term.",
+      "assessment": "unresolved",
+      "then": "No precise AGI criterion or probability supplied.",
+      "since": "Horizon has not elapsed at 2026 cutoff.",
+      "analysis": "Do not call a still-open forecast failed.",
+      "evidence_ids": [
+        "altman-reflections2025"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16646605-C023",
+      "lines": [
+        [
+          174,
+          174
+        ]
+      ],
+      "speaker": "Sam Altman, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "concession",
+      "topic": "AGI",
+      "claim": "AGI has become a sloppy term.",
+      "assessment": "supported",
+      "then": "Definitions vary and frequently lack operational criteria.",
+      "since": "Later benchmark improvements do not settle the definition.",
+      "analysis": "Attribution concession preserved.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C024",
+      "lines": [
+        [
+          174,
+          174
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "criticism",
+      "topic": "AGI",
+      "claim": "AGI was never a precise stable term.",
+      "assessment": "mixed",
+      "then": "Substantial definitional disagreement is real; some researchers offer explicit operational definitions.",
+      "since": "Still no universally accepted test.",
+      "analysis": "Too sweeping if denying that any definition exists.",
+      "evidence_ids": [
+        "root-arc"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C025",
+      "lines": [
+        [
+          195,
+          195
+        ]
+      ],
+      "speaker": "Tamara Kneese",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "research",
+      "claim": "Future technology depends on scientific research; product development cannot simply be detached from it.",
+      "assessment": "supported",
+      "then": "Underlying methods and engineering research enable products.",
+      "since": "Later system contributions retain research dependencies.",
+      "analysis": "Organizational separation does not imply intellectual independence.",
+      "evidence_ids": [
+        "root-alphafold"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C026",
+      "lines": [
+        [
+          201,
+          201
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "science",
+      "claim": "AI and AGI are ideologies, not scientific inquiry or actual products.",
+      "assessment": "contradicted",
+      "then": "AGI visions can be ideological while concrete AI products and testable research exist.",
+      "since": "Later verified task applications reinforce this distinction.",
+      "analysis": "Conflates critique of a label with denial of the underlying systems.",
+      "evidence_ids": [
+        "root-writing",
+        "root-alphafold",
+        "root-whisper",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C027",
+      "lines": [
+        [
+          258,
+          258
+        ]
+      ],
+      "speaker": "Tamara Kneese",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "hardware",
+      "claim": "Bitcoin miners could pivot to AI using the same GPUs and infrastructure.",
+      "assessment": "mixed",
+      "then": "GPU-mining pivot exists for Ethereum firms; Bitcoin predominantly uses task-specific ASICs that cannot directly replace AI GPUs.",
+      "since": "Facility and power reuse is distinct from chip reuse.",
+      "analysis": "Important Bitcoin-versus-crypto and hardware-versus-site distinction.",
+      "evidence_ids": [
+        "coreweave2021",
+        "bitmain-asic"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C028",
+      "lines": [
+        [
+          258,
+          258
+        ]
+      ],
+      "speaker": "Tamara Kneese",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "energy",
+      "claim": "Bitcoin only works if it is very resource intensive.",
+      "assessment": "overstated",
+      "then": "Proof-of-work security scales with economic work; a fixed huge energy expenditure is not a protocol prerequisite.",
+      "since": "No direct later network-economic model checked.",
+      "analysis": "Avoid equating high actual competitive consumption with a fixed technical minimum.",
+      "evidence_ids": [
+        "bitmain-asic"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C029",
+      "lines": [
+        [
+          273,
+          273
+        ]
+      ],
+      "speaker": "Tamara Kneese",
+      "speaker_role": "guest",
+      "speech_act": "prediction",
+      "topic": "environment",
+      "claim": "AI infrastructure can impose similar local energy burdens to crypto infrastructure.",
+      "assessment": "supported",
+      "then": "Both consume power and can stress shared infrastructure.",
+      "since": "Exact magnitude depends on sites and workloads.",
+      "analysis": "Analogy of resource burdens, not identical computation or usefulness.",
+      "evidence_ids": [
+        "coreweave2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C030",
+      "lines": [
+        [
+          288,
+          288
+        ]
+      ],
+      "speaker": "Tamara Kneese",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "energy",
+      "claim": "AI is being used to support oil and gas extraction while new power demand can prolong fossil fuel use.",
+      "assessment": "unresolved",
+      "then": "Specific industry deployment and marginal-generation data not audited in this lane.",
+      "since": "No direct later emissions attribution verified here.",
+      "analysis": "Plausible claims require deployment and grid-specific evidence; not labeled false.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16646605-C031",
+      "lines": [
+        [
+          294,
+          294
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "sarcasm",
+      "topic": "climate",
+      "claim": "AI will supposedly solve the environmental harms created by its expansion.",
+      "assessment": "unresolved",
+      "then": "Generic technosolutionist promise lacks a system and quantified net impact.",
+      "since": "Bounded science contributions do not demonstrate climate rescue.",
+      "analysis": "Sarcastic quotation of a premise, not Bender endorsement.",
+      "evidence_ids": [
+        "root-coscientist"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16646605-C032",
+      "lines": [
+        [
+          318,
+          318
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "language",
+      "claim": "Generated Indigenous-language books contain false translations and threaten language-reclamation efforts.",
+      "assessment": "supported",
+      "then": "Community language professionals directly identified flawed resources.",
+      "since": "No later evidence erases the specific bad books.",
+      "analysis": "Does not imply every translation system fails on every Indigenous language.",
+      "evidence_ids": [
+        "anishinaabe2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C033",
+      "lines": [
+        [
+          321,
+          321
+        ]
+      ],
+      "speaker": "Yann LeCun, quoted by Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "knowledge",
+      "claim": "Open AI models will become repositories of all human knowledge and culture.",
+      "assessment": "overstated",
+      "then": "Learned representations are incomplete and cannot preserve all cultural contexts or guarantee factual recall.",
+      "since": "Later stronger systems still hallucinate and omit knowledge.",
+      "analysis": "Open access does not turn a model into a comprehensive authoritative archive.",
+      "evidence_ids": [
+        "root-lama",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C034",
+      "lines": [
+        [
+          330,
+          330
+        ]
+      ],
+      "speaker": "Verkada report, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "surveillance",
+      "claim": "Facial recognition and surveillance footage were used to harass employees and exposed by hacking.",
+      "assessment": "unresolved",
+      "then": "Specific incident records not independently checked here.",
+      "since": "No direct later case verification completed.",
+      "analysis": "Generic identification capability exists; abuse allegation remains separately sourced.",
+      "evidence_ids": [
+        "root-nist-face"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16646605-C035",
+      "lines": [
+        [
+          333,
+          333
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "surveillance",
+      "claim": "Any surveillance or facial-recognition tool will immediately harm women and gender minorities.",
+      "assessment": "overstated",
+      "then": "Documented abuse risks do not prove universal immediate outcomes.",
+      "since": "No later all-deployment causal study identified.",
+      "analysis": "Strong policy warning, not a calibrated inevitability claim.",
+      "evidence_ids": [
+        "root-nist-face"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C036",
+      "lines": [
+        [
+          339,
+          339
+        ]
+      ],
+      "speaker": "School-monitoring story, quoted by Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "safety",
+      "claim": "AI self-harm monitoring can trigger police visits, sometimes wrongly or traumatically.",
+      "assessment": "unresolved",
+      "then": "Specific product and incidents not primary-verified here.",
+      "since": "No direct later sensitivity/specificity or welfare-outcome study identified.",
+      "analysis": "Risk detection performance and appropriate intervention are separate questions.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16646605-C037",
+      "lines": [
+        [
+          342,
+          342
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "metaphor",
+      "topic": "safety",
+      "claim": "The school process resembles automated swatting.",
+      "assessment": "mixed",
+      "then": "False emergency dispatch can cause analogous harm; intent and actual accuracy remain distinct.",
+      "since": "No direct later product audit completed.",
+      "analysis": "Metaphor is not proof every alert is false.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C038",
+      "lines": [
+        [
+          348,
+          348
+        ]
+      ],
+      "speaker": "Leaked-contract report, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "AGI",
+      "claim": "The firms contractual AGI trigger is an AI system generating100billion dollars in profits.",
+      "assessment": "unresolved",
+      "then": "Original contract not inspected.",
+      "since": "No direct later contractual verification completed.",
+      "analysis": "Even if real, commercial trigger is not a scientific definition of intelligence.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16646605-C039",
+      "lines": [
+        [
+          354,
+          354
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "measurement",
+      "claim": "A profit-based threshold is operationalizable.",
+      "assessment": "supported",
+      "then": "A defined accounting threshold can be measured with suitable rules.",
+      "since": "Does not measure cognitive generality.",
+      "analysis": "Positive definitional concession retained.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C040",
+      "lines": [
+        [
+          357,
+          357
+        ]
+      ],
+      "speaker": "Tamara Kneese",
+      "speaker_role": "guest",
+      "speech_act": "joke",
+      "topic": "measurement",
+      "claim": "That financial target could fit an organizational objective.",
+      "assessment": "not_testable",
+      "then": "Joke about operational metrics.",
+      "since": "No empirical capability proposition beyond the defined number.",
+      "analysis": "Guest attribution preserved.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16646605-C041",
+      "lines": [
+        [
+          360,
+          360
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "criticism",
+      "topic": "measurement",
+      "claim": "That definition equates AGI with shareholder return rather than intelligence.",
+      "assessment": "supported",
+      "then": "If the reported clause is accurate, the measure is financial.",
+      "since": "No later model result repairs construct mismatch.",
+      "analysis": "Conditional on an unverified contract report.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "16646605-C042",
+      "lines": [
+        [
+          378,
+          378
+        ]
+      ],
+      "speaker": "Banner, quoted by Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "joke",
+      "topic": "usefulness",
+      "claim": "Nobody asked for AI and everyone hates it.",
+      "assessment": "overstated",
+      "then": "Adoption and task-benefit studies contradict literal universality.",
+      "since": "Later user reports remain mixed and include positive experiences.",
+      "analysis": "Slogan captures opposition, not representative population measurement.",
+      "evidence_ids": [
+        "root-writing",
+        "uk-copilot2025"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "notes": [
+    "All399 lines read. Tamara Kneese is a guest. AI infrastructure claims are retained because they underlie feasibility arguments; pure political, colonialism, corporate-history and energy-policy commentary without a capability proposition is context. Fusion physics, target gain and commercial net electricity are distinguished. Lunar distance error is peripheral, not an LLM capability finding."
+  ]
+}

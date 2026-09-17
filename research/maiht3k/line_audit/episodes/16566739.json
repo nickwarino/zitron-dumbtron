@@ -1,0 +1,1732 @@
+{
+  "id": "16566739",
+  "episode": 49,
+  "sequence": 49,
+  "reviewer": "middle",
+  "line_count": 411,
+  "read_ranges": [
+    [
+      1,
+      110
+    ],
+    [
+      111,
+      220
+    ],
+    [
+      221,
+      330
+    ],
+    [
+      331,
+      411
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 11,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 12,
+      "end": 12,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C001"
+      ]
+    },
+    {
+      "start": 13,
+      "end": 29,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 30,
+      "end": 30,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C002"
+      ]
+    },
+    {
+      "start": 31,
+      "end": 32,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 33,
+      "end": 33,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C003"
+      ]
+    },
+    {
+      "start": 34,
+      "end": 35,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 36,
+      "end": 36,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C004",
+        "16566739-C005",
+        "16566739-C006",
+        "16566739-C007",
+        "16566739-C008",
+        "16566739-C009"
+      ]
+    },
+    {
+      "start": 37,
+      "end": 44,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 45,
+      "end": 45,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C010"
+      ]
+    },
+    {
+      "start": 46,
+      "end": 47,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 48,
+      "end": 48,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C011"
+      ]
+    },
+    {
+      "start": 49,
+      "end": 71,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 72,
+      "end": 72,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C012",
+        "16566739-C013"
+      ]
+    },
+    {
+      "start": 73,
+      "end": 74,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 75,
+      "end": 75,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C014"
+      ]
+    },
+    {
+      "start": 76,
+      "end": 92,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 93,
+      "end": 93,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C015"
+      ]
+    },
+    {
+      "start": 94,
+      "end": 113,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 114,
+      "end": 114,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C016"
+      ]
+    },
+    {
+      "start": 115,
+      "end": 128,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 129,
+      "end": 129,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C017"
+      ]
+    },
+    {
+      "start": 130,
+      "end": 134,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 135,
+      "end": 135,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C018"
+      ]
+    },
+    {
+      "start": 136,
+      "end": 137,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 138,
+      "end": 138,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C019"
+      ]
+    },
+    {
+      "start": 139,
+      "end": 140,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 141,
+      "end": 141,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C020"
+      ]
+    },
+    {
+      "start": 142,
+      "end": 143,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 144,
+      "end": 144,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C021"
+      ]
+    },
+    {
+      "start": 145,
+      "end": 170,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 171,
+      "end": 171,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C022"
+      ]
+    },
+    {
+      "start": 172,
+      "end": 173,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 174,
+      "end": 174,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C023",
+        "16566739-C024",
+        "16566739-C025"
+      ]
+    },
+    {
+      "start": 175,
+      "end": 203,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 204,
+      "end": 204,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C026"
+      ]
+    },
+    {
+      "start": 205,
+      "end": 206,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 207,
+      "end": 207,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C027",
+        "16566739-C028"
+      ]
+    },
+    {
+      "start": 208,
+      "end": 221,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 222,
+      "end": 222,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C029"
+      ]
+    },
+    {
+      "start": 223,
+      "end": 227,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 228,
+      "end": 228,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C030"
+      ]
+    },
+    {
+      "start": 229,
+      "end": 230,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 231,
+      "end": 231,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C031"
+      ]
+    },
+    {
+      "start": 232,
+      "end": 296,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 297,
+      "end": 297,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C032",
+        "16566739-C033",
+        "16566739-C034",
+        "16566739-C035",
+        "16566739-C036"
+      ]
+    },
+    {
+      "start": 298,
+      "end": 299,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 300,
+      "end": 300,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C037",
+        "16566739-C038"
+      ]
+    },
+    {
+      "start": 301,
+      "end": 320,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 321,
+      "end": 321,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C039"
+      ]
+    },
+    {
+      "start": 322,
+      "end": 326,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 327,
+      "end": 327,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C040"
+      ]
+    },
+    {
+      "start": 328,
+      "end": 329,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 330,
+      "end": 330,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C041"
+      ]
+    },
+    {
+      "start": 331,
+      "end": 335,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 336,
+      "end": 336,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C042",
+        "16566739-C043"
+      ]
+    },
+    {
+      "start": 337,
+      "end": 344,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 345,
+      "end": 345,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C044"
+      ]
+    },
+    {
+      "start": 346,
+      "end": 347,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 348,
+      "end": 348,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C045"
+      ]
+    },
+    {
+      "start": 349,
+      "end": 353,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 354,
+      "end": 354,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C046"
+      ]
+    },
+    {
+      "start": 355,
+      "end": 359,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 360,
+      "end": 360,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C047"
+      ]
+    },
+    {
+      "start": 361,
+      "end": 362,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 363,
+      "end": 363,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C048",
+        "16566739-C049",
+        "16566739-C050"
+      ]
+    },
+    {
+      "start": 364,
+      "end": 371,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 372,
+      "end": 372,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C051",
+        "16566739-C052"
+      ]
+    },
+    {
+      "start": 373,
+      "end": 386,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 387,
+      "end": 387,
+      "kind": "capability",
+      "claim_ids": [
+        "16566739-C053"
+      ]
+    },
+    {
+      "start": 388,
+      "end": 411,
+      "kind": "context",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "16566739-C001",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "policy",
+      "claim": "The UK plan offers little to ordinary workers or the economy.",
+      "assessment": "unresolved",
+      "then": "A policy-impact forecast, not established by the text alone.",
+      "since": "Later civil-service self-reports suggest limited task benefits, not economy-wide impact.",
+      "analysis": "Distribution, costs and macro outcomes remain separate.",
+      "evidence_ids": [
+        "uk-plan2025",
+        "uk-copilot2025"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16566739-C002",
+      "lines": [
+        [
+          30,
+          30
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "criticism",
+      "topic": "definition",
+      "claim": "The document groups unlike systems without defining AI precisely.",
+      "assessment": "supported",
+      "then": "Broad umbrella covers narrow clinical tools and language systems.",
+      "since": "Later outcomes still need technology-specific evaluation.",
+      "analysis": "A useful scope objection.",
+      "evidence_ids": [
+        "uk-plan2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C003",
+      "lines": [
+        [
+          33,
+          33
+        ]
+      ],
+      "speaker": "Gina Neff",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "policy",
+      "claim": "Clinical machine learning, pothole detection and generative AI use different infrastructures and should not be treated as one intervention.",
+      "assessment": "supported",
+      "then": "Different tasks and deployment contexts require different evaluations.",
+      "since": "Later positive findings in one domain cannot validate every domain.",
+      "analysis": "Guest claim; retain the distinction.",
+      "evidence_ids": [
+        "masai-2023",
+        "root-writing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C004",
+      "lines": [
+        [
+          36,
+          36
+        ]
+      ],
+      "speaker": "Government plan, quoted by Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "growth",
+      "claim": "AI can drive broad economic growth.",
+      "assessment": "mixed",
+      "then": "Some component benefits existed; the entire policy outcome was untested.",
+      "since": "Later bounded results support some applications but not automatic broad prosperity.",
+      "analysis": "Treat could-benefits as conditional; task success is not a macroeconomic guarantee.",
+      "evidence_ids": [
+        "root-writing",
+        "root-support"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C005",
+      "lines": [
+        [
+          36,
+          36
+        ]
+      ],
+      "speaker": "Government plan, quoted by Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "health",
+      "claim": "AI can improve healthcare.",
+      "assessment": "mixed",
+      "then": "Some component benefits existed; the entire policy outcome was untested.",
+      "since": "Later bounded results support some applications but not automatic broad prosperity.",
+      "analysis": "Treat could-benefits as conditional; task success is not a macroeconomic guarantee.",
+      "evidence_ids": [
+        "masai-2023",
+        "goh-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C006",
+      "lines": [
+        [
+          36,
+          36
+        ]
+      ],
+      "speaker": "Government plan, quoted by Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "AI can improve education.",
+      "assessment": "mixed",
+      "then": "Some component benefits existed; the entire policy outcome was untested.",
+      "since": "Later bounded results support some applications but not automatic broad prosperity.",
+      "analysis": "Treat could-benefits as conditional; task success is not a macroeconomic guarantee.",
+      "evidence_ids": [
+        "eef2024",
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C007",
+      "lines": [
+        [
+          36,
+          36
+        ]
+      ],
+      "speaker": "Government plan, quoted by Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "government",
+      "claim": "AI can improve citizen-government interaction.",
+      "assessment": "mixed",
+      "then": "Some component benefits existed; the entire policy outcome was untested.",
+      "since": "Later bounded results support some applications but not automatic broad prosperity.",
+      "analysis": "Treat could-benefits as conditional; task success is not a macroeconomic guarantee.",
+      "evidence_ids": [
+        "uk-copilot2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C008",
+      "lines": [
+        [
+          36,
+          36
+        ]
+      ],
+      "speaker": "Government plan, quoted by Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "work",
+      "claim": "AI can create new work opportunities rather than only displace workers.",
+      "assessment": "mixed",
+      "then": "Some component benefits existed; the entire policy outcome was untested.",
+      "since": "Later bounded results support some applications but not automatic broad prosperity.",
+      "analysis": "Treat could-benefits as conditional; task success is not a macroeconomic guarantee.",
+      "evidence_ids": [
+        "root-support"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C009",
+      "lines": [
+        [
+          36,
+          36
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "government",
+      "claim": "The mechanism by which this plan improves government interaction is unclear.",
+      "assessment": "supported",
+      "then": "General promises need specified services and success criteria.",
+      "since": "Later internal-assistant feedback does not validate citizen-facing services.",
+      "analysis": "Question rather than universal impossibility.",
+      "evidence_ids": [
+        "uk-plan2025",
+        "uk-copilot2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C010",
+      "lines": [
+        [
+          45,
+          45
+        ]
+      ],
+      "speaker": "Gina Neff",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "efficiency",
+      "claim": "Using AI does not guarantee better or more efficient outcomes.",
+      "assessment": "supported",
+      "then": "Task benefits depend on workflow and costs.",
+      "since": "Government trial reports benefits and limits with no causal net-savings estimate.",
+      "analysis": "Valid conditional caution.",
+      "evidence_ids": [
+        "root-writing",
+        "uk-copilot2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C011",
+      "lines": [
+        [
+          48,
+          48
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "efficiency",
+      "claim": "Environmental impacts run counter to claims of AI efficiency.",
+      "assessment": "mixed",
+      "then": "Computational resource use matters, but task labor efficiency and total footprint are different denominators.",
+      "since": "Later task savings do not alone establish environmental savings.",
+      "analysis": "Cannot infer zero workflow efficiency simply from positive energy use.",
+      "evidence_ids": [
+        "root-writing",
+        "uk-copilot2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C012",
+      "lines": [
+        [
+          72,
+          72
+        ]
+      ],
+      "speaker": "Plan, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "progress",
+      "claim": "AI capabilities are advancing rapidly.",
+      "assessment": "supported",
+      "then": "Multiple bounded language and reasoning task gains existed.",
+      "since": "Later reasoning and agent results add progress with important limits.",
+      "analysis": "Rapid is qualitative; not equivalent to universal intelligence.",
+      "evidence_ids": [
+        "root-fewshot",
+        "o1-2024",
+        "root-r1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C013",
+      "lines": [
+        [
+          72,
+          72
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "criticism",
+      "topic": "progress",
+      "claim": "The opening claim of developing AI capabilities is hype from its first words.",
+      "assessment": "overstated",
+      "then": "The category is broad but measured task improvements are real.",
+      "since": "Later evidence reinforces functional progress.",
+      "analysis": "Terminology criticism does not refute every capability comparison.",
+      "evidence_ids": [
+        "o1-2024",
+        "root-writing",
+        "root-r1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C014",
+      "lines": [
+        [
+          75,
+          75
+        ]
+      ],
+      "speaker": "Gina Neff",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "science",
+      "claim": "DeepMind work has received Nobel recognition.",
+      "assessment": "supported",
+      "then": "AlphaFold provided major structural-biology utility.",
+      "since": "Later protein and science work expands bounded contributions.",
+      "analysis": "Award and company growth are separate questions.",
+      "evidence_ids": [
+        "root-alphafold",
+        "root-proteins"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C015",
+      "lines": [
+        [
+          93,
+          93
+        ]
+      ],
+      "speaker": "Plan, quoted by Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "policy",
+      "claim": "If advances continue, AI could be government biggest lever for its missions and growth.",
+      "assessment": "unresolved",
+      "then": "Counterfactual comparison with all policy levers not demonstrated.",
+      "since": "Later task benefits do not rank it against fiscal, institutional or social policies.",
+      "analysis": "Conditional and speculative, not a demonstrated priority.",
+      "evidence_ids": [
+        "uk-plan2025"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16566739-C016",
+      "lines": [
+        [
+          114,
+          114
+        ]
+      ],
+      "speaker": "Gina Neff",
+      "speaker_role": "guest",
+      "speech_act": "paraphrase",
+      "topic": "policing",
+      "claim": "Government proposes AI to reduce street crime.",
+      "assessment": "unresolved",
+      "then": "Proposal lacks a specified system and causal evaluation.",
+      "since": "No direct later intervention evaluation checked.",
+      "analysis": "Predicting or detecting incidents is not necessarily crime reduction.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16566739-C017",
+      "lines": [
+        [
+          129,
+          129
+        ]
+      ],
+      "speaker": "Plan, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "productivity",
+      "claim": "Piloting and scaling AI across the economy will improve citizen outcomes and productivity.",
+      "assessment": "mixed",
+      "then": "Specific productivity studies exist, but broad rollout can also fail.",
+      "since": "Later public-sector self-report provides narrower evidence.",
+      "analysis": "Scaling needs validated uses and net-cost accounting.",
+      "evidence_ids": [
+        "root-support",
+        "uk-copilot2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C018",
+      "lines": [
+        [
+          135,
+          135
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "criticism",
+      "topic": "evaluation",
+      "claim": "The plan has little or no discussion of procurement and how tools will be vetted.",
+      "assessment": "overstated",
+      "then": "It explicitly calls for staged procurement and contract performance-evaluation standards.",
+      "since": "Later implementation still requires concrete safeguards.",
+      "analysis": "One can criticize detail or adequacy, but absence is inaccurate.",
+      "evidence_ids": [
+        "uk-plan2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C019",
+      "lines": [
+        [
+          138,
+          138
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Public tools should be evaluated to verify advertised behavior.",
+      "assessment": "supported",
+      "then": "High-stakes operational claims require evidence.",
+      "since": "Later trials remain context specific.",
+      "analysis": "Normative methodological requirement, not a capability denial.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C020",
+      "lines": [
+        [
+          141,
+          141
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Procurement discussion is absent because the author does not understand procurement.",
+      "assessment": "contradicted",
+      "then": "The report explicitly discusses procurement, including sections 38 and43.",
+      "since": "Later policy does not alter the original text.",
+      "analysis": "Direct textual error; motive/competence inference is unestablished.",
+      "evidence_ids": [
+        "uk-plan2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C021",
+      "lines": [
+        [
+          144,
+          144
+        ]
+      ],
+      "speaker": "Gina Neff",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Public services require standards distinct from private-client delivery.",
+      "assessment": "supported",
+      "then": "Accountability, access and rights can impose different requirements.",
+      "since": "Later task success does not remove institutional standards.",
+      "analysis": "Governance point rather than empirical inability.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C022",
+      "lines": [
+        [
+          171,
+          171
+        ]
+      ],
+      "speaker": "Gina Neff",
+      "speaker_role": "guest",
+      "speech_act": "criticism",
+      "topic": "costs",
+      "claim": "AI procurement is costly and cannot simply be assumed to modernize services without more spending.",
+      "assessment": "supported",
+      "then": "Gross time savings do not automatically exceed acquisition and implementation costs.",
+      "since": "Later self-reports do not demonstrate cash savings.",
+      "analysis": "Net benefits require both sides of the ledger.",
+      "evidence_ids": [
+        "uk-copilot2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C023",
+      "lines": [
+        [
+          174,
+          174
+        ]
+      ],
+      "speaker": "Plan, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "progress",
+      "claim": "Experts on balance expect continued rapid progress, and existing capabilities can provide large benefits even if progress slows.",
+      "assessment": "mixed",
+      "then": "The expert sampling basis is unspecified; current applications had bounded benefits.",
+      "since": "Later progress supports some expectations, not every forecast.",
+      "analysis": "Opinion aggregation and measured benefits are distinct.",
+      "evidence_ids": [
+        "uk-plan2025",
+        "root-writing",
+        "root-r1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C024",
+      "lines": [
+        [
+          174,
+          174
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "The people building these systems have no expertise in evaluation or making effective tools.",
+      "assessment": "overstated",
+      "then": "Builders also conduct controlled evaluations; conflicts of interest warrant scrutiny, not blanket dismissal.",
+      "since": "Later independent replication or external testing provides additional checks.",
+      "analysis": "No evidence for zero relevant expertise across builders.",
+      "evidence_ids": [
+        "root-writing",
+        "root-support",
+        "root-swebench"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C025",
+      "lines": [
+        [
+          174,
+          174
+        ]
+      ],
+      "speaker": "Plan, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "strategy",
+      "claim": "Advanced domestic AI capacity could determine whether the UK shapes future science and work.",
+      "assessment": "unresolved",
+      "then": "A broad strategic forecast without an identified causal estimate.",
+      "since": "No later national counterfactual assessed.",
+      "analysis": "Task capability cannot settle the distribution of geopolitical power.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16566739-C026",
+      "lines": [
+        [
+          204,
+          204
+        ]
+      ],
+      "speaker": "Gina Neff",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Frontier safety testing is dependent on access from predominantly US companies.",
+      "assessment": "mixed",
+      "then": "Closed-model evaluation does require provider access; open-model and independent research also exist.",
+      "since": "Open reasoning releases expand some access.",
+      "analysis": "Wholly dependent is too broad for all safety work.",
+      "evidence_ids": [
+        "root-r1",
+        "root-git"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C027",
+      "lines": [
+        [
+          207,
+          207
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "safety",
+      "claim": "Capability-focused AI safety work will not meaningfully improve anyone quality of life.",
+      "assessment": "overstated",
+      "then": "Testing harmful or unreliable behavior can inform risk reduction even without existential catastrophe.",
+      "since": "Later agent and hallucination evidence shows concrete reasons to assess risks.",
+      "analysis": "Disagreement with X-risk priorities does not prove no practical safety value.",
+      "evidence_ids": [
+        "root-deception",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C028",
+      "lines": [
+        [
+          207,
+          207
+        ]
+      ],
+      "speaker": "Safety research agenda, paraphrased by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "science",
+      "claim": "Models may perform AI research or enable dangerous biological outcomes.",
+      "assessment": "unresolved",
+      "then": "These are research questions, not asserted achieved outcomes.",
+      "since": "Later bounded science contributions support testing research capability, not uncontrolled runaway discovery.",
+      "analysis": "Do not treat an evaluation question as a claim that the feared ability already exists.",
+      "evidence_ids": [
+        "root-coscientist",
+        "root-alphaevolve"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16566739-C029",
+      "lines": [
+        [
+          222,
+          222
+        ]
+      ],
+      "speaker": "Plan, quoted by Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "compute",
+      "claim": "Twentyfold research-compute capacity by 2030 need not cost twenty times as much.",
+      "assessment": "mixed",
+      "then": "Declining unit costs make this possible; actual budget and execution remain uncertain.",
+      "since": "2030 horizon has not elapsed.",
+      "analysis": "Capacity, delivered FLOPs, financial cost and power are distinct measures.",
+      "evidence_ids": [
+        "uk-plan2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C030",
+      "lines": [
+        [
+          228,
+          228
+        ]
+      ],
+      "speaker": "Plan footnote, quoted by Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "compute",
+      "claim": "By 2030 GPU spending may buy eightfold FLOPs with fourfold lower power requirements if trends continue.",
+      "assessment": "unresolved",
+      "then": "Explicit extrapolation and no guaranteed hardware trajectory.",
+      "since": "Horizon has not elapsed; direct realized-ratio audit not performed.",
+      "analysis": "Conditional trend projection, not current measured fact.",
+      "evidence_ids": [
+        "uk-plan2025"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16566739-C031",
+      "lines": [
+        [
+          231,
+          231
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "compute",
+      "claim": "Chip and compute efficiency have improved and may continue improving.",
+      "assessment": "supported",
+      "then": "Qualified historical-trend statement is reasonable.",
+      "since": "No guarantee of the specific 2030 factors.",
+      "analysis": "Retain the concession; total demand can still grow.",
+      "evidence_ids": [
+        "uk-plan2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C032",
+      "lines": [
+        [
+          297,
+          297
+        ]
+      ],
+      "speaker": "Plan, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "AI matches or exceeds humans on an increasing range of tasks while retaining many limitations.",
+      "assessment": "supported",
+      "then": "Narrow benchmark and task results already support this qualified wording.",
+      "since": "Later tasks add evidence without whole-human equivalence.",
+      "analysis": "Task phrase and limitation concession are essential.",
+      "evidence_ids": [
+        "o1-2024",
+        "root-writing",
+        "root-alphafold",
+        "root-icpc"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C033",
+      "lines": [
+        [
+          297,
+          297
+        ]
+      ],
+      "speaker": "Plan, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "compute",
+      "claim": "Frontier training compute grew about10,000fold 2019–2024 and may repeat that by 2029.",
+      "assessment": "unresolved",
+      "then": "Historical ratio depends on selected models and definitions; not independently recalculated here.",
+      "since": "2029 prediction remains open.",
+      "analysis": "Spending or compute does not equal useful capability.",
+      "evidence_ids": [
+        "uk-plan2025"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16566739-C034",
+      "lines": [
+        [
+          297,
+          297
+        ]
+      ],
+      "speaker": "Plan, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "economy",
+      "claim": "Continuing progress would make AI dominant in economic and national-security performance by 2029.",
+      "assessment": "unresolved",
+      "then": "Dominant lacks a metric and causal forecast.",
+      "since": "Horizon remains open.",
+      "analysis": "Bounded task advances cannot establish dominance.",
+      "evidence_ids": [
+        "uk-plan2025"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16566739-C035",
+      "lines": [
+        [
+          297,
+          297
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "criticism",
+      "topic": "measurement",
+      "claim": "Investment is not a valid direct measure of technical progress.",
+      "assessment": "supported",
+      "then": "Inputs and outputs differ; capital can chase hype.",
+      "since": "Later measured gains must be assessed independently.",
+      "analysis": "Correct logical point.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C036",
+      "lines": [
+        [
+          297,
+          297
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "progress",
+      "claim": "There is no reason to believe investment responds to measurable progress because they do not know how to measure it.",
+      "assessment": "overstated",
+      "then": "Task gains and controlled benefits were measurable, even if investment valuations are uncertain.",
+      "since": "Later independent task studies reinforce this.",
+      "analysis": "No causal claim that all investment is rational follows from the counterevidence.",
+      "evidence_ids": [
+        "root-writing",
+        "root-support",
+        "o1-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C037",
+      "lines": [
+        [
+          300,
+          300
+        ]
+      ],
+      "speaker": "Gina Neff",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "usefulness",
+      "claim": "Clear winning LLM use cases are not yet evident.",
+      "assessment": "overstated",
+      "then": "Writing and support studies already identified bounded useful applications.",
+      "since": "Later government feedback and tutoring add cases.",
+      "analysis": "Winning business model is distinct from useful task assistance.",
+      "evidence_ids": [
+        "root-writing",
+        "root-support",
+        "root-tutor",
+        "uk-copilot2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C038",
+      "lines": [
+        [
+          300,
+          300
+        ]
+      ],
+      "speaker": "Gina Neff",
+      "speaker_role": "guest",
+      "speech_act": "prediction",
+      "topic": "limits",
+      "claim": "LLM growth may be asymptotic and there will be a hard capability limit.",
+      "assessment": "unresolved",
+      "then": "All physical systems have limits, but relevant ceiling and timing are not specified.",
+      "since": "Later progress and controlled reasoning failures constrain speculation without locating a universal ceiling.",
+      "analysis": "Potential asymptote is reasonable uncertainty; a known near-term hard limit is unproven.",
+      "evidence_ids": [
+        "root-r1",
+        "root-illusion-thinking"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16566739-C039",
+      "lines": [
+        [
+          321,
+          321
+        ]
+      ],
+      "speaker": "Guardian headline, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "simulation",
+      "claim": "An AI can provide a vibe check of how MPs will react to policy.",
+      "assessment": "unresolved",
+      "then": "Specific system validation not identified.",
+      "since": "No direct later predictive-accuracy study checked.",
+      "analysis": "Text simulation is possible; actual parliamentary reaction prediction requires validation.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16566739-C040",
+      "lines": [
+        [
+          327,
+          327
+        ]
+      ],
+      "speaker": "Gina Neff",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "government",
+      "claim": "Red Box is intended to run internally on government documents, but its effectiveness and safety are unknown to her.",
+      "assessment": "unresolved",
+      "then": "Speaker explicitly distinguishes reported architecture from unknown evaluation.",
+      "since": "Later Copilot study concerns a different system.",
+      "analysis": "Do not transfer another product evidence to Red Box.",
+      "evidence_ids": [
+        "uk-copilot2025"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16566739-C041",
+      "lines": [
+        [
+          330,
+          330
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Without transparent evaluation there is no demonstrated reason to trust such a tool works.",
+      "assessment": "supported",
+      "then": "The specific high-stakes deployment lacks public evidence in this discussion.",
+      "since": "Other systems results do not validate it.",
+      "analysis": "Absence of evidence is not proof of impossibility.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C042",
+      "lines": [
+        [
+          336,
+          336
+        ]
+      ],
+      "speaker": "Age provider account, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "age",
+      "claim": "Hand-motion AI can verify age with99% success.",
+      "assessment": "unresolved",
+      "then": "No threshold, population or error breakdown supplied in the quotation.",
+      "since": "BorderAge describes such technology and repeats99%, but independent detailed trial results were not verified.",
+      "analysis": "Age estimation can be plausible;99% universal exact-age accuracy is not established.",
+      "evidence_ids": [
+        "borderage2025"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16566739-C043",
+      "lines": [
+        [
+          336,
+          336
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "criticism",
+      "topic": "age",
+      "claim": "The99% hand-motion age claim is doubtful and sounds nonsensical.",
+      "assessment": "mixed",
+      "then": "Skepticism about unspecified accuracy is warranted; modality is not inherently impossible.",
+      "since": "Later provider/trial participation supports existence, not the quoted universal performance.",
+      "analysis": "Do not count her doubt as disproven by marketing alone.",
+      "evidence_ids": [
+        "borderage2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C044",
+      "lines": [
+        [
+          345,
+          345
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "news",
+      "claim": "Apple generated a false BBC-attributed Mangione-suicide alert.",
+      "assessment": "unresolved",
+      "then": "Widely reported incident; primary BBC page not independently accessed in this lane.",
+      "since": "Apple release documentation confirms category withdrawal, not this exact output.",
+      "analysis": "General failure and specific incident verification separated.",
+      "evidence_ids": [
+        "apple18-3"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "16566739-C045",
+      "lines": [
+        [
+          348,
+          348
+        ]
+      ],
+      "speaker": "Gina Neff",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "news",
+      "claim": "Apple news summaries produced multiple false sports and entertainment headlines.",
+      "assessment": "mixed",
+      "then": "Product withdrawal supports significant concerns; exact examples not all independently checked.",
+      "since": "No later accuracy audit reviewed.",
+      "analysis": "Her Dancing with the Stars example may conflate a different TV or sports result; preserve as unresolved detail.",
+      "evidence_ids": [
+        "apple18-3"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C046",
+      "lines": [
+        [
+          354,
+          354
+        ]
+      ],
+      "speaker": "Gina Neff",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "These summaries sometimes invent information.",
+      "assessment": "supported",
+      "then": "Known generation failure and product-specific withdrawal support concern.",
+      "since": "Later hallucination evidence shows risk persists.",
+      "analysis": "Some errors are not an all-output error rate.",
+      "evidence_ids": [
+        "apple18-3",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C047",
+      "lines": [
+        [
+          360,
+          360
+        ]
+      ],
+      "speaker": "Gina Neff",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "product",
+      "claim": "Apple pulled the problematic product in the UK; global scope uncertain.",
+      "assessment": "mixed",
+      "then": "At recording a beta disabled News and Entertainment summaries, not all Apple Intelligence.",
+      "since": "Public iOS18.3 release confirms narrower feature withdrawal.",
+      "analysis": "Tentative geography retained; product scope narrowed.",
+      "evidence_ids": [
+        "apple18-3"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C048",
+      "lines": [
+        [
+          363,
+          363
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "usefulness",
+      "claim": "Synthetic text will probably never have many good uses.",
+      "assessment": "overstated",
+      "then": "Several writing, support and synthesis uses already had evidence.",
+      "since": "Later tutoring, clinical documentation and research add cases.",
+      "analysis": "Many is undefined; the implied paucity omits established bounded utility.",
+      "evidence_ids": [
+        "root-writing",
+        "root-support",
+        "openscholar2024",
+        "root-tutor",
+        "root-scribes2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C049",
+      "lines": [
+        [
+          363,
+          363
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "dialogue",
+      "claim": "The scam-calling granny may be an acceptable use.",
+      "assessment": "supported",
+      "then": "Provider demonstration supports engaging scammers.",
+      "since": "No independent net-benefit or fraud-loss test identified.",
+      "analysis": "Conditional concession retained.",
+      "evidence_ids": [
+        "daisy2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C050",
+      "lines": [
+        [
+          363,
+          363
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "news",
+      "claim": "Headlines are absolutely not a use for generated text.",
+      "assessment": "mixed",
+      "then": "Unverified automatic publication poses clear risk, as Apple failures illustrate.",
+      "since": "Later hallucination mitigation does not guarantee accuracy; reviewed drafting remains technically possible.",
+      "analysis": "Normative deployment rejection is distinct from inability to draft a correct headline.",
+      "evidence_ids": [
+        "apple18-3",
+        "root-summarize",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C051",
+      "lines": [
+        [
+          372,
+          372
+        ]
+      ],
+      "speaker": "Parent account, quoted by Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "toys",
+      "claim": "A child tried an AI toy then preferred its non-chat mode.",
+      "assessment": "unresolved",
+      "then": "Single anonymized social post, no independent verification.",
+      "since": "No direct later follow-up identified.",
+      "analysis": "Individual preference does not establish all children outcomes.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "16566739-C052",
+      "lines": [
+        [
+          372,
+          372
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "play",
+      "claim": "Scripted AI interaction can constrain a child imagination rather than serve the desired play.",
+      "assessment": "mixed",
+      "then": "Plausible fit issue illustrated by the reported anecdote.",
+      "since": "No broad causal child-play trial identified.",
+      "analysis": "Do not universalize one preference.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "16566739-C053",
+      "lines": [
+        [
+          387,
+          387
+        ]
+      ],
+      "speaker": "Magibook advertisement, quoted by Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reading",
+      "claim": "AI can simplify difficult books and improve reading potential.",
+      "assessment": "mixed",
+      "then": "Text rewriting is feasible; preservation of literary meaning and learning benefit need evaluation.",
+      "since": "No direct product outcome study identified.",
+      "analysis": "Easier wording is not equivalent to understanding the original work.",
+      "evidence_ids": [
+        "root-writing"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "notes": [
+    "All411 lines read. Gina Neff is a guest. Pure political economy, housing, procurement governance, legal rights and educational-policy opinions without model capability propositions are context. Procurement absence claims retained because they directly concern evaluation requirements and conflict with the plan text. Later civil-service savings are explicitly self-report, not measured cash savings."
+  ]
+}

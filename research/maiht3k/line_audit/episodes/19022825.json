@@ -1,0 +1,1714 @@
+{
+  "id": "19022825",
+  "episode": 75,
+  "sequence": 77,
+  "reviewer": "late",
+  "line_count": 131,
+  "read_ranges": [
+    [
+      1,
+      27
+    ],
+    [
+      28,
+      53
+    ],
+    [
+      54,
+      79
+    ],
+    [
+      80,
+      106
+    ],
+    [
+      107,
+      131
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 11,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 12,
+      "end": 12,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C001",
+        "19022825-C002"
+      ]
+    },
+    {
+      "start": 13,
+      "end": 13,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C003"
+      ]
+    },
+    {
+      "start": 14,
+      "end": 14,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C004",
+        "19022825-C005"
+      ]
+    },
+    {
+      "start": 15,
+      "end": 15,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 16,
+      "end": 16,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C006"
+      ]
+    },
+    {
+      "start": 17,
+      "end": 17,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C007",
+        "19022825-C008"
+      ]
+    },
+    {
+      "start": 18,
+      "end": 18,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C009",
+        "19022825-C010"
+      ]
+    },
+    {
+      "start": 19,
+      "end": 19,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 20,
+      "end": 20,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C011",
+        "19022825-C012",
+        "19022825-C013",
+        "19022825-C014"
+      ]
+    },
+    {
+      "start": 21,
+      "end": 21,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C015"
+      ]
+    },
+    {
+      "start": 22,
+      "end": 23,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 24,
+      "end": 24,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C016",
+        "19022825-C017",
+        "19022825-C018",
+        "19022825-C019",
+        "19022825-C020"
+      ]
+    },
+    {
+      "start": 25,
+      "end": 25,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 26,
+      "end": 26,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C021"
+      ]
+    },
+    {
+      "start": 27,
+      "end": 28,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 29,
+      "end": 29,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C022"
+      ]
+    },
+    {
+      "start": 30,
+      "end": 30,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 31,
+      "end": 31,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C023",
+        "19022825-C024",
+        "19022825-C025",
+        "19022825-C026",
+        "19022825-C027"
+      ]
+    },
+    {
+      "start": 32,
+      "end": 32,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C028",
+        "19022825-C029",
+        "19022825-C030"
+      ]
+    },
+    {
+      "start": 33,
+      "end": 37,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 38,
+      "end": 38,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C031"
+      ]
+    },
+    {
+      "start": 39,
+      "end": 39,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C032"
+      ]
+    },
+    {
+      "start": 40,
+      "end": 40,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C033",
+        "19022825-C034",
+        "19022825-C035"
+      ]
+    },
+    {
+      "start": 41,
+      "end": 41,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C036",
+        "19022825-C037"
+      ]
+    },
+    {
+      "start": 42,
+      "end": 43,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 44,
+      "end": 44,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C038",
+        "19022825-C039"
+      ]
+    },
+    {
+      "start": 45,
+      "end": 45,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 46,
+      "end": 46,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C040"
+      ]
+    },
+    {
+      "start": 47,
+      "end": 47,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C041"
+      ]
+    },
+    {
+      "start": 48,
+      "end": 54,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 55,
+      "end": 55,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C042"
+      ]
+    },
+    {
+      "start": 56,
+      "end": 60,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 61,
+      "end": 61,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C043",
+        "19022825-C044"
+      ]
+    },
+    {
+      "start": 62,
+      "end": 87,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 88,
+      "end": 88,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C045"
+      ]
+    },
+    {
+      "start": 89,
+      "end": 95,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 96,
+      "end": 96,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C046"
+      ]
+    },
+    {
+      "start": 97,
+      "end": 97,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 98,
+      "end": 98,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C047",
+        "19022825-C048"
+      ]
+    },
+    {
+      "start": 99,
+      "end": 104,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 105,
+      "end": 105,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C049",
+        "19022825-C050",
+        "19022825-C051",
+        "19022825-C052",
+        "19022825-C053"
+      ]
+    },
+    {
+      "start": 106,
+      "end": 106,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 107,
+      "end": 107,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C054"
+      ]
+    },
+    {
+      "start": 108,
+      "end": 113,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 114,
+      "end": 114,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C055",
+        "19022825-C056",
+        "19022825-C057"
+      ]
+    },
+    {
+      "start": 115,
+      "end": 115,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C058"
+      ]
+    },
+    {
+      "start": 116,
+      "end": 116,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 117,
+      "end": 117,
+      "kind": "capability",
+      "claim_ids": [
+        "19022825-C059"
+      ]
+    },
+    {
+      "start": 118,
+      "end": 131,
+      "kind": "context",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "19022825-C001",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "Niamh McIntyre",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "authorship detection",
+      "claim": "Parts of Appen prose look AI-generated.",
+      "assessment": "unresolved",
+      "then": "Style does not establish source.",
+      "since": "No authorship record identified.",
+      "analysis": "Speculation retained.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19022825-C002",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "Niamh McIntyre",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "editing",
+      "claim": "AI could check whether the prose contains complete sentences.",
+      "assessment": "supported",
+      "then": "Bounded grammar/editing ability established.",
+      "since": "Does not ensure perfect editing.",
+      "analysis": "Favorable concession.",
+      "evidence_ids": [
+        "root-writing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C003",
+      "lines": [
+        [
+          13,
+          13
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "editing",
+      "claim": "A grammar checker could detect these writing problems.",
+      "assessment": "supported",
+      "then": "Conventional language tools support bounded checking.",
+      "since": "No later reversal.",
+      "analysis": "Explicit favorable concession.",
+      "evidence_ids": [
+        "root-writing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C004",
+      "lines": [
+        [
+          14,
+          14
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Generative AI is a breakthrough with temporary teething challenges.",
+      "assessment": "mixed",
+      "then": "Real generative capabilities predate 2023; temporary implies unsupported guarantee of resolution.",
+      "since": "Residual errors persist despite improvements.",
+      "analysis": "Breakthrough partly evaluative; distinguish performance change from universal maturity.",
+      "evidence_ids": [
+        "root-fewshot",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C005",
+      "lines": [
+        [
+          14,
+          14
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "Calling generativeAI a breakthrough inAI is incoherent.",
+      "assessment": "overstated",
+      "then": "A subfield can undergo real progress within a broader field.",
+      "since": "No logical contradiction in that formulation.",
+      "analysis": "Criticism of broadAIbranding does not invalidate measured advances.",
+      "evidence_ids": [
+        "root-fewshot"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C006",
+      "lines": [
+        [
+          16,
+          16
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Society demands better standards fromAI than from humans and tolerates no errors.",
+      "assessment": "unresolved",
+      "then": "No direct primary validation of this precise claim located.",
+      "since": "No direct later test identified.",
+      "analysis": "Universal social claim not established; depends use and comparator.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19022825-C007",
+      "lines": [
+        [
+          17,
+          17
+        ]
+      ],
+      "speaker": "Niamh McIntyre",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "Training-data and contract-labeling services can improve models.",
+      "assessment": "supported",
+      "then": "Data and feedback affect measured behavior.",
+      "since": "Quality matters but not a guarantee.",
+      "analysis": "Generic capability separate from Appen contract results.",
+      "evidence_ids": [
+        "root-rlhf"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C008",
+      "lines": [
+        [
+          17,
+          17
+        ]
+      ],
+      "speaker": "Niamh McIntyre",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "AI still makes many mistakes.",
+      "assessment": "supported",
+      "then": "Reliability failures documented.",
+      "since": "April 2026 analysis confirms persistence.",
+      "analysis": "No precise failure rate asserted.",
+      "evidence_ids": [
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C009",
+      "lines": [
+        [
+          18,
+          18
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "AI makes frequent errors despite high standards rhetoric.",
+      "assessment": "supported",
+      "then": "Documented fallibility.",
+      "since": "Mitigations do not abolish error.",
+      "analysis": "Qualitative caution.",
+      "evidence_ids": [
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C010",
+      "lines": [
+        [
+          18,
+          18
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "ComparingAI standards or performance with humans is a category error.",
+      "assessment": "overstated",
+      "then": "Same-task human/system comparisons can answer meaningful operational questions.",
+      "since": "Does not make software a moral person.",
+      "analysis": "Choice of comparator must be justified, not prohibited.",
+      "evidence_ids": [
+        "root-writing",
+        "late-amie"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C011",
+      "lines": [
+        [
+          20,
+          20
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "AI is already doing useful work.",
+      "assessment": "supported",
+      "then": "Bounded language, science and other applications exist.",
+      "since": "Later controlled gains remain limited by context.",
+      "analysis": "Generic utility is established; ethical net value separate.",
+      "evidence_ids": [
+        "root-alphafold",
+        "root-writing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C012",
+      "lines": [
+        [
+          20,
+          20
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "AI planting/data processing can help end hunger.",
+      "assessment": "unresolved",
+      "then": "No direct primary validation of this precise claim located.",
+      "since": "No direct later test identified.",
+      "analysis": "A useful agronomic task is not proof of ending hunger; specific crop intervention not identified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19022825-C013",
+      "lines": [
+        [
+          20,
+          20
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "AI can help combat climate change by balancing energy demand.",
+      "assessment": "unresolved",
+      "then": "No direct primary validation of this precise claim located.",
+      "since": "No direct later test identified.",
+      "analysis": "Bounded optimization plausible; specific intervention and lifecycle benefits unverified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19022825-C014",
+      "lines": [
+        [
+          20,
+          20
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "AI translation helps people communicate.",
+      "assessment": "supported",
+      "then": "Machine translation can produce useful results.",
+      "since": "Quality varies by language/domain.",
+      "analysis": "Does not erase human translation or all access barriers.",
+      "evidence_ids": [
+        "late-translation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C015",
+      "lines": [
+        [
+          21,
+          21
+        ]
+      ],
+      "speaker": "Niamh McIntyre",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "Appen data supported translation,transcription andNLP tools.",
+      "assessment": "supported",
+      "then": "Linguistic data commonly trains such systems.",
+      "since": "Specific historical contracts not independently audited here.",
+      "analysis": "Generic mechanism established; no claim all tools equally good.",
+      "evidence_ids": [
+        "root-whisper",
+        "late-translation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C016",
+      "lines": [
+        [
+          24,
+          24
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Translation broadens access to texts and information.",
+      "assessment": "supported",
+      "then": "Both human and machine translation do so.",
+      "since": "No later reversal.",
+      "analysis": "Text does not establishAIalonecreatedtranslation.",
+      "evidence_ids": [
+        "late-translation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C017",
+      "lines": [
+        [
+          24,
+          24
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "AI datasets can be diverse and completely bias-free.",
+      "assessment": "overstated",
+      "then": "Diversity can mitigate selected biases without universal neutrality.",
+      "since": "2024 controlledstudy shows reductions, not abolition.",
+      "analysis": "Absolute freedom from bias is unsupported.",
+      "evidence_ids": [
+        "late-multibias2024",
+        "late-culturalbias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C018",
+      "lines": [
+        [
+          24,
+          24
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Diverse multilingual training can broaden access to communication.",
+      "assessment": "supported",
+      "then": "Multilingual systems have useful capability across tested languages.",
+      "since": "Benefits vary; representation alone does not ensure ethical deployment.",
+      "analysis": "Function and beneficiaries distinct.",
+      "evidence_ids": [
+        "late-translation",
+        "late-multibias2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C019",
+      "lines": [
+        [
+          24,
+          24
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "Machine translation is useful in appropriate contexts and she uses it.",
+      "assessment": "supported",
+      "then": "Translation performance supports bounded utility.",
+      "since": "No broad expert parity implied.",
+      "analysis": "Important favorable concession.",
+      "evidence_ids": [
+        "late-translation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C020",
+      "lines": [
+        [
+          24,
+          24
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "No amount of machine translation can give access to a forgotten language.",
+      "assessment": "mixed",
+      "then": "No evidence means no recovery; surviving related-language evidence enables constrained decipherment.",
+      "since": "No arbitrary undeciphered-language solution established here.",
+      "analysis": "Absolute forgotten-is-forgotten wording too broad if it rules out computational assistance; standardMTalone limitation reasonable.",
+      "evidence_ids": [
+        "late-decipher2019"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C021",
+      "lines": [
+        [
+          26,
+          26
+        ]
+      ],
+      "speaker": "Niamh McIntyre",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "Scarce language data limits training and human transcription can help.",
+      "assessment": "supported",
+      "then": "Training resources matter to recognition and translation.",
+      "since": "Cross-lingual transfer complicates strict resource-to-performance mapping.",
+      "analysis": "A language’s community size is not the same as digital training volume.",
+      "evidence_ids": [
+        "root-whisper",
+        "late-translation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C022",
+      "lines": [
+        [
+          29,
+          29
+        ]
+      ],
+      "speaker": "DARPA promotional framing",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Low-resource language tools can aid disaster-response interpretation.",
+      "assessment": "unresolved",
+      "then": "No direct primary validation of this precise claim located.",
+      "since": "No direct later test identified.",
+      "analysis": "Feasible generic use, actual program efficacy not evaluated here.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19022825-C023",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Generative models hallucinate and invent facts.",
+      "assessment": "supported",
+      "then": "Documented then.",
+      "since": "Still documentedApril 2026.",
+      "analysis": "Frequency varies.",
+      "evidence_ids": [
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C024",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Invented content may be acceptable in fiction but harmful when facts are needed.",
+      "assessment": "supported",
+      "then": "Task success criteria differ.",
+      "since": "No later factuality benchmark invalidates distinction.",
+      "analysis": "Does not claim all generated fiction is high quality.",
+      "evidence_ids": [
+        "late-doshi-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C025",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "aside",
+      "topic": "creativity",
+      "claim": "Calling invented content acceptable for fiction shows unfamiliarity with fiction.",
+      "assessment": "not_testable",
+      "then": "Aesthetic/rhetorical criticism.",
+      "since": "Novel-writing skill is not settled by this quip.",
+      "analysis": "No literal incapability extracted.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19022825-C026",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Human and data-selection biases can shape model outputs and are difficult to filter.",
+      "assessment": "supported",
+      "then": "Bias and mitigation studies support dependence.",
+      "since": "Better data cannot ensure universal factuality.",
+      "analysis": "Not all failures come from incorrect source data.",
+      "evidence_ids": [
+        "late-culturalbias",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C027",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Responsible deployment can have positive impact; unchecked errors can harm.",
+      "assessment": "supported",
+      "then": "Useful and harmful outcomes coexist by task.",
+      "since": "Later evidence continues contextdependence.",
+      "analysis": "Safeguards need evaluation; responsibility label alone insufficient.",
+      "evidence_ids": [
+        "root-support",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C028",
+      "lines": [
+        [
+          32,
+          32
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "Better training data alone cannot guarantee factual and reliable outputs.",
+      "assessment": "supported",
+      "then": "Good data does not guarantee zero errors.",
+      "since": "April 2026 formal argument supports limitation.",
+      "analysis": "Narrow alone/guarantee reading matters; data can still improve accuracy.",
+      "evidence_ids": [
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C029",
+      "lines": [
+        [
+          32,
+          32
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "Synthetic text remains only papier-mache regardless of training content.",
+      "assessment": "overstated",
+      "then": "Training changes factual/functional behavior; learned representations need not literal collage.",
+      "since": "Later improvements do not establish consciousness.",
+      "analysis": "Rhetoric should not imply equal capability or unavoidable uselessness.",
+      "evidence_ids": [
+        "root-lama",
+        "root-othello",
+        "root-rlhf"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C030",
+      "lines": [
+        [
+          32,
+          32
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "Without training on Somali a system cannot generate Somali.",
+      "assessment": "mixed",
+      "then": "Some evidence about the language must enter weights, context or tools; multilingual transfer possible.",
+      "since": "In-context learning means pretraining exclusion is not absolute incapacity.",
+      "analysis": "True if no relevant information anywhere; too strong if only not pretrained on Somali.",
+      "evidence_ids": [
+        "root-fewshot"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C031",
+      "lines": [
+        [
+          38,
+          38
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "Responsibility belongs to people and cannot be designed into a system itself.",
+      "assessment": "mixed",
+      "then": "Moral accountability is not machine personhood; auditability, restrictions and governance can be designed.",
+      "since": "Safety engineering does not replace human responsibility.",
+      "analysis": "Philosophical point does not refute concrete design practices.",
+      "evidence_ids": [
+        "late-mcp-auth-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C032",
+      "lines": [
+        [
+          39,
+          39
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Embedding responsible practices early is better than retrofit.",
+      "assessment": "mixed",
+      "then": "Sound engineering principle, not universal measured outcome.",
+      "since": "Specific implementation remains untested.",
+      "analysis": "Article explicitly includes business practices and physical infrastructure, not only model morality.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C033",
+      "lines": [
+        [
+          40,
+          40
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Diverse human feedback is the best way to make models act like humans.",
+      "assessment": "overstated",
+      "then": "Feedback shapes behavior; best requires comparisons and a defined goal.",
+      "since": "Humanlike is not identical to safe or accurate.",
+      "analysis": "Generic mitigation does not justify an unqualified superlative.",
+      "evidence_ids": [
+        "root-rlhf"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C034",
+      "lines": [
+        [
+          40,
+          40
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Diverse expansive feedback reduces hallucinations and bias.",
+      "assessment": "mixed",
+      "then": "RLHF improves selected truthfulness metrics; diversity is not a blanket guarantee.",
+      "since": "Residual errors persist and bias mitigation is task specific.",
+      "analysis": "Direct Appen feedback causal claim unverified, but possibility is not false.",
+      "evidence_ids": [
+        "root-rlhf",
+        "late-multibias2024",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C035",
+      "lines": [
+        [
+          40,
+          40
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "It is simply untrue that diverse feedback reduces hallucinations or bias.",
+      "assessment": "overstated",
+      "then": "Categorical rejection ignores demonstrated bounded mitigation.",
+      "since": "April 2026 analysis continues recognizing mitigation.",
+      "analysis": "Could fairly reject guarantee; here quoted claim is fewer, not none.",
+      "evidence_ids": [
+        "root-rlhf",
+        "late-multibias2024",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C036",
+      "lines": [
+        [
+          41,
+          41
+        ]
+      ],
+      "speaker": "Niamh McIntyre",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "capability",
+      "claim": "Better Somali interpretation could reduce system errors.",
+      "assessment": "supported",
+      "then": "Task-relevant training can aid recognition and translation.",
+      "since": "No evidence here that specific military contract improved outcomes.",
+      "analysis": "She explicitly preserves uncertainty.",
+      "evidence_ids": [
+        "root-whisper",
+        "late-translation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C037",
+      "lines": [
+        [
+          41,
+          41
+        ]
+      ],
+      "speaker": "Niamh McIntyre",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "The actual military accuracy contribution of these datasets is unknown.",
+      "assessment": "unresolved",
+      "then": "No direct primary validation of this precise claim located.",
+      "since": "No direct later test identified.",
+      "analysis": "Appropriate limited knowledge; hypotheses not presented as proven facts.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19022825-C038",
+      "lines": [
+        [
+          44,
+          44
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "ResponsibleAI benefits everyone regardless of background.",
+      "assessment": "overstated",
+      "then": "Universal benefit does not follow from diverse representation.",
+      "since": "Measured performance and benefit remain unequal.",
+      "analysis": "Governance and use matter.",
+      "evidence_ids": [
+        "late-culturalbias",
+        "root-asr-disparity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C039",
+      "lines": [
+        [
+          44,
+          44
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Underrepresentation in training can make systems work worse for a group.",
+      "assessment": "supported",
+      "then": "Recognition and cultural performance gaps documented.",
+      "since": "Not deterministic for each individual or all groups.",
+      "analysis": "Factual task-based claim rather than essentialism.",
+      "evidence_ids": [
+        "root-asr-disparity",
+        "late-culturalbias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C040",
+      "lines": [
+        [
+          46,
+          46
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "capability",
+      "claim": "It is questionable that models encode culture.",
+      "assessment": "mixed",
+      "then": "Subjective culture lacks proof; statistical cultural patterns are measurable.",
+      "since": "Cultural bias tests operationalize the narrower sense.",
+      "analysis": "Question should not be treated as blanket denial of bias.",
+      "evidence_ids": [
+        "late-culturalbias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C041",
+      "lines": [
+        [
+          47,
+          47
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "Models exhibitUS and Western cultural biases on specified uses.",
+      "assessment": "supported",
+      "then": "Disaggregated cultural tests demonstrate patterns.",
+      "since": "Task context remains essential.",
+      "analysis": "Nuanced concession.",
+      "evidence_ids": [
+        "late-culturalbias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C042",
+      "lines": [
+        [
+          55,
+          55
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "Crowdsourced labels can make Google products better.",
+      "assessment": "supported",
+      "then": "Generic training mechanism is real.",
+      "since": "Specific volunteer contribution effect unmeasured.",
+      "analysis": "Favorable function concession amid critique of unpaid work.",
+      "evidence_ids": [
+        "root-rlhf"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C043",
+      "lines": [
+        [
+          61,
+          61
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "A diverse global annotation workforce ensures AI works across cultures.",
+      "assessment": "overstated",
+      "then": "Workforce diversity may help but does not guarantee all task performance.",
+      "since": "Bias tests retain variation.",
+      "analysis": "Ethical supply chain and accuracy are separate.",
+      "evidence_ids": [
+        "late-culturalbias",
+        "late-multibias2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C044",
+      "lines": [
+        [
+          61,
+          61
+        ]
+      ],
+      "speaker": "Appen / Carl Middlehurst",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Collecting, annotating and evaluating data are important parts of AI development.",
+      "assessment": "supported",
+      "then": "Established training and evaluation practice.",
+      "since": "Automated feedback also exists.",
+      "analysis": "Human work does not imply every output is human performed.",
+      "evidence_ids": [
+        "root-rlhf",
+        "root-r1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C045",
+      "lines": [
+        [
+          88,
+          88
+        ]
+      ],
+      "speaker": "Unnamed synthetic-focus-group company",
+      "speaker_role": "third_party",
+      "speech_act": "reported_claim",
+      "topic": "capability",
+      "claim": "Simulated people can replace focus-group participants.",
+      "assessment": "unresolved",
+      "then": "No direct primary validation of this precise claim located.",
+      "since": "No direct later test identified.",
+      "analysis": "Producing responses is feasible; population validity not established.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19022825-C046",
+      "lines": [
+        [
+          96,
+          96
+        ]
+      ],
+      "speaker": "Marc Andreessen",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "human comparison",
+      "claim": "Humans are just a 15 second context window with mainly fake long-term memory.",
+      "assessment": "overstated",
+      "then": "Rhetorical reduction does not follow from fallible working memory.",
+      "since": "LLM performance cannot establish this human cognitive theory.",
+      "analysis": "No quantitative cognitive source located; scope overreach independent of AI analogy.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C047",
+      "lines": [
+        [
+          98,
+          98
+        ]
+      ],
+      "speaker": "detrans.ai",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "simulation",
+      "claim": "A chatbot lets users talk to 50,000 detransitioners.",
+      "assessment": "contradicted",
+      "then": "Subreddit membership count does not equal real interlocutors or verified identities.",
+      "since": "RAG cannot make generated text actual conversation with source authors.",
+      "analysis": "Number and identity claim separate from generic retrieval.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C048",
+      "lines": [
+        [
+          98,
+          98
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "system architecture",
+      "claim": "The product uses an LLM and apparently RAG, possibly fine-tuned on Reddit.",
+      "assessment": "unresolved",
+      "then": "Architecture assertion explicitly tentative; repository not inspected.",
+      "since": "No direct later verification.",
+      "analysis": "Retrieval and fine-tuning are separate mechanisms.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19022825-C049",
+      "lines": [
+        [
+          105,
+          105
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "simulation",
+      "claim": "Generating from posts is not talking to 50,000 actual people.",
+      "assessment": "supported",
+      "then": "Logical distinction between source content and live participants.",
+      "since": "No AI gain changes authorship or participation.",
+      "analysis": "Correct without denying useful summarization.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C050",
+      "lines": [
+        [
+          105,
+          105
+        ]
+      ],
+      "speaker": "Melania Trump as reported",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "Plato could replace teachers.",
+      "assessment": "overstated",
+      "then": "Speech imagines at-home educator; selected tutoring gains do not prove whole teacher replacement.",
+      "since": "No Plato education trial identified.",
+      "analysis": "Show paraphrases replacement more strongly than primary at-home tool framing.",
+      "evidence_ids": [
+        "late-plato",
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C051",
+      "lines": [
+        [
+          105,
+          105
+        ]
+      ],
+      "speaker": "Melania Trump",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "knowledge",
+      "claim": "A robot can provide humanity’s entire corpus of knowledge at home.",
+      "assessment": "overstated",
+      "then": "Information access is not comprehensive accurate knowledge.",
+      "since": "Residual errors and access limits remain.",
+      "analysis": "Promotional universal claim.",
+      "evidence_ids": [
+        "late-plato",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C052",
+      "lines": [
+        [
+          105,
+          105
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "capability",
+      "claim": "The demonstration robot spoke foreign languages with a strong American English accent.",
+      "assessment": "unresolved",
+      "then": "No direct primary validation of this precise claim located.",
+      "since": "No direct later test identified.",
+      "analysis": "Eyewitness linguist judgment;audio not independently audited.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19022825-C053",
+      "lines": [
+        [
+          105,
+          105
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "hypothesis",
+      "topic": "capability",
+      "claim": "The accent may result from English TTS reading foreign words or bad synthesis.",
+      "assessment": "unresolved",
+      "then": "No direct primary validation of this precise claim located.",
+      "since": "No direct later test identified.",
+      "analysis": "Explicit competing hypotheses, not system diagnosis.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "19022825-C054",
+      "lines": [
+        [
+          107,
+          107
+        ]
+      ],
+      "speaker": "Niamh McIntyre",
+      "speaker_role": "guest",
+      "speech_act": "joke",
+      "topic": "capability",
+      "claim": "Localization data work could improve robot pronunciation.",
+      "assessment": "supported",
+      "then": "Language-relevant data can improve language systems.",
+      "since": "Exact product effect untested.",
+      "analysis": "Joke contains feasible generic premise.",
+      "evidence_ids": [
+        "root-whisper"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C055",
+      "lines": [
+        [
+          114,
+          114
+        ]
+      ],
+      "speaker": "Andrej Karpathy",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "argumentation",
+      "claim": "An LLM can refine an argument and also persuade in the opposite direction.",
+      "assessment": "supported",
+      "then": "Controlled persuasion evidence confirms some capability.",
+      "since": "Not proof both arguments are valid.",
+      "analysis": "His particular four-hour story is unverified; generic ability established.",
+      "evidence_ids": [
+        "late-persuasion",
+        "late-voter-persuasion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C056",
+      "lines": [
+        [
+          114,
+          114
+        ]
+      ],
+      "speaker": "Andrej Karpathy",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "usefulness",
+      "claim": "Exploring opposing arguments can help form opinions if users watch sycophancy.",
+      "assessment": "mixed",
+      "then": "Useful procedure plausible; persuasion is not truth.",
+      "since": "No direct reasoning benefit test of this workflow identified.",
+      "analysis": "Concession and caution both retained.",
+      "evidence_ids": [
+        "late-persuasion",
+        "root-rlhf"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C057",
+      "lines": [
+        [
+          114,
+          114
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "persuasion",
+      "claim": "The story only shows Karpathy’s lack of discernment rather than anything about the model.",
+      "assessment": "overstated",
+      "then": "Anecdote alone is weak, but known persuasive output is a real model capability.",
+      "since": "Controlled studies separate user traits from system effects.",
+      "analysis": "Cannot infer his general discernment from this brief account.",
+      "evidence_ids": [
+        "late-persuasion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C058",
+      "lines": [
+        [
+          115,
+          115
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reasoning",
+      "claim": "Nothing in the account shows his own opinion formation.",
+      "assessment": "mixed",
+      "then": "Account shows persuasion and revision, but not quality of independent reasoning.",
+      "since": "No direct cognitive test identified.",
+      "analysis": "Logical overstatement to label all assisted reflection nonpersonal.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19022825-C059",
+      "lines": [
+        [
+          117,
+          117
+        ]
+      ],
+      "speaker": "Washington State Nurses Association",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "professional role",
+      "claim": "Nursing titles are reserved for licensed humans rather than AI.",
+      "assessment": "unresolved",
+      "then": "Specific statute not independently reviewed here.",
+      "since": "No direct later legal verification.",
+      "analysis": "Professional status is distinct from bounded clinical task performance.",
+      "evidence_ids": [],
+      "confidence": "low"
+    }
+  ],
+  "notes": [
+    "All lines read. Labor conditions, economic figures and political opinions without capability propositions are context. Forgotten-language claim qualified: computational decipherment uses constraints and evidence, not recovery from no information."
+  ]
+}

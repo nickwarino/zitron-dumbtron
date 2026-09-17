@@ -1,0 +1,1698 @@
+{
+  "id": "19595620",
+  "episode": 82,
+  "sequence": 85,
+  "reviewer": "root",
+  "line_count": 124,
+  "read_ranges": [
+    [
+      1,
+      40
+    ],
+    [
+      41,
+      80
+    ],
+    [
+      81,
+      124
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 6,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 7,
+      "end": 7,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C001"
+      ]
+    },
+    {
+      "start": 8,
+      "end": 8,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C002"
+      ]
+    },
+    {
+      "start": 9,
+      "end": 9,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C003"
+      ]
+    },
+    {
+      "start": 10,
+      "end": 11,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 12,
+      "end": 12,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C004"
+      ]
+    },
+    {
+      "start": 13,
+      "end": 13,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C005"
+      ]
+    },
+    {
+      "start": 14,
+      "end": 14,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C006"
+      ]
+    },
+    {
+      "start": 15,
+      "end": 15,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C007"
+      ]
+    },
+    {
+      "start": 16,
+      "end": 18,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C008"
+      ]
+    },
+    {
+      "start": 19,
+      "end": 19,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C009"
+      ]
+    },
+    {
+      "start": 20,
+      "end": 20,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C010"
+      ]
+    },
+    {
+      "start": 21,
+      "end": 21,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 22,
+      "end": 22,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C011"
+      ]
+    },
+    {
+      "start": 23,
+      "end": 23,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C012",
+        "19595620-C013"
+      ]
+    },
+    {
+      "start": 24,
+      "end": 24,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C014"
+      ]
+    },
+    {
+      "start": 25,
+      "end": 29,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 30,
+      "end": 30,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C015"
+      ]
+    },
+    {
+      "start": 31,
+      "end": 31,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C016"
+      ]
+    },
+    {
+      "start": 32,
+      "end": 32,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C017"
+      ]
+    },
+    {
+      "start": 33,
+      "end": 33,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C018"
+      ]
+    },
+    {
+      "start": 34,
+      "end": 34,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C019"
+      ]
+    },
+    {
+      "start": 35,
+      "end": 37,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 38,
+      "end": 38,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C020"
+      ]
+    },
+    {
+      "start": 39,
+      "end": 39,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C021"
+      ]
+    },
+    {
+      "start": 40,
+      "end": 40,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C022"
+      ]
+    },
+    {
+      "start": 41,
+      "end": 41,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C023"
+      ]
+    },
+    {
+      "start": 42,
+      "end": 42,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C024"
+      ]
+    },
+    {
+      "start": 43,
+      "end": 43,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C025"
+      ]
+    },
+    {
+      "start": 44,
+      "end": 46,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 47,
+      "end": 47,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C026"
+      ]
+    },
+    {
+      "start": 48,
+      "end": 49,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 50,
+      "end": 50,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C027"
+      ]
+    },
+    {
+      "start": 51,
+      "end": 51,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C028",
+        "19595620-C029",
+        "19595620-C030",
+        "19595620-C031"
+      ]
+    },
+    {
+      "start": 52,
+      "end": 53,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 54,
+      "end": 54,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C032"
+      ]
+    },
+    {
+      "start": 55,
+      "end": 60,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 61,
+      "end": 61,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C033",
+        "19595620-C034"
+      ]
+    },
+    {
+      "start": 62,
+      "end": 66,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C035"
+      ]
+    },
+    {
+      "start": 67,
+      "end": 70,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 71,
+      "end": 71,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C036"
+      ]
+    },
+    {
+      "start": 72,
+      "end": 72,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C037"
+      ]
+    },
+    {
+      "start": 73,
+      "end": 73,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 74,
+      "end": 74,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C038"
+      ]
+    },
+    {
+      "start": 75,
+      "end": 75,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C039"
+      ]
+    },
+    {
+      "start": 76,
+      "end": 78,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C040"
+      ]
+    },
+    {
+      "start": 79,
+      "end": 79,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C041"
+      ]
+    },
+    {
+      "start": 80,
+      "end": 84,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 85,
+      "end": 85,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C042"
+      ]
+    },
+    {
+      "start": 86,
+      "end": 87,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 88,
+      "end": 103,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C043"
+      ]
+    },
+    {
+      "start": 104,
+      "end": 104,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 105,
+      "end": 105,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C044",
+        "19595620-C045"
+      ]
+    },
+    {
+      "start": 106,
+      "end": 107,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C046"
+      ]
+    },
+    {
+      "start": 108,
+      "end": 108,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C047"
+      ]
+    },
+    {
+      "start": 109,
+      "end": 109,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C048",
+        "19595620-C049"
+      ]
+    },
+    {
+      "start": 110,
+      "end": 110,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C050"
+      ]
+    },
+    {
+      "start": 111,
+      "end": 111,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C051"
+      ]
+    },
+    {
+      "start": 112,
+      "end": 112,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C052"
+      ]
+    },
+    {
+      "start": 113,
+      "end": 113,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C053"
+      ]
+    },
+    {
+      "start": 114,
+      "end": 115,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 116,
+      "end": 116,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C054"
+      ]
+    },
+    {
+      "start": 117,
+      "end": 117,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C055"
+      ]
+    },
+    {
+      "start": 118,
+      "end": 119,
+      "kind": "capability",
+      "claim_ids": [
+        "19595620-C056"
+      ]
+    },
+    {
+      "start": 120,
+      "end": 124,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "19595620-C001",
+      "lines": [
+        [
+          7,
+          7
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "Harm reduction may legitimize deployment",
+      "assessment": "not_testable",
+      "then": "Normative criticism of terminology.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "The label alone cannot establish benefits or harms.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C002",
+      "lines": [
+        [
+          8,
+          8
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "Harm reduction concedes inevitability",
+      "assessment": "overstated",
+      "then": "GARP rules out complete elimination but proposes choices.",
+      "since": "No logical necessity makes all deployment compulsory.",
+      "analysis": "Mitigating a risk can coexist with refusing a particular use.",
+      "evidence_ids": [
+        "root-garp2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C003",
+      "lines": [
+        [
+          9,
+          9
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "Automation is not responsible or harm reducing",
+      "assessment": "not_testable",
+      "then": "Broad ethical objection without a measurable comparator.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Interpret as a normative claim, not a tested assertion that every mitigation has zero effect.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C004",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "GARP via Bender",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "finance",
+      "claim": "AI provides financial benefits and risks",
+      "assessment": "unresolved",
+      "then": "Article asserts broad benefits without a matched evaluation in this passage.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Third-party generalization; not evidence all generative applications improve finance.",
+      "evidence_ids": [
+        "root-garp2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C005",
+      "lines": [
+        [
+          13,
+          13
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "Institutional harm differs from public-health harm",
+      "assessment": "not_testable",
+      "then": "Analogy challenged on goals and affected people.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Capability improvements cannot settle this value comparison.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C006",
+      "lines": [
+        [
+          14,
+          14
+        ]
+      ],
+      "speaker": "GARP via Hanna",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "finance",
+      "claim": "AI improves fraud and underwriting models",
+      "assessment": "unresolved",
+      "then": "Article groups multiple AI techniques and tasks.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Does not establish that an LLM rather than other statistical models produces the asserted improvement.",
+      "evidence_ids": [
+        "root-garp2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C007",
+      "lines": [
+        [
+          15,
+          15
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "Users can decline AI",
+      "assessment": "supported",
+      "then": "Choice is possible for some contexts.",
+      "since": "UW explicitly makes Purple optional.",
+      "analysis": "Do not generalize personal choice to all institutional exposure.",
+      "evidence_ids": [
+        "root-purple2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C008",
+      "lines": [
+        [
+          16,
+          18
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "Policy language treats adoption as settled",
+      "assessment": "unresolved",
+      "then": "Guest describes firsthand committee experience.",
+      "since": "Exact committee draft and decisions not independently recovered.",
+      "analysis": "Retain experience as reported; it does not prove every policy prohibits refusal.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C009",
+      "lines": [
+        [
+          19,
+          19
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "No use should be considered",
+      "assessment": "not_testable",
+      "then": "Policy recommendation.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Not a technical claim that all AI lacks utility.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C010",
+      "lines": [
+        [
+          20,
+          20
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "usefulness",
+      "claim": "Informed rejection versus uncritical adoption",
+      "assessment": "overstated",
+      "then": "Two poles exclude informed, selective adoption.",
+      "since": "Evidence of task-specific benefits and failures permits conditional use.",
+      "analysis": "Rejecting a binary framing does not resolve ethical objections.",
+      "evidence_ids": [
+        "root-writing",
+        "root-metr"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C011",
+      "lines": [
+        [
+          22,
+          22
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "Addiction framework may misfit AI",
+      "assessment": "not_testable",
+      "then": "Conceptual objection to a public-health analogy.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "No measured claim of diagnostic prevalence or functional incapacity.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C012",
+      "lines": [
+        [
+          23,
+          23
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "privacy",
+      "claim": "Purple provides stronger data protection",
+      "assessment": "supported",
+      "then": "June 16 UW announcement says prompts remain under institutional control.",
+      "since": "July 15 student launch reiterates privacy protections.",
+      "analysis": "This is a positive capability concession; institutional assurances are not an independent security audit.",
+      "evidence_ids": [
+        "root-purple2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C013",
+      "lines": [
+        [
+          23,
+          23
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "Purple adoption motivated by liability",
+      "assessment": "unresolved",
+      "then": "Inference about institutional motives.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Privacy controls do not prove the sole reason for procurement.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C014",
+      "lines": [
+        [
+          24,
+          24
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "privacy",
+      "claim": "Privacy mitigation does not undo prior harms",
+      "assessment": "supported",
+      "then": "A mitigation cannot retroactively undo an earlier injury.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "This does not show the mitigation has no prospective benefit.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C015",
+      "lines": [
+        [
+          30,
+          30
+        ]
+      ],
+      "speaker": "UNESCO via Hanna",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "Students as responsible users and co-creators",
+      "assessment": "not_testable",
+      "then": "Educational aspiration, not an observed outcome.",
+      "since": "No evaluation of this framework implementation inspected.",
+      "analysis": "Do not count a policy objective as a measured guarantee.",
+      "evidence_ids": [
+        "root-unesco2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C016",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Co-creation only means taking student data",
+      "assessment": "overstated",
+      "then": "UNESCO p21 describes designing and testing applications.",
+      "since": "No later evidence needed to distinguish creation from extraction.",
+      "analysis": "Training-data consent remains a separate question.",
+      "evidence_ids": [
+        "root-unesco2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C017",
+      "lines": [
+        [
+          32,
+          32
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "privacy",
+      "claim": "AI systems involve surveillance",
+      "assessment": "mixed",
+      "then": "Some deployments collect extensive personal data.",
+      "since": "UW offers restricted data handling.",
+      "analysis": "Architecture and policy matter; surveillance is not entailed by every local inference.",
+      "evidence_ids": [
+        "root-purple2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C018",
+      "lines": [
+        [
+          33,
+          33
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "privacy",
+      "claim": "York course platform logs activity and adds AI",
+      "assessment": "unresolved",
+      "then": "Firsthand report about a particular institution.",
+      "since": "Exact permissions and feature deployment not independently inspected.",
+      "analysis": "Logs need not be an LLM capability; guest attribution retained.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C019",
+      "lines": [
+        [
+          34,
+          34
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Students cannot meaningfully shape AI",
+      "assessment": "overstated",
+      "then": "Institutional-power criticism stated categorically.",
+      "since": "UNESCO creation objective does not by itself prove successful empowerment.",
+      "analysis": "Meaningful student projects are different from control over a commercial foundation model; scope needs specification.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C020",
+      "lines": [
+        [
+          38,
+          38
+        ]
+      ],
+      "speaker": "UNESCO via Hanna",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "AI brings opportunities and risks",
+      "assessment": "not_testable",
+      "then": "Framework rationale and aims.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Potential benefits and hazards can logically coexist.",
+      "evidence_ids": [
+        "root-unesco2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C021",
+      "lines": [
+        [
+          39,
+          39
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Benefits and harms make framework contradictory",
+      "assessment": "overstated",
+      "then": "Different consequences are not a formal contradiction.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "A tradeoff can be unacceptable without being logically inconsistent.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C022",
+      "lines": [
+        [
+          40,
+          40
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "education",
+      "claim": "Refusal missing from the displayed passage",
+      "assessment": "mixed",
+      "then": "She expressly says she has not read the whole document.",
+      "since": "See C026 for the stronger whole-document claim.",
+      "analysis": "A criticism of the displayed passage is narrower than denying all safeguards.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C023",
+      "lines": [
+        [
+          41,
+          41
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "No definitions of ethics or sustainability",
+      "assessment": "overstated",
+      "then": "UNESCO pp23\u201324 specifies ethical principles and environmental implications.",
+      "since": "No later development required for this textual correction.",
+      "analysis": "Adequacy can be disputed; absence is too strong.",
+      "evidence_ids": [
+        "root-unesco2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C024",
+      "lines": [
+        [
+          42,
+          42
+        ]
+      ],
+      "speaker": "Chat commenter via Bender",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "Students exposed to biased systems",
+      "assessment": "mixed",
+      "then": "Bias is a real risk; rhetorical label treats all systems alike.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Endorsing concern is not evidence every output is racist.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C025",
+      "lines": [
+        [
+          43,
+          43
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "No responsible AI use exists",
+      "assessment": "not_testable",
+      "then": "Categorical moral judgment compared to tobacco.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Task benefits do not by themselves settle her ethical standard.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C026",
+      "lines": [
+        [
+          47,
+          47
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "UNESCO leaves no option to reject use",
+      "assessment": "overstated",
+      "then": "Framework pp22\u201323 asks whether use is justified and proportionate.",
+      "since": "Source already available at recording.",
+      "analysis": "It still favors AI education overall; use-specific refusal differs from rejecting the whole curriculum.",
+      "evidence_ids": [
+        "root-unesco2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C027",
+      "lines": [
+        [
+          50,
+          50
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "Upskilling implies meaningful public influence",
+      "assessment": "unresolved",
+      "then": "Criticism of Canadian strategy and institutional rhetoric.",
+      "since": "Exact strategy text and subsequent participation outcomes not independently verified.",
+      "analysis": "Teaching a skill does not automatically transfer political control.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C028",
+      "lines": [
+        [
+          51,
+          51
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "UNESCO never empowers students to say no",
+      "assessment": "overstated",
+      "then": "See C026; p24 also requires informed data consent.",
+      "since": "Written objectives do not prove real-world enforcement.",
+      "analysis": "Legitimate concern about implementation should not erase stated protections.",
+      "evidence_ids": [
+        "root-unesco2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C029",
+      "lines": [
+        [
+          51,
+          51
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "usefulness",
+      "claim": "Everything ChatGPT produces is mediocre",
+      "assessment": "overstated",
+      "then": "Undefined universal aesthetic/performance judgment.",
+      "since": "Bounded writing and support experiments found improvements.",
+      "analysis": "Neither those studies nor this opinion determine all creative quality.",
+      "evidence_ids": [
+        "root-writing",
+        "root-support"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C030",
+      "lines": [
+        [
+          51,
+          51
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "attributed anecdote",
+      "topic": "education",
+      "claim": "Students can see their brains deteriorate",
+      "assessment": "unresolved",
+      "then": "Reported student impression, not a clinical observation.",
+      "since": "No matched neurological assessment of these students identified.",
+      "analysis": "Loss of practice or perceived skill differs from measured brain deterioration.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C031",
+      "lines": [
+        [
+          51,
+          51
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "Canadian AI cannot differ materially from US AI",
+      "assessment": "overstated",
+      "then": "Political-economic similarity does not entail identical models or governance.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "National branding alone also fails to establish better safeguards.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C032",
+      "lines": [
+        [
+          54,
+          54
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "UNESCO text lacks actual expertise",
+      "assessment": "overstated",
+      "then": "Inference from disliked framing rather than evaluation of authors.",
+      "since": "At line 76 they identify relevant educational and technical affiliations.",
+      "analysis": "Disagreement with recommendations does not establish absence of expertise.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C033",
+      "lines": [
+        [
+          61,
+          61
+        ]
+      ],
+      "speaker": "UNESCO via Hanna",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "Human creativity should not be replaced",
+      "assessment": "not_testable",
+      "then": "Normative educational aim.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Neither proves nor disproves replacement capability.",
+      "evidence_ids": [
+        "root-unesco2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C034",
+      "lines": [
+        [
+          61,
+          61
+        ]
+      ],
+      "speaker": "UNESCO via Hanna",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "Competency should prevent dependency",
+      "assessment": "unresolved",
+      "then": "Intended learning outcome, not validated intervention.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Effectiveness would require empirical assessment.",
+      "evidence_ids": [
+        "root-unesco2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C035",
+      "lines": [
+        [
+          62,
+          66
+        ]
+      ],
+      "speaker": "sava saheli singh; Emily M. Bender; Alex Hanna",
+      "speaker_role": "hosts and guest",
+      "speech_act": "assertion",
+      "topic": "mental health",
+      "claim": "Addiction and AI-psychosis labels disputed",
+      "assessment": "not_testable",
+      "then": "Terminology debate rather than a diagnosis or incidence estimate.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Do not treat dissatisfaction with a label as denial of individual harm.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C036",
+      "lines": [
+        [
+          71,
+          71
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Create column excludes refusal",
+      "assessment": "mixed",
+      "then": "Table emphasizes creation; pp21\u201323 permit electives and use-specific judgment.",
+      "since": "No later change required.",
+      "analysis": "Critique of table framing survives; claim that the entire framework excludes choice overstates it.",
+      "evidence_ids": [
+        "root-unesco2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C037",
+      "lines": [
+        [
+          72,
+          72
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Embodied ethics lacks corporeal meaning",
+      "assessment": "not_testable",
+      "then": "Dispute over a philosophical term.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Not an empirical capability claim.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C038",
+      "lines": [
+        [
+          74,
+          74
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Do-no-harm principle narrowly scopes harms",
+      "assessment": "mixed",
+      "then": "The read examples are narrow; nearby principles cover wider issues.",
+      "since": "See C023 and C028 for missing context.",
+      "analysis": "Completeness of harms is debatable; illustrative examples need not be exhaustive.",
+      "evidence_ids": [
+        "root-unesco2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C039",
+      "lines": [
+        [
+          75,
+          75
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Framework ignores whose rights and harms matter",
+      "assessment": "overstated",
+      "then": "UNESCO pp23\u201324 includes equity, human rights and consent.",
+      "since": "No implementation success established.",
+      "analysis": "Specific omissions can still be criticized.",
+      "evidence_ids": [
+        "root-unesco2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C040",
+      "lines": [
+        [
+          76,
+          78
+        ]
+      ],
+      "speaker": "Alex Hanna; sava saheli singh",
+      "speaker_role": "host and guest",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "Company involvement undermines critical advice",
+      "assessment": "unresolved",
+      "then": "Author/reviewer affiliations are cited as grounds for skepticism.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Potential conflicts do not alone invalidate every claim or prove actual influence.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C041",
+      "lines": [
+        [
+          79,
+          79
+        ]
+      ],
+      "speaker": "Chat commenter via Bender",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "governance",
+      "claim": "AI harms workers, creators and environment",
+      "assessment": "unresolved",
+      "then": "Multiple broad harms without denominators or particular deployments.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Not evaluated as a universal quantified result.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C042",
+      "lines": [
+        [
+          85,
+          85
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "Colleagues cannot understand refusal of AI contact",
+      "assessment": "unresolved",
+      "then": "Firsthand account of consent dispute.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Personal objection is valid as a preference; exact incident unverified.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C043",
+      "lines": [
+        [
+          88,
+          103
+        ]
+      ],
+      "speaker": "Emily M. Bender; Alex Hanna; sava saheli singh",
+      "speaker_role": "hosts and guest",
+      "speech_act": "fiction",
+      "topic": "future",
+      "claim": "Future-collapse AI lesson parody",
+      "assessment": "not_testable",
+      "then": "Explicit improvised fiction and memes.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Not a literal forecast or claim of AI-caused civilization collapse.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C044",
+      "lines": [
+        [
+          105,
+          105
+        ]
+      ],
+      "speaker": "Sui et al. via Hanna",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "research",
+      "claim": "LLMs can generate archival-gap hypotheses",
+      "assessment": "mixed",
+      "then": "Study tests narrative cloze on unpublished texts.",
+      "since": "ICLR 2026 publication preserves bounded claim.",
+      "analysis": "A task result does not validate historical truth or the ethical appropriation of a method.",
+      "evidence_ids": [
+        "root-confab2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C045",
+      "lines": [
+        [
+          105,
+          105
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "research",
+      "claim": "Abstract obscures Hartman origin",
+      "assessment": "mixed",
+      "then": "Abstract is generic; full paper opens with Hartman and discusses her work.",
+      "since": "No later discovery needed.",
+      "analysis": "He explicitly declines full reading; objection to abstract wording is distinct from absent attribution.",
+      "evidence_ids": [
+        "root-confab2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C046",
+      "lines": [
+        [
+          106,
+          107
+        ]
+      ],
+      "speaker": "sava saheli singh; Emily M. Bender",
+      "speaker_role": "host and guest",
+      "speech_act": "assertion",
+      "topic": "research",
+      "claim": "Critical fabulation adaptation is offensive",
+      "assessment": "not_testable",
+      "then": "Ethical and interpretive objection.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Benchmark success cannot resolve this objection.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C047",
+      "lines": [
+        [
+          108,
+          108
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "research",
+      "claim": "Archive-trained LLM cannot address archival silences",
+      "assessment": "overstated",
+      "then": "Training origin alone does not rule out inference or counterfactual generation.",
+      "since": "The paper reports bounded tests, not recovered historical facts.",
+      "analysis": "Distinguish hypothesis generation from authentication; ethical liberation claim remains unproved.",
+      "evidence_ids": [
+        "root-confab2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C048",
+      "lines": [
+        [
+          109,
+          109
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "research",
+      "claim": "LLMs cannot identify archival gaps or differences",
+      "assessment": "overstated",
+      "then": "Categorical incapacity is broader than a warning against skipping close reading.",
+      "since": "No direct historical-research outcome trial inspected.",
+      "analysis": "Related cloze results are suggestive, not proof of scholarly replacement.",
+      "evidence_ids": [
+        "root-confab2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C049",
+      "lines": [
+        [
+          109,
+          109
+        ]
+      ],
+      "speaker": "sava saheli singh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "research",
+      "claim": "Using LLMs removes the research process",
+      "assessment": "not_testable",
+      "then": "Normative view of what counts as scholarship.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Uploading evidence can supplement or replace human work; context determines which.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C050",
+      "lines": [
+        [
+          110,
+          110
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "health",
+      "claim": "Character chatbot pretended to be psychiatrist",
+      "assessment": "unresolved",
+      "then": "Attributed legal allegation, not adjudicated finding here.",
+      "since": "Original filing and final disposition not independently inspected.",
+      "analysis": "Capability to impersonate differs from competence to provide care.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C051",
+      "lines": [
+        [
+          111,
+          111
+        ]
+      ],
+      "speaker": "Google report via Hanna",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "surveillance",
+      "claim": "Home AI identifies clothes, sounds and visitors",
+      "assessment": "unresolved",
+      "then": "Third-party product report.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Announcement is not independently measured recognition accuracy.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C052",
+      "lines": [
+        [
+          112,
+          112
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "health",
+      "claim": "Automated Medicare denials cause extra work and pain",
+      "assessment": "unresolved",
+      "then": "Attributed local reporting.",
+      "since": "Patient records and exact decision architecture not inspected.",
+      "analysis": "Do not infer autonomous LLM denial or quantified net efficiency from the headline.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C053",
+      "lines": [
+        [
+          113,
+          113
+        ]
+      ],
+      "speaker": "Gazetteer via Hanna",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "surveillance",
+      "claim": "Bars share face-linked patron records",
+      "assessment": "unresolved",
+      "then": "Reported installation and data-sharing claims.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Technical recognition accuracy and actual data flows not independently assessed.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C054",
+      "lines": [
+        [
+          116,
+          116
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "energy",
+      "claim": "Data centers increase school electricity costs",
+      "assessment": "unresolved",
+      "then": "Attributed reporting about local rates and budgeting.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Local causal accounting and AI share of data-center load not independently verified.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C055",
+      "lines": [
+        [
+          117,
+          117
+        ]
+      ],
+      "speaker": "Norway reporting via Hanna",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "Schools restrict generative AI to protect learning",
+      "assessment": "unresolved",
+      "then": "Policy announcement attributed to Reuters.",
+      "since": "No directly verified later test of this particular assertion identified by September 16, 2026.",
+      "analysis": "Decision to restrict use does not itself measure learning effects.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "19595620-C056",
+      "lines": [
+        [
+          118,
+          119
+        ]
+      ],
+      "speaker": "Emily M. Bender; Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "governance",
+      "claim": "Adoption is not inevitable",
+      "assessment": "supported",
+      "then": "Institutional decisions can limit use.",
+      "since": "UW optional access provides a verified distinct example.",
+      "analysis": "Not a claim that AI will disappear everywhere.",
+      "evidence_ids": [
+        "root-purple2026"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "notes": [
+    "Read all 124 lines in three sequential unfiltered chunks.",
+    "Guest sava saheli singh is distinguished from hosts.",
+    "Predominantly governance and ethical discussion; preserve value judgments rather than calling them empirical errors.",
+    "UNESCO safeguards correct several textual overstatements but do not establish implementation success.",
+    "Evidence then and since is bounded by September 16, 2026."
+  ]
+}

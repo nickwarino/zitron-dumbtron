@@ -1,0 +1,1961 @@
+{
+  "id": "14010751",
+  "episode": 20,
+  "sequence": 20,
+  "reviewer": "early",
+  "line_count": 234,
+  "read_ranges": [
+    [
+      1,
+      70
+    ],
+    [
+      71,
+      145
+    ],
+    [
+      146,
+      234
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 2,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 3,
+      "end": 3,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 4,
+      "end": 4,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C001"
+      ]
+    },
+    {
+      "start": 5,
+      "end": 12,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 13,
+      "end": 25,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 26,
+      "end": 26,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C001"
+      ]
+    },
+    {
+      "start": 27,
+      "end": 30,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 31,
+      "end": 31,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C002",
+        "14010751-C003",
+        "14010751-C004",
+        "14010751-C005",
+        "14010751-C006"
+      ]
+    },
+    {
+      "start": 32,
+      "end": 32,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C006"
+      ]
+    },
+    {
+      "start": 33,
+      "end": 34,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C007"
+      ]
+    },
+    {
+      "start": 35,
+      "end": 37,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 38,
+      "end": 38,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C008",
+        "14010751-C009",
+        "14010751-C010"
+      ]
+    },
+    {
+      "start": 39,
+      "end": 41,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C011"
+      ]
+    },
+    {
+      "start": 42,
+      "end": 42,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C012"
+      ]
+    },
+    {
+      "start": 43,
+      "end": 43,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 44,
+      "end": 44,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C013"
+      ]
+    },
+    {
+      "start": 45,
+      "end": 45,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 46,
+      "end": 46,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C014"
+      ]
+    },
+    {
+      "start": 47,
+      "end": 47,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C015"
+      ]
+    },
+    {
+      "start": 48,
+      "end": 48,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C016"
+      ]
+    },
+    {
+      "start": 49,
+      "end": 49,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 50,
+      "end": 51,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C017"
+      ]
+    },
+    {
+      "start": 52,
+      "end": 58,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 59,
+      "end": 59,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C007"
+      ]
+    },
+    {
+      "start": 60,
+      "end": 60,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 61,
+      "end": 61,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C018",
+        "14010751-C019"
+      ]
+    },
+    {
+      "start": 62,
+      "end": 64,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C019"
+      ]
+    },
+    {
+      "start": 65,
+      "end": 65,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 66,
+      "end": 68,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C020"
+      ]
+    },
+    {
+      "start": 69,
+      "end": 73,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 74,
+      "end": 74,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C021"
+      ]
+    },
+    {
+      "start": 75,
+      "end": 76,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C022"
+      ]
+    },
+    {
+      "start": 77,
+      "end": 80,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 81,
+      "end": 81,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C023"
+      ]
+    },
+    {
+      "start": 82,
+      "end": 87,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 88,
+      "end": 88,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C024"
+      ]
+    },
+    {
+      "start": 89,
+      "end": 89,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 90,
+      "end": 105,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 106,
+      "end": 108,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 109,
+      "end": 109,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C025"
+      ]
+    },
+    {
+      "start": 110,
+      "end": 110,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 111,
+      "end": 112,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C026",
+        "14010751-C027",
+        "14010751-C028"
+      ]
+    },
+    {
+      "start": 113,
+      "end": 117,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 118,
+      "end": 118,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C029"
+      ]
+    },
+    {
+      "start": 119,
+      "end": 121,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 122,
+      "end": 122,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C030"
+      ]
+    },
+    {
+      "start": 123,
+      "end": 123,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C031"
+      ]
+    },
+    {
+      "start": 124,
+      "end": 125,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 126,
+      "end": 126,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C032",
+        "14010751-C033"
+      ]
+    },
+    {
+      "start": 127,
+      "end": 127,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C033"
+      ]
+    },
+    {
+      "start": 128,
+      "end": 128,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C033",
+        "14010751-C034"
+      ]
+    },
+    {
+      "start": 129,
+      "end": 141,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 142,
+      "end": 142,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C035"
+      ]
+    },
+    {
+      "start": 143,
+      "end": 143,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 144,
+      "end": 144,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C036"
+      ]
+    },
+    {
+      "start": 145,
+      "end": 145,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C026",
+        "14010751-C027",
+        "14010751-C028",
+        "14010751-C036"
+      ]
+    },
+    {
+      "start": 146,
+      "end": 146,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 147,
+      "end": 147,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C036"
+      ]
+    },
+    {
+      "start": 148,
+      "end": 149,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 150,
+      "end": 150,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C037"
+      ]
+    },
+    {
+      "start": 151,
+      "end": 155,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 156,
+      "end": 156,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C038"
+      ]
+    },
+    {
+      "start": 157,
+      "end": 166,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 167,
+      "end": 167,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C007",
+        "14010751-C039"
+      ]
+    },
+    {
+      "start": 168,
+      "end": 169,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C007"
+      ]
+    },
+    {
+      "start": 170,
+      "end": 171,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 172,
+      "end": 172,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C007"
+      ]
+    },
+    {
+      "start": 173,
+      "end": 173,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C026",
+        "14010751-C027",
+        "14010751-C028",
+        "14010751-C040"
+      ]
+    },
+    {
+      "start": 174,
+      "end": 176,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 177,
+      "end": 177,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C041"
+      ]
+    },
+    {
+      "start": 178,
+      "end": 184,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 185,
+      "end": 185,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C042"
+      ]
+    },
+    {
+      "start": 186,
+      "end": 190,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C043"
+      ]
+    },
+    {
+      "start": 191,
+      "end": 198,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 199,
+      "end": 199,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C044"
+      ]
+    },
+    {
+      "start": 200,
+      "end": 203,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 204,
+      "end": 205,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C045"
+      ]
+    },
+    {
+      "start": 206,
+      "end": 206,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 207,
+      "end": 208,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C046"
+      ]
+    },
+    {
+      "start": 209,
+      "end": 209,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C046",
+        "14010751-C049"
+      ]
+    },
+    {
+      "start": 210,
+      "end": 210,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C046"
+      ]
+    },
+    {
+      "start": 211,
+      "end": 214,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C047"
+      ]
+    },
+    {
+      "start": 215,
+      "end": 215,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C048",
+        "14010751-C049"
+      ]
+    },
+    {
+      "start": 216,
+      "end": 216,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C049",
+        "14010751-C050"
+      ]
+    },
+    {
+      "start": 217,
+      "end": 217,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 218,
+      "end": 218,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C051"
+      ]
+    },
+    {
+      "start": 219,
+      "end": 219,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 220,
+      "end": 220,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C051"
+      ]
+    },
+    {
+      "start": 221,
+      "end": 221,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C051",
+        "14010751-C052"
+      ]
+    },
+    {
+      "start": 222,
+      "end": 222,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C051",
+        "14010751-C053"
+      ]
+    },
+    {
+      "start": 223,
+      "end": 223,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C053"
+      ]
+    },
+    {
+      "start": 224,
+      "end": 226,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 227,
+      "end": 227,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C054"
+      ]
+    },
+    {
+      "start": 228,
+      "end": 228,
+      "kind": "capability",
+      "claim_ids": [
+        "14010751-C055"
+      ]
+    },
+    {
+      "start": 229,
+      "end": 234,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "14010751-C001",
+      "lines": [
+        [
+          4,
+          4
+        ],
+        [
+          26,
+          26
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "conjecture",
+      "topic": "intelligence",
+      "claim": "All aspects of intelligence might admit precise machine simulation.",
+      "assessment": "unresolved",
+      "then": "The 1955 proposal labels this a conjecture.",
+      "since": "No direct later test identified.",
+      "analysis": "Universal simulation is not established by successes on selected tasks.",
+      "evidence_ids": [
+        "early-dartmouth1955"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C002",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "research proposal",
+      "topic": "language",
+      "claim": "Machines might use language.",
+      "assessment": "mixed",
+      "then": "By 2023 language systems performed many text tasks.",
+      "since": "Subsequent systems expand task performance without resolving semantic philosophy.",
+      "analysis": "The proposal anticipates a research direction; functional examples do not establish unrestricted intelligence.",
+      "evidence_ids": [
+        "early-dartmouth1955",
+        "root-fewshot"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C003",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "research proposal",
+      "topic": "abstraction",
+      "claim": "Machines might form abstractions and concepts.",
+      "assessment": "mixed",
+      "then": "Operational representations and causal circuits existed.",
+      "since": "No single result settles human concept equivalence.",
+      "analysis": "The proposal anticipates a research direction; functional examples do not establish unrestricted intelligence.",
+      "evidence_ids": [
+        "early-tcav2018",
+        "root-circuits"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C004",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "research proposal",
+      "topic": "problem solving",
+      "claim": "Machines might solve problems previously reserved for people.",
+      "assessment": "mixed",
+      "then": "Theorem proving and game solving already gave bounded examples.",
+      "since": "2026 verified mathematics supplies a further bounded discovery.",
+      "analysis": "The proposal anticipates a research direction; functional examples do not establish unrestricted intelligence.",
+      "evidence_ids": [
+        "early-logic1956",
+        "root-jacobian2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C005",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "research proposal",
+      "topic": "self improvement",
+      "claim": "Machines might improve themselves.",
+      "assessment": "mixed",
+      "then": "Self-play optimized game policies within human-set objectives.",
+      "since": "2025 AlphaEvolve improves candidate algorithms through engineered search.",
+      "analysis": "The proposal anticipates a research direction; functional examples do not establish unrestricted intelligence.",
+      "evidence_ids": [
+        "silver-2017-zero",
+        "root-alphaevolve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C006",
+      "lines": [
+        [
+          31,
+          32
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "research progress",
+      "claim": "A selected group could make a significant advance in at least one area over a summer.",
+      "assessment": "unresolved",
+      "then": "Contemporaneous retrospective says the workshop did not follow its intended collective plan.",
+      "since": "No direct later test identified.",
+      "analysis": "This is a modest disjunctive progress forecast, not a promise to solve intelligence in two months.",
+      "evidence_ids": [
+        "early-dartmouth2006"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C007",
+      "lines": [
+        [
+          33,
+          34
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          167,
+          169
+        ],
+        [
+          172,
+          172
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "interpretation",
+      "topic": "language",
+      "claim": "The language proposal chiefly concerns programming or formal languages, rather than modern NLP.",
+      "assessment": "supported",
+      "then": "McCarthy proposes a formal language to support intelligent programs.",
+      "since": "No direct later test identified.",
+      "analysis": "Fair description of the specific section; other sections also speculate about human thought.",
+      "evidence_ids": [
+        "early-dartmouth1955"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C008",
+      "lines": [
+        [
+          38,
+          38
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "simulation",
+      "claim": "An automatic calculator can simulate any machine job.",
+      "assessment": "mixed",
+      "then": "Computational simulation applies to effectively computable mechanisms.",
+      "since": "No direct later test identified.",
+      "analysis": "Physical execution, resources and universal claims about nature require qualifications; not a proof every brain process is computable.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C009",
+      "lines": [
+        [
+          38,
+          38
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "simulation",
+      "claim": "Machine simulation by a programmed calculator is reasonable.",
+      "assessment": "mixed",
+      "then": "Computability supports a bounded reading.",
+      "since": "No direct later test identified.",
+      "analysis": "Her concession concerns functional simulation, not proof of a computational theory of mind.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C010",
+      "lines": [
+        [
+          38,
+          38
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "scaling",
+      "claim": "Programming knowledge is a greater obstacle than hardware capacity to simulating higher brain functions.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A 1955 research judgment without a defined task or measured bottleneck.",
+      "evidence_ids": [
+        "early-dartmouth1955"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C011",
+      "lines": [
+        [
+          39,
+          41
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "critique",
+      "topic": "cognition",
+      "claim": "The proposal assumes rather than demonstrates that brains are machines.",
+      "assessment": "supported",
+      "then": "Its simulation conjecture is explicit.",
+      "since": "No direct later test identified.",
+      "analysis": "Correctly identifies an assumption; does not refute machine functional performance.",
+      "evidence_ids": [
+        "early-dartmouth1955"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C012",
+      "lines": [
+        [
+          42,
+          42
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "conjecture",
+      "topic": "reasoning",
+      "claim": "Much thought may consist of rule-governed word manipulation.",
+      "assessment": "unresolved",
+      "then": "Authors explicitly say the idea lacks precise formulation.",
+      "since": "No direct later test identified.",
+      "analysis": "A psychological hypothesis, not an empirical result about modern LLMs.",
+      "evidence_ids": [
+        "early-dartmouth1955"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C013",
+      "lines": [
+        [
+          44,
+          44
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "critique",
+      "topic": "language",
+      "claim": "Using language and reasoning in language are distinct questions that the proposal blends.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "The distinction is conceptual and does not imply text systems cannot reason on tasks.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C014",
+      "lines": [
+        [
+          46,
+          46
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "research proposal",
+      "topic": "representation",
+      "claim": "Hypothetical neural networks may form concepts; partial results exist.",
+      "assessment": "mixed",
+      "then": "Later pre-episode TCAV operationalizes user-defined concepts.",
+      "since": "Circuit and representation results support bounded structure.",
+      "analysis": "Human concept possession remains a separate question.",
+      "evidence_ids": [
+        "early-tcav2018",
+        "root-circuits"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C015",
+      "lines": [
+        [
+          47,
+          47
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "representation",
+      "claim": "Representation-learning concepts have become fuzzier over time.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Historical comparative claim lacks a specified metric; operational definitions vary.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C016",
+      "lines": [
+        [
+          48,
+          48
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "qualified critique",
+      "topic": "representation",
+      "claim": "TCAV does not give a good clear explanation of what its concepts are.",
+      "assessment": "overstated",
+      "then": "TCAV explicitly defines user-provided example sets and tests directional sensitivity.",
+      "since": "No direct later test identified.",
+      "analysis": "Hanna qualifies this as what she has seen; lack of a philosophical concept theory does not mean the operational definition is absent.",
+      "evidence_ids": [
+        "early-tcav2018"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C017",
+      "lines": [
+        [
+          50,
+          51
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "problem solving",
+      "claim": "Brute-force enumeration can solve mechanically checkable problems but motivates efficiency measures.",
+      "assessment": "mixed",
+      "then": "Finite or effectively enumerable searches can find existing solutions.",
+      "since": "No direct later test identified.",
+      "analysis": "Does not guarantee termination for unsatisfiable instances or tractability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C018",
+      "lines": [
+        [
+          61,
+          61
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "self improvement",
+      "claim": "A truly intelligent machine probably engages in self-improvement.",
+      "assessment": "unresolved",
+      "then": "Self-play gives a bounded operational example.",
+      "since": "AlphaEvolve uses iterative candidate improvement.",
+      "analysis": "Neither the definition of true intelligence nor unrestricted self-redesign follows.",
+      "evidence_ids": [
+        "silver-2017-zero",
+        "root-alphaevolve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C019",
+      "lines": [
+        [
+          61,
+          64
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "interpretation",
+      "topic": "learning",
+      "claim": "Learning beyond hand-coded behavior and reinforcement learning resemble earlier self-improvement proposals.",
+      "assessment": "supported",
+      "then": "Learned policies were not individually hand-coded.",
+      "since": "No direct later test identified.",
+      "analysis": "Learning is implemented by algorithms, yet resulting behavior need not have been explicitly specified.",
+      "evidence_ids": [
+        "silver-2017-zero"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C020",
+      "lines": [
+        [
+          66,
+          68
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "research proposal",
+      "topic": "abstraction",
+      "claim": "Machines could generalize abstractions from sensory data.",
+      "assessment": "supported",
+      "then": "By 2023 robot and vision systems learned transferable representations.",
+      "since": "No direct later test identified.",
+      "analysis": "Supported in operational task terms; hosts call the early proposal wishful, without proving impossibility.",
+      "evidence_ids": [
+        "root-rt2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C021",
+      "lines": [
+        [
+          74,
+          74
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "conjecture",
+      "topic": "creativity",
+      "claim": "Guided randomness may distinguish creative from competent routine thought.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Evolutionary model search can yield useful new algorithms.",
+      "analysis": "Engineering usefulness does not validate the proposed psychology.",
+      "evidence_ids": [
+        "root-alphaevolve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C022",
+      "lines": [
+        [
+          75,
+          76
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "interpretation",
+      "topic": "creativity",
+      "claim": "The aim is heuristic problem solving that is not individually preprogrammed.",
+      "assessment": "supported",
+      "then": "Search and learning can select unforeseen solutions.",
+      "since": "2025 algorithm search provides a bounded example.",
+      "analysis": "Ordinary algorithmic implementation does not preclude novel outputs.",
+      "evidence_ids": [
+        "root-alphaevolve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C023",
+      "lines": [
+        [
+          81,
+          81
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "reported result",
+      "topic": "learning",
+      "claim": "Minsky built a machine to simulate learning by neural networks.",
+      "assessment": "unresolved",
+      "then": "The proposal reports the machine and thesis.",
+      "since": "No direct later test identified.",
+      "analysis": "Primary proposal verifies attribution; performance records not independently checked.",
+      "evidence_ids": [
+        "early-dartmouth1955"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C024",
+      "lines": [
+        [
+          88,
+          88
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "attributed generalization",
+      "topic": "expertise",
+      "claim": "Computer scientists promise to solve problems and remove domain experts.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A characterization of a tendency, not a measured prevalence or endorsed capability claim.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C025",
+      "lines": [
+        [
+          109,
+          109
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "adaptation",
+      "claim": "Machines and organisms operate within limited environment classes.",
+      "assessment": "supported",
+      "then": "Task-specific learning and robot experiments have explicit environment limits.",
+      "since": "No direct later test identified.",
+      "analysis": "Broad but reasonable boundedness claim; does not make machine and organism cognition identical.",
+      "evidence_ids": [
+        "root-rt2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C026",
+      "lines": [
+        [
+          111,
+          112
+        ],
+        [
+          145,
+          145
+        ],
+        [
+          173,
+          173
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "research proposal",
+      "topic": "theorem proving",
+      "claim": "Machines might prove theorems.",
+      "assessment": "supported",
+      "then": "Bounded machine performance established by episode date.",
+      "since": "Later verified mathematical discovery adds evidence.",
+      "analysis": "Selected functional tasks do not justify ranking the highest human thought activities.",
+      "evidence_ids": [
+        "early-logic1956",
+        "root-jacobian2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C027",
+      "lines": [
+        [
+          111,
+          112
+        ],
+        [
+          145,
+          145
+        ],
+        [
+          173,
+          173
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "research proposal",
+      "topic": "music",
+      "claim": "Machines might compose music.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Selected functional tasks do not justify ranking the highest human thought activities.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C028",
+      "lines": [
+        [
+          111,
+          112
+        ],
+        [
+          145,
+          145
+        ],
+        [
+          173,
+          173
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "research proposal",
+      "topic": "games",
+      "claim": "Machines might play chess.",
+      "assessment": "supported",
+      "then": "Bounded machine performance established by episode date.",
+      "since": "No direct later test identified.",
+      "analysis": "Selected functional tasks do not justify ranking the highest human thought activities.",
+      "evidence_ids": [
+        "silver-2017-zero"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C029",
+      "lines": [
+        [
+          118,
+          118
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "learning",
+      "claim": "Trial-and-error machines can acquire input-output behavior under success criteria.",
+      "assessment": "supported",
+      "then": "Reinforcement learning establishes the bounded functional claim.",
+      "since": "No direct later test identified.",
+      "analysis": "The scare quotes preserve a behavioral use of learning and goals.",
+      "evidence_ids": [
+        "silver-2017-zero"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C030",
+      "lines": [
+        [
+          122,
+          122
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "abstraction",
+      "claim": "Efficient behavior in complex environments requires sensory and motor abstractions.",
+      "assessment": "mixed",
+      "then": "Robot learning supports value of transferable representations.",
+      "since": "No direct later test identified.",
+      "analysis": "An absolute necessity or efficiency guarantee is stronger than that evidence.",
+      "evidence_ids": [
+        "root-rt2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C031",
+      "lines": [
+        [
+          123,
+          123
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "interpretation",
+      "topic": "embodiment",
+      "claim": "Minsky proposes sensors, actions and coupled learning from feedback.",
+      "assessment": "supported",
+      "then": "Accurate interpretation of the quoted research design.",
+      "since": "No direct later test identified.",
+      "analysis": "Embodiment is a concrete proposed mechanism, not just anthropomorphic language.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C032",
+      "lines": [
+        [
+          126,
+          126
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "planning",
+      "claim": "Internal environmental models could let machines explore solutions before acting.",
+      "assessment": "supported",
+      "then": "Planning and learned world-model systems provide bounded operational examples.",
+      "since": "2025 engineered search further uses internal candidate evaluation.",
+      "analysis": "Requires a sufficiently accurate model and evaluator; not general autonomy.",
+      "evidence_ids": [
+        "li-2022-othello",
+        "root-alphaevolve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C033",
+      "lines": [
+        [
+          126,
+          128
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "creativity",
+      "claim": "Internal search could make external actions appear clever or imaginative.",
+      "assessment": "mixed",
+      "then": "Search produces behaviors observers may describe as creative.",
+      "since": "Verified new algorithms support useful novelty.",
+      "analysis": "Appearance of imagination is explicitly the original formulation; subjective imagination is not established.",
+      "evidence_ids": [
+        "root-alphaevolve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C034",
+      "lines": [
+        [
+          128,
+          128
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "hypothetical critique",
+      "topic": "creativity",
+      "claim": "Knowing the mechanism could warn us not to treat imaginative-looking behavior as imagination.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "This concerns competing definitions of imagination; mechanism alone cannot disprove functional novelty.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C035",
+      "lines": [
+        [
+          142,
+          142
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "Arbitrary random machine instructions would likely derail or terminate a program.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Directly follows from executing uncontrolled instructions; differs from controlled sampling or search.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C036",
+      "lines": [
+        [
+          144,
+          145
+        ],
+        [
+          147,
+          147
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "creativity",
+      "claim": "Copying brain mechanisms or engineering solutions would eventually achieve originality, with unknown timescale.",
+      "assessment": "mixed",
+      "then": "Bounded novel game and mathematical outputs existed.",
+      "since": "Later algorithm discovery supports task novelty.",
+      "analysis": "The indefinite prediction has partial realization, not proof of universal creative cognition.",
+      "evidence_ids": [
+        "root-alphaevolve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C037",
+      "lines": [
+        [
+          150,
+          150
+        ]
+      ],
+      "speaker": "Quoted chat participant",
+      "speaker_role": "third_party",
+      "speech_act": "joke",
+      "topic": "autonomy",
+      "claim": "More money will eventually make self-driving cars work.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Satirical plea, not a specific host forecast.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C038",
+      "lines": [
+        [
+          156,
+          156
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "learning",
+      "claim": "Direct low-level trial and error cannot produce complex behavior without higher abstraction.",
+      "assessment": "overstated",
+      "then": "Deep reinforcement learning learns complex game policies from reward and observations.",
+      "since": "No direct later test identified.",
+      "analysis": "Strong no-complex-behavior claim is too broad; abstraction may emerge inside learning rather than be externally supplied.",
+      "evidence_ids": [
+        "silver-2017-zero"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C039",
+      "lines": [
+        [
+          167,
+          167
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "research proposal",
+      "topic": "programming",
+      "claim": "A richer formal language might support programs that learn games and other tasks.",
+      "assessment": "supported",
+      "then": "Such learned game programs existed by the episode.",
+      "since": "No direct later test identified.",
+      "analysis": "Functional success does not show the proposed English-like language was necessary.",
+      "evidence_ids": [
+        "silver-2017-zero"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C040",
+      "lines": [
+        [
+          173,
+          173
+        ]
+      ],
+      "speaker": "Quoted Dartmouth researchers",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "cognitive modeling",
+      "claim": "Any machine performing human functions can be viewed as a model of human behavior.",
+      "assessment": "mixed",
+      "then": "Functional models can reproduce selected outputs.",
+      "since": "No direct later test identified.",
+      "analysis": "Behavioral correspondence alone does not establish the same mechanism or generalization.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C041",
+      "lines": [
+        [
+          177,
+          177
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "critique",
+      "topic": "simulation",
+      "claim": "Studying synthetic cognitive systems to build theories is effectively fabricating data.",
+      "assessment": "overstated",
+      "then": "Explicit simulations are legitimate models whose external validity must be tested.",
+      "since": "2026 social prediction comparisons show bounded utility and systematic error.",
+      "analysis": "Undisclosed fabricated observations differ from disclosed simulation; the external-validation concern is sound.",
+      "evidence_ids": [
+        "root-social2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C042",
+      "lines": [
+        [
+          185,
+          185
+        ]
+      ],
+      "speaker": "Quoted Joscha Bach",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "criticism",
+      "claim": "Current models write better AI criticism than human critics.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "No defined comparison, sample or rating procedure verified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C043",
+      "lines": [
+        [
+          186,
+          190
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "critique",
+      "topic": "evaluation",
+      "claim": "The graph of growing AI intelligence and declining criticism has no measurable scale or data.",
+      "assessment": "supported",
+      "then": "The graph as described supplies no operational units.",
+      "since": "No direct later test identified.",
+      "analysis": "Rejecting this illustrative chart does not reject independently measured capability gains.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C044",
+      "lines": [
+        [
+          199,
+          199
+        ]
+      ],
+      "speaker": "Quoted book title",
+      "speaker_role": "third_party",
+      "speech_act": "thesis",
+      "topic": "cognition",
+      "claim": "Brain evolution holds the key to future AI.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Title-level thesis is underspecified and not a tested predictive claim.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C045",
+      "lines": [
+        [
+          204,
+          205
+        ]
+      ],
+      "speaker": "Quoted Ilya Sutskever",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "superintelligence",
+      "claim": "Humans might merge with AI to keep pace with superintelligent machines.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Speculation about future systems, not demonstrated necessity or feasibility.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C046",
+      "lines": [
+        [
+          207,
+          210
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "reported example",
+      "topic": "translation bias",
+      "claim": "Instagram mistranslated Palestinian biographies by inserting terrorism language.",
+      "assessment": "unresolved",
+      "then": "Episode cites reporting; exact original product test not independently recovered.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific historical incident remains source-limited; general learned bias is established.",
+      "evidence_ids": [
+        "caliskan-2017-bias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C047",
+      "lines": [
+        [
+          211,
+          214
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "reported example",
+      "topic": "image bias",
+      "claim": "WhatsApp stickers gave guns to Palestinian children but not comparable Israeli prompts.",
+      "assessment": "unresolved",
+      "then": "Reported example, exact version and trials not independently verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Preserve the concrete allegation without treating general bias studies as direct replication.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C048",
+      "lines": [
+        [
+          215,
+          215
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "reported example",
+      "topic": "text bias",
+      "claim": "ChatGPT reportedly gave different freedom responses for Israelis and Palestinians.",
+      "assessment": "unresolved",
+      "then": "Individual reporter prompt result not independently recovered.",
+      "since": "No direct later test identified.",
+      "analysis": "No population rate or stable model policy follows from the example.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C049",
+      "lines": [
+        [
+          209,
+          209
+        ],
+        [
+          215,
+          216
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "bias",
+      "claim": "Biased training material can yield discriminatory output without deliberate internal sabotage.",
+      "assessment": "supported",
+      "then": "Embedding and language-model studies demonstrate this general pathway.",
+      "since": "Dialect bias remains observed in 2024 models.",
+      "analysis": "The general mechanism does not by itself diagnose the exact incidents.",
+      "evidence_ids": [
+        "caliskan-2017-bias",
+        "hofmann-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C050",
+      "lines": [
+        [
+          216,
+          216
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "bias",
+      "claim": "More selective smaller datasets could reduce bias, though no dataset is completely unbiased.",
+      "assessment": "mixed",
+      "then": "Curation can target particular harms.",
+      "since": "No direct later test identified.",
+      "analysis": "Dataset size alone is not a monotonic bias measure; values and evaluation criteria remain necessary.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C051",
+      "lines": [
+        [
+          218,
+          218
+        ],
+        [
+          220,
+          222
+        ]
+      ],
+      "speaker": "Quoted CulturePulse publicity",
+      "speaker_role": "third_party",
+      "speech_act": "product claim",
+      "topic": "simulation",
+      "claim": "Agent simulation could model conflict populations and help resolve geopolitical conflict.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "No direct prospective conflict-resolution validation recovered; simulation output is not causal evidence.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C052",
+      "lines": [
+        [
+          221,
+          221
+        ]
+      ],
+      "speaker": "Quoted CulturePulse publicity",
+      "speaker_role": "third_party",
+      "speech_act": "product claim",
+      "topic": "simulation",
+      "claim": "Agents can contain over eighty trait categories.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Representational capacity is easy to describe but does not establish trait measurement or predictive accuracy.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C053",
+      "lines": [
+        [
+          222,
+          223
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "critique",
+      "topic": "simulation",
+      "claim": "Eighty individual traits and poor conflict data cannot effectively model people or solve conflict.",
+      "assessment": "mixed",
+      "then": "No direct validation of this product verified.",
+      "since": "Social forecasting has bounded measured value in 2026.",
+      "analysis": "Reasonable criticism of unvalidated conflict-solving claims; any-effective-model wording is too categorical.",
+      "evidence_ids": [
+        "root-social2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "14010751-C054",
+      "lines": [
+        [
+          227,
+          227
+        ]
+      ],
+      "speaker": "Quoted BetterBlends publicity",
+      "speaker_role": "third_party",
+      "speech_act": "product claim",
+      "topic": "food",
+      "claim": "AI can draft individualized smoothie recipes from customer preferences.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Recipe generation is plausible, but quality and personalization were not independently tested; business failure is not a capability test.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "14010751-C055",
+      "lines": [
+        [
+          228,
+          228
+        ]
+      ],
+      "speaker": "Quoted Coca-Cola publicity",
+      "speaker_role": "third_party",
+      "speech_act": "product claim",
+      "topic": "food",
+      "claim": "AI helped develop a Coke flavor.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Neither its contribution nor measured flavor quality was verified; anecdotal dislike is not evidence of incapability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    }
+  ],
+  "notes": [
+    "Read every transcript line. Historical proposal claims are assessed separately from host interpretations. No inference of subjective cognition from task performance."
+  ]
+}

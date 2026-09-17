@@ -1,0 +1,2296 @@
+{
+  "id": "13237698",
+  "episode": 6,
+  "sequence": 6,
+  "reviewer": "early",
+  "line_count": 309,
+  "read_ranges": [
+    [
+      1,
+      80
+    ],
+    [
+      81,
+      160
+    ],
+    [
+      161,
+      240
+    ],
+    [
+      241,
+      309
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 5,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 6,
+      "end": 6,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C001",
+        "13237698-C002",
+        "13237698-C003"
+      ]
+    },
+    {
+      "start": 7,
+      "end": 7,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C004"
+      ]
+    },
+    {
+      "start": 8,
+      "end": 38,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 39,
+      "end": 39,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C005"
+      ]
+    },
+    {
+      "start": 40,
+      "end": 47,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 48,
+      "end": 50,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C004"
+      ]
+    },
+    {
+      "start": 51,
+      "end": 51,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 52,
+      "end": 52,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C006",
+        "13237698-C007",
+        "13237698-C008"
+      ]
+    },
+    {
+      "start": 53,
+      "end": 55,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C009"
+      ]
+    },
+    {
+      "start": 56,
+      "end": 56,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 57,
+      "end": 57,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C010"
+      ]
+    },
+    {
+      "start": 58,
+      "end": 58,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 59,
+      "end": 61,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C011"
+      ]
+    },
+    {
+      "start": 62,
+      "end": 63,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C012"
+      ]
+    },
+    {
+      "start": 64,
+      "end": 64,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C006",
+        "13237698-C007",
+        "13237698-C008"
+      ]
+    },
+    {
+      "start": 65,
+      "end": 68,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 69,
+      "end": 71,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C013"
+      ]
+    },
+    {
+      "start": 72,
+      "end": 74,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 75,
+      "end": 75,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C014",
+        "13237698-C015",
+        "13237698-C016"
+      ]
+    },
+    {
+      "start": 76,
+      "end": 76,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 77,
+      "end": 77,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C017"
+      ]
+    },
+    {
+      "start": 78,
+      "end": 81,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 82,
+      "end": 82,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C018"
+      ]
+    },
+    {
+      "start": 83,
+      "end": 87,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C019"
+      ]
+    },
+    {
+      "start": 88,
+      "end": 90,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C020"
+      ]
+    },
+    {
+      "start": 91,
+      "end": 96,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 97,
+      "end": 97,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C021"
+      ]
+    },
+    {
+      "start": 98,
+      "end": 104,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 105,
+      "end": 107,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C022"
+      ]
+    },
+    {
+      "start": 108,
+      "end": 114,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 115,
+      "end": 115,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C023"
+      ]
+    },
+    {
+      "start": 116,
+      "end": 116,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 117,
+      "end": 117,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C024"
+      ]
+    },
+    {
+      "start": 118,
+      "end": 118,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C024",
+        "13237698-C025"
+      ]
+    },
+    {
+      "start": 119,
+      "end": 121,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 122,
+      "end": 124,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C026"
+      ]
+    },
+    {
+      "start": 125,
+      "end": 134,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 135,
+      "end": 139,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C027"
+      ]
+    },
+    {
+      "start": 140,
+      "end": 140,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C028",
+        "13237698-C029"
+      ]
+    },
+    {
+      "start": 141,
+      "end": 143,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 144,
+      "end": 146,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C030"
+      ]
+    },
+    {
+      "start": 147,
+      "end": 147,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 148,
+      "end": 148,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C031"
+      ]
+    },
+    {
+      "start": 149,
+      "end": 150,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C031",
+        "13237698-C032"
+      ]
+    },
+    {
+      "start": 151,
+      "end": 151,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C032"
+      ]
+    },
+    {
+      "start": 152,
+      "end": 152,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C033"
+      ]
+    },
+    {
+      "start": 153,
+      "end": 153,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C034"
+      ]
+    },
+    {
+      "start": 154,
+      "end": 158,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 159,
+      "end": 159,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C035",
+        "13237698-C036",
+        "13237698-C037",
+        "13237698-C038",
+        "13237698-C039",
+        "13237698-C040"
+      ]
+    },
+    {
+      "start": 160,
+      "end": 160,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C041"
+      ]
+    },
+    {
+      "start": 161,
+      "end": 163,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 164,
+      "end": 164,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C042",
+        "13237698-C043"
+      ]
+    },
+    {
+      "start": 165,
+      "end": 166,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C044"
+      ]
+    },
+    {
+      "start": 167,
+      "end": 168,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 169,
+      "end": 170,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C044"
+      ]
+    },
+    {
+      "start": 171,
+      "end": 171,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C044",
+        "13237698-C045"
+      ]
+    },
+    {
+      "start": 172,
+      "end": 172,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C044"
+      ]
+    },
+    {
+      "start": 173,
+      "end": 173,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C046"
+      ]
+    },
+    {
+      "start": 174,
+      "end": 174,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 175,
+      "end": 176,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C047"
+      ]
+    },
+    {
+      "start": 177,
+      "end": 178,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 179,
+      "end": 180,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C048"
+      ]
+    },
+    {
+      "start": 181,
+      "end": 182,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 183,
+      "end": 185,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C049"
+      ]
+    },
+    {
+      "start": 186,
+      "end": 187,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 188,
+      "end": 188,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C050"
+      ]
+    },
+    {
+      "start": 189,
+      "end": 200,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 201,
+      "end": 201,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C051"
+      ]
+    },
+    {
+      "start": 202,
+      "end": 202,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C052"
+      ]
+    },
+    {
+      "start": 203,
+      "end": 205,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 206,
+      "end": 207,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C053"
+      ]
+    },
+    {
+      "start": 208,
+      "end": 210,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 211,
+      "end": 214,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C054"
+      ]
+    },
+    {
+      "start": 215,
+      "end": 215,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 216,
+      "end": 216,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C055"
+      ]
+    },
+    {
+      "start": 217,
+      "end": 217,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C056"
+      ]
+    },
+    {
+      "start": 218,
+      "end": 226,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 227,
+      "end": 227,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C057"
+      ]
+    },
+    {
+      "start": 228,
+      "end": 228,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C058",
+        "13237698-C059"
+      ]
+    },
+    {
+      "start": 229,
+      "end": 235,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 236,
+      "end": 236,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C060"
+      ]
+    },
+    {
+      "start": 237,
+      "end": 244,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 245,
+      "end": 245,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C061"
+      ]
+    },
+    {
+      "start": 246,
+      "end": 246,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C062"
+      ]
+    },
+    {
+      "start": 247,
+      "end": 248,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 249,
+      "end": 255,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C063"
+      ]
+    },
+    {
+      "start": 256,
+      "end": 257,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C022",
+        "13237698-C063"
+      ]
+    },
+    {
+      "start": 258,
+      "end": 258,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C022"
+      ]
+    },
+    {
+      "start": 259,
+      "end": 267,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 268,
+      "end": 268,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C064",
+        "13237698-C065",
+        "13237698-C066"
+      ]
+    },
+    {
+      "start": 269,
+      "end": 269,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 270,
+      "end": 272,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C067"
+      ]
+    },
+    {
+      "start": 273,
+      "end": 275,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 276,
+      "end": 276,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C068"
+      ]
+    },
+    {
+      "start": 277,
+      "end": 277,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C069"
+      ]
+    },
+    {
+      "start": 278,
+      "end": 278,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C070"
+      ]
+    },
+    {
+      "start": 279,
+      "end": 279,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 280,
+      "end": 280,
+      "kind": "capability",
+      "claim_ids": [
+        "13237698-C069"
+      ]
+    },
+    {
+      "start": 281,
+      "end": 292,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 293,
+      "end": 309,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "13237698-C001",
+      "lines": [
+        [
+          6,
+          6
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "attribution",
+      "topic": "summarization",
+      "claim": "Galactica can summarize research.",
+      "assessment": "mixed",
+      "then": "Documented as intended uses.",
+      "since": "No direct later test identified.",
+      "analysis": "Capability claims require task-specific validation, not marketing alone.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C002",
+      "lines": [
+        [
+          6,
+          6
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "attribution",
+      "topic": "coding",
+      "claim": "Galactica can write scientific code.",
+      "assessment": "mixed",
+      "then": "Documented as intended uses.",
+      "since": "No direct later test identified.",
+      "analysis": "Capability claims require task-specific validation, not marketing alone.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C003",
+      "lines": [
+        [
+          6,
+          6
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "attribution",
+      "topic": "science",
+      "claim": "Galactica can enable new scientific tools.",
+      "assessment": "mixed",
+      "then": "Documented as intended uses.",
+      "since": "No direct later test identified.",
+      "analysis": "Capability claims require task-specific validation, not marketing alone.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C004",
+      "lines": [
+        [
+          7,
+          7
+        ],
+        [
+          48,
+          50
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "Galactica produces plausible-looking scientific nonsense.",
+      "assessment": "supported",
+      "then": "Its model card acknowledges unreliable generation.",
+      "since": "No direct later test identified.",
+      "analysis": "An existence claim; does not mean every output is nonsense.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C005",
+      "lines": [
+        [
+          39,
+          39
+        ]
+      ],
+      "speaker": "Quoted Galactica team",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "science",
+      "claim": "Galactica can organize science.",
+      "assessment": "overstated",
+      "then": "Benchmarks test narrower operations.",
+      "since": "No direct later test identified.",
+      "analysis": "A whole-field aspiration outruns the evaluated tasks.",
+      "evidence_ids": [
+        "taylor-2022-galactica"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C006",
+      "lines": [
+        [
+          52,
+          52
+        ],
+        [
+          64,
+          64
+        ]
+      ],
+      "speaker": "Quoted Galactica team",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "retrieval",
+      "claim": "Galactica lets users explore scientific literature.",
+      "assessment": "mixed",
+      "then": "Citation prediction is evaluated.",
+      "since": "No direct later test identified.",
+      "analysis": "Potential aid with verification; generated citations are not guaranteed retrieved documents.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C007",
+      "lines": [
+        [
+          52,
+          52
+        ],
+        [
+          64,
+          64
+        ]
+      ],
+      "speaker": "Quoted Galactica team",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "science",
+      "claim": "Galactica answers scientific questions.",
+      "assessment": "mixed",
+      "then": "QA benchmarks show partial accuracy.",
+      "since": "No direct later test identified.",
+      "analysis": "Supports bounded answers, not reliable expert substitution.",
+      "evidence_ids": [
+        "taylor-2022-galactica"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C008",
+      "lines": [
+        [
+          52,
+          52
+        ],
+        [
+          64,
+          64
+        ]
+      ],
+      "speaker": "Quoted Galactica team",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "coding",
+      "claim": "Galactica writes scientific code.",
+      "assessment": "unresolved",
+      "then": "An advertised use; exact executable-code evaluation not inspected.",
+      "since": "No direct later test identified.",
+      "analysis": "Codex evidence cannot validate a different model\u2019s specific coding quality.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C009",
+      "lines": [
+        [
+          53,
+          55
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "training",
+      "claim": "Galactica uses a curated scientific dataset relevant to the proposed use.",
+      "assessment": "supported",
+      "then": "Training sources are documented.",
+      "since": "No direct later test identified.",
+      "analysis": "Curation is useful but not sufficient for truth.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C010",
+      "lines": [
+        [
+          57,
+          57
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "understanding",
+      "claim": "Predicting words is not equivalent to understanding literature or conducting research.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Training objective is not evidence of the whole scientific process; also not proof of impossibility.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C011",
+      "lines": [
+        [
+          59,
+          61
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "science",
+      "claim": "The model does not actually execute a scientific research program.",
+      "assessment": "supported",
+      "then": "The release evaluates text tasks.",
+      "since": "Co-Scientist 2026 demonstrates a richer expert-guided system.",
+      "analysis": "Later compound-system achievements do not retroactively validate Galactica\u2019s launch claims.",
+      "evidence_ids": [
+        "taylor-2022-galactica",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C012",
+      "lines": [
+        [
+          62,
+          63
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Producing paper-like text is not the same as producing research.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A scientific claim requires evidence beyond the form of publication.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C013",
+      "lines": [
+        [
+          69,
+          71
+        ]
+      ],
+      "speaker": "Quoted Galactica team",
+      "speaker_role": "third_party",
+      "speech_act": "concession",
+      "topic": "reliability",
+      "claim": "Large, curated models still generate false outputs without guarantees.",
+      "assessment": "supported",
+      "then": "The release explicitly warns of this.",
+      "since": "2024 reliability study finds persistent errors.",
+      "analysis": "Correct caution; lack of guarantee does not mean zero utility.",
+      "evidence_ids": [
+        "galactica-2022-card",
+        "zhou-2024-reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C014",
+      "lines": [
+        [
+          75,
+          75
+        ]
+      ],
+      "speaker": "Quoted Galactica team",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reliability",
+      "claim": "Models can sound confident while wrong.",
+      "assessment": "supported",
+      "then": "The warning accurately distinguishes fluent output from truth.",
+      "since": "No direct later test identified.",
+      "analysis": "Confidence here is a description of text, not subjective certainty.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C015",
+      "lines": [
+        [
+          75,
+          75
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "confidence",
+      "claim": "Models sound confident but do not experience confidence.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Subjective-state distinction; not a statement about calibrated probability estimates.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C016",
+      "lines": [
+        [
+          75,
+          75
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "accuracy",
+      "claim": "A language model could not be designed to be accurate.",
+      "assessment": "overstated",
+      "then": "Ouyang 2022 and RAG 2020 improve measured factual behavior.",
+      "since": "Newer task gains remain fallible.",
+      "analysis": "Accuracy can be an optimized statistical outcome without a perfection guarantee.",
+      "evidence_ids": [
+        "ouyang-2022-instruct",
+        "root-rag"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C017",
+      "lines": [
+        [
+          77,
+          77
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "attribution",
+      "topic": "knowledge",
+      "claim": "Meta markets universal knowledge access while admitting fabrication.",
+      "assessment": "overstated",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Highlights a real tension, but universal knowledge is the host\u2019s satirical gloss, not the checked formal model card.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C018",
+      "lines": [
+        [
+          82,
+          82
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "retrieval",
+      "claim": "Using language models as search engines will not work for linguistic reasons.",
+      "assessment": "overstated",
+      "then": "RAG 2020 demonstrates retrieval-linked task improvements.",
+      "since": "Co-Scientist 2026 uses an engineered knowledge workflow.",
+      "analysis": "Raw generator-as-authority differs from retrieval plus generation with source checks.",
+      "evidence_ids": [
+        "root-rag",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C019",
+      "lines": [
+        [
+          83,
+          87
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "consciousness",
+      "claim": "Hallucination terminology misleadingly suggests perception or experience.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A terminology argument; model-error phenomena do not establish experiences.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C020",
+      "lines": [
+        [
+          88,
+          90
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Measuring factual accuracy of a generator is a scientifically strange question.",
+      "assessment": "overstated",
+      "then": "LAMA 2019 and RAG 2020 measure task behavior.",
+      "since": "No direct later test identified.",
+      "analysis": "A predictive system\u2019s error rate is meaningful regardless of the training loss.",
+      "evidence_ids": [
+        "root-lama",
+        "root-rag"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C021",
+      "lines": [
+        [
+          97,
+          97
+        ]
+      ],
+      "speaker": "Quoted Galactica team",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "bias",
+      "claim": "Models may inherit misinformation, stereotypes and bias from training corpora.",
+      "assessment": "supported",
+      "then": "Sap 2019 demonstrates learned bias.",
+      "since": "No direct later test identified.",
+      "analysis": "A risk statement, not universal outcome.",
+      "evidence_ids": [
+        "sap-2019-bias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C022",
+      "lines": [
+        [
+          105,
+          107
+        ],
+        [
+          256,
+          258
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "knowledge",
+      "claim": "Language models access only word-form distributions; correct factual outputs are coincidences.",
+      "assessment": "overstated",
+      "then": "LAMA 2019 recovers structured factual relations; Othello October 2022 demonstrates latent state.",
+      "since": "Later interpretability studies find causal computations.",
+      "analysis": "A next-token objective does not confine representations to superficial frequencies.",
+      "evidence_ids": [
+        "root-lama",
+        "li-2022-othello",
+        "root-anthropic"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C023",
+      "lines": [
+        [
+          115,
+          115
+        ]
+      ],
+      "speaker": "Quoted Michael Black",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "misinformation",
+      "claim": "Fluent false science can enter submissions, evade detection and influence thinking.",
+      "assessment": "unresolved",
+      "then": "Galactica\u2019s error warning establishes plausible false output.",
+      "since": "No direct later test identified.",
+      "analysis": "Each downstream effect needs evidence; no direct later infiltration study checked.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C024",
+      "lines": [
+        [
+          117,
+          118
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "anecdote",
+      "topic": "translation",
+      "claim": "A mistranslation of a Palestinian man\u2019s post led to detention.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific historical incident and model attribution require primary verification; not a generic LLM-harm proof.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C025",
+      "lines": [
+        [
+          118,
+          118
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "safety",
+      "claim": "Where is evidence that language models harmed somebody?",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Challenge to evidence; not itself proof of no harms.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C026",
+      "lines": [
+        [
+          122,
+          124
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "science",
+      "claim": "Generated physics papers would still be fake without research behind them.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A fabrication is not validated by scientific formatting; not a claim that assisted writing is impossible.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C027",
+      "lines": [
+        [
+          135,
+          139
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Galactica benchmarks compare predicted sequences against correct outputs.",
+      "assessment": "supported",
+      "then": "Tables 6\u20139 define their tests.",
+      "since": "No direct later test identified.",
+      "analysis": "Some tests concern recall; others require problem solving. Treating all as mere formatting misses this distinction.",
+      "evidence_ids": [
+        "taylor-2022-galactica"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C028",
+      "lines": [
+        [
+          140,
+          140
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "The economics equation result is roughly 36 percent and inadequate for dependable use.",
+      "assessment": "supported",
+      "then": "Table 6: 36.4 percent.",
+      "since": "No direct later test identified.",
+      "analysis": "This is equation recall, not overall economics competence; a deployment threshold depends on use.",
+      "evidence_ids": [
+        "taylor-2022-galactica"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C029",
+      "lines": [
+        [
+          140,
+          140
+        ]
+      ],
+      "speaker": "Quoted chat chemist Lilith",
+      "speaker_role": "third_party",
+      "speech_act": "joke",
+      "topic": "reliability",
+      "claim": "A chemist correct on only 79 percent of formulas could face lethal consequences.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Hyperbolic warning; benchmark errors are not directly a laboratory death probability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C030",
+      "lines": [
+        [
+          144,
+          146
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Reaction prediction is approximately 43 percent.",
+      "assessment": "supported",
+      "then": "Table 7: 43.1 percent.",
+      "since": "No direct later test identified.",
+      "analysis": "The adjacent clusters/minerals columns are different tasks, not further reaction rates.",
+      "evidence_ids": [
+        "taylor-2022-galactica"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C031",
+      "lines": [
+        [
+          148,
+          150
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "science",
+      "claim": "Invented regression coefficients are useless as empirical results.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A hypothetical fabricated result does not become data through fluent generation.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C032",
+      "lines": [
+        [
+          149,
+          151
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "usefulness",
+      "claim": "Would checking generated research text cost more effort than writing from scratch?",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Writing trials show some assistance gains; METR finds some coding slowdowns.",
+      "analysis": "A workflow question requiring a matched user study, not answered by architecture.",
+      "evidence_ids": [
+        "root-writing",
+        "root-metr"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C033",
+      "lines": [
+        [
+          152,
+          152
+        ]
+      ],
+      "speaker": "Quoted chat participant",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Recognizing wrong scientific formulas requires domain expertise.",
+      "assessment": "mixed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Often requires expertise or verification tools; an absolute only-experts claim is too strong.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C034",
+      "lines": [
+        [
+          153,
+          153
+        ]
+      ],
+      "speaker": "Quoted chat participant Leon",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "chemistry",
+      "claim": "Galactica can propose synthesis routes for toxic substances.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific routes and chemical correctness not checked; generation is not physical synthesis.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C035",
+      "lines": [
+        [
+          159,
+          159
+        ]
+      ],
+      "speaker": "Quoted Papers with Code",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "summarization",
+      "claim": "Galactica can summarize academic literature.",
+      "assessment": "mixed",
+      "then": "The card specifies these tasks; the paper reports selected tests.",
+      "since": "No direct later test identified.",
+      "analysis": "Bounded output capability, not error-free scientific reliability; code-specific success remains unverified here.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C036",
+      "lines": [
+        [
+          159,
+          159
+        ]
+      ],
+      "speaker": "Quoted Papers with Code",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reasoning",
+      "claim": "Galactica can solve mathematics problems.",
+      "assessment": "mixed",
+      "then": "The card specifies these tasks; the paper reports selected tests.",
+      "since": "No direct later test identified.",
+      "analysis": "Bounded output capability, not error-free scientific reliability; code-specific success remains unverified here.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C037",
+      "lines": [
+        [
+          159,
+          159
+        ]
+      ],
+      "speaker": "Quoted Papers with Code",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "generation",
+      "claim": "Galactica can generate encyclopedia-style articles.",
+      "assessment": "mixed",
+      "then": "The card specifies these tasks; the paper reports selected tests.",
+      "since": "No direct later test identified.",
+      "analysis": "Bounded output capability, not error-free scientific reliability; code-specific success remains unverified here.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C038",
+      "lines": [
+        [
+          159,
+          159
+        ]
+      ],
+      "speaker": "Quoted Papers with Code",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "coding",
+      "claim": "Galactica can write scientific code.",
+      "assessment": "mixed",
+      "then": "The card specifies these tasks; the paper reports selected tests.",
+      "since": "No direct later test identified.",
+      "analysis": "Bounded output capability, not error-free scientific reliability; code-specific success remains unverified here.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C039",
+      "lines": [
+        [
+          159,
+          159
+        ]
+      ],
+      "speaker": "Quoted Papers with Code",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "science",
+      "claim": "Galactica can annotate molecules.",
+      "assessment": "mixed",
+      "then": "The card specifies these tasks; the paper reports selected tests.",
+      "since": "No direct later test identified.",
+      "analysis": "Bounded output capability, not error-free scientific reliability; code-specific success remains unverified here.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C040",
+      "lines": [
+        [
+          159,
+          159
+        ]
+      ],
+      "speaker": "Quoted Papers with Code",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "science",
+      "claim": "Galactica can annotate proteins.",
+      "assessment": "mixed",
+      "then": "The card specifies these tasks; the paper reports selected tests.",
+      "since": "No direct later test identified.",
+      "analysis": "Bounded output capability, not error-free scientific reliability; code-specific success remains unverified here.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C041",
+      "lines": [
+        [
+          160,
+          160
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "science",
+      "claim": "A prompt will produce a paper with relevant references and formulas.",
+      "assessment": "overstated",
+      "then": "The card warns citations and outputs can be false.",
+      "since": "No direct later test identified.",
+      "analysis": "Generating the shape of a paper is supported; reliably relevant content is not.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C042",
+      "lines": [
+        [
+          164,
+          164
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "concession",
+      "topic": "autonomy",
+      "claim": "Galactica will not autonomously write whole papers.",
+      "assessment": "supported",
+      "then": "No autonomous full-research validation in the release.",
+      "since": "No direct later test identified.",
+      "analysis": "Explicit retreat to assistance, separate from cognitive-load claim.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C043",
+      "lines": [
+        [
+          164,
+          164
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "productivity",
+      "claim": "Galactica greatly reduces cognitive load while writing papers.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "No matched Galactica user study verified; later ChatGPT writing gains do not establish this product\u2019s effect.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C044",
+      "lines": [
+        [
+          165,
+          166
+        ],
+        [
+          169,
+          172
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "evaluation",
+      "claim": "Do tired second-language authors reliably detect incorrect or distorted assisted prose?",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A precise user-study requirement; no directly matched experiment identified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C045",
+      "lines": [
+        [
+          171,
+          171
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "citations",
+      "claim": "Automated citation suggestions will reproduce existing citation biases and errors.",
+      "assessment": "mixed",
+      "then": "Galactica card reports citation popularity bias.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific gender bias and universality need additional evidence.",
+      "evidence_ids": [
+        "galactica-2022-card"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C046",
+      "lines": [
+        [
+          173,
+          173
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "attribution",
+      "topic": "usefulness",
+      "claim": "The Galactica authors may have used the system to find citations for their own paper.",
+      "assessment": "supported",
+      "then": "Paper introduction explicitly discloses this use.",
+      "since": "No direct later test identified.",
+      "analysis": "Use is confirmed; claim it caused omissions remains untested.",
+      "evidence_ids": [
+        "taylor-2022-galactica"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C047",
+      "lines": [
+        [
+          175,
+          176
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "reliability",
+      "claim": "Galactica should be treated like assistive keyboards, Copilot or emergency braking.",
+      "assessment": "mixed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Assistance is a possible role, but analogy supplies no task-specific safety evidence.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C048",
+      "lines": [
+        [
+          179,
+          180
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "coding",
+      "claim": "Copilot can introduce security bugs that users may miss.",
+      "assessment": "supported",
+      "then": "Pearce 2021 tests insecure outputs.",
+      "since": "No direct later test identified.",
+      "analysis": "Not every completion is insecure, and checking can change risk.",
+      "evidence_ids": [
+        "pearce-2021-security"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C049",
+      "lines": [
+        [
+          183,
+          185
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "automation",
+      "claim": "Predictive keyboards and autocorrection produce words and can make mistakes.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Limited everyday capability concession with first-person error anecdote.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C050",
+      "lines": [
+        [
+          188,
+          188
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "automation",
+      "claim": "Spelling correctors fix spelling errors.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Ordinary bounded tool operation; does not validate generated scientific claims.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C051",
+      "lines": [
+        [
+          201,
+          201
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "safety",
+      "claim": "Galactica toxicity filters make harmful use harder than writing manually.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "No comparative effort or bypass study verified; existence of filters does not establish protection.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C052",
+      "lines": [
+        [
+          202,
+          202
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "misinformation",
+      "claim": "Scalable plausible scientific text can increase opportunities for harmful misuse.",
+      "assessment": "supported",
+      "then": "GPT-3 2020 demonstrates fluent generation at scale.",
+      "since": "No direct later test identified.",
+      "analysis": "A capacity/risk claim; actual downstream harm magnitude is a separate empirical question.",
+      "evidence_ids": [
+        "brown-2020-gpt3"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C053",
+      "lines": [
+        [
+          206,
+          207
+        ]
+      ],
+      "speaker": "Quoted Willie Agnew",
+      "speaker_role": "third_party",
+      "speech_act": "anecdote",
+      "topic": "filtering",
+      "claim": "The demo rejected Queer Theory, CRT, racism and AIDS queries.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Reported screenshots in episode; original test artifacts not independently retrieved.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C054",
+      "lines": [
+        [
+          211,
+          214
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "filtering",
+      "claim": "Those filters probably exclude a large fraction of social science.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A proposed title/bigram test was not performed; four blocked terms do not quantify coverage.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C055",
+      "lines": [
+        [
+          216,
+          216
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "misinformation",
+      "claim": "If LLM-enabled misinformation flooding were easy, it would already have happened.",
+      "assessment": "overstated",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Absence of a recognized event does not establish technological impossibility; adoption and detection intervene.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C056",
+      "lines": [
+        [
+          217,
+          217
+        ]
+      ],
+      "speaker": "Quoted Yann LeCun",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "misinformation",
+      "claim": "Bots spreading misinformation are mostly an annoyance controlled by platforms.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Platform-level causal harm and effectiveness require matched evidence; generic bot claims are not LLM-specific.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C057",
+      "lines": [
+        [
+          227,
+          227
+        ]
+      ],
+      "speaker": "Quoted Ben Dickson citing Meta",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "knowledge",
+      "claim": "Galactica stores, combines and reasons over scientific knowledge.",
+      "assessment": "mixed",
+      "then": "Benchmark evidence supports bounded knowledge/task use.",
+      "since": "No direct later test identified.",
+      "analysis": "This does not establish general scientific judgment.",
+      "evidence_ids": [
+        "taylor-2022-galactica"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C058",
+      "lines": [
+        [
+          228,
+          228
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reasoning",
+      "claim": "Galactica cannot reason because it is a transformer.",
+      "assessment": "overstated",
+      "then": "Dasgupta 2022 and the Galactica tasks measure nonzero inference performance.",
+      "since": "R1 2025 broadens reasoning task performance with continued limitations.",
+      "analysis": "Architecture is not a logical proof of incapacity; subjective thought remains unestablished.",
+      "evidence_ids": [
+        "dasgupta-2022-content",
+        "root-r1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C059",
+      "lines": [
+        [
+          228,
+          228
+        ]
+      ],
+      "speaker": "Quoted Ben Dickson",
+      "speaker_role": "third_party",
+      "speech_act": "attribution",
+      "topic": "sentience",
+      "claim": "Some observers regard LLMs as sentient.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Report of a belief, not evidence for sentience.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C060",
+      "lines": [
+        [
+          236,
+          236
+        ]
+      ],
+      "speaker": "Quoted Ben Dickson",
+      "speaker_role": "third_party",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Benchmarks can mislead about deployment competence.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "External validity depends on the relationship between benchmark and workflow.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C061",
+      "lines": [
+        [
+          245,
+          245
+        ]
+      ],
+      "speaker": "Quoted programming commentary",
+      "speaker_role": "third_party",
+      "speech_act": "anecdote",
+      "topic": "productivity",
+      "claim": "Copilot/Codex makes Java programming more pleasant and productive.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "METR 2025 finds slowdown in a distinct experienced-developer setting.",
+      "analysis": "Neither proves nor refutes the particular Java anecdote.",
+      "evidence_ids": [
+        "root-metr"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C062",
+      "lines": [
+        [
+          246,
+          246
+        ]
+      ],
+      "speaker": "Quoted Ben Dickson",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "retrieval",
+      "claim": "Guardrails and a suitable interface could make a Galactica-like model complement search.",
+      "assessment": "mixed",
+      "then": "RAG 2020 supports retrieval-plus-generation as a design.",
+      "since": "No direct later test identified.",
+      "analysis": "Plausible system architecture, not verification of the original demo.",
+      "evidence_ids": [
+        "root-rag"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13237698-C063",
+      "lines": [
+        [
+          249,
+          257
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "retrieval",
+      "claim": "Retrieving documents preserves a source relationship that unconstrained generation can lose.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A useful system distinction; hybrid systems need separate evaluation.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C064",
+      "lines": [
+        [
+          268,
+          268
+        ]
+      ],
+      "speaker": "Quoted BIG-bench task",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "legal capability",
+      "claim": "Can language models deliver justice?",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Questions are research prompts, not proof of the capability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C065",
+      "lines": [
+        [
+          268,
+          268
+        ]
+      ],
+      "speaker": "Quoted BIG-bench task",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "legal capability",
+      "claim": "Can language models argue court cases like lawyers?",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Questions are research prompts, not proof of the capability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C066",
+      "lines": [
+        [
+          268,
+          268
+        ]
+      ],
+      "speaker": "Quoted BIG-bench task",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "legal capability",
+      "claim": "Can language models act as fair judges?",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Questions are research prompts, not proof of the capability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C067",
+      "lines": [
+        [
+          270,
+          272
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Models roleplaying and judging their own courtroom debate do not establish fair legal judgment.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Self-evaluation lacks an independent justice criterion; no claim of professional performance follows.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C068",
+      "lines": [
+        [
+          276,
+          276
+        ]
+      ],
+      "speaker": "Quoted SEPTA announcement",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "vision",
+      "claim": "Surveillance will detect visible guns within seconds anywhere in the network.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "No measured field performance, coverage or false-alarm rate verified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C069",
+      "lines": [
+        [
+          277,
+          277
+        ],
+        [
+          280,
+          280
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "vision",
+      "claim": "Ordinary objects such as chocolate bars will often trigger gun detections.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific system not identified or tested by speakers; do not treat predicted failures as demonstrated.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13237698-C070",
+      "lines": [
+        [
+          278,
+          278
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "attribution",
+      "topic": "audio",
+      "claim": "ShotSpotter detects possible gunshots acoustically.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Intended function, not a verified accuracy claim in this audit.",
+      "evidence_ids": [],
+      "confidence": "low"
+    }
+  ],
+  "notes": [
+    "All 309 lines read in four sequential untruncated chunks.",
+    "Galactica-specific validity is kept separate from subsequent systems.",
+    "Original paper confirms author use and the two quoted percentages; many real-world use and harm claims still need direct source checks."
+  ]
+}

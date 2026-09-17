@@ -1,0 +1,2662 @@
+{
+  "id": "18665005",
+  "episode": 71,
+  "sequence": 73,
+  "reviewer": "late",
+  "line_count": 133,
+  "read_ranges": [
+    [
+      1,
+      32
+    ],
+    [
+      33,
+      62
+    ],
+    [
+      63,
+      94
+    ],
+    [
+      95,
+      133
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 6,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 7,
+      "end": 9,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 10,
+      "end": 13,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C001"
+      ]
+    },
+    {
+      "start": 14,
+      "end": 14,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C002",
+        "18665005-C003",
+        "18665005-C004"
+      ]
+    },
+    {
+      "start": 15,
+      "end": 17,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 18,
+      "end": 18,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C005",
+        "18665005-C006"
+      ]
+    },
+    {
+      "start": 19,
+      "end": 19,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C007"
+      ]
+    },
+    {
+      "start": 20,
+      "end": 20,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C008"
+      ]
+    },
+    {
+      "start": 21,
+      "end": 21,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 22,
+      "end": 22,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C009"
+      ]
+    },
+    {
+      "start": 23,
+      "end": 23,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 24,
+      "end": 24,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C010"
+      ]
+    },
+    {
+      "start": 25,
+      "end": 25,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C011"
+      ]
+    },
+    {
+      "start": 26,
+      "end": 26,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C012"
+      ]
+    },
+    {
+      "start": 27,
+      "end": 27,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C013",
+        "18665005-C014",
+        "18665005-C015"
+      ]
+    },
+    {
+      "start": 28,
+      "end": 28,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C016"
+      ]
+    },
+    {
+      "start": 29,
+      "end": 29,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C015",
+        "18665005-C017"
+      ]
+    },
+    {
+      "start": 30,
+      "end": 30,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C018",
+        "18665005-C019",
+        "18665005-C020",
+        "18665005-C021"
+      ]
+    },
+    {
+      "start": 31,
+      "end": 31,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C022",
+        "18665005-C023"
+      ]
+    },
+    {
+      "start": 32,
+      "end": 32,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C024",
+        "18665005-C025",
+        "18665005-C026",
+        "18665005-C027"
+      ]
+    },
+    {
+      "start": 33,
+      "end": 33,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C028",
+        "18665005-C029",
+        "18665005-C030"
+      ]
+    },
+    {
+      "start": 34,
+      "end": 34,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C030"
+      ]
+    },
+    {
+      "start": 35,
+      "end": 35,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C031",
+        "18665005-C032"
+      ]
+    },
+    {
+      "start": 36,
+      "end": 37,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C033"
+      ]
+    },
+    {
+      "start": 38,
+      "end": 38,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C034"
+      ]
+    },
+    {
+      "start": 39,
+      "end": 39,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C035",
+        "18665005-C036"
+      ]
+    },
+    {
+      "start": 40,
+      "end": 40,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C037"
+      ]
+    },
+    {
+      "start": 41,
+      "end": 41,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 42,
+      "end": 42,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C038",
+        "18665005-C039",
+        "18665005-C040",
+        "18665005-C041"
+      ]
+    },
+    {
+      "start": 43,
+      "end": 43,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C042"
+      ]
+    },
+    {
+      "start": 44,
+      "end": 44,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C043"
+      ]
+    },
+    {
+      "start": 45,
+      "end": 46,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 47,
+      "end": 47,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C044",
+        "18665005-C045"
+      ]
+    },
+    {
+      "start": 48,
+      "end": 49,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 50,
+      "end": 50,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C046"
+      ]
+    },
+    {
+      "start": 51,
+      "end": 51,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C047"
+      ]
+    },
+    {
+      "start": 52,
+      "end": 54,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C048"
+      ]
+    },
+    {
+      "start": 55,
+      "end": 55,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C049"
+      ]
+    },
+    {
+      "start": 56,
+      "end": 56,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 57,
+      "end": 57,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C050",
+        "18665005-C051"
+      ]
+    },
+    {
+      "start": 58,
+      "end": 59,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 60,
+      "end": 60,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C052",
+        "18665005-C053",
+        "18665005-C054",
+        "18665005-C060"
+      ]
+    },
+    {
+      "start": 61,
+      "end": 61,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 62,
+      "end": 62,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C061"
+      ]
+    },
+    {
+      "start": 63,
+      "end": 64,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 65,
+      "end": 65,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C055",
+        "18665005-C056",
+        "18665005-C057",
+        "18665005-C058"
+      ]
+    },
+    {
+      "start": 66,
+      "end": 66,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C062",
+        "18665005-C063",
+        "18665005-C064"
+      ]
+    },
+    {
+      "start": 67,
+      "end": 67,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C065",
+        "18665005-C066"
+      ]
+    },
+    {
+      "start": 68,
+      "end": 68,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C066"
+      ]
+    },
+    {
+      "start": 69,
+      "end": 69,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C067"
+      ]
+    },
+    {
+      "start": 70,
+      "end": 70,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C059",
+        "18665005-C067"
+      ]
+    },
+    {
+      "start": 71,
+      "end": 72,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 73,
+      "end": 75,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C068"
+      ]
+    },
+    {
+      "start": 76,
+      "end": 76,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C069"
+      ]
+    },
+    {
+      "start": 77,
+      "end": 78,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C070"
+      ]
+    },
+    {
+      "start": 79,
+      "end": 79,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C070",
+        "18665005-C071"
+      ]
+    },
+    {
+      "start": 80,
+      "end": 80,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 81,
+      "end": 81,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C072"
+      ]
+    },
+    {
+      "start": 82,
+      "end": 83,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 84,
+      "end": 84,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C073",
+        "18665005-C074"
+      ]
+    },
+    {
+      "start": 85,
+      "end": 89,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 90,
+      "end": 93,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 94,
+      "end": 96,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 97,
+      "end": 97,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C075"
+      ]
+    },
+    {
+      "start": 98,
+      "end": 98,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C076",
+        "18665005-C077"
+      ]
+    },
+    {
+      "start": 99,
+      "end": 100,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C078"
+      ]
+    },
+    {
+      "start": 101,
+      "end": 102,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 103,
+      "end": 103,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C079",
+        "18665005-C080"
+      ]
+    },
+    {
+      "start": 104,
+      "end": 106,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C081"
+      ]
+    },
+    {
+      "start": 107,
+      "end": 107,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 108,
+      "end": 108,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C082"
+      ]
+    },
+    {
+      "start": 109,
+      "end": 111,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 112,
+      "end": 114,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C083"
+      ]
+    },
+    {
+      "start": 115,
+      "end": 116,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 117,
+      "end": 117,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C084"
+      ]
+    },
+    {
+      "start": 118,
+      "end": 118,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 119,
+      "end": 119,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C085",
+        "18665005-C086"
+      ]
+    },
+    {
+      "start": 120,
+      "end": 123,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C087"
+      ]
+    },
+    {
+      "start": 124,
+      "end": 125,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 126,
+      "end": 126,
+      "kind": "capability",
+      "claim_ids": [
+        "18665005-C088"
+      ]
+    },
+    {
+      "start": 127,
+      "end": 133,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "18665005-C001",
+      "lines": [
+        [
+          10,
+          13
+        ]
+      ],
+      "speaker": "NYT headline",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "AI can help save lives.",
+      "assessment": "mixed",
+      "then": "Selected medical tools show useful function; headline does not identify mortality effect.",
+      "since": "No all-purpose LLM mortality benefit established here.",
+      "analysis": "Hanna corrects missing help; assistance differs from autonomously performing CPR.",
+      "evidence_ids": [
+        "late-amie",
+        "late-insulin"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C002",
+      "lines": [
+        [
+          14,
+          14
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "ChatGPT and OpenEvidence are virtually always useful in his consults.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Personal experience not independently measured; near-universal usefulness requires task/outcome audit.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C003",
+      "lines": [
+        [
+          14,
+          14
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "These tools answer complex questions more effectively than textbooks or Google.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Comparator-specific superiority not established by personal impression.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C004",
+      "lines": [
+        [
+          14,
+          14
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Chatbots are available around the clock.",
+      "assessment": "supported",
+      "then": "Online service can provide on-demand answers without scheduling a clinician.",
+      "since": "Availability does not establish answer accuracy.",
+      "analysis": "Service access differs from dependable medical care.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C005",
+      "lines": [
+        [
+          18,
+          18
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "The described adoption lacks evidence-based checking of usefulness and effects on physicians.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Article anecdote is not an evaluation; cannot infer the clinician literally never reviewed evidence.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C006",
+      "lines": [
+        [
+          18,
+          18
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Answers are less nuanced than specialist colleagues and occasionally wrong.",
+      "assessment": "supported",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Individual frequency unverified; bounded error and specialist-comparison caution appropriate.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C007",
+      "lines": [
+        [
+          19,
+          19
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "accountability",
+      "claim": "Human medical advice has identifiable professional accountability absent in a chatbot itself.",
+      "assessment": "supported",
+      "then": "Tool has no professional licensure or personal duty; deploying clinicians/companies can still be accountable.",
+      "since": "Later clinical benchmarks do not resolve responsibility.",
+      "analysis": "Avoid implication nobody legally responsible for any AI deployment.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C008",
+      "lines": [
+        [
+          20,
+          20
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Reviewing an answer can miss omitted alternatives and automation bias.",
+      "assessment": "supported",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Need to evaluate human-tool workflow, not just isolated answer; no rate for Wachter supplied.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C009",
+      "lines": [
+        [
+          22,
+          22
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "AI need not be perfect to improve on a comparator.",
+      "assessment": "supported",
+      "then": "Logical comparative-performance proposition.",
+      "since": "Positive and null trials show this must be tested rather than assumed.",
+      "analysis": "No perfection standard needed; accountability and acceptable risk remain separate.",
+      "evidence_ids": [
+        "early-scribe2025",
+        "early-goh-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C010",
+      "lines": [
+        [
+          24,
+          24
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "accountability",
+      "claim": "Accountability, not only answer reliability, is central.",
+      "assessment": "supported",
+      "then": "Performance and governance are different questions.",
+      "since": "No later capability result eliminates accountability requirement.",
+      "analysis": "Normative scope clarification, not technical inability.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C011",
+      "lines": [
+        [
+          25,
+          25
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "agency",
+      "claim": "A chatbot lacks the professional ethical motivation of a doctor.",
+      "assessment": "not_testable",
+      "then": "Models can be trained to follow clinical constraints; subjective motivation is not established.",
+      "since": "No benchmark proves an internal duty of care.",
+      "analysis": "Professional role critique should not be treated as inability to produce beneficial advice.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18665005-C012",
+      "lines": [
+        [
+          26,
+          26
+        ]
+      ],
+      "speaker": "Zubenelgenubi17",
+      "speaker_role": "third_party",
+      "speech_act": "joke",
+      "topic": "medicine",
+      "claim": "Seeking unfamiliar information while claiming perfect verification is dubious.",
+      "assessment": "supported",
+      "then": "Unknown questions make independent checking hard.",
+      "since": "Public-user study reinforces interaction limitations.",
+      "analysis": "Joke overstates the clinicians actual claim—he did not claim100% verification—but general caution sound.",
+      "evidence_ids": [
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C013",
+      "lines": [
+        [
+          27,
+          27
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Chatbots will not transform the dysfunctional healthcare system.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Strong as rejecting software-only cure of structural problems; does not refute limited care/process improvements.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C014",
+      "lines": [
+        [
+          27,
+          27
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "driving",
+      "claim": "Research shows driverless cars are safer than human drivers.",
+      "assessment": "mixed",
+      "then": "Waymo matched-domain study supports lower rates on defined outcomes.",
+      "since": "No evidence here extends to all AVs, road conditions or safety dimensions.",
+      "analysis": "Broad category wording exceeds the strong bounded evidence.",
+      "evidence_ids": [
+        "late-waymo2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C015",
+      "lines": [
+        [
+          27,
+          27
+        ],
+        [
+          29,
+          29
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "driving",
+      "claim": "The claim that research shows safer driverless driving is false.",
+      "assessment": "overstated",
+      "then": "2025 Waymo study reports statistically lower matched crash rates.",
+      "since": "System/domain caveats remain; cannot dismiss all positive evidence by naming failures elsewhere.",
+      "analysis": "Valid objection to universal wording, categorical dismissal too strong.",
+      "evidence_ids": [
+        "late-waymo2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C016",
+      "lines": [
+        [
+          28,
+          28
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "driving",
+      "claim": "Safer-than-human driverless-car claim is false.",
+      "assessment": "overstated",
+      "then": "Bounded Waymo comparison supports specific safety advantages.",
+      "since": "No universal AV superiority established.",
+      "analysis": "Preserve scope: criticism of all-driverless generalization can be fair.",
+      "evidence_ids": [
+        "late-waymo2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C017",
+      "lines": [
+        [
+          29,
+          29
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "driving",
+      "claim": "Miles alone are insufficient to compare driving safety; reporting and conditions matter.",
+      "assessment": "supported",
+      "then": "Matched vehicle, road and location controls address some differences.",
+      "since": "No observational comparison eliminates every confound.",
+      "analysis": "Sound methodology; study did more than raw-mile denominator.",
+      "evidence_ids": [
+        "late-waymo2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C018",
+      "lines": [
+        [
+          30,
+          30
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "driving",
+      "claim": "Robotaxis do not automatically solve road safety and design problems.",
+      "assessment": "supported",
+      "then": "Comparative crash rates do not establish optimal transport policy.",
+      "since": "No later performance result substitutes for pedestrian/bike infrastructure.",
+      "analysis": "Institutional argument compatible with bounded safety gains.",
+      "evidence_ids": [
+        "late-waymo2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C019",
+      "lines": [
+        [
+          30,
+          30
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Healthcare needing reform does not imply chatbots are the solution.",
+      "assessment": "supported",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Valid nonsequitur criticism, not proof no useful assistance.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C020",
+      "lines": [
+        [
+          30,
+          30
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Millions can receive bot counseling when therapy is unavailable.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Usage is not effective counseling; specialized randomized benefit exists but no millions-outcome audit.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C021",
+      "lines": [
+        [
+          30,
+          30
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "mental health",
+      "claim": "Bot interactions are not counseling.",
+      "assessment": "mixed",
+      "then": "Licensed human therapeutic relationship differs; Therabot trial showed selected clinical benefits.",
+      "since": "Later supportive interventions and adverse-case reports coexist.",
+      "analysis": "Role/relationship distinction fair; denying any therapeutic effect would exceed evidence.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C022",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "mental health",
+      "claim": "Chatbot outputs can drive serious harmful behavior.",
+      "assessment": "supported",
+      "then": "Safety studies show harmful responses; reported incidents motivated scrutiny.",
+      "since": "2026 selected dialogues show escalation mechanisms, not population incidence.",
+      "analysis": "Can-harm claim supported with causality limits.",
+      "evidence_ids": [
+        "late-therapy-stigma",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C023",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "mental health",
+      "claim": "High-profile harmful cases are the tip of a much larger iceberg.",
+      "assessment": "unresolved",
+      "then": "No direct primary test located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Underreporting possible, prevalence multiplier not estimated.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18665005-C024",
+      "lines": [
+        [
+          32,
+          32
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Ambient AI scribes transcribe and summarize medical visits.",
+      "assessment": "supported",
+      "then": "2025 randomized scribes trial tests these functions in practice.",
+      "since": "Persistent errors require clinician review.",
+      "analysis": "Specific designed workflow, not generic unsupervised chatbot.",
+      "evidence_ids": [
+        "early-scribe2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C025",
+      "lines": [
+        [
+          32,
+          32
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "AI can review and summarize long medical records.",
+      "assessment": "supported",
+      "then": "General document summarization and medical-task studies support feasibility.",
+      "since": "Hallucination/omission risk persists.",
+      "analysis": "Performance on Moby-Dick-length complete records not established here.",
+      "evidence_ids": [
+        "root-summarize",
+        "late-healthbench",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C026",
+      "lines": [
+        [
+          32,
+          32
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Scribes can outperform physician documentation workflow.",
+      "assessment": "supported",
+      "then": "One studied scribe reduced note-writing time; benefits differ across products.",
+      "since": "No universal clinical outcome improvement inferred.",
+      "analysis": "Can statement supported, not all products or all dimensions.",
+      "evidence_ids": [
+        "early-scribe2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C027",
+      "lines": [
+        [
+          32,
+          32
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Scribe deployment makes clinicians speak to the computer, disrupting interpretation.",
+      "assessment": "unresolved",
+      "then": "No direct primary test located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Reported physician anecdote, plausible workflow effect; prevalence or net effect unmeasured.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18665005-C028",
+      "lines": [
+        [
+          33,
+          33
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "transcription",
+      "claim": "Whisper can invent clinical transcript content.",
+      "assessment": "supported",
+      "then": "Primary speech study documents fabricated material.",
+      "since": "2026 mitigation reduces, does not eliminate the failure.",
+      "analysis": "Risk class real; not every ambient scribe equals unmodified Whisper.",
+      "evidence_ids": [
+        "late-whisper-errors",
+        "late-whisper-mitigation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C029",
+      "lines": [
+        [
+          33,
+          33
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "LLMs can repeat racist medical tropes.",
+      "assessment": "unresolved",
+      "then": "No direct primary test located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Daneshjou research mentioned; exact cited primary study not yet inspected.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18665005-C030",
+      "lines": [
+        [
+          33,
+          34
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Clinical charting includes skilled interpretation, not just data entry.",
+      "assessment": "supported",
+      "then": "Documentation workflow contains summarization, synthesis and clinical judgment.",
+      "since": "Scribe trial evaluates assistance, does not establish total replacement.",
+      "analysis": "Supports evaluating cognitive effects as well as typing time.",
+      "evidence_ids": [
+        "early-scribe2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C031",
+      "lines": [
+        [
+          35,
+          35
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "AI-assisted clinical workflow should be compared with current care in trials.",
+      "assessment": "supported",
+      "then": "Controlled study designs already permit such comparisons.",
+      "since": "Feb 2026 trial illustrates importance of testing user outcomes.",
+      "analysis": "Methodological proposal is valid even if endpoints incomplete.",
+      "evidence_ids": [
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C032",
+      "lines": [
+        [
+          35,
+          35
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Waiting for perfect AI would delay potentially beneficial medical uses.",
+      "assessment": "supported",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "True for evaluated bounded uses; does not authorize untested deployment.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C033",
+      "lines": [
+        [
+          36,
+          37
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "The author already uses diagnostic consults despite proposing paperwork-first rollout.",
+      "assessment": "supported",
+      "then": "Internal tension is visible in quoted examples.",
+      "since": "Later evidence does not change what was advocated.",
+      "analysis": "Not necessarily contradiction if cautious stages overlap, but fair scope observation.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C034",
+      "lines": [
+        [
+          38,
+          38
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Generic ChatGPT and a specialized medical retrieval product should not be treated as interchangeable.",
+      "assessment": "supported",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Model, grounding, guardrails and workflow materially differ.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C035",
+      "lines": [
+        [
+          39,
+          39
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "There are no robust medical chatbot evaluations.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Strong if meaning definitive deployment/interaction validation; overbroad if denying controlled trials already existed.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C036",
+      "lines": [
+        [
+          39,
+          39
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Human consultation has relational effects not captured by answer benchmarks.",
+      "assessment": "supported",
+      "then": "Task scores need not capture longitudinal collaboration or trust.",
+      "since": "Public-user evidence shows interface interaction matters.",
+      "analysis": "Does not make comparative study impossible.",
+      "evidence_ids": [
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C037",
+      "lines": [
+        [
+          40,
+          40
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Closed products can change after an evaluation, invalidating conclusions.",
+      "assessment": "supported",
+      "then": "Versioned performance can differ; revalidation needed.",
+      "since": "2025 annotation comparison documents version regressions.",
+      "analysis": "Capability is version/system-specific.",
+      "evidence_ids": [
+        "late-annotation2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C038",
+      "lines": [
+        [
+          42,
+          42
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "hypothetical",
+      "topic": "medicine",
+      "claim": "A scribe can synthesize and document a consultation.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Illustrative integrated scenario, not a reported deployment outcome; each component needs validation.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C039",
+      "lines": [
+        [
+          42,
+          42
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "hypothetical",
+      "topic": "medicine",
+      "claim": "A diagnostic AI can propose multiple sclerosis.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Illustrative integrated scenario, not a reported deployment outcome; each component needs validation.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C040",
+      "lines": [
+        [
+          42,
+          42
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "hypothetical",
+      "topic": "medicine",
+      "claim": "A treatment AI can suggest a therapy using records and current research.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Illustrative integrated scenario, not a reported deployment outcome; each component needs validation.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C041",
+      "lines": [
+        [
+          42,
+          42
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "hypothetical",
+      "topic": "medicine",
+      "claim": "AI support could leave physicians more time for patients.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Illustrative integrated scenario, not a reported deployment outcome; each component needs validation.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C042",
+      "lines": [
+        [
+          43,
+          43
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Automation bias could reinforce dismissal of disabled patients and others with poorly recognized conditions.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Plausible conditional harm; no direct comparative subgroup test for this scenario supplied.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C043",
+      "lines": [
+        [
+          44,
+          44
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "The imagined system gives doctors unwarranted confidence in an omniscient machine.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Author explicitly retains clinician confirmation, so omniscience is her interpretation, not his literal claim.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C044",
+      "lines": [
+        [
+          47,
+          47
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "AI is already fixing some healthcare problems while not fixing everything.",
+      "assessment": "supported",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Scribe workflow gains and specialized tools support modest existential benefit.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C045",
+      "lines": [
+        [
+          47,
+          47
+        ]
+      ],
+      "speaker": "Robert Wachter",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Autonomous and device-integrated medical AI require close accuracy evaluation.",
+      "assessment": "supported",
+      "then": "Clinical device operation has direct consequences; task-specific oversight necessary.",
+      "since": "New trials do not waive deployment validation.",
+      "analysis": "Scope-limited safety requirement, not claim current autonomous systems universally safe.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C046",
+      "lines": [
+        [
+          50,
+          50
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Extracting more data for AI companies will not help healthcare.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Data extraction alone is not care; treating all medical assistance as useless would contradict bounded trials.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C047",
+      "lines": [
+        [
+          51,
+          51
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "CT detection, insulin control and surgical robotics differ from text generation.",
+      "assessment": "supported",
+      "then": "Specialized feedback/image/robotic systems are heterogeneous.",
+      "since": "Later LLM integration does not erase architecture distinctions.",
+      "analysis": "Important category correction.",
+      "evidence_ids": [
+        "late-insulin",
+        "late-mammography"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C048",
+      "lines": [
+        [
+          52,
+          54
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "An insulin pump should not ask ChatGPT how much insulin to give.",
+      "assessment": "supported",
+      "then": "Established pumps use specialized monitoring/control algorithms.",
+      "since": "No evidence here supports replacing validated control with generic chatbot.",
+      "analysis": "Actual-device distinction and normative caution.",
+      "evidence_ids": [
+        "late-insulin"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C049",
+      "lines": [
+        [
+          55,
+          55
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "tentative assertion",
+      "topic": "medicine",
+      "claim": "An automated pump likely adds insulin when glucose goes down.",
+      "assessment": "mixed",
+      "then": "Insulin lowers glucose; low-glucose systems reduce/suspend delivery.",
+      "since": "Control principle unchanged.",
+      "analysis": "Hanna explicitly says she is unfamiliar and assumes; record as tentative mechanical error, not advice or broad AI claim. Calibration: tentative wording or immediate correction means this is not counted as a categorical error.",
+      "evidence_ids": [
+        "late-insulin"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C050",
+      "lines": [
+        [
+          57,
+          57
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "An insulin-pump alert system repeatedly disrupted Laura Forlanos life.",
+      "assessment": "unresolved",
+      "then": "No direct primary test located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Personal testimony of alert burden not an aggregate effectiveness evaluation.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18665005-C051",
+      "lines": [
+        [
+          57,
+          57
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Adding an LLM to that pump would go badly.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Hypothetical generic integration risk is plausible; no tested specified integration.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C052",
+      "lines": [
+        [
+          60,
+          60
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "intelligence",
+      "claim": "ChatGPT has no intelligence.",
+      "assessment": "not_testable",
+      "then": "Intelligence undefined; task capability measurable without subjective intellect.",
+      "since": "No benchmark settles philosophical definition.",
+      "analysis": "Do not convert into categorical no-use claim absent context.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18665005-C053",
+      "lines": [
+        [
+          60,
+          60
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Feeling informed and confident is not the same as improved health.",
+      "assessment": "supported",
+      "then": "Subjective confidence and clinical outcomes are distinct endpoints.",
+      "since": "Feb 2026 public-user study illustrates performance-translation problem.",
+      "analysis": "Strong critique of marketing endpoint.",
+      "evidence_ids": [
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C054",
+      "lines": [
+        [
+          60,
+          60
+        ]
+      ],
+      "speaker": "OpenAI",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Health record connections can make replies more relevant.",
+      "assessment": "mixed",
+      "then": "Vendor feature intent and broad text-task feasibility; clinical benefit not thereby validated.",
+      "since": "Public-user RCT with other systems gives reason to test actual use.",
+      "analysis": "Separate accessible explanations from guaranteed correct interpretation or better care.",
+      "evidence_ids": [
+        "late-chatgpthealth",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C055",
+      "lines": [
+        [
+          65,
+          65
+        ]
+      ],
+      "speaker": "OpenAI",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "The tool can explain test results.",
+      "assessment": "mixed",
+      "then": "Vendor feature intent and broad text-task feasibility; clinical benefit not thereby validated.",
+      "since": "Public-user RCT with other systems gives reason to test actual use.",
+      "analysis": "Separate accessible explanations from guaranteed correct interpretation or better care.",
+      "evidence_ids": [
+        "late-chatgpthealth",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C056",
+      "lines": [
+        [
+          65,
+          65
+        ]
+      ],
+      "speaker": "OpenAI",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "The tool can help prepare doctor appointments.",
+      "assessment": "mixed",
+      "then": "Vendor feature intent and broad text-task feasibility; clinical benefit not thereby validated.",
+      "since": "Public-user RCT with other systems gives reason to test actual use.",
+      "analysis": "Separate accessible explanations from guaranteed correct interpretation or better care.",
+      "evidence_ids": [
+        "late-chatgpthealth",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C057",
+      "lines": [
+        [
+          65,
+          65
+        ]
+      ],
+      "speaker": "OpenAI",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "The tool can advise on diet and exercise.",
+      "assessment": "mixed",
+      "then": "Vendor feature intent and broad text-task feasibility; clinical benefit not thereby validated.",
+      "since": "Public-user RCT with other systems gives reason to test actual use.",
+      "analysis": "Separate accessible explanations from guaranteed correct interpretation or better care.",
+      "evidence_ids": [
+        "late-chatgpthealth",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C058",
+      "lines": [
+        [
+          65,
+          65
+        ]
+      ],
+      "speaker": "OpenAI",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "The tool can explain health-insurance tradeoffs.",
+      "assessment": "mixed",
+      "then": "Vendor feature intent and broad text-task feasibility; clinical benefit not thereby validated.",
+      "since": "Public-user RCT with other systems gives reason to test actual use.",
+      "analysis": "Separate accessible explanations from guaranteed correct interpretation or better care.",
+      "evidence_ids": [
+        "late-chatgpthealth",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C059",
+      "lines": [
+        [
+          70,
+          70
+        ]
+      ],
+      "speaker": "OpenAI",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "The tool can help answer ordinary questions and identify health patterns.",
+      "assessment": "mixed",
+      "then": "Vendor feature intent and broad text-task feasibility; clinical benefit not thereby validated.",
+      "since": "Public-user RCT with other systems gives reason to test actual use.",
+      "analysis": "Separate accessible explanations from guaranteed correct interpretation or better care.",
+      "evidence_ids": [
+        "late-chatgpthealth",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C060",
+      "lines": [
+        [
+          60,
+          60
+        ]
+      ],
+      "speaker": "OpenAI",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "security",
+      "claim": "Health compartmentalizes records and adds security protections.",
+      "assessment": "unresolved",
+      "then": "Vendor describes intended safeguards.",
+      "since": "No independent security audit identified here.",
+      "analysis": "Implementation claims are not evidence of invulnerability; legal disclosure distinct.",
+      "evidence_ids": [
+        "late-chatgpthealth"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18665005-C061",
+      "lines": [
+        [
+          62,
+          62
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "security",
+      "claim": "Additional health compartmentalization means other conversations are unprotected.",
+      "assessment": "overstated",
+      "then": "Extra controls do not logically imply no baseline controls.",
+      "since": "No later audit in this record establishes absent baseline protection.",
+      "analysis": "Security skepticism does not support that inference.",
+      "evidence_ids": [
+        "late-chatgpthealth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C062",
+      "lines": [
+        [
+          66,
+          66
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "A system has confused a positive numerical test value with good news.",
+      "assessment": "unresolved",
+      "then": "No direct primary test located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Speaker uncertain which product; primary output not located.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18665005-C063",
+      "lines": [
+        [
+          66,
+          66
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Friendly authoritative explanations are unreliable intermediaries for test results.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Errors and overconfidence warrant checks; not all explanation assistance is useless.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C064",
+      "lines": [
+        [
+          66,
+          66
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Preparing with ChatGPT makes patients arrive wrongly convinced.",
+      "assessment": "unresolved",
+      "then": "No direct primary test located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Possible outcome, not guaranteed; no specific comparative test of appointment prep.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18665005-C065",
+      "lines": [
+        [
+          67,
+          67
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Chatbot insurance navigation is inappropriate because insurance is complex.",
+      "assessment": "mixed",
+      "then": "Task-specific diagnosis and scribe evidence existed; assistance results vary.",
+      "since": "Feb 2026 public-user study shows model-alone performance does not ensure user benefit.",
+      "analysis": "Complexity increases verification need but does not itself prove no bounded assistance.",
+      "evidence_ids": [
+        "late-amie",
+        "early-goh-2024",
+        "early-scribe2025",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C066",
+      "lines": [
+        [
+          67,
+          68
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Community help is better and chatbot interfaces reduce human discussion.",
+      "assessment": "unresolved",
+      "then": "No direct primary test located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Comparative social effect and behavior not directly evaluated here.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18665005-C067",
+      "lines": [
+        [
+          69,
+          70
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Sycophancy can reinforce a users feared diagnosis.",
+      "assessment": "supported",
+      "then": "OpenAI acknowledges overagreeableness; unsafe mental-health agreement observed.",
+      "since": "Selected 2026 conversations add escalation examples.",
+      "analysis": "Lupus exchange invented; risk conditional, not all systems always confirming.",
+      "evidence_ids": [
+        "late-openai-optimization",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C068",
+      "lines": [
+        [
+          73,
+          75
+        ]
+      ],
+      "speaker": "OpenAI",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Physician feedback shaped clearer safer health responses.",
+      "assessment": "mixed",
+      "then": "HealthBench methods disclose substantive advisory and annotation work.",
+      "since": "No independent clinical outcome trial follows just from contributor count.",
+      "analysis": "Design-process claim partly documented; actual safer-than-baseline effect needs evaluation.",
+      "evidence_ids": [
+        "late-healthbench"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C069",
+      "lines": [
+        [
+          76,
+          76
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "OpenAI did not talk to physicians or involve them in design; it only bought annotations.",
+      "assessment": "contradicted",
+      "then": "HealthBench§4.1 describes physician lead/advisors shaping domains, scenarios and rubrics, live training and individualized feedback.",
+      "since": "No later evidence overturns disclosed wider participation.",
+      "analysis": "Paid annotation is real; exclusive no-design-collaboration claim conflicts with methods. Does not establish clinical efficacy.",
+      "evidence_ids": [
+        "late-healthbench"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C070",
+      "lines": [
+        [
+          77,
+          79
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "HealthBench uses a paid vetted physician cohort and mostly simulated conversations.",
+      "assessment": "supported",
+      "then": "Methods describe compensated participation and synthetic examples.",
+      "since": "Still distinct from prospective patient-outcome validation.",
+      "analysis": "Hanna hedges recruitment inference; those accurate elements preserved.",
+      "evidence_ids": [
+        "late-healthbench"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C071",
+      "lines": [
+        [
+          79,
+          79
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Physicians were not actual design collaborators.",
+      "assessment": "overstated",
+      "then": "Advisory physician roles are explicitly disclosed separately from annotation cohort.",
+      "since": "No later evidence in record disproves those roles.",
+      "analysis": "Labor/governance critique can remain without denying all collaboration.",
+      "evidence_ids": [
+        "late-healthbench"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C072",
+      "lines": [
+        [
+          81,
+          81
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Many physician interactions alone do not validate real-world clinical outcomes.",
+      "assessment": "supported",
+      "then": "Benchmark construction and prospective clinical validation differ.",
+      "since": "Feb 2026 interaction trial supports this distinction.",
+      "analysis": "Correct despite preceding overstatement of participation.",
+      "evidence_ids": [
+        "late-healthbench",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C073",
+      "lines": [
+        [
+          84,
+          84
+        ]
+      ],
+      "speaker": "OpenAI",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "The result is health support people can trust.",
+      "assessment": "overstated",
+      "then": "Benchmark and design claims do not establish general safe reliance.",
+      "since": "Public-user randomized evidence cautions against inference from model scores.",
+      "analysis": "Supporting-not-replacing care can be coherent, but trust requires defined tasks and controls.",
+      "evidence_ids": [
+        "late-healthbench",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C074",
+      "lines": [
+        [
+          84,
+          84
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "medicine",
+      "claim": "Trusting a support tool without replacing clinicians is absurd.",
+      "assessment": "overstated",
+      "then": "Limited trust in a bounded assistive function is logically coherent.",
+      "since": "Scribe trial offers concrete example of reviewed assistance.",
+      "analysis": "Marketing may overstate trust, but calibrated assistance is not contradictory.",
+      "evidence_ids": [
+        "early-scribe2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C075",
+      "lines": [
+        [
+          97,
+          97
+        ]
+      ],
+      "speaker": "John Berry",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "driving",
+      "claim": "Waymo cannot see under its vehicle and its cat-crash report omits critical detection details.",
+      "assessment": "unresolved",
+      "then": "No direct primary test located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific primary crash narrative and sensor specification not inspected; no inference about overall safety rate.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18665005-C076",
+      "lines": [
+        [
+          98,
+          98
+        ]
+      ],
+      "speaker": "Article describing medical education",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "LLM patient simulations can support communication, history-taking and diagnostic practice.",
+      "assessment": "supported",
+      "then": "2025 controlled ophthalmology history-taking study supports bounded educational utility.",
+      "since": "No basis to replace all real-patient supervised training.",
+      "analysis": "Specific claimed widespread adoption not verified; generic training capability has primary evidence.",
+      "evidence_ids": [
+        "late-virtualpatient"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C077",
+      "lines": [
+        [
+          98,
+          98
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Synthetic patients are a terrible training idea versus real cases and roleplay.",
+      "assessment": "mixed",
+      "then": "Validated simulation can itself use real-case data and roleplay, with bounded skill benefits.",
+      "since": "No evidence warrants complete replacement of real patients.",
+      "analysis": "Ethical/quality caution retained; blanket technical dismissal exceeds study results.",
+      "evidence_ids": [
+        "late-virtualpatient"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C078",
+      "lines": [
+        [
+          99,
+          100
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "LLM patients will worsen stereotypes and automate racism.",
+      "assessment": "unresolved",
+      "then": "No direct primary test located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Plausible risk, no comparative audit of named simulator supplied.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18665005-C079",
+      "lines": [
+        [
+          103,
+          103
+        ]
+      ],
+      "speaker": "CMU researchers",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "robotics",
+      "claim": "Motorized everyday objects can anticipate needs and move into place.",
+      "assessment": "supported",
+      "then": "CMU prototype uses vision, LLMs and wheeled platforms.",
+      "since": "No general home reliability evaluation identified.",
+      "analysis": "Selected lab demonstration, not all-purpose autonomous kitchen.",
+      "evidence_ids": [
+        "late-physicalobjects"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C080",
+      "lines": [
+        [
+          103,
+          103
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "robotics",
+      "claim": "This object-moving system is not LLMs per se.",
+      "assessment": "contradicted",
+      "then": "CMU directly says LLMs are part of vision-and-robotics system.",
+      "since": "No later source suggests pure non-LLM architecture.",
+      "analysis": "Tentative aside; hybrid system rather than unaided chatbot.",
+      "evidence_ids": [
+        "late-physicalobjects"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C081",
+      "lines": [
+        [
+          104,
+          106
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "robotics",
+      "claim": "The system requires cameras tracking household activity.",
+      "assessment": "supported",
+      "then": "Ceiling camera is described in primary research report.",
+      "since": "Privacy implications depend deployment/storage, not evaluated here.",
+      "analysis": "Sensing capability verified; surveillance adjective is value judgment.",
+      "evidence_ids": [
+        "late-physicalobjects"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C082",
+      "lines": [
+        [
+          108,
+          108
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "robotics",
+      "claim": "Wheeled objects need horizontal surfaces to travel.",
+      "assessment": "supported",
+      "then": "Prototype explicitly moves across horizontal surfaces.",
+      "since": "Future climbing proposals do not change demonstrated version.",
+      "analysis": "Bounded physical constraint.",
+      "evidence_ids": [
+        "late-physicalobjects"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C083",
+      "lines": [
+        [
+          112,
+          114
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "misinformation",
+      "claim": "Generated fake monkey photos impeded a StLouis search.",
+      "assessment": "unresolved",
+      "then": "No direct primary test located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific incident reported; no primary response agency record inspected.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18665005-C084",
+      "lines": [
+        [
+          117,
+          117
+        ]
+      ],
+      "speaker": "Noah Dasanaike",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "classification",
+      "claim": "LLMs outperform a BISG baseline predicting recorded race categories from names.",
+      "assessment": "supported",
+      "then": "Study uses self-reported voter-file categories, not ACS individual microdata.",
+      "since": "March 22version preserves bounded advantages with context/input/sampling limits.",
+      "analysis": "Classification performance is not authority to assign identity or guarantee fairness.",
+      "evidence_ids": [
+        "late-ethnicity2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C085",
+      "lines": [
+        [
+          119,
+          119
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "tentative assertion",
+      "topic": "evaluation",
+      "claim": "The gold standard is probably ACS/Census self-identification microdata.",
+      "assessment": "mixed",
+      "then": "Primary methods identify Florida/NorthCarolina voter files.",
+      "since": "Later version explicitly confirms voter-file self-report.",
+      "analysis": "Hanna labels this a big assumption; preserve uncertainty of utterance. Calibration: tentative wording or immediate correction means this is not counted as a categorical error.",
+      "evidence_ids": [
+        "late-ethnicity2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C086",
+      "lines": [
+        [
+          119,
+          119
+        ]
+      ],
+      "speaker": "John Holbein",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "classification",
+      "claim": "LLMs match or exceed existing race/ethnicity inference methods.",
+      "assessment": "mixed",
+      "then": "Better than tested BISG baseline in selected samples.",
+      "since": "Expanded contexts show variable performance.",
+      "analysis": "Current-best-practices superlative overgeneralizes baseline and inputs.",
+      "evidence_ids": [
+        "late-ethnicity2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C087",
+      "lines": [
+        [
+          120,
+          123
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "classification",
+      "claim": "Predicted race labels should not simply be treated as a persons identity.",
+      "assessment": "supported",
+      "then": "Prediction errors and socially contingent categories remain.",
+      "since": "Study itself discusses atypical-name and context limitations.",
+      "analysis": "Normative objection does not deny above-chance classification.",
+      "evidence_ids": [
+        "late-ethnicity2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18665005-C088",
+      "lines": [
+        [
+          126,
+          126
+        ]
+      ],
+      "speaker": "Satya Nadella",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "usefulness",
+      "claim": "AI can act as a bicycle for the mind.",
+      "assessment": "mixed",
+      "then": "Controlled writing and support show assistance.",
+      "since": "Later work/user outcomes heterogeneous.",
+      "analysis": "Metaphor supports bounded augmentation, not universal improvement.",
+      "evidence_ids": [
+        "root-writing",
+        "root-support",
+        "late-publicmedical2026"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "notes": [
+    "All133physical lines read. Source scopes distinguish physician assistance, standalone models, patient-facing use, specialized devices and actual health outcomes. Insulin error explicitly tentative. Legal/HIPAA claims outside capability scope not adjudicated."
+  ]
+}

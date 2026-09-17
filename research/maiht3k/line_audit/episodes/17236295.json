@@ -1,0 +1,1920 @@
+{
+  "id": "17236295",
+  "episode": 57,
+  "sequence": 57,
+  "reviewer": "root",
+  "line_count": 447,
+  "read_ranges": [
+    [
+      1,
+      150
+    ],
+    [
+      151,
+      300
+    ],
+    [
+      301,
+      447
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 8,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 9,
+      "end": 11,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C001"
+      ]
+    },
+    {
+      "start": 12,
+      "end": 12,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C001",
+        "17236295-C002"
+      ]
+    },
+    {
+      "start": 13,
+      "end": 32,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 33,
+      "end": 33,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C003"
+      ]
+    },
+    {
+      "start": 34,
+      "end": 35,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 36,
+      "end": 36,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C004",
+        "17236295-C005"
+      ]
+    },
+    {
+      "start": 37,
+      "end": 38,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 39,
+      "end": 39,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C006",
+        "17236295-C007"
+      ]
+    },
+    {
+      "start": 40,
+      "end": 44,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 45,
+      "end": 45,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C008"
+      ]
+    },
+    {
+      "start": 46,
+      "end": 47,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 48,
+      "end": 48,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C009"
+      ]
+    },
+    {
+      "start": 49,
+      "end": 50,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 51,
+      "end": 51,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C010",
+        "17236295-C011"
+      ]
+    },
+    {
+      "start": 52,
+      "end": 56,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 57,
+      "end": 57,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C012"
+      ]
+    },
+    {
+      "start": 58,
+      "end": 71,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 72,
+      "end": 72,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C013"
+      ]
+    },
+    {
+      "start": 73,
+      "end": 74,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 75,
+      "end": 75,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C014"
+      ]
+    },
+    {
+      "start": 76,
+      "end": 77,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 78,
+      "end": 78,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C015"
+      ]
+    },
+    {
+      "start": 79,
+      "end": 80,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 81,
+      "end": 84,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C016"
+      ]
+    },
+    {
+      "start": 85,
+      "end": 86,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 87,
+      "end": 87,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C017"
+      ]
+    },
+    {
+      "start": 88,
+      "end": 89,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 90,
+      "end": 90,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C018"
+      ]
+    },
+    {
+      "start": 91,
+      "end": 95,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 96,
+      "end": 96,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C019"
+      ]
+    },
+    {
+      "start": 97,
+      "end": 104,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 105,
+      "end": 108,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C020"
+      ]
+    },
+    {
+      "start": 109,
+      "end": 110,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 111,
+      "end": 111,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C021"
+      ]
+    },
+    {
+      "start": 112,
+      "end": 113,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 114,
+      "end": 114,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C022"
+      ]
+    },
+    {
+      "start": 115,
+      "end": 116,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 117,
+      "end": 117,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C023"
+      ]
+    },
+    {
+      "start": 118,
+      "end": 128,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 129,
+      "end": 129,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C024",
+        "17236295-C025"
+      ]
+    },
+    {
+      "start": 130,
+      "end": 134,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 135,
+      "end": 135,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C026",
+        "17236295-C027"
+      ]
+    },
+    {
+      "start": 136,
+      "end": 150,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C027"
+      ]
+    },
+    {
+      "start": 151,
+      "end": 248,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 249,
+      "end": 249,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C028"
+      ]
+    },
+    {
+      "start": 250,
+      "end": 278,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 279,
+      "end": 279,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C029"
+      ]
+    },
+    {
+      "start": 280,
+      "end": 293,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 294,
+      "end": 297,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C030"
+      ]
+    },
+    {
+      "start": 298,
+      "end": 302,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 303,
+      "end": 303,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C031"
+      ]
+    },
+    {
+      "start": 304,
+      "end": 305,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 306,
+      "end": 315,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C030"
+      ]
+    },
+    {
+      "start": 316,
+      "end": 317,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 318,
+      "end": 318,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C032"
+      ]
+    },
+    {
+      "start": 319,
+      "end": 320,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 321,
+      "end": 321,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C033"
+      ]
+    },
+    {
+      "start": 322,
+      "end": 323,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 324,
+      "end": 324,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C034"
+      ]
+    },
+    {
+      "start": 325,
+      "end": 326,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 327,
+      "end": 327,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C035"
+      ]
+    },
+    {
+      "start": 328,
+      "end": 329,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 330,
+      "end": 330,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C036"
+      ]
+    },
+    {
+      "start": 331,
+      "end": 332,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 333,
+      "end": 333,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C037"
+      ]
+    },
+    {
+      "start": 334,
+      "end": 335,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 336,
+      "end": 336,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C038"
+      ]
+    },
+    {
+      "start": 337,
+      "end": 350,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 351,
+      "end": 351,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C039"
+      ]
+    },
+    {
+      "start": 352,
+      "end": 362,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 363,
+      "end": 363,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C040"
+      ]
+    },
+    {
+      "start": 364,
+      "end": 365,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 366,
+      "end": 366,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C041"
+      ]
+    },
+    {
+      "start": 367,
+      "end": 368,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 369,
+      "end": 369,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C042"
+      ]
+    },
+    {
+      "start": 370,
+      "end": 371,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 372,
+      "end": 372,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C043",
+        "17236295-C044"
+      ]
+    },
+    {
+      "start": 373,
+      "end": 380,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 381,
+      "end": 381,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C045",
+        "17236295-C046"
+      ]
+    },
+    {
+      "start": 382,
+      "end": 384,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C046"
+      ]
+    },
+    {
+      "start": 385,
+      "end": 386,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 387,
+      "end": 387,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C047"
+      ]
+    },
+    {
+      "start": 388,
+      "end": 389,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 390,
+      "end": 390,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C048"
+      ]
+    },
+    {
+      "start": 391,
+      "end": 395,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 396,
+      "end": 396,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C049"
+      ]
+    },
+    {
+      "start": 397,
+      "end": 407,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 408,
+      "end": 408,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C050"
+      ]
+    },
+    {
+      "start": 409,
+      "end": 410,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 411,
+      "end": 416,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C051"
+      ]
+    },
+    {
+      "start": 417,
+      "end": 417,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C051",
+        "17236295-C052"
+      ]
+    },
+    {
+      "start": 418,
+      "end": 419,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 420,
+      "end": 420,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C053",
+        "17236295-C054"
+      ]
+    },
+    {
+      "start": 421,
+      "end": 422,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 423,
+      "end": 426,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C055"
+      ]
+    },
+    {
+      "start": 427,
+      "end": 428,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 429,
+      "end": 429,
+      "kind": "capability",
+      "claim_ids": [
+        "17236295-C056"
+      ]
+    },
+    {
+      "start": 430,
+      "end": 447,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "17236295-C001",
+      "lines": [
+        [
+          9,
+          12
+        ]
+      ],
+      "speaker": "Alex Hanna; Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "surveillance",
+      "claim": "Border enforcement uses surveillance technology",
+      "assessment": "supported",
+      "then": "DHS2022 describes robotic sensing and remote/autonomous operation.",
+      "since": "No need infer every company has identical AI system.",
+      "analysis": "Actual surveillance capability is acknowledged, not dismissed.",
+      "evidence_ids": [
+        "root-dhsdogs2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C002",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "surveillance",
+      "claim": "Accuracy does not settle permissibility",
+      "assessment": "not_testable",
+      "then": "Ethical objection to deployment independent of measured accuracy.",
+      "since": "No directly verified later test of this specific deployment identified by September 16, 2026.",
+      "analysis": "Improved performance cannot by itself refute this value judgment.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C003",
+      "lines": [
+        [
+          33,
+          33
+        ]
+      ],
+      "speaker": "DHS via Bender",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "robotics",
+      "claim": "Robots enhance patrol and staff safety",
+      "assessment": "mixed",
+      "then": "Agency reports testing terrain navigation and sensors.",
+      "since": "No independent reduction in injuries or overall harm located.",
+      "analysis": "Technical test success is narrower than net safety or policy benefit.",
+      "evidence_ids": [
+        "root-dhsdogs2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C004",
+      "lines": [
+        [
+          36,
+          36
+        ]
+      ],
+      "speaker": "DHS via Hanna",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "robotics",
+      "claim": "Machines may excel in harsh terrain",
+      "assessment": "mixed",
+      "then": "Platform tests include rugged terrain and remote sensing.",
+      "since": "No general superiority across all conditions established.",
+      "analysis": "Future possibility is not a universal performance guarantee.",
+      "evidence_ids": [
+        "root-dhsdogs2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C005",
+      "lines": [
+        [
+          36,
+          36
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "correction",
+      "topic": "robotics",
+      "claim": "Robot manufacturer uncertain",
+      "assessment": "not_endorsed",
+      "then": "Tentative Boston Dynamics identification is corrected at48.",
+      "since": "Primary document names Ghost Robotics.",
+      "analysis": "Retain correction; not a sustained host factual error.",
+      "evidence_ids": [
+        "root-dhsdogs2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C006",
+      "lines": [
+        [
+          39,
+          39
+        ]
+      ],
+      "speaker": "Petra Molnar",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "surveillance",
+      "claim": "Surveillance does not stop migration",
+      "assessment": "mixed",
+      "then": "Research supports displacement toward harder routes.",
+      "since": "No complete cessation or zero deterrent effect estimate established.",
+      "analysis": "Does not work is too categorical if construed as no detection/interdiction; displacement mechanism supported.",
+      "evidence_ids": [
+        "root-border2019"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C007",
+      "lines": [
+        [
+          39,
+          39
+        ]
+      ],
+      "speaker": "Petra Molnar",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "surveillance",
+      "claim": "Smart border causes exponential deaths",
+      "assessment": "overstated",
+      "then": "Research supports increased route danger and mortality ratio, not specified exponential trend.",
+      "since": "No matched current exponential time series or isolated causal effect inspected.",
+      "analysis": "Do not erase credible harm mechanism; quantitative causal wording exceeds evidence reviewed.",
+      "evidence_ids": [
+        "root-border2019"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C008",
+      "lines": [
+        [
+          45,
+          45
+        ]
+      ],
+      "speaker": "Petra Molnar",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "usefulness",
+      "claim": "Technology could support migrants",
+      "assessment": "unresolved",
+      "then": "Alternative supportive uses are proposed, not evaluated here.",
+      "since": "No directly verified later test of this specific deployment identified by September 16, 2026.",
+      "analysis": "Normative design choice is distinct from demonstrated effectiveness.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C009",
+      "lines": [
+        [
+          48,
+          48
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "correction",
+      "topic": "robotics",
+      "claim": "Ghost Robotics correction",
+      "assessment": "supported",
+      "then": "DHS identifies Ghost Robotics.",
+      "since": "No subsequent evidence changes original manufacturer.",
+      "analysis": "Explicit correction of uncertainty at36.",
+      "evidence_ids": [
+        "root-dhsdogs2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C010",
+      "lines": [
+        [
+          51,
+          51
+        ]
+      ],
+      "speaker": "DHS via Bender",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "robotics",
+      "claim": "Force multiplication and reduced human exposure",
+      "assessment": "mixed",
+      "then": "Remote sensing can avoid some patrol exposure.",
+      "since": "No controlled deployment impact measurement identified.",
+      "analysis": "Source human-safety framing focuses on officers, not whole affected population.",
+      "evidence_ids": [
+        "root-dhsdogs2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C011",
+      "lines": [
+        [
+          51,
+          51
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "surveillance",
+      "claim": "Safety framing excludes migrants",
+      "assessment": "supported",
+      "then": "Agency article centers operational staff hazards.",
+      "since": "No later evidence changes the textual emphasis.",
+      "analysis": "Ethical inference about value is distinct from denying operational capability.",
+      "evidence_ids": [
+        "root-dhsdogs2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C012",
+      "lines": [
+        [
+          57,
+          57
+        ]
+      ],
+      "speaker": "DHS via Bender",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "robotics",
+      "claim": "Robot could shoulder dangerous work",
+      "assessment": "unresolved",
+      "then": "Forward-looking question after prototype tests.",
+      "since": "No directly verified later test of this specific deployment identified by September 16, 2026.",
+      "analysis": "Capability in tests does not establish mature replacement service.",
+      "evidence_ids": [
+        "root-dhsdogs2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C013",
+      "lines": [
+        [
+          72,
+          72
+        ]
+      ],
+      "speaker": "Petra Molnar",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "agency",
+      "claim": "Autonomy can obscure responsibility",
+      "assessment": "mixed",
+      "then": "Government source includes operator-driven and waypoint-autonomous modes.",
+      "since": "No particular autonomous adjudication failure verified here.",
+      "analysis": "Valid accountability concern; do not equate navigation autonomy with complex immigration decisions.",
+      "evidence_ids": [
+        "root-dhsdogs2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C014",
+      "lines": [
+        [
+          75,
+          75
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "surveillance",
+      "claim": "Broader DHS AI inventory",
+      "assessment": "unresolved",
+      "then": "Existence of varied technology asserted; full inventory not inspected in this row.",
+      "since": "No directly verified later test of this specific deployment identified by September 16, 2026.",
+      "analysis": "Not evidence every listed deployment is LLM-based or effective.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C015",
+      "lines": [
+        [
+          78,
+          78
+        ]
+      ],
+      "speaker": "Petra Molnar",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "surveillance",
+      "claim": "Sensors and data expand monitoring",
+      "assessment": "mixed",
+      "then": "DHS description supports physical sensing; research supports route displacement.",
+      "since": "Exact current network and claimed mortality effects not comprehensively measured.",
+      "analysis": "Firsthand field observations plus broader causal interpretation should be separated.",
+      "evidence_ids": [
+        "root-dhsdogs2022",
+        "root-border2019"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C016",
+      "lines": [
+        [
+          81,
+          84
+        ]
+      ],
+      "speaker": "Petra Molnar",
+      "speaker_role": "guest",
+      "speech_act": "speculation",
+      "topic": "surveillance",
+      "claim": "Smart-wall functions uncertain",
+      "assessment": "unresolved",
+      "then": "Guest explicitly limits firsthand observation to wires and possible sensing.",
+      "since": "No technical specification recovered for the exact installation.",
+      "analysis": "Do not convert stated uncertainty into a false claim of known architecture.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C017",
+      "lines": [
+        [
+          87,
+          87
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "surveillance",
+      "claim": "Smart label does not explain operation",
+      "assessment": "supported",
+      "then": "Marketing adjective is not operational specification.",
+      "since": "No later evidence changes this evidentiary distinction.",
+      "analysis": "Fair transparency criticism, not technical impossibility.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C018",
+      "lines": [
+        [
+          90,
+          90
+        ]
+      ],
+      "speaker": "Petra Molnar",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "surveillance",
+      "claim": "Technology expands surveillance",
+      "assessment": "mixed",
+      "then": "Physical sensing and data aggregation support wider observation.",
+      "since": "Specific administration-scale comparison not independently quantified.",
+      "analysis": "Deployment and political origin claims exceed this narrow capability check.",
+      "evidence_ids": [
+        "root-dhsdogs2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C019",
+      "lines": [
+        [
+          96,
+          96
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "surveillance",
+      "claim": "Electronic enforcement never more precise",
+      "assessment": "overstated",
+      "then": "Precision depends on comparator, sensor and objective.",
+      "since": "No comparative study establishes universal lack of improvement.",
+      "analysis": "More precise enforcement can still be objectionable; these are distinct propositions.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C020",
+      "lines": [
+        [
+          105,
+          108
+        ]
+      ],
+      "speaker": "Palantir communications via hosts",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "surveillance",
+      "claim": "Data integration finds and tracks people",
+      "assessment": "unresolved",
+      "then": "Attributed leaked operational plan; original internal records not inspected here.",
+      "since": "No directly verified later test of this specific deployment identified by September 16, 2026.",
+      "analysis": "A documented company proposal in reporting is not measured targeting accuracy.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C021",
+      "lines": [
+        [
+          111,
+          111
+        ]
+      ],
+      "speaker": "Petra Molnar",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "surveillance",
+      "claim": "Infrastructure makes enforcement possible",
+      "assessment": "mixed",
+      "then": "Data systems can operationalize decisions made by people.",
+      "since": "Specific vendor-level effectiveness not independently assessed.",
+      "analysis": "Acknowledges real capability; ethical objections do not require it to be fake.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C022",
+      "lines": [
+        [
+          114,
+          114
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "surveillance",
+      "claim": "Data fusion scales targeting",
+      "assessment": "unresolved",
+      "then": "General functionality plausible; exact scaling measurement absent.",
+      "since": "No directly verified later test of this specific deployment identified by September 16, 2026.",
+      "analysis": "No verified numerical growth or causal deployment outcome in this row.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C023",
+      "lines": [
+        [
+          117,
+          117
+        ]
+      ],
+      "speaker": "Palantir communications via Bender",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "surveillance",
+      "claim": "Departure and logistics tracking",
+      "assessment": "unresolved",
+      "then": "Attributed project descriptions.",
+      "since": "No independent accuracy or operational result recovered.",
+      "analysis": "Not evidence automated decisions satisfy due process.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C024",
+      "lines": [
+        [
+          129,
+          129
+        ]
+      ],
+      "speaker": "Petra Molnar",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "surveillance",
+      "claim": "Drone and tower surveillance network",
+      "assessment": "unresolved",
+      "then": "Guest reports observations and various company deployments.",
+      "since": "No directly verified later test of this specific deployment identified by September 16, 2026.",
+      "analysis": "Geographic hardware presence is not a measurement of AI effectiveness; guest attribution retained.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C025",
+      "lines": [
+        [
+          129,
+          129
+        ]
+      ],
+      "speaker": "Petra Molnar",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "robotics",
+      "claim": "Taser drone pilot withdrawn",
+      "assessment": "unresolved",
+      "then": "Specific development/funding history attributed to reporting.",
+      "since": "No directly verified later test of this specific deployment identified by September 16, 2026.",
+      "analysis": "Prototype proposal does not establish operational use or technical reliability.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C026",
+      "lines": [
+        [
+          135,
+          135
+        ]
+      ],
+      "speaker": "Palantir communications via Bender",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "surveillance",
+      "claim": "Tools improve accuracy and accountability",
+      "assessment": "unresolved",
+      "then": "Company assurance alongside explicit risk caveats.",
+      "since": "No independent performance or accountability validation inspected.",
+      "analysis": "Ethical branding is not demonstrated safeguard.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C027",
+      "lines": [
+        [
+          135,
+          150
+        ]
+      ],
+      "speaker": "Emily M. Bender; Alex Hanna; Petra Molnar",
+      "speaker_role": "hosts and guest",
+      "speech_act": "assertion",
+      "topic": "agency",
+      "claim": "Technology does not remove human responsibility",
+      "assessment": "not_testable",
+      "then": "Normative accountability argument.",
+      "since": "Capability gains cannot settle responsibility allocation.",
+      "analysis": "Keep guest participation and host agreement distinct from a testable technical denial.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C028",
+      "lines": [
+        [
+          249,
+          249
+        ]
+      ],
+      "speaker": "Petra Molnar",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "surveillance",
+      "claim": "Camps use biometric and remote surveillance",
+      "assessment": "unresolved",
+      "then": "Firsthand research account includes some announced rather than deployed tools.",
+      "since": "No directly verified later test of this specific deployment identified by September 16, 2026.",
+      "analysis": "Do not treat every reported future headset feature as operationally verified.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C029",
+      "lines": [
+        [
+          279,
+          279
+        ]
+      ],
+      "speaker": "DEFEA promotion via Hanna",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "robotics",
+      "claim": "Autonomous vehicles and counter-drone systems",
+      "assessment": "unresolved",
+      "then": "Exhibition claim about available systems.",
+      "since": "No independent testing of named performance promises inspected.",
+      "analysis": "Presence at trade show does not prove advertised swarm-defense reliability.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C030",
+      "lines": [
+        [
+          294,
+          297
+        ],
+        [
+          306,
+          315
+        ]
+      ],
+      "speaker": "Emily M. Bender; Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "fiction",
+      "topic": "robotics",
+      "claim": "Robot obedience parody",
+      "assessment": "not_testable",
+      "then": "Improvised joke about commands and access privileges.",
+      "since": "No directly verified later test of this specific deployment identified by September 16, 2026.",
+      "analysis": "No literal claim that actual dog uses ChatGPT.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C031",
+      "lines": [
+        [
+          303,
+          303
+        ]
+      ],
+      "speaker": "Whistleblower via Hanna",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "advertising",
+      "claim": "Selfie deletion triggers beauty ads",
+      "assessment": "unresolved",
+      "then": "Attributed insider allegation; underlying logs not inspected.",
+      "since": "No directly verified later test of this specific deployment identified by September 16, 2026.",
+      "analysis": "Event detection is technically plausible, but that does not authenticate policy or sensitive-state inference.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C032",
+      "lines": [
+        [
+          318,
+          318
+        ]
+      ],
+      "speaker": "Raw Ring via Bender",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "affect recognition",
+      "claim": "Physiology detects infidelity",
+      "assessment": "unresolved",
+      "then": "Unreleased product promotion, not validated test.",
+      "since": "No matched clinical or behavioral validation recovered.",
+      "analysis": "Heart-rate correlations alone do not identify cause; no claim of universal biological impossibility.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C033",
+      "lines": [
+        [
+          321,
+          321
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "affect recognition",
+      "claim": "Most insecure technology",
+      "assessment": "not_testable",
+      "then": "Rhetorical superlative about relationship surveillance.",
+      "since": "No directly verified later test of this specific deployment identified by September 16, 2026.",
+      "analysis": "No defined metric or compared systems; not a measured security ranking.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C034",
+      "lines": [
+        [
+          324,
+          324
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "affect recognition",
+      "claim": "Decoder may invent interpretation",
+      "assessment": "unresolved",
+      "then": "Expressly speculative architecture question.",
+      "since": "No actual model specification or result inspected.",
+      "analysis": "General hallucination risk does not establish how this particular ring works.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C035",
+      "lines": [
+        [
+          327,
+          327
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "affect recognition",
+      "claim": "Exercise mistaken for sex",
+      "assessment": "unresolved",
+      "then": "Plausible confound, not observed product error.",
+      "since": "No matched validation identified.",
+      "analysis": "A useful validity challenge; retain prediction status.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C036",
+      "lines": [
+        [
+          330,
+          330
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "affect recognition",
+      "claim": "Ring and border tech overlap",
+      "assessment": "unresolved",
+      "then": "Question about possible repurposing.",
+      "since": "No direct provenance connection established.",
+      "analysis": "Similar inference ambitions do not prove shared implementation.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C037",
+      "lines": [
+        [
+          333,
+          333
+        ]
+      ],
+      "speaker": "Petra Molnar",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "affect recognition",
+      "claim": "Physiology-based lie/emotion inference doubtful",
+      "assessment": "mixed",
+      "then": "Affective-expression inference has serious construct/context limitations.",
+      "since": "No exact ring or border-lie-detector validation inspected.",
+      "analysis": "Face-emotion research is related evidence, not direct proof every physiological classifier impossible.",
+      "evidence_ids": [
+        "root-emotion2019"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C038",
+      "lines": [
+        [
+          336,
+          336
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "affect recognition",
+      "claim": "Wearable surveillance can be coercive",
+      "assessment": "not_testable",
+      "then": "Potential relationship power concern.",
+      "since": "Technical performance does not determine voluntariness.",
+      "analysis": "Not a capability denial.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C039",
+      "lines": [
+        [
+          351,
+          351
+        ]
+      ],
+      "speaker": "MTA official via Hanna",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "surveillance",
+      "claim": "Video predicts criminals before acts",
+      "assessment": "unresolved",
+      "then": "Reported future plan with vague target behavior.",
+      "since": "No validated predictive-accuracy or deployment outcome recovered.",
+      "analysis": "Detecting visible actions differs from establishing future criminal intent.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C040",
+      "lines": [
+        [
+          363,
+          363
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "surveillance",
+      "claim": "Policing will disproportionately target minorities",
+      "assessment": "unresolved",
+      "then": "Forecast about deployment and existing social context.",
+      "since": "No matched outcome audit of this system identified.",
+      "analysis": "Plausible risk is not a verified system-specific disparity.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C041",
+      "lines": [
+        [
+          366,
+          366
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Bar exam used AI-assisted questions",
+      "assessment": "supported",
+      "then": "Contemporaneous admission reported.",
+      "since": "July 2026 State Auditor confirms development and flawed validation.",
+      "analysis": "Supports concrete criticism; exam failures also involved non-AI administration problems.",
+      "evidence_ids": [
+        "root-bar2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C042",
+      "lines": [
+        [
+          369,
+          369
+        ]
+      ],
+      "speaker": "Petra Molnar",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Student AI writing hard to identify",
+      "assessment": "supported",
+      "then": "Style alone cannot establish provenance.",
+      "since": "No evidence provides infallible attribution.",
+      "analysis": "Her anecdotal suspicion remains an observation, not a validated detector.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C043",
+      "lines": [
+        [
+          372,
+          372
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "Perfect classroom policing impossible",
+      "assessment": "supported",
+      "then": "No reliable universal inference from prose alone.",
+      "since": "No reviewed later evidence establishes perfect detection.",
+      "analysis": "Educational policy preference is separate from this practical limitation.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C044",
+      "lines": [
+        [
+          372,
+          372
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "education",
+      "claim": "AI writing necessarily harms student benefit",
+      "assessment": "mixed",
+      "then": "Doing assessed work for a student can bypass learning objectives.",
+      "since": "Tutoring studies demonstrate some beneficial structured use.",
+      "analysis": "Context likely concerns substitution of submissions; do not expand to every educational use.",
+      "evidence_ids": [
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C045",
+      "lines": [
+        [
+          381,
+          381
+        ]
+      ],
+      "speaker": "California/Caruso via Hanna",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "work",
+      "claim": "Permits accelerated to hours or days",
+      "assessment": "unresolved",
+      "then": "Promised benefit of plan pre-checks.",
+      "since": "No independent matched time-and-quality outcome study located.",
+      "analysis": "Promotion is stronger than established implementation effect.",
+      "evidence_ids": [
+        "root-permit2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C046",
+      "lines": [
+        [
+          381,
+          384
+        ]
+      ],
+      "speaker": "Alex Hanna; Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "work",
+      "claim": "Planners still need to verify",
+      "assessment": "supported",
+      "then": "Source explicitly retains city/county review after owner pre-check.",
+      "since": "No later source inspected establishes removal of this review.",
+      "analysis": "Human review and useful automation can coexist.",
+      "evidence_ids": [
+        "root-permit2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C047",
+      "lines": [
+        [
+          387,
+          387
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "work",
+      "claim": "Permitting tool takes key government personnel out of the process",
+      "assessment": "overstated",
+      "then": "The announcement explicitly retains city and county staff review after owner pre-checks.",
+      "since": "No verified staffing or workload impact study identified.",
+      "analysis": "Hanna infers displacement but does not say every reviewer disappears. Retained review undercuts that implication without proving no personnel reduction or sufficient safeguards.",
+      "evidence_ids": [
+        "root-permit2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C048",
+      "lines": [
+        [
+          390,
+          390
+        ]
+      ],
+      "speaker": "California via Bender",
+      "speaker_role": "third party",
+      "speech_act": "quotation",
+      "topic": "work",
+      "claim": "Vision and rules check plans",
+      "assessment": "mixed",
+      "then": "Source describes computer vision, ML and automated rulesets.",
+      "since": "No independent audit of accuracy or full code coverage located.",
+      "analysis": "Hybrid system should not automatically be treated as a free-form chatbot.",
+      "evidence_ids": [
+        "root-permit2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C049",
+      "lines": [
+        [
+          396,
+          396
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "Code application becomes nondeterministic",
+      "assessment": "overstated",
+      "then": "Source includes rulesets and pre-submission checking, not autonomous final approval.",
+      "since": "No architectural evidence of sampling-based code application inspected.",
+      "analysis": "Concern about safety is valid; ML component does not entail nondeterministic enforcement.",
+      "evidence_ids": [
+        "root-permit2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C050",
+      "lines": [
+        [
+          408,
+          408
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "media",
+      "claim": "Museum alters historical images",
+      "assessment": "unresolved",
+      "then": "She cannot read original language and relies on social-media description.",
+      "since": "No exact original/source comparison independently inspected.",
+      "analysis": "Do not infer authenticated editing process from outrage or a single screenshot.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C051",
+      "lines": [
+        [
+          411,
+          417
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "persuasion",
+      "claim": "Covert Reddit AI persuasion experiment",
+      "assessment": "supported",
+      "then": "Moderators publish researcher disclosure and examples of impersonation.",
+      "since": "May 6published apology acknowledges no prior information/consent and promises withdrawal.",
+      "analysis": "Real experiment and ethical breach supported; no independent effect-size estimate used.",
+      "evidence_ids": [
+        "root-cmv2025",
+        "root-cmvapology2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C052",
+      "lines": [
+        [
+          417,
+          417
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "research practice",
+      "claim": "Researchers unnamed at recording",
+      "assessment": "supported",
+      "then": "Published statements use team account and do not identify individual authors.",
+      "since": "Later apology requests anonymity.",
+      "analysis": "Institutional identification differs from personal names; not evidence nonexistent people.",
+      "evidence_ids": [
+        "root-cmv2025",
+        "root-cmvapology2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C053",
+      "lines": [
+        [
+          420,
+          420
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "research practice",
+      "claim": "No informed consent",
+      "assessment": "supported",
+      "then": "Moderator account says no prior permission or disclosure.",
+      "since": "Researchers later explicitly acknowledge this.",
+      "analysis": "Valid criticism preserved alongside capability disputes.",
+      "evidence_ids": [
+        "root-cmv2025",
+        "root-cmvapology2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C054",
+      "lines": [
+        [
+          420,
+          420
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "speculation",
+      "topic": "research practice",
+      "claim": "Other covert studies may exist",
+      "assessment": "unresolved",
+      "then": "Caution against inferring absence from no known reports.",
+      "since": "No directly verified later test of this specific deployment identified by September 16, 2026.",
+      "analysis": "Possibility is not evidence that additional studies happened.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C055",
+      "lines": [
+        [
+          423,
+          426
+        ]
+      ],
+      "speaker": "Alex Hanna; Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "clarification",
+      "topic": "research practice",
+      "claim": "Researchers disclosed after experiment",
+      "assessment": "supported",
+      "then": "Moderators describe receiving post-study notification.",
+      "since": "Later apology repeats after-the-fact disclosure.",
+      "analysis": "Answers Hanna uncertainty without claiming participants consented.",
+      "evidence_ids": [
+        "root-cmv2025",
+        "root-cmvapology2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17236295-C056",
+      "lines": [
+        [
+          429,
+          429
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "research practice",
+      "claim": "Reddit takes action",
+      "assessment": "mixed",
+      "then": "Moderators object and report administrative response.",
+      "since": "May 6update confirms platform changes.",
+      "analysis": "Does not independently establish any legal proceeding or final sanction.",
+      "evidence_ids": [
+        "root-cmvapology2025"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "notes": [
+    "Read all447 lines in three sequential untruncated chunks.",
+    "Predominantly political/ethical episode; such objections do not imply technological incapacity.",
+    "Guest Petra Molnar is not a host.",
+    "Preserve explicit manufacturer correction, architecture uncertainty and post-study Reddit disclosure.",
+    "Later California State Auditor findings support concrete exam-validation criticism."
+  ]
+}

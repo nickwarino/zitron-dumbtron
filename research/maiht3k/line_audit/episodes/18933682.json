@@ -1,0 +1,818 @@
+{
+  "id": "18933682",
+  "episode": 74,
+  "sequence": 76,
+  "reviewer": "late",
+  "line_count": 113,
+  "read_ranges": [
+    [
+      1,
+      23
+    ],
+    [
+      24,
+      45
+    ],
+    [
+      46,
+      67
+    ],
+    [
+      68,
+      90
+    ],
+    [
+      91,
+      113
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 6,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 7,
+      "end": 7,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C001"
+      ]
+    },
+    {
+      "start": 8,
+      "end": 9,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 10,
+      "end": 10,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C002"
+      ]
+    },
+    {
+      "start": 11,
+      "end": 11,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C003"
+      ]
+    },
+    {
+      "start": 12,
+      "end": 13,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 14,
+      "end": 14,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C004"
+      ]
+    },
+    {
+      "start": 15,
+      "end": 18,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 19,
+      "end": 19,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C005"
+      ]
+    },
+    {
+      "start": 20,
+      "end": 22,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 23,
+      "end": 23,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C006"
+      ]
+    },
+    {
+      "start": 24,
+      "end": 24,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 25,
+      "end": 25,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C007"
+      ]
+    },
+    {
+      "start": 26,
+      "end": 31,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 32,
+      "end": 32,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C008"
+      ]
+    },
+    {
+      "start": 33,
+      "end": 52,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 53,
+      "end": 53,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C009"
+      ]
+    },
+    {
+      "start": 54,
+      "end": 54,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C010"
+      ]
+    },
+    {
+      "start": 55,
+      "end": 64,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 65,
+      "end": 65,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C011"
+      ]
+    },
+    {
+      "start": 66,
+      "end": 82,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 83,
+      "end": 83,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C012",
+        "18933682-C013"
+      ]
+    },
+    {
+      "start": 84,
+      "end": 85,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 86,
+      "end": 86,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C014",
+        "18933682-C015",
+        "18933682-C016"
+      ]
+    },
+    {
+      "start": 87,
+      "end": 87,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C017",
+        "18933682-C018"
+      ]
+    },
+    {
+      "start": 88,
+      "end": 89,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 90,
+      "end": 90,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C019",
+        "18933682-C020",
+        "18933682-C021"
+      ]
+    },
+    {
+      "start": 91,
+      "end": 103,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 104,
+      "end": 104,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C022",
+        "18933682-C023",
+        "18933682-C024",
+        "18933682-C025"
+      ]
+    },
+    {
+      "start": 105,
+      "end": 105,
+      "kind": "capability",
+      "claim_ids": [
+        "18933682-C026"
+      ]
+    },
+    {
+      "start": 106,
+      "end": 113,
+      "kind": "context",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "18933682-C001",
+      "lines": [
+        [
+          7,
+          7
+        ]
+      ],
+      "speaker": "Constellation",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "AI infrastructure",
+      "claim": "Restart will deliver835MWcarbon-free power for data centers for decades.",
+      "assessment": "unresolved",
+      "then": "No direct primary outcome evidence located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Technical infrastructure forecast, not realized supply.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18933682-C002",
+      "lines": [
+        [
+          10,
+          10
+        ]
+      ],
+      "speaker": "Constellation",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "AI infrastructure",
+      "claim": "Unit1had decades of operational reliability before economic closure.",
+      "assessment": "mixed",
+      "then": "NRC confirms40years operation and separate unit identity; comparative industry-leading claim not audited.",
+      "since": "Restart remains subject to inspections.",
+      "analysis": "Past record distinct from guaranteed future safety.",
+      "evidence_ids": [
+        "late-tmi1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18933682-C003",
+      "lines": [
+        [
+          11,
+          11
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "AI infrastructure",
+      "claim": "Unit2meltdown makes the Unit1safety claim suspect because they are the same installation and presumably construction.",
+      "assessment": "overstated",
+      "then": "Distinct reactor histories must be assessed separately.",
+      "since": "NRC treatsUnit1restart through specific inspection and licensing.",
+      "analysis": "Shared site is relevant context, not evidence thatUnit1had the same accident record.",
+      "evidence_ids": [
+        "late-tmi1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18933682-C004",
+      "lines": [
+        [
+          14,
+          14
+        ]
+      ],
+      "speaker": "Joe Dominguez",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "AI infrastructure",
+      "claim": "Only nuclear can consistently supply carbon-free power every hour.",
+      "assessment": "unresolved",
+      "then": "No direct primary outcome evidence located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Exclusive power-technology claim; geothermal, hydro and storage combinations require comparison beyond this audit.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18933682-C005",
+      "lines": [
+        [
+          19,
+          19
+        ]
+      ],
+      "speaker": "Livia Garofalo",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "AI infrastructure",
+      "claim": "The promised future plant supply and AI infrastructure are projections with uncertain details.",
+      "assessment": "supported",
+      "then": "Announced restart is not completed generation.",
+      "since": "NRC still describes conditional restart requirements.",
+      "analysis": "Valid temporal distinction.",
+      "evidence_ids": [
+        "late-tmi1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18933682-C006",
+      "lines": [
+        [
+          23,
+          23
+        ]
+      ],
+      "speaker": "Livia Garofalo",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "usefulness",
+      "claim": "The argument that data centers are needed because AI is needed leaves the ultimate benefit unstated.",
+      "assessment": "supported",
+      "then": "An assertion of demand does not establish socially valuable function.",
+      "since": "Capability evidence alone cannot settle desired spending scale.",
+      "analysis": "Argument criticism, not denial of all useful AI.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "18933682-C007",
+      "lines": [
+        [
+          25,
+          25
+        ]
+      ],
+      "speaker": "Maia Woluchem",
+      "speaker_role": "guest",
+      "speech_act": "prediction",
+      "topic": "AI infrastructure",
+      "claim": "Future chips and smaller data centers may alter infrastructure needs.",
+      "assessment": "unresolved",
+      "then": "No direct primary outcome evidence located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Explicit conditional possibility, not prediction that current centers must be obsolete.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18933682-C008",
+      "lines": [
+        [
+          32,
+          32
+        ]
+      ],
+      "speaker": "Livia Garofalo",
+      "speaker_role": "guest",
+      "speech_act": "question",
+      "topic": "AI infrastructure",
+      "claim": "A future refrigerator-sized data center could leave today\u2019s construction stranded.",
+      "assessment": "unresolved",
+      "then": "No direct primary outcome evidence located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Hypothetical uncertainty about scale, not current equivalent compute.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18933682-C009",
+      "lines": [
+        [
+          53,
+          53
+        ]
+      ],
+      "speaker": "Meta",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "AGI",
+      "claim": "Meta is pursuing personal superintelligence.",
+      "assessment": "not_testable",
+      "then": "Unspecified aspirational label; no operational threshold.",
+      "since": "No benchmark here establishes superintelligence.",
+      "analysis": "Corporate pursuit is not demonstrated achievement.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18933682-C010",
+      "lines": [
+        [
+          54,
+          54
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "interpretation",
+      "topic": "personalization",
+      "claim": "Personal superintelligence means a chatbot accessing personal affairs.",
+      "assessment": "mixed",
+      "then": "Personalized assistants can use user context.",
+      "since": "This characterization does not assess any defined superintelligence criterion.",
+      "analysis": "Rhetorical interpretation, not test of generic capability.",
+      "evidence_ids": [
+        "root-fewshot"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18933682-C011",
+      "lines": [
+        [
+          65,
+          65
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "reasoning",
+      "claim": "Personal superintelligence hears prompts and reasons.",
+      "assessment": "not_testable",
+      "then": "Song parody of marketing claims.",
+      "since": "Not an endorsed capability prediction.",
+      "analysis": "Functional reasoning evidence is distinct from this joke.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18933682-C012",
+      "lines": [
+        [
+          83,
+          83
+        ]
+      ],
+      "speaker": "Guardian headline",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "military autonomy",
+      "claim": "Military AI enables bombing faster than human thought.",
+      "assessment": "unresolved",
+      "then": "No direct primary outcome evidence located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Processing speed, targeting accuracy and authorization latency conflated; exact system not evaluated.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18933682-C013",
+      "lines": [
+        [
+          83,
+          83
+        ]
+      ],
+      "speaker": "Guardian subhead",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "military autonomy",
+      "claim": "Planning scale and speed could sideline human decisions.",
+      "assessment": "unresolved",
+      "then": "No direct primary outcome evidence located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Conditional human-factors risk; no quantified causal outcome supplied.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18933682-C014",
+      "lines": [
+        [
+          86,
+          86
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "learning",
+      "claim": "AI systems rely on substantial human labeling work.",
+      "assessment": "supported",
+      "then": "Human feedback and annotation are established components.",
+      "since": "ReasoningRLcan also use automatically verifiable rewards.",
+      "analysis": "Some or substantial human input does not mean each live answer is manually produced.",
+      "evidence_ids": [
+        "root-rlhf",
+        "root-r1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18933682-C015",
+      "lines": [
+        [
+          86,
+          86
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "automation",
+      "claim": "AI is always people.",
+      "assessment": "mixed",
+      "then": "True as labor/institutional dependence; false if literal claim of humans executing every inference.",
+      "since": "Automated systems retain real bounded capabilities.",
+      "analysis": "Interpret slogan in immediate labeling context.",
+      "evidence_ids": [
+        "root-rlhf",
+        "root-swebench"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18933682-C016",
+      "lines": [
+        [
+          86,
+          86
+        ]
+      ],
+      "speaker": "Swedish newspaper investigation via The Verge",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "human involvement",
+      "claim": "Meta glasses footage is sent to human contractors, including sensitive scenes.",
+      "assessment": "unresolved",
+      "then": "No direct primary outcome evidence located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific data-handling investigation not primary-verified here; not allAI inference human-assisted.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18933682-C017",
+      "lines": [
+        [
+          87,
+          87
+        ]
+      ],
+      "speaker": "Bernie Sanders",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "AGI risk",
+      "claim": "Could AI surpass human intelligence and threaten humanity?",
+      "assessment": "unresolved",
+      "then": "Question specifies neither capability domain nor risk pathway.",
+      "since": "Bounded human-superior tasks do not settle broad future danger.",
+      "analysis": "Question retained, not Sanders assertion.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18933682-C018",
+      "lines": [
+        [
+          87,
+          87
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "sentience and risk",
+      "claim": "Yudkowsky\u2019s feared catastrophe requires machines becoming sentient.",
+      "assessment": "overstated",
+      "then": "Agency/control risk does not logically require subjective experience.",
+      "since": "Behavioral agent risks can be tested without consciousness.",
+      "analysis": "Attribution to his exact argument needs direct source; reject conflation, not allrisk.",
+      "evidence_ids": [
+        "late-agentmisalign2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18933682-C019",
+      "lines": [
+        [
+          90,
+          90
+        ]
+      ],
+      "speaker": "Verena Krebs",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "editing",
+      "claim": "Grammarly can check prepositions and flag convoluted sentences.",
+      "assessment": "supported",
+      "then": "Established grammar-assistance function.",
+      "since": "No subsequent evidence of generic impossibility.",
+      "analysis": "Individual correction quality still variable.",
+      "evidence_ids": [
+        "root-writing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18933682-C020",
+      "lines": [
+        [
+          90,
+          90
+        ]
+      ],
+      "speaker": "Grammarly expert-review feature",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "expert simulation",
+      "claim": "Generated feedback can stand in for particular living or dead experts.",
+      "assessment": "unresolved",
+      "then": "No direct primary outcome evidence located for this precise claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Persona simulation does not establish faithfulness to any person\u2019s actual judgment.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18933682-C021",
+      "lines": [
+        [
+          90,
+          90
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "usefulness",
+      "claim": "Grammar checking is a legitimate useful application of language technology.",
+      "assessment": "supported",
+      "then": "Bounded editing can improve text.",
+      "since": "Human review remains appropriate.",
+      "analysis": "Favorable concession explicitly retained.",
+      "evidence_ids": [
+        "root-writing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18933682-C022",
+      "lines": [
+        [
+          104,
+          104
+        ]
+      ],
+      "speaker": "Ranganathan and Ye",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "productivity",
+      "claim": "In their studied company AI accompanied faster work and a wider task scope.",
+      "assessment": "supported",
+      "then": "Author report supports that site-specific observation.",
+      "since": "No direct later follow-up identified.",
+      "analysis": "Observational scope; transcript supplies described design.",
+      "evidence_ids": [
+        "late-intensification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18933682-C023",
+      "lines": [
+        [
+          104,
+          104
+        ]
+      ],
+      "speaker": "Ranganathan and Ye",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "work intensity",
+      "claim": "Employees extended their working hours despite no explicit request.",
+      "assessment": "supported",
+      "then": "Reported observation at the studied site.",
+      "since": "No direct later follow-up identified.",
+      "analysis": "Does not establish all workers or AI-alone causation.",
+      "evidence_ids": [
+        "late-intensification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18933682-C024",
+      "lines": [
+        [
+          104,
+          104
+        ]
+      ],
+      "speaker": "Ranganathan and Ye",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "work quality",
+      "claim": "Expanded workload may eventually cause fatigue,burnout,poorer judgment and work quality.",
+      "assessment": "mixed",
+      "then": "Plausible conditional mechanism, not established universal longitudinal effect.",
+      "since": "No direct later causal test identified for these outcomes.",
+      "analysis": "Do not turn may into did or every workplace.",
+      "evidence_ids": [
+        "late-intensification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18933682-C025",
+      "lines": [
+        [
+          104,
+          104
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "usefulness",
+      "claim": "AI intensifies work and makes jobs worse.",
+      "assessment": "overstated",
+      "then": "Site-specific evidence cannot establish all jobs; controlled productivity benefits also existed.",
+      "since": "No universal welfare result by cutoff.",
+      "analysis": "More output and longer hours can coexist; job quality depends governance.",
+      "evidence_ids": [
+        "late-intensification",
+        "root-writing",
+        "early-scribe2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18933682-C026",
+      "lines": [
+        [
+          105,
+          105
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "endorsement",
+      "topic": "work intensity",
+      "claim": "The intensification study supports the show\u2019s prior warning.",
+      "assessment": "supported",
+      "then": "Consistent with possibility that time savings are absorbed into more work.",
+      "since": "Does not prove all uses worsen work.",
+      "analysis": "Endorsement retained with bounded reading.",
+      "evidence_ids": [
+        "late-intensification"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "notes": [
+    "Full transcript read. Most episode concerns economic forecasts, local organizing, energy policy and ethics; those without technical capability assertions are context. Nuclear technical claims retained as upstream AI infrastructure, notLLM claims."
+  ]
+}

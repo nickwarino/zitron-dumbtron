@@ -1,0 +1,1171 @@
+{
+  "id": "13147638",
+  "episode": 4,
+  "sequence": 4,
+  "reviewer": "early",
+  "line_count": 173,
+  "read_ranges": [
+    [
+      1,
+      45
+    ],
+    [
+      46,
+      90
+    ],
+    [
+      91,
+      135
+    ],
+    [
+      136,
+      173
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 14,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 15,
+      "end": 15,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 16,
+      "end": 18,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C001"
+      ]
+    },
+    {
+      "start": 19,
+      "end": 19,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C001",
+        "13147638-C002"
+      ]
+    },
+    {
+      "start": 20,
+      "end": 20,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 21,
+      "end": 21,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C003",
+        "13147638-C004"
+      ]
+    },
+    {
+      "start": 22,
+      "end": 22,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C003"
+      ]
+    },
+    {
+      "start": 23,
+      "end": 23,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 24,
+      "end": 26,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C005"
+      ]
+    },
+    {
+      "start": 27,
+      "end": 27,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C005",
+        "13147638-C006"
+      ]
+    },
+    {
+      "start": 28,
+      "end": 28,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C005",
+        "13147638-C006",
+        "13147638-C007"
+      ]
+    },
+    {
+      "start": 29,
+      "end": 29,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C005",
+        "13147638-C007"
+      ]
+    },
+    {
+      "start": 30,
+      "end": 33,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C008"
+      ]
+    },
+    {
+      "start": 34,
+      "end": 34,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 35,
+      "end": 39,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C009"
+      ]
+    },
+    {
+      "start": 40,
+      "end": 42,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 43,
+      "end": 46,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C003"
+      ]
+    },
+    {
+      "start": 47,
+      "end": 47,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 48,
+      "end": 49,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C006",
+        "13147638-C010"
+      ]
+    },
+    {
+      "start": 50,
+      "end": 50,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C006"
+      ]
+    },
+    {
+      "start": 51,
+      "end": 52,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C011"
+      ]
+    },
+    {
+      "start": 53,
+      "end": 57,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 58,
+      "end": 58,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C012"
+      ]
+    },
+    {
+      "start": 59,
+      "end": 60,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C013"
+      ]
+    },
+    {
+      "start": 61,
+      "end": 64,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 65,
+      "end": 66,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C014"
+      ]
+    },
+    {
+      "start": 67,
+      "end": 67,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C014",
+        "13147638-C015"
+      ]
+    },
+    {
+      "start": 68,
+      "end": 69,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C014"
+      ]
+    },
+    {
+      "start": 70,
+      "end": 71,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 72,
+      "end": 72,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C016"
+      ]
+    },
+    {
+      "start": 73,
+      "end": 74,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C017"
+      ]
+    },
+    {
+      "start": 75,
+      "end": 75,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 76,
+      "end": 77,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C018"
+      ]
+    },
+    {
+      "start": 78,
+      "end": 92,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 93,
+      "end": 93,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C011"
+      ]
+    },
+    {
+      "start": 94,
+      "end": 94,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 95,
+      "end": 96,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C017",
+        "13147638-C019"
+      ]
+    },
+    {
+      "start": 97,
+      "end": 97,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C020"
+      ]
+    },
+    {
+      "start": 98,
+      "end": 98,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C021"
+      ]
+    },
+    {
+      "start": 99,
+      "end": 100,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C022"
+      ]
+    },
+    {
+      "start": 101,
+      "end": 101,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 102,
+      "end": 103,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C023"
+      ]
+    },
+    {
+      "start": 104,
+      "end": 104,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C023",
+        "13147638-C024"
+      ]
+    },
+    {
+      "start": 105,
+      "end": 109,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 110,
+      "end": 110,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C025",
+        "13147638-C026"
+      ]
+    },
+    {
+      "start": 111,
+      "end": 111,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C026"
+      ]
+    },
+    {
+      "start": 112,
+      "end": 116,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 117,
+      "end": 117,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C027"
+      ]
+    },
+    {
+      "start": 118,
+      "end": 120,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 121,
+      "end": 121,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C028"
+      ]
+    },
+    {
+      "start": 122,
+      "end": 122,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C029"
+      ]
+    },
+    {
+      "start": 123,
+      "end": 123,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C030"
+      ]
+    },
+    {
+      "start": 124,
+      "end": 137,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 138,
+      "end": 139,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C031"
+      ]
+    },
+    {
+      "start": 140,
+      "end": 141,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 142,
+      "end": 143,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C032"
+      ]
+    },
+    {
+      "start": 144,
+      "end": 155,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 156,
+      "end": 156,
+      "kind": "capability",
+      "claim_ids": [
+        "13147638-C006"
+      ]
+    },
+    {
+      "start": 157,
+      "end": 173,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "13147638-C001",
+      "lines": [
+        [
+          16,
+          19
+        ]
+      ],
+      "speaker": "Jonathan Flowers",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "image generation",
+      "claim": "An algorithmically generated image won a digital-art contest and has visual unity.",
+      "assessment": "unresolved",
+      "then": "Discussion reports the contest outcome.",
+      "since": "No direct later test identified.",
+      "analysis": "Contest and aesthetic judgment are separate from model personhood; original contest record not inspected.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13147638-C002",
+      "lines": [
+        [
+          19,
+          19
+        ]
+      ],
+      "speaker": "Jonathan Flowers",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "creativity",
+      "claim": "The image-generation process generally lacks a human agent or intended experience.",
+      "assessment": "overstated",
+      "then": "The same episode describes human prompting, selection and Salaf.",
+      "since": "No direct later test identified.",
+      "analysis": "Absence of a conscious machine does not mean absence of human creative direction.",
+      "evidence_ids": [
+        "salaf-2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C003",
+      "lines": [
+        [
+          21,
+          22
+        ],
+        [
+          43,
+          46
+        ]
+      ],
+      "speaker": "Jonathan Flowers",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "art",
+      "claim": "Current generated images are not art because they express no experience or intention.",
+      "assessment": "not_testable",
+      "then": "A stated Deweyan criterion, not a measured technical limit.",
+      "since": "No direct later test identified.",
+      "analysis": "The normative definition is contestable; later concession explicitly allows artistic use.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13147638-C004",
+      "lines": [
+        [
+          21,
+          21
+        ]
+      ],
+      "speaker": "Jonathan Flowers",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "usefulness",
+      "claim": "Generative image algorithms could be used artistically as sophisticated tools.",
+      "assessment": "supported",
+      "then": "Salaf documents an existing artist-directed generative process.",
+      "since": "No direct later test identified.",
+      "analysis": "A positive concession within the criticism.",
+      "evidence_ids": [
+        "salaf-2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C005",
+      "lines": [
+        [
+          24,
+          29
+        ]
+      ],
+      "speaker": "Negar Rostamzadeh",
+      "speaker_role": "guest",
+      "speech_act": "question",
+      "topic": "generation",
+      "claim": "How much prompting, fine-tuning and artist selection produced the winning image?",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Process unknown to the guest; uncertainty should not become an incapability claim.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13147638-C006",
+      "lines": [
+        [
+          27,
+          28
+        ],
+        [
+          48,
+          50
+        ],
+        [
+          156,
+          156
+        ]
+      ],
+      "speaker": "Negar Rostamzadeh",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "art",
+      "claim": "Artists already use generative models to communicate rich personal stories.",
+      "assessment": "supported",
+      "then": "Salaf artist statement describes an ancestral narrative and curated generation.",
+      "since": "No direct later test identified.",
+      "analysis": "Supports artist-led use, not autonomous model subjectivity.",
+      "evidence_ids": [
+        "salaf-2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C007",
+      "lines": [
+        [
+          28,
+          29
+        ]
+      ],
+      "speaker": "Negar Rostamzadeh",
+      "speaker_role": "guest",
+      "speech_act": "question",
+      "topic": "memorization",
+      "claim": "Was the generated image close to a pre-existing artwork?",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific output provenance requires matching work, not inference from training mechanism.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13147638-C008",
+      "lines": [
+        [
+          30,
+          33
+        ]
+      ],
+      "speaker": "Negar Rostamzadeh",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "style imitation",
+      "claim": "Generators can produce images resembling a named artist\u2019s style.",
+      "assessment": "supported",
+      "then": "DALL-E 2 establishes text-conditioned image generation and style-like control.",
+      "since": "No direct later test identified.",
+      "analysis": "General style control established; exact Rutkowski examples unverified here.",
+      "evidence_ids": [
+        "root-dalle2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C009",
+      "lines": [
+        [
+          35,
+          39
+        ]
+      ],
+      "speaker": "Jennifer Lena",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "art",
+      "claim": "AI output is not art because it lacks artist-community production and legitimation.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Sociological/normative criterion; the episode later acknowledges community-based tool use.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13147638-C010",
+      "lines": [
+        [
+          48,
+          49
+        ]
+      ],
+      "speaker": "Negar Rostamzadeh",
+      "speaker_role": "guest",
+      "speech_act": "anecdote",
+      "topic": "usefulness",
+      "claim": "Salaf used generative models to express Saudi/Iraqi ancestral history and erasure.",
+      "assessment": "supported",
+      "then": "The original gallery statement confirms the project and method.",
+      "since": "No direct later test identified.",
+      "analysis": "Direct counterexample to universal absence of personal narrative in AI-assisted output.",
+      "evidence_ids": [
+        "salaf-2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C011",
+      "lines": [
+        [
+          51,
+          52
+        ],
+        [
+          93,
+          93
+        ]
+      ],
+      "speaker": "Negar Rostamzadeh",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "accessibility",
+      "claim": "Generative tools can make some art-making processes more accessible.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Plausible possibility qualified by access barriers; no measured accessibility comparison supplied.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13147638-C012",
+      "lines": [
+        [
+          58,
+          58
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "art",
+      "claim": "The image-generation machine itself is not an artist with intention.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Philosophical authorship criterion rather than denial of image-generation capacity.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13147638-C013",
+      "lines": [
+        [
+          59,
+          60
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "creativity",
+      "claim": "Skilled prompting and selection may embody artistic intention.",
+      "assessment": "supported",
+      "then": "Salaf supplies an artist-directed example.",
+      "since": "No direct later test identified.",
+      "analysis": "Explicit concession differs from saying the machine has intentions.",
+      "evidence_ids": [
+        "salaf-2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C014",
+      "lines": [
+        [
+          65,
+          69
+        ]
+      ],
+      "speaker": "Jonathan Flowers",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "autonomy",
+      "claim": "Image creation depends on human social work and selective direction, not an isolated autonomous artist.",
+      "assessment": "supported",
+      "then": "Salaf documents curation; DALL-E 2 documents trained conditional generation.",
+      "since": "No direct later test identified.",
+      "analysis": "Dependence does not imply inability to automate individual creative operations.",
+      "evidence_ids": [
+        "salaf-2021",
+        "root-dalle2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C015",
+      "lines": [
+        [
+          67,
+          67
+        ]
+      ],
+      "speaker": "Jonathan Flowers",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "art",
+      "claim": "Generative tools can participate in the same selective artistic process as other tools.",
+      "assessment": "supported",
+      "then": "Salaf is the concrete example accepted by the guest.",
+      "since": "No direct later test identified.",
+      "analysis": "Narrows earlier categorical rhetoric about all generated images.",
+      "evidence_ids": [
+        "salaf-2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C016",
+      "lines": [
+        [
+          72,
+          72
+        ]
+      ],
+      "speaker": "Quoted Jason Allen",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "replacement",
+      "claim": "AI has defeated human art-making and made art obsolete.",
+      "assessment": "overstated",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A contest result does not entail obsolescence of all human art; no exhaustive replacement evidence.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13147638-C017",
+      "lines": [
+        [
+          73,
+          74
+        ],
+        [
+          95,
+          96
+        ]
+      ],
+      "speaker": "Jonathan Flowers",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "dialogue",
+      "claim": "Ai-Da answered pre-submitted questions using a language model.",
+      "assessment": "supported",
+      "then": "Official hearing Q19 confirms advance questions and a language model.",
+      "since": "No direct later test identified.",
+      "analysis": "Prepared responses do not establish autonomous firsthand testimony.",
+      "evidence_ids": [
+        "parliament-2022-aida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C018",
+      "lines": [
+        [
+          76,
+          77
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "testimony",
+      "claim": "Language-model output is not oath-bound human testimony.",
+      "assessment": "supported",
+      "then": "Official hearing labels Ai-Da a proxy, with Meller responsible.",
+      "since": "No direct later test identified.",
+      "analysis": "Addresses the specific public framing, not a general legal ruling.",
+      "evidence_ids": [
+        "parliament-2022-aida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C019",
+      "lines": [
+        [
+          95,
+          96
+        ]
+      ],
+      "speaker": "Jonathan Flowers",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "experience",
+      "claim": "Ai-Da\u2019s responses do not report its own subjective artistic experience.",
+      "assessment": "supported",
+      "then": "The hearing explicitly distinguishes generated speech from subjective experience.",
+      "since": "No direct later test identified.",
+      "analysis": "No machine experience demonstrated by the event.",
+      "evidence_ids": [
+        "parliament-2022-aida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C020",
+      "lines": [
+        [
+          97,
+          97
+        ]
+      ],
+      "speaker": "Jonathan Flowers",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "art",
+      "claim": "Ai-Da can be interesting as a human contemporary-art project.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Aesthetic evaluation and concession, not model capability measurement.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13147638-C021",
+      "lines": [
+        [
+          98,
+          98
+        ]
+      ],
+      "speaker": "Jonathan Flowers",
+      "speaker_role": "guest",
+      "speech_act": "prediction",
+      "topic": "replacement",
+      "claim": "AI will not take over art unless people delegate artistic production.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Conditional sociotechnical forecast; no direct later test identified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13147638-C022",
+      "lines": [
+        [
+          99,
+          100
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "robotics",
+      "claim": "Ai-Da combines robotic drawing, computer vision and language generation.",
+      "assessment": "supported",
+      "then": "Hearing Q20\u201321 describes these components.",
+      "since": "No direct later test identified.",
+      "analysis": "Integrated machinery, not one general mind.",
+      "evidence_ids": [
+        "parliament-2022-aida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C023",
+      "lines": [
+        [
+          102,
+          104
+        ]
+      ],
+      "speaker": "Jennifer Lena",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "robotics",
+      "claim": "Earlier Ai-Da paintings required human mapping and painting, including Susie Emery.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific historical workflow and person attribution need independent project records.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13147638-C024",
+      "lines": [
+        [
+          104,
+          104
+        ]
+      ],
+      "speaker": "Jennifer Lena",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "robotics",
+      "claim": "Newer Ai-Da work may be painted by the robot itself.",
+      "assessment": "supported",
+      "then": "October 2022 hearing describes brush-and-palette robotic painting.",
+      "since": "No direct later test identified.",
+      "analysis": "Project testimony supports mechanical production, not independently audited authorship.",
+      "evidence_ids": [
+        "parliament-2022-aida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C025",
+      "lines": [
+        [
+          110,
+          110
+        ]
+      ],
+      "speaker": "Quoted Aidan Meller",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "creative collaboration",
+      "claim": "Ai-Da can converse about ideas and suggest areas for new artwork.",
+      "assessment": "mixed",
+      "then": "Hearing records Meller\u2019s claim; language generation can provide proposals.",
+      "since": "No direct later test identified.",
+      "analysis": "Claim of interaction is plausible, but firsthand validation of creative usefulness is absent.",
+      "evidence_ids": [
+        "parliament-2022-aida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C026",
+      "lines": [
+        [
+          110,
+          111
+        ]
+      ],
+      "speaker": "Jonathan Flowers",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "ideas",
+      "claim": "Ai-Da has no ideas, intention or cognition despite anthropomorphic presentation.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Subjective intention is unestablished; functional proposal generation must be distinguished from that.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13147638-C027",
+      "lines": [
+        [
+          117,
+          117
+        ]
+      ],
+      "speaker": "Quoted Marco Donnarumma",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "AGI",
+      "claim": "Art-generation success does not establish general intelligence or universal predictability.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A successful art output cannot entail unrestricted control or AGI.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13147638-C028",
+      "lines": [
+        [
+          121,
+          121
+        ]
+      ],
+      "speaker": "Jonathan Flowers",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "commercial generation",
+      "claim": "Text-to-image systems can generate stock imagery and automate some creative gig tasks.",
+      "assessment": "supported",
+      "then": "DALL-E 2 demonstrates the relevant image-generation operation.",
+      "since": "No direct later test identified.",
+      "analysis": "Supports a task capability; compensation and full-job effects are different questions.",
+      "evidence_ids": [
+        "root-dalle2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C029",
+      "lines": [
+        [
+          122,
+          122
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "bias",
+      "claim": "Generated stock imagery may reproduce existing stereotypes.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Ghosh and Caliskan October 2023 find demographic stereotypes in Stable Diffusion.",
+      "analysis": "Supports the risk, not every image or universal worsening.",
+      "evidence_ids": [
+        "ghosh-2023-stereotypes"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C030",
+      "lines": [
+        [
+          123,
+          123
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Synthetic demographic editing is an inadequate substitute for real diversity in adversarial tests.",
+      "assessment": "mixed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Saravanan December 2023 uses synthetic images to expose bias.",
+      "analysis": "Synthetic representations can be limited yet still useful as diagnostic tests; validity is task-specific.",
+      "evidence_ids": [
+        "saravanan-2023-bias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13147638-C031",
+      "lines": [
+        [
+          138,
+          139
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "attribution",
+      "topic": "replacement",
+      "claim": "Proponents expect attractive emotional images to remove the need for human artists.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Reported advocate position, not Hanna\u2019s endorsement; no precise prediction horizon.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13147638-C032",
+      "lines": [
+        [
+          142,
+          143
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "usefulness",
+      "claim": "People give generated images social value by sharing and discussing them.",
+      "assessment": "supported",
+      "then": "Episode acknowledges observed creator communities.",
+      "since": "No direct later test identified.",
+      "analysis": "A concession of social use, inconsistent with treating all use as devoid of human context.",
+      "evidence_ids": [],
+      "confidence": "low"
+    }
+  ],
+  "notes": [
+    "All 173 physical lines read in four sequential untruncated chunks.",
+    "Guest perspectives diverge: Rostamzadeh provides positive examples; Flowers later accepts them. Do not pool guests into a single host position.",
+    "Copyright and art-market opinions without an AI capability proposition are context, not capability errors."
+  ]
+}

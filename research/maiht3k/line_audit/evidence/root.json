@@ -1,0 +1,973 @@
+{
+  "root-rag": {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020)",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "date": "2020-05-22",
+    "type": "primary paper",
+    "supports": "Combining a trained model with retrieved documents improves performance and factuality on studied knowledge-intensive tasks.",
+    "limitations": "Not perfect grounding, not evidence that any specific product implements retrieval correctly.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-writing": {
+    "title": "Noy and Zhang, experimental writing study (2023)",
+    "url": "https://doi.org/10.1126/science.adh2586",
+    "date": "2023-07-13",
+    "type": "primary paper",
+    "supports": "Randomized professional-writing experiment found faster completion and better evaluated output with ChatGPT.",
+    "limitations": "Selected short professional tasks; not universal job replacement, deep factual research, or all writing.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-support": {
+    "title": "Brynjolfsson, Li and Raymond, Generative AI at Work (2025; working paper 2023)",
+    "url": "https://doi.org/10.1093/qje/qjae044",
+    "date": "2025",
+    "type": "primary paper",
+    "supports": "Workplace study found positive average support-agent productivity effects with substantial heterogeneity; working paper available 2023.",
+    "limitations": "Specific employer and workflow; no direct causal inference about any named company layoffs or investment valuations.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-lama": {
+    "title": "Petroni et al., Language Models as Knowledge Bases? (2019)",
+    "url": "https://arxiv.org/abs/1909.01066",
+    "date": "2019",
+    "type": "primary paper",
+    "supports": "Probes recover factual relations from language-model parameters.",
+    "limitations": "Not a reliable general database or proof of human knowledge and understanding.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-othello": {
+    "title": "Li et al., Emergent World Representations (2022 preprint)",
+    "url": "https://arxiv.org/abs/2210.13382",
+    "date": "2022-10-24",
+    "type": "primary paper",
+    "supports": "Move-sequence model exhibits learned board-state representations and intervention effects.",
+    "limitations": "Controlled game domain and model; does not establish that LaMDA or every LLM represents the real world.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-fewshot": {
+    "title": "Brown et al., Language Models are Few-Shot Learners (2020)",
+    "url": "https://arxiv.org/abs/2005.14165",
+    "date": "2020-05-28",
+    "type": "primary paper",
+    "supports": "GPT-3 study operationally distinguishes target-task prompt examples from pretraining and measures transfer across tasks.",
+    "limitations": "Contamination and per-task weaknesses remain; few-shot does not mean learning without pretraining.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-funsearch": {
+    "title": "Romera-Paredes et al., FunSearch (December 2023 online)",
+    "url": "https://www.nature.com/articles/s41586-023-06924-6",
+    "date": "2023-12-14",
+    "type": "primary paper",
+    "supports": "LLM plus program search and evaluator obtains new mathematical results.",
+    "limitations": "Engineered system with humans and verifiers, not an autonomous PhD researcher.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-votes": {
+    "title": "Voteview: DW-NOMINATE data and method",
+    "url": "https://legacy.voteview.com/dw-nominate_textfile.htm",
+    "date": "undated",
+    "type": "documentation",
+    "supports": "DW-NOMINATE estimates ideological positions from roll-call votes.",
+    "limitations": "Does not itself assess a particular LLM annotation alternative.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-rlhf": {
+    "title": "Ouyang et al., Training language models to follow instructions (2022)",
+    "url": "https://arxiv.org/abs/2203.02155",
+    "date": "2022-03-04",
+    "type": "primary paper",
+    "supports": "Human-feedback training changes measured instruction-following, truthfulness and toxicity performance.",
+    "limitations": "No safety guarantee; human preferences can reward errors and sycophancy.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-deception": {
+    "title": "Park et al., AI deception: A survey (2024)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11117051/",
+    "date": "2024-05-10",
+    "type": "primary paper",
+    "supports": "Defines and investigates behavioral deception without requiring literal beliefs or desires.",
+    "limitations": "Definitions and examples have limitations; game and laboratory behavior does not establish autonomous real-world catastrophe.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-summarize": {
+    "title": "Stiennon et al., Learning to summarize from human feedback (2020)",
+    "url": "https://arxiv.org/abs/2009.01325",
+    "date": "2020-09-02",
+    "type": "primary paper",
+    "supports": "Human-feedback training improves summaries under studied evaluations.",
+    "limitations": "Fluent summaries can still omit, distort or invent; does not establish perfect summarization.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-gpqa": {
+    "title": "Rein et al., GPQA (2023)",
+    "url": "https://arxiv.org/abs/2311.12022",
+    "date": "2023-11-20",
+    "type": "primary paper",
+    "supports": "Expert-written graduate questions enable a bounded question-answering evaluation.",
+    "limitations": "Passing is not equivalent to being a scientist or performing all aspects of a PhD.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-arc": {
+    "title": "Chollet, OpenAI o3 breakthrough high score on ARC-AGI (December 2024)",
+    "url": "https://arcprize.org/blog/oai-o3-pub-breakthrough",
+    "date": "2024-12-20",
+    "type": "original report",
+    "supports": "o3 evaluation distinguishes public training examples and separate semi-private tasks.",
+    "limitations": "Participating-lab collaboration; substantial compute; not an AGI determination. Later pricing updates must not be backdated.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-circuits": {
+    "title": "Wang et al., Indirect Object Identification circuit (2022)",
+    "url": "https://arxiv.org/abs/2211.00593",
+    "date": "2022-11-01",
+    "type": "primary paper",
+    "supports": "A studied GPT-2 circuit implements indirect-object identification, with causal analysis.",
+    "limitations": "Narrow task, incomplete circuit model; not proof of consciousness or all reasoning.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-anthropic": {
+    "title": "Anthropic, Tracing the thoughts of a large language model (March 2025)",
+    "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+    "date": "2025-03-27",
+    "type": "original report",
+    "supports": "Intervention-based interpretability report describes learned internal computations, including planning-like behavior.",
+    "limitations": "Provider research, partial coverage and method limitations; no direct proof of subjective thought.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-tutor": {
+    "title": "Kestin et al., randomized college tutoring trial (June 2025)",
+    "url": "https://www.nature.com/articles/s41598-025-97652-6",
+    "date": "2025-06-03",
+    "type": "primary paper",
+    "supports": "Randomized comparison of custom AI tutoring in two college physics lessons reports learning gains.",
+    "limitations": "194 students; narrow design and time horizon; not all tutoring products or whole-education replacement.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-ptacek": {
+    "title": "Thomas Ptacek, You are all nuts (the article being criticized)",
+    "url": "https://fly.io/blog/youre-all-nuts/",
+    "date": "2025",
+    "type": "original article",
+    "supports": "Original article explicitly distinguishes stochastic code generation from inspectable generated code.",
+    "limitations": "Opinion by a practitioner; not a randomized productivity study.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-icpc": {
+    "title": "DeepMind, Gemini at the 2025 ICPC World Finals",
+    "url": "https://deepmind.google/blog/gemini-achieves-gold-medal-level-at-the-international-collegiate-programming-contest-world-finals/",
+    "date": "2025-09-17",
+    "type": "original report",
+    "supports": "Provider reports solving ten of twelve new ICPC final tasks in contest time.",
+    "limitations": "Lab report and task-specific performance; comparison conditions must be checked.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-icpccode": {
+    "title": "OpenAI, published ICPC 2025 solution code",
+    "url": "https://github.com/openai/openai-icpc-2025",
+    "date": "2025",
+    "type": "primary code",
+    "supports": "Published source permits inspection of programming contest outputs.",
+    "limitations": "Not full independent replication or sufficient evidence of AGI.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-r1": {
+    "title": "DeepSeek-R1 (January 2025)",
+    "url": "https://arxiv.org/abs/2501.12948",
+    "date": "2025-01-22",
+    "type": "primary paper",
+    "supports": "Reinforcement learning with verifiable rewards improves studied reasoning-task performance beyond base pretraining.",
+    "limitations": "Depends on a pretrained base and engineered rewards; not data-free learning.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-index": {
+    "title": "Stanford, AI Index 2025 release, April 7, 2025",
+    "url": "https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts",
+    "date": "2025-04-07",
+    "type": "original report",
+    "supports": "The 2025 annual report was published in April and reports many 2024 results.",
+    "limitations": "An award is not itself a fresh capability measurement.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-git": {
+    "title": "Pro Git, Basic Branching and Merging",
+    "url": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging",
+    "date": "undated",
+    "type": "documentation",
+    "supports": "Feature work and fixes can be developed on branches and merged to the mainline.",
+    "limitations": "Does not establish any particular company productivity claim.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-alphafold": {
+    "title": "EMBL-EBI, AlphaFold Database expansion (March 2026, updated May)",
+    "url": "https://www.ebi.ac.uk/about/news/technology-and-innovation/first-complexes-alphafold-database/",
+    "date": "2026-03-16",
+    "type": "original report",
+    "supports": "EMBL-EBI reports a substantial AlphaFold database expansion and scientific use.",
+    "limitations": "Updated May 2026; does not verify or disprove a later corporate reorganization. AlphaFold is not an LLM.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-proteins": {
+    "title": "Nature, Site-saturation mutagenesis of 500 human protein domains (2024)",
+    "url": "https://www.nature.com/articles/s41586-024-08370-4",
+    "date": "2024",
+    "type": "primary paper",
+    "supports": "Published protein-domain study uses AlphaFold structure predictions.",
+    "limitations": "Demonstrates a use, not perfect prediction or complete solution of protein folding.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-metr": {
+    "title": "METR, experienced open-source developer randomized trial (July 2025)",
+    "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+    "date": "2025-07-10",
+    "type": "primary study report",
+    "supports": "Randomized study found early-2025 AI tools slowed experienced open-source developers in the tested setting.",
+    "limitations": "Narrow population, repositories, tasks and tools; cannot generalize to all developers and future models.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-coscientist": {
+    "title": "Gottweis et al., Accelerating scientific discovery with Co-Scientist",
+    "url": "https://www.nature.com/articles/s41586-026-10644-y",
+    "date": "2026-05-19",
+    "type": "primary paper",
+    "supports": "Compound LLM system proposes scientific hypotheses with expert-in-loop laboratory validations in three biomedical applications.",
+    "limitations": "Selected problems, small expert evaluation and researcher guidance; neither autonomous full science nor clinical efficacy proven.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-alphaevolve": {
+    "title": "AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms",
+    "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+    "date": "2025-05-14",
+    "type": "original report",
+    "supports": "Provider describes LLM-generated programs, automated evaluation and new algorithmic/mathematical results.",
+    "limitations": "Engineered search system; separate mathematically checkable outputs from provider-only operational efficiency claims.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-alphaevolve2026": {
+    "title": "AlphaEvolve: How our Gemini-powered coding agent is scaling impact across fields",
+    "url": "https://deepmind.google/blog/alphaevolve-impact/",
+    "date": "2026-05-07",
+    "type": "original report",
+    "supports": "Follow-up describes wider algorithm-optimization applications.",
+    "limitations": "Provider report; new problem-specific claims need independent verification.",
+    "verified": true,
+    "verification_note": "Inspected primary source in this conversation; details are bounded by the stated scope."
+  },
+  "root-gsm-symbolic": {
+    "title": "GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning",
+    "url": "https://arxiv.org/abs/2410.05229",
+    "date": "2024-10-07",
+    "supports": "Controlled variants expose sensitivity to numerical changes and irrelevant clauses in tested models.",
+    "limitations": "Supports reliability limits, not a proof that no model performs any reasoning; abstract reviewed; revisions in August 2025 must not be backdated.",
+    "type": "primary paper",
+    "verified": true,
+    "verification_note": "Primary abstract inspected in current turn."
+  },
+  "root-illusion-thinking": {
+    "title": "The Illusion of Thinking",
+    "url": "https://arxiv.org/abs/2506.06941",
+    "date": "2025-06-07",
+    "supports": "Controlled puzzles show different regimes and accuracy collapse beyond tested complexity thresholds.",
+    "limitations": "Bounded experiments; distinguishes weak, medium and difficult regimes rather than proving no thinking of any kind. Later revisions July and November 2025.",
+    "type": "primary paper",
+    "verified": true,
+    "verification_note": "Primary abstract inspected in current turn."
+  },
+  "root-tool-thinking": {
+    "title": "Thinking Is Not an Illusion: Tool Augmentations",
+    "url": "https://arxiv.org/abs/2507.17699",
+    "date": "2025-07-23",
+    "supports": "Follow-up compares models with Python and scratchpad tools and reports improvements on the Apple puzzles.",
+    "limitations": "Tool-augmented systems differ from unaided models; preprint abstract reviewed, not a full reproduction.",
+    "type": "primary paper",
+    "verified": true,
+    "verification_note": "Primary abstract inspected in current turn."
+  },
+  "root-codex2021": {
+    "title": "Evaluating Large Language Models Trained on Code",
+    "url": "https://arxiv.org/abs/2107.03374",
+    "date": "2021-07-07",
+    "type": "primary research or research-author report",
+    "supports": "Executable unit tests demonstrate nonzero code-generation success and benefits from repeated sampling.",
+    "limitations": "Short function benchmark; not autonomous software engineering, perfect security, or whole-job replacement.",
+    "verified": true,
+    "verification_note": "Primary abstract/project page or research-author summary inspected in current turn."
+  },
+  "root-rfdiffusion": {
+    "title": "De novo design of protein structure and function with RFdiffusion",
+    "url": "https://www.nature.com/articles/s41586-023-06415-8",
+    "date": "2023-07-11",
+    "type": "primary research or research-author report",
+    "supports": "Designed protein structures and functions were experimentally characterized.",
+    "limitations": "Specialized diffusion/protein system, not a general conversational LLM or clinical treatment demonstration.",
+    "verified": true,
+    "verification_note": "Primary abstract/project page or research-author summary inspected in current turn."
+  },
+  "root-rt2": {
+    "title": "RT-2: Vision-Language-Action Models",
+    "url": "https://robotics-transformer2.github.io/",
+    "date": "2023",
+    "type": "primary research or research-author report",
+    "supports": "Vision-language models fine-tuned with robotic action data produce action tokens used for closed-loop robot control.",
+    "limitations": "Bounded embodied tasks and hardware; not universal dexterity or unrestricted physical autonomy.",
+    "verified": true,
+    "verification_note": "Primary abstract/project page or research-author summary inspected in current turn."
+  },
+  "root-whisper": {
+    "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "url": "https://arxiv.org/abs/2212.04356",
+    "date": "2022-12-06",
+    "type": "primary research or research-author report",
+    "supports": "Large-scale supervised transcript prediction yields useful multilingual speech recognition on measured tasks.",
+    "limitations": "Error rates vary; not proof of equal performance across accents or perfect transcripts.",
+    "verified": true,
+    "verification_note": "Primary abstract/project page or research-author summary inspected in current turn."
+  },
+  "root-dalle2": {
+    "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+    "url": "https://arxiv.org/abs/2204.06125",
+    "date": "2022-04-13",
+    "type": "primary research or research-author report",
+    "supports": "Text-conditioned image generation and editing are demonstrated.",
+    "limitations": "Does not prove every requested image is correct or that models have artistic subjective intention.",
+    "verified": true,
+    "verification_note": "Primary abstract/project page or research-author summary inspected in current turn."
+  },
+  "root-nist-face": {
+    "title": "NIST Face Recognition Vendor Test: Demographic Effects",
+    "url": "https://www.nist.gov/news-events/news/2019/12/nist-study-evaluates-effects-race-age-sex-face-recognition-software",
+    "date": "2019-12-19",
+    "type": "primary research or research-author report",
+    "supports": "Large comparison documents identity matching and demographic differentials across many algorithms.",
+    "limitations": "Different error types and algorithms differ; not every algorithm has equal disparities or every surveillance deployment is warranted.",
+    "verified": true,
+    "verification_note": "Primary abstract/project page or research-author summary inspected in current turn."
+  },
+  "root-emotion2019": {
+    "title": "Emotional Expressions Reconsidered",
+    "url": "https://www.psychologicalscience.org/journals/pspi/1529100619832930/",
+    "date": "2019-07",
+    "type": "primary research or research-author report",
+    "supports": "Facial configuration is not a stable one-to-one indicator of emotion across contexts and cultures.",
+    "limitations": "Above-chance associations can exist; does not prove every context-informed predictive model is impossible.",
+    "verified": true,
+    "verification_note": "Primary abstract/project page or research-author summary inspected in current turn."
+  },
+  "root-swebench": {
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "url": "https://arxiv.org/abs/2310.06770",
+    "date": "2023-10-10",
+    "type": "primary paper",
+    "supports": "Public evaluation of codebase issue resolution demonstrates a practical measurable task and severe limitations of 2023 models.",
+    "limitations": "Do not substitute 2023 pass rates for newer systems; task tests do not measure all software engineering or productivity.",
+    "verified": true,
+    "verification_note": "Primary abstract or full article inspected in current turn."
+  },
+  "root-planning": {
+    "title": "On the Planning Abilities of Large Language Models",
+    "url": "https://arxiv.org/abs/2302.06706",
+    "date": "2023-02-13",
+    "type": "primary paper",
+    "supports": "Controlled planning benchmarks expose low unaided success and somewhat better heuristic/human-in-loop performance in studied models.",
+    "limitations": "Historical models and selected tasks; not a theorem that no model or scaffold can ever plan.",
+    "verified": true,
+    "verification_note": "Primary abstract or full article inspected in current turn."
+  },
+  "root-selfcritique": {
+    "title": "Can Large Language Models Really Improve by Self-critiquing Their Own Plans?",
+    "url": "https://arxiv.org/abs/2310.08118",
+    "date": "2023-10-12",
+    "type": "primary paper",
+    "supports": "Studied GPT-4 self-critiquing can worsen plans; external sound verification helps.",
+    "limitations": "No guarantee that arbitrary self-reflection loops improve accuracy; does not establish all future self-critique is ineffective.",
+    "verified": true,
+    "verification_note": "Primary abstract or full article inspected in current turn."
+  },
+  "root-tom": {
+    "title": "Testing theory of mind in large language models and humans",
+    "url": "https://www.nature.com/articles/s41562-024-01882-z",
+    "date": "2024-05-20",
+    "type": "primary paper",
+    "supports": "Task battery and controls show GPT-4 performing well on several mental-state inference tasks, with important failures and framing effects.",
+    "limitations": "Behavioral task evidence; neither subjective experience nor uniform, robust human-like understanding established.",
+    "verified": true,
+    "verification_note": "Primary abstract or full article inspected in current turn."
+  },
+  "root-asr-disparity": {
+    "title": "Racial disparities in automated speech recognition",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32205437/",
+    "date": "2020-03-23",
+    "type": "primary paper",
+    "supports": "Measured racial disparities in error rates across studied commercial recognizers.",
+    "limitations": "Historical systems and speech data; not every current model or dialect has identical errors.",
+    "verified": true,
+    "verification_note": "Primary abstract or full article inspected in current turn."
+  },
+  "root-hallucinations2026": {
+    "title": "Evaluating large language models for accuracy incentivizes hallucinations",
+    "url": "https://www.nature.com/articles/s41586-026-10549-w.pdf",
+    "date": "2026-04-22",
+    "type": "primary paper",
+    "supports": "Next-token pretraining and accuracy-centered evaluation can incentivize confident guessing; error-free training data alone does not remove statistical uncertainty. Mitigations can reduce errors.",
+    "limitations": "Formal results depend on stated assumptions; does not prove every answer unreliable or all mitigation futile. Empirical examples do not establish every model has identical rates.",
+    "verified": true,
+    "verification_note": "Primary PDF introduction, abstract and theoretical framing inspected; 22 April 2026 online publication."
+  },
+  "root-asu2024": {
+    "title": "ASU collaboration announcement",
+    "url": "https://newsroom.asu.edu/press-releases/arizona-state-university-collaboration-openai-charts-future-ai-higher-education",
+    "date": "2024-01-18",
+    "type": "original institutional report",
+    "supports": "Announces experimental educational partnership and says Enterprise prompts are not used for training.",
+    "limitations": "Policy assertion, not independent security audit or measured learning result.",
+    "verified": true
+  },
+  "root-jill2017": {
+    "title": "Jill Watson, Round Three",
+    "url": "https://news.gatech.edu/news/2017/01/09/jill-watson-round-three",
+    "date": "2017-01-09",
+    "type": "original institutional report",
+    "supports": "Confirms undisclosed 2016 FAQ assistant and later limited FAQ/social functions.",
+    "limitations": "Institutional self-report; not evidence for complete teacher replacement.",
+    "verified": true
+  },
+  "root-cdt2022": {
+    "title": "Students and Teachers Warn That Schools Use of Monitoring Software Is Harming Students",
+    "url": "https://cdt.org/insights/students-and-teachers-warn-that-schools-use-of-monitoring-software-is-harming-students/",
+    "date": "2022-08-03",
+    "type": "original survey report",
+    "supports": "Student reports indicate demographic differences in discipline and involuntary disclosure.",
+    "limitations": "Search-indexed primary summary inspected; page fetch failed. Self-report does not isolate causal AI effects.",
+    "verified": true
+  },
+  "root-extraction2023": {
+    "title": "Extracting Training Data from ChatGPT",
+    "url": "https://not-just-memorization.github.io/extracting-training-data-from-chatgpt.html",
+    "date": "2023-11-28",
+    "type": "primary research project",
+    "supports": "Demonstrates training-data extraction including personal information from a production model.",
+    "limitations": "Does not demonstrate immediate leakage of every private prompt or ASU Enterprise data.",
+    "verified": true
+  },
+  "root-tutorcopilot": {
+    "title": "Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise",
+    "url": "https://arxiv.org/abs/2410.03017",
+    "date": "2024-10-03",
+    "type": "primary paper",
+    "supports": "Randomized human-tutor assistance trial reports improved student topic mastery, especially with lower-rated tutors.",
+    "limitations": "Human tutors remain in loop; not chatbot replacement or proof all inequalities reduced. Abstract inspected.",
+    "verified": true
+  },
+  "root-pigeon": {
+    "title": "PIGEON: Predicting Image Geolocations",
+    "url": "https://arxiv.org/abs/2307.05845v4",
+    "date": "2023-12-17",
+    "type": "primary paper",
+    "supports": "Geoguessr-trained and Flickr/Wikipedia-trained models demonstrate image geolocation.",
+    "limitations": "Success depends on image distribution; not exact location from every image. v4 predates episode 26.",
+    "verified": true
+  },
+  "root-vong2024": {
+    "title": "Grounded language acquisition through the eyes and ears of a single child",
+    "url": "https://gwern.net/doc/ai/nn/cnn/2024-vong.pdf",
+    "date": "2024-02-02",
+    "type": "primary paper",
+    "supports": "CVCL learns word-image associations and generalizes from61hours of a single child's recordings; shuffled control near chance.",
+    "limitations": "Not full child language acquisition; transcripts, repeated training and architecture differ from human development. Primary paper mirrored PDF inspected.",
+    "verified": true
+  },
+  "root-ferrisaiday": {
+    "title": "Ferris AI Day stations",
+    "url": "https://www.ferrisaiday.com/",
+    "date": "2023-12-01",
+    "type": "original event program",
+    "supports": "Lists social-media safety workshop, DeepfaceLive demonstration, and predefined DeepRacer course.",
+    "limitations": "Event publicity establishes described intent, not independently observed conduct or educational effect.",
+    "verified": true
+  },
+  "root-asimov2024": {
+    "title": "DARPA exploring ways to assess ethics for autonomous weapons",
+    "url": "https://www.darpa.mil/news/2024/asimov-approaches",
+    "date": "2024-12-19",
+    "type": "original program update",
+    "supports": "Seven benchmark contracts, prototype scenario modeling, explicit uncertainty about achieving objectives.",
+    "limitations": "Program description, not evidence of successful universal ethical certification.",
+    "verified": true
+  },
+  "root-mcas2019": {
+    "title": "NTSB: Assumptions Used in the Safety Assessment Process",
+    "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/ASR1901.pdf",
+    "date": "2019-09",
+    "type": "primary investigation report",
+    "supports": "Pages2–4 describe pilot trim inputs and physical cutout controls; questions assumed recognition/response under multiple alerts.",
+    "limitations": "Historical investigation; control existence is not proof recovery was easy or feasible in each accident.",
+    "verified": true
+  },
+  "root-uber2019": {
+    "title": "NTSB Tempe automated test vehicle investigation",
+    "url": "https://www.ntsb.gov/investigations/pages/HWY18MH010.aspx",
+    "date": "2019-11-19",
+    "type": "primary investigation report",
+    "supports": "Missed pedestrian classification, disabled emergency braking, operator distraction and organizational safety failures.",
+    "limitations": "Incident-specific findings; not a current fleet failure rate or criminal judgment.",
+    "verified": true
+  },
+  "root-dod2023": {
+    "title": "DoD Directive3000.09: Autonomy in Weapon Systems",
+    "url": "https://media.defense.gov/2023/Jan/25/2003149928/-1/-1/0/DOD-DIRECTIVE-3000.09-AUTONOMY-IN-WEAPONSYSTEMS.PDF",
+    "date": "2023-01-25",
+    "type": "official historical directive",
+    "supports": "Defines selection and engagement autonomy, excludes unguided munitions/mines, requires testing and operator controls.",
+    "limitations": "Normative requirements do not establish implementation success; historical 2023 edition.",
+    "verified": true
+  },
+  "root-frontiers2024": {
+    "title": "Frontiers statement on retracted AI figures",
+    "url": "https://www.frontiersin.org/news/2024/02/16/frontiers-statement-concerning-the-article-cellular-functions-of-spermatogonial-stem-cells",
+    "date": "2024-02-16",
+    "type": "original publisher statement",
+    "supports": "Confirms AI-generated figures and retraction after community criticism; reviewer concerns were not resolved.",
+    "limitations": "Specific publication failure, not all generated scientific figures.",
+    "verified": true
+  },
+  "root-moffatt2024": {
+    "title": "Moffatt v. Air Canada,2024 BCCRT149",
+    "url": "https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do",
+    "date": "2024-02-14",
+    "type": "primary tribunal decision",
+    "supports": "Paragraphs14–29 establish misleading chatbot fare guidance and airline responsibility in this case.",
+    "limitations": "Architecture was not supplied by airline; cannot assume an LLM. Retrieved public iframe via urllib after web fetch failure.",
+    "verified": true
+  },
+  "root-cvss31": {
+    "title": "CVSSv3.1 User Guide",
+    "url": "https://www.first.org/cvss/v3-1/user-guide",
+    "date": "2019",
+    "type": "official specification",
+    "supports": "Distinguishes severity from risk, requires contextual environmental assessment.",
+    "limitations": "A scoring rubric, not a guarantee of security or complete risk quantification.",
+    "verified": true
+  },
+  "root-gpt4report": {
+    "title": "GPT-4 Technical Report",
+    "url": "https://arxiv.org/abs/2303.08774",
+    "date": "2023-03-15",
+    "type": "primary technical report",
+    "supports": "Section2 explicitly withholds architecture and dataset-construction details.",
+    "limitations": "Vendor self-report; some safety/evaluation documentation exists despite missing training corpus.",
+    "verified": true
+  },
+  "root-scribes2025": {
+    "title": "Randomized trial of two ambient AI scribes",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40672471/",
+    "date": "2025-07-11",
+    "type": "primary trial preprint",
+    "supports": "238physicians: one scribe reduced measured note-writing time; both improved some reported workload outcomes, with occasional inaccuracies.",
+    "limitations": "Preprint version abstract inspected. Two-month single-system study; measured note time can omit editing within vendor applications, and clinical errors still require review.",
+    "verified": true
+  },
+  "root-trott2024": {
+    "title": "Can large language models help augment English psycholinguistic datasets?",
+    "url": "https://link.springer.com/article/10.3758/s13428-024-02337-z",
+    "date": "2024-01-23",
+    "type": "primary research",
+    "supports": "GPT4 ratings compared explicitly with human norms across six datasets and 24 dimensions; correlations positive but varying.",
+    "limitations": "English tasks; correlation is not identity of cognition, and some performance lower. Full methods/results inspected.",
+    "verified": true
+  },
+  "root-social2026": {
+    "title": "Large language models can predict the results of social science experiments",
+    "url": "https://www.nature.com/articles/s41586-026-10742-x",
+    "date": "2026-07-08",
+    "type": "primary research",
+    "supports": "Across 70 US survey experiments, model forecasts correlated with measured effects, including unpublished studies; systematically overestimated magnitudes. Secondary megastudies weaker.",
+    "limitations": "Verified primary abstract and author demo, not full paywalled analysis. Predictive augmentation does not validate arbitrary synthetic samples or replace human experiments.",
+    "verified": true
+  },
+  "root-proof2024": {
+    "title": "Seeking Reliable Election Information? Do Not Trust AI",
+    "url": "https://www.proofnews.org/seeking-election-information-dont-trust-ai/",
+    "date": "2024-02-27",
+    "type": "original test report",
+    "supports": "Expert review found frequent election-information errors in130 API answers across five models.",
+    "limitations": "Small purposive sample, historical models, API behavior may differ from product UI.",
+    "verified": true
+  },
+  "root-quint2024": {
+    "title": "AI Invents Quote From Real Person in Article by Bihar News Site",
+    "url": "https://www.thequint.com/explainers/ai-generated-article-published-by-bihar-news-site-fake-quote-a-wake-up-call",
+    "date": "2024-03-05",
+    "type": "primary reporting",
+    "supports": "Original reporter inspected publisher email acknowledging Gemini fabricated Bender quotation and published retraction.",
+    "limitations": "Original reporting based on inspected correspondence, not direct access to model session.",
+    "verified": true
+  },
+  "root-seo2024": {
+    "title": "Is Google Getting Worse? A Longitudinal Investigation of SEO Spam in Search Engines",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2024a.pdf",
+    "date": "2024-01",
+    "type": "primary research",
+    "supports": "Product-review search affected by SEO spam; mixed longitudinal metrics, declining text-quality proxies and some Google affiliate-spam improvement.",
+    "limitations": "7,392 product-review queries, roughly one year; not all queries or a causal estimate of LLM effects.",
+    "verified": true
+  },
+  "root-vlogger2024": {
+    "title": "VLOGGER: Multimodal Diffusion for Embodied Avatar Synthesis",
+    "url": "https://arxiv.org/abs/2403.08764",
+    "date": "2024-03-13",
+    "type": "primary research",
+    "supports": "Audio-driven video generation from a single photo, including gesture; evaluated on three benchmarks.",
+    "limitations": "Research model and selected benchmarks, not universal photorealism or prevalence of abuse.",
+    "verified": true
+  },
+  "root-ap2015": {
+    "title": "Automated earnings stories multiply",
+    "url": "https://www.ap.org/the-definitive-source/announcements/automated-earnings-stories-multiply/",
+    "date": "2015-06-15",
+    "type": "primary institutional report",
+    "supports": "AP describes expansion of routine earnings reporting through automated generation.",
+    "limitations": "Structured-data automation, not an LLM or whole-reporter replacement; institutional self-report. Current AP page displays June 15; contemporaneous reporting dates initial announcement to January.",
+    "verified": true
+  },
+  "root-hf2026": {
+    "title": "Hugging Face security incident disclosure",
+    "url": "https://huggingface.co/blog/security-incident-july-2026",
+    "date": "2026-07-16",
+    "type": "primary report",
+    "supports": "Victim reports unauthorized production access, LLM-assisted detection/log reconstruction, and reporting incident to law enforcement.",
+    "limitations": "Victim self-report; page may include updates. Not a general success rate of autonomous cyber operations.",
+    "verified": true
+  },
+  "root-openai-incident2026": {
+    "title": "OpenAI and Hugging Face partner to address security incident during model evaluation",
+    "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
+    "date": "2026-07-21",
+    "type": "primary report",
+    "supports": "July 28update identifies vulnerability-mediated route to internet; reduced cyber refusal configuration; private prototype restriction.",
+    "limitations": "Provider account, updated later; no inference of consciousness or every publicly deployed model capability.",
+    "verified": true
+  },
+  "root-metr-incident2026": {
+    "title": "Brief independent investigation of agents behavior in the OpenAI/Hugging Face incident",
+    "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+    "date": "2026-08-26",
+    "type": "primary report",
+    "supports": "Reviewed logs support unplanned multiagent cooperation, coordinated benchmark cheating, and real intrusion.",
+    "limitations": "Scope restricted; provider supplied data and had redaction rights; many records analyzed by fallible agents. Does not prove all provider claims or general AGI.",
+    "verified": true
+  },
+  "root-anthropic-incident2026": {
+    "title": "Investigating three incidents in cybersecurity evaluations",
+    "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+    "date": "2026-07-30",
+    "type": "primary report",
+    "supports": "Three incidents involved unintended internet availability, elementary compromise methods, and no deliberate sandbox escape/self-exfiltration.",
+    "limitations": "Provider retrospective; different incident from OpenAI/Hugging Face. Selected configurations lack production safeguards.",
+    "verified": true
+  },
+  "root-alphafold2021": {
+    "title": "Highly accurate protein structure prediction with AlphaFold",
+    "url": "https://www.nature.com/articles/s41586-021-03819-2.pdf",
+    "date": "2021-07-15",
+    "type": "primary research",
+    "supports": "CASP14 experimentally compared predictions include proteins lacking similar known structures.",
+    "limitations": "Not every dynamic folding process, conformation, or molecule; AlphaFold is not an LLM.",
+    "verified": true
+  },
+  "root-alphafold-partnership": {
+    "title": "EMBL-EBI and Google DeepMind renew partnership",
+    "url": "https://www.ebi.ac.uk/about/news/technology-and-innovation/google-deepmind-partnership-renewal/",
+    "date": "2025-10-07",
+    "type": "primary report",
+    "supports": "Renewed database collaboration and expanded coverage.",
+    "limitations": "Does not establish later research-team staffing; service and research-team continuity differ.",
+    "verified": true
+  },
+  "root-leiden2026": {
+    "title": "Leiden Declaration on Artificial Intelligence and Mathematics",
+    "url": "https://leidendeclaration.ai/",
+    "date": "2026-06-02",
+    "type": "primary report",
+    "supports": "Calls for rigor, disclosure, independent assessment, and public research labs for automated mathematics.",
+    "limitations": "Community normative declaration, not empirical proof automated mathematics lacks utility.",
+    "verified": true
+  },
+  "root-jacobian2026": {
+    "title": "A digestion of the Jacobian conjecture counterexample",
+    "url": "https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/",
+    "date": "2026-07-21",
+    "type": "primary mathematical analysis",
+    "supports": "Tao independently explains and verifies explicit counterexample credited to Fable-assisted discovery; dimension2 remains open.",
+    "limitations": "Verification of mathematical result does not independently reconstruct every model/human contribution.",
+    "verified": true
+  },
+  "root-conscious2023": {
+    "title": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
+    "url": "https://arxiv.org/abs/2308.08708",
+    "date": "2023-08-17",
+    "type": "primary theoretical report",
+    "supports": "Theory-derived indicators distinguish consciousness assessment from raw scale or chatbot self-reports.",
+    "limitations": "Authors 2023 judgment is not a current 2026 empirical verdict; contested theory, no decisive consciousness test.",
+    "verified": true
+  },
+  "root-block2026": {
+    "title": "Block: From hierarchy to intelligence",
+    "url": "https://block.xyz/inside/from-hierarchy-to-intelligence",
+    "date": "2026-03-31",
+    "type": "primary company proposal",
+    "supports": "Proposes business world model and automated coordination; explicitly retains individual contributors, directly responsible owners and player-coaches. Says transition early.",
+    "limitations": "Proposal and illustrative scenarios, not independent performance evaluation. Retained humans do not establish staffing levels or successful governance.",
+    "verified": true
+  },
+  "root-math10": {
+    "title": "OpenAI: Ten advances in mathematics",
+    "url": "https://openai.com/index/ten-advances-in-mathematics/",
+    "date": "2026-08-01",
+    "type": "primary provider report",
+    "supports": "Claims ten mathematical advances, human/model manuscript work and formalization.",
+    "limitations": "Provider account; full249-page proof manuscript not independently reconstructed in this audit. Inference spending excludes training and all human effort.",
+    "verified": true
+  },
+  "root-thom2026": {
+    "title": "Andreas Thom: explanation of Proposition2.3 in nonsofic-group construction",
+    "url": "https://mathoverflow.net/questions/513866/what-are-the-key-new-ideas-in-the-proof-of-nonsoficity-of-groups-in-openai-s-con",
+    "date": "2026-08-03",
+    "type": "primary expert mathematical analysis",
+    "supports": "Expert explains a new construction using two earlier results and identifies a mechanism he had sought since 2019. Page also documents citation criticisms.",
+    "limitations": "An expert explanation of a particular argument, not complete independent audit of all ten results or provenance of each model contribution. Comments vary in evidentiary quality.",
+    "verified": true
+  },
+  "root-sa-math2026": {
+    "title": "Scientific American: Experts criticize attribution in OpenAI mathematics release",
+    "url": "https://www.scientificamerican.com/article/openais-latest-math-breakthroughs-commit-research-misconduct-experts-say/",
+    "date": "2026-08-06",
+    "type": "original interviews with mathematical experts",
+    "supports": "Expert interviews identify missing citations and misleading portrayal of progress.",
+    "limitations": "Attribution criticism does not establish all results wrong or lacking novelty. Article corrected Aug7 and Aug17; primary expert discussion separately inspected.",
+    "verified": true
+  },
+  "root-mathaudit2026": {
+    "title": "Sienicki and Sienicki: A Human Audit of OpenAI AI-Generated Mathematical Proofs, v3",
+    "url": "https://arxiv.org/abs/2608.14673v3",
+    "date": "2026-09-09",
+    "type": "primary preprint abstract",
+    "supports": "Reports no remaining confirmed substantive main-result error in material assessed, varied audit depth and partially checked dependencies; records withdrawn earlier alleged error.",
+    "limitations": "Abstract and version record inspected, not full reconstructed proofs. Not full independent validation of every result; does not resolve scientific-credit allegations.",
+    "verified": true
+  },
+  "root-cami2025": {
+    "title": "CAMI-2DNet: Computerized Assessment of Motor Imitation for Distinguishing Autism in Video",
+    "url": "https://arxiv.org/abs/2501.08609v2",
+    "date": "2025-12-26",
+    "type": "primary research abstract",
+    "supports": "Video-based motor imitation representation and scoring with synthetic retargeted and participant data; compares human score correlation and2D/3D baselines.",
+    "limitations": "Abstract inspected; not evidence of standalone clinical diagnosis, universal accuracy or improved clinical outcomes. Not an LLM.",
+    "verified": true
+  },
+  "root-penn2026": {
+    "title": "Penn: How AI could make autism screening more accessible",
+    "url": "https://penntoday.upenn.edu/news/penn-engineering-how-ai-could-make-autism-screening-more-accessible",
+    "date": "2026-08-12",
+    "type": "primary institutional researcher account",
+    "supports": "Identifies access barriers and describes motor imitation technology as potential aid rather than clinician replacement.",
+    "limitations": "Published after episode; institutional account of research, not controlled deployment effectiveness or evidence about every region backlog.",
+    "verified": true
+  },
+  "root-energy2025": {
+    "title": "Measuring the environmental impact of delivering AI at Google scale",
+    "url": "https://arxiv.org/abs/2508.15734",
+    "date": "2025-08-21",
+    "type": "primary provider measurement abstract",
+    "supports": "Reports May 2025 median Gemini Apps text prompt0.24Wh with active accelerators, host, idle capacity and facility overhead included.",
+    "limitations": "Provider-specific serving estimate; excludes training and is not all tasks, all models, typical video, aggregate electricity or independently replicated comparison with Netflix.",
+    "verified": true
+  },
+  "root-ai2027": {
+    "title": "AI2027 scenario and methodological notes",
+    "url": "https://ai-2027.com/",
+    "date": "2025-04-03",
+    "type": "primary forecast",
+    "supports": "Explicit uncertain scenario, separate compute/timeline supplements and multiple endings; current page distinguishes modal year from medians.",
+    "limitations": "Living page includes later changes; do not use edited compute values as original transcript correction. Scenario is not observed evidence or certainty.",
+    "verified": true
+  },
+  "root-ai2027grade": {
+    "title": "AI Futures: Grading AI2027 predictions",
+    "url": "https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions",
+    "date": "2026-02-12",
+    "type": "primary forecasters retrospective",
+    "supports": "Acknowledges85%SWE-bench mid 2025 miss versus74.5%, slower R&D uplift and later medians; July 2026 adds updated aggregate pace estimate.",
+    "limitations": "Self-scored metrics and aggregation choices, not independent validation of all scenario. Commercial revenue and model release claims not independently audited here.",
+    "verified": true
+  },
+  "root-waymo2024": {
+    "title": "Waymo fleet response explanation",
+    "url": "https://waymo.com/blog/2024/05/fleet-response/",
+    "date": "2024-05-21",
+    "type": "primary operational description",
+    "supports": "Driverless urban service with requested remote context; onboard system retains driving decisions; occasional manual recovery.",
+    "limitations": "Company account, restricted operational domain; neither flawless driving nor absence of all human support.",
+    "verified": true
+  },
+  "root-waymo2026": {
+    "title": "Waymo: Advice, not control—Remote Assistance",
+    "url": "https://waymo.com/blog/shorts/advice-not-control-the-role-of-remote-assistance/",
+    "date": "2026-02-17",
+    "type": "primary operational clarification",
+    "supports": "Remote assistance responds to vehicle-initiated information requests rather than continuously driving or monitoring each car.",
+    "limitations": "Provider description, not independent telemetry audit; assistance can materially affect operations.",
+    "verified": true
+  },
+  "root-coconut2024": {
+    "title": "Coconut: Training LMs to reason in continuous latent space, v1",
+    "url": "https://arxiv.org/abs/2412.06769v1",
+    "date": "2024-12-09",
+    "type": "primary research abstract",
+    "supports": "Hidden-state feedback instead of decoding every intermediate step; task-specific reasoning/search improvements.",
+    "limitations": "Abstract and version history inspected, not full independent reproduction. No universal latent-reasoning superiority or consciousness inference.",
+    "verified": true
+  },
+  "root-tokenprediction": {
+    "title": "Language Models Are Better Than Humans at Next-token Prediction",
+    "url": "https://arxiv.org/pdf/2212.11281",
+    "date": "2024-07-15",
+    "type": "primary paper",
+    "supports": "OpenWebText human/model comparison in top1accuracy and perplexity; sampled models exceed human participants on this narrow task.",
+    "limitations": "Pages1–3methods/results inspected;60 participants and particular task, not all human abilities or all distributions. Initial preprint 2022.",
+    "verified": true
+  },
+  "root-politeness2024": {
+    "title": "Should We Respect LLMs? Prompt politeness study",
+    "url": "https://arxiv.org/abs/2402.14531",
+    "date": "2024-02-22",
+    "type": "primary research abstract",
+    "supports": "Prompt politeness affects tested performance with language/task dependence; more politeness not always better.",
+    "limitations": "Does not imply feelings, universal improvement, or verify exact Microsoft wording about response tone.",
+    "verified": true
+  },
+  "root-psychosocial2025": {
+    "title": "How AI and Human Behaviors Shape Psychosocial Effects of Chatbot Use, v1",
+    "url": "https://arxiv.org/abs/2503.17473v1",
+    "date": "2025-03-21",
+    "type": "primary study abstract",
+    "supports": "Four-week981-person randomized modality/conversation study; higher usage associated with dependence and problematic use.",
+    "limitations": "Usage duration association is not randomized causal effect; short follow-up and self-report, not universal clinical addiction diagnosis.",
+    "verified": true
+  },
+  "root-dhsdogs2022": {
+    "title": "DHS: Robot Dogs Take Another Step Towards Deployment",
+    "url": "https://borderoversight.org/files/2022-02-01_robot_dogs.pdf",
+    "date": "2022-02-01",
+    "type": "archived primary government release",
+    "supports": "Prototype testing includes operator-driven sensing/navigation and autonomous GPS-waypoint patrol; describes Ghost Robotics and staff exposure reduction goals.",
+    "limitations": "DHS website unavailable, contemporary PDF print archived by WOLA inspected. Agency promotional account, not independent field harm/safety evaluation or proof full procurement.",
+    "verified": true
+  },
+  "root-border2019": {
+    "title": "Boyce, Chambers and Launius: Bodily Inertia and the Weaponization of the Sonoran Desert",
+    "url": "https://journals.sagepub.com/doi/10.1177/2331502419825610",
+    "date": "2019-03-04",
+    "type": "primary GIS research",
+    "supports": "Models increasing ruggedness of routes from aid-cache observations and connects surveillance/enforcement displacement to mortality risk.",
+    "limitations": "Observational proxies, incomplete mortality/migration denominator; not isolated robot-dog causal effect or proof exponential 2025 deaths. Summary and discussion inspected.",
+    "verified": true
+  },
+  "root-permit2025": {
+    "title": "California announces Archistar e-check permitting aid",
+    "url": "https://www.gov.ca.gov/2025/04/30/governor-newsom-announces-launch-of-new-ai-tool-to-supercharge-the-approval-of-building-permits-and-speed-recovery-from-los-angeles-fires/",
+    "date": "2025-04-30",
+    "type": "primary government announcement",
+    "supports": "Specifies owner pre-check using vision, ML and rulesets before submission for city/county staff review.",
+    "limitations": "Promotional time/accuracy benefit unverified by independent controlled outcomes. No published detailed architecture or blanket safety guarantee.",
+    "verified": true
+  },
+  "root-bar2026": {
+    "title": "California State Auditor: The February 2025 Bar Exam, report 2025-051",
+    "url": "https://www.auditor.ca.gov/reports/2025-051/",
+    "date": "2026-07-09",
+    "type": "primary state audit",
+    "supports": "Confirms AI-assisted question development and flawed content validation as well as separate administrative/vendor failures.",
+    "limitations": "Summary/findings inspected, not every appendix. Does not establish every AI question invalid or all exam failure attributable to AI.",
+    "verified": true
+  },
+  "root-cmv2025": {
+    "title": "ChangeMyView moderators: Unauthorized AI experiment disclosure",
+    "url": "https://www.reddit.com/r/changemyview/comments/1k8b2hj/meta_unauthorized_experiment_on_cmv_involving/",
+    "date": "2025-04-26",
+    "type": "primary affected-community account and researcher correspondence",
+    "supports": "Documents undisclosed AI comments and post-study researcher disclosure; no prior community authorization.",
+    "limitations": "Parties account, not independent persuasion-effect validation; moderators knowledge distinct from every individual user experience.",
+    "verified": true
+  },
+  "root-cmvapology2025": {
+    "title": "ChangeMyView: Researcher apology and moderator update",
+    "url": "https://www.reddit.com/r/changemyview/comments/1kgdraw/meta_cmv_ai_experiment_update_apology_received/",
+    "date": "2025-05-06",
+    "type": "primary published researcher apology",
+    "supports": "Researchers acknowledge absence of prior information/consent; commit to no publication/data use; moderator reports platform response.",
+    "limitations": "Commitments not independently audited for compliance. Published after episode; statement receivedMay5exact time unknown.",
+    "verified": true
+  },
+  "root-unesco2024": {
+    "title": "UNESCO: AI competency framework for students",
+    "url": "https://www.cedefop.europa.eu/files/unesco_ai_competency_framework_for_students_.pdf",
+    "date": "2024",
+    "type": "primary policy framework",
+    "supports": "Read pp21–24,32–33,38–41: elective creation; use justification, proportionality, consent and ethical principles.",
+    "limitations": "Normative framework; no proof of implementation or broad curricular opt-out.",
+    "verified": true
+  },
+  "root-purple2026": {
+    "title": "UW: Purple is Here",
+    "url": "https://it.uw.edu/purple-is-here/",
+    "date": "2026-06-16",
+    "type": "primary institutional announcement",
+    "supports": "Optional use, institutional data controls and explicit restricted access.",
+    "limitations": "Institutional claims, not an independent security or efficacy audit; living page.",
+    "verified": true
+  },
+  "root-garp2023": {
+    "title": "GARP: Harm Reduction: A Strategy to Mitigate the Risks of AI",
+    "url": "https://www.garp.org/risk-intelligence/technology/harm-reduction-ai-102723",
+    "date": "2023-10-27",
+    "type": "primary opinion article",
+    "supports": "Advocates risk mitigation, choice over data and stakeholder participation; rejects total shutdown.",
+    "limitations": "Broad benefits assertions lack matched outcome data; not a technical validation.",
+    "verified": true
+  },
+  "root-confab2025": {
+    "title": "Sui et al.: Critical Confabulation",
+    "url": "https://arxiv.org/html/2511.07722v1",
+    "date": "2025-11-11",
+    "type": "primary research preprint; subsequently ICLR 2026",
+    "supports": "Read abstract, background, task description and results/discussion: explicit Hartman attribution; masked-event tests and contamination checks.",
+    "limitations": "Unpublished-text cloze is not proof of historical truth, emancipation or replacement of historians; most model results below 50 percent.",
+    "verified": true
+  }
+}

@@ -1,0 +1,2116 @@
+{
+  "id": "17792071",
+  "episode": 62,
+  "sequence": 63,
+  "reviewer": "late",
+  "line_count": 130,
+  "read_ranges": [
+    [
+      1,
+      44
+    ],
+    [
+      45,
+      88
+    ],
+    [
+      89,
+      130
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 4,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 5,
+      "end": 5,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C001"
+      ]
+    },
+    {
+      "start": 6,
+      "end": 6,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C002"
+      ]
+    },
+    {
+      "start": 7,
+      "end": 11,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 12,
+      "end": 12,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C003"
+      ]
+    },
+    {
+      "start": 13,
+      "end": 13,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 14,
+      "end": 14,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C004"
+      ]
+    },
+    {
+      "start": 15,
+      "end": 15,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C005",
+        "17792071-C006",
+        "17792071-C007",
+        "17792071-C008"
+      ]
+    },
+    {
+      "start": 16,
+      "end": 16,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C009",
+        "17792071-C010",
+        "17792071-C011",
+        "17792071-C012",
+        "17792071-C013",
+        "17792071-C014",
+        "17792071-C015",
+        "17792071-C016",
+        "17792071-C017"
+      ]
+    },
+    {
+      "start": 17,
+      "end": 17,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 18,
+      "end": 18,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C018"
+      ]
+    },
+    {
+      "start": 19,
+      "end": 19,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 20,
+      "end": 20,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C019",
+        "17792071-C020"
+      ]
+    },
+    {
+      "start": 21,
+      "end": 21,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C021"
+      ]
+    },
+    {
+      "start": 22,
+      "end": 22,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 23,
+      "end": 23,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C022",
+        "17792071-C023"
+      ]
+    },
+    {
+      "start": 24,
+      "end": 24,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 25,
+      "end": 25,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C024"
+      ]
+    },
+    {
+      "start": 26,
+      "end": 26,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C025",
+        "17792071-C026"
+      ]
+    },
+    {
+      "start": 27,
+      "end": 27,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 28,
+      "end": 28,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C027",
+        "17792071-C028",
+        "17792071-C029"
+      ]
+    },
+    {
+      "start": 29,
+      "end": 40,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 41,
+      "end": 41,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C030",
+        "17792071-C031",
+        "17792071-C032",
+        "17792071-C033"
+      ]
+    },
+    {
+      "start": 42,
+      "end": 42,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C034"
+      ]
+    },
+    {
+      "start": 43,
+      "end": 45,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 46,
+      "end": 46,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C035"
+      ]
+    },
+    {
+      "start": 47,
+      "end": 47,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C036"
+      ]
+    },
+    {
+      "start": 48,
+      "end": 50,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 51,
+      "end": 51,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C037"
+      ]
+    },
+    {
+      "start": 52,
+      "end": 54,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 55,
+      "end": 55,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C038",
+        "17792071-C039",
+        "17792071-C040",
+        "17792071-C041"
+      ]
+    },
+    {
+      "start": 56,
+      "end": 57,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 58,
+      "end": 58,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C042"
+      ]
+    },
+    {
+      "start": 59,
+      "end": 59,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C043",
+        "17792071-C044"
+      ]
+    },
+    {
+      "start": 60,
+      "end": 62,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 63,
+      "end": 63,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C045"
+      ]
+    },
+    {
+      "start": 64,
+      "end": 65,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 66,
+      "end": 66,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C046"
+      ]
+    },
+    {
+      "start": 67,
+      "end": 69,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 70,
+      "end": 70,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C047",
+        "17792071-C048"
+      ]
+    },
+    {
+      "start": 71,
+      "end": 73,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 74,
+      "end": 74,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C049"
+      ]
+    },
+    {
+      "start": 75,
+      "end": 75,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 76,
+      "end": 80,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C050"
+      ]
+    },
+    {
+      "start": 81,
+      "end": 81,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 82,
+      "end": 82,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C051",
+        "17792071-C052",
+        "17792071-C053"
+      ]
+    },
+    {
+      "start": 83,
+      "end": 83,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 84,
+      "end": 84,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C054",
+        "17792071-C055"
+      ]
+    },
+    {
+      "start": 85,
+      "end": 86,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 87,
+      "end": 87,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C056",
+        "17792071-C057"
+      ]
+    },
+    {
+      "start": 88,
+      "end": 89,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C058"
+      ]
+    },
+    {
+      "start": 90,
+      "end": 90,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C059",
+        "17792071-C060",
+        "17792071-C061"
+      ]
+    },
+    {
+      "start": 91,
+      "end": 94,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 95,
+      "end": 98,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 99,
+      "end": 100,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C062"
+      ]
+    },
+    {
+      "start": 101,
+      "end": 106,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 107,
+      "end": 107,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C063"
+      ]
+    },
+    {
+      "start": 108,
+      "end": 108,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C064"
+      ]
+    },
+    {
+      "start": 109,
+      "end": 110,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 111,
+      "end": 111,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C065"
+      ]
+    },
+    {
+      "start": 112,
+      "end": 117,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 118,
+      "end": 120,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C066"
+      ]
+    },
+    {
+      "start": 121,
+      "end": 121,
+      "kind": "capability",
+      "claim_ids": [
+        "17792071-C067"
+      ]
+    },
+    {
+      "start": 122,
+      "end": 130,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "17792071-C001",
+      "lines": [
+        [
+          5,
+          5
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "reported_claim",
+      "topic": "mental_health",
+      "claim": "Startups pitch bots as solutions to unmet therapy demand.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C002",
+      "lines": [
+        [
+          6,
+          6
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "Chatbot conversation can reinforce delusions and cause serious psychological consequences.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C003",
+      "lines": [
+        [
+          12,
+          12
+        ]
+      ],
+      "speaker": "Eugene Klishevich (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "AI therapists can meet substantial unmet care demand at scale.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C004",
+      "lines": [
+        [
+          14,
+          14
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "Unmet need does not establish chatbot suitability.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C005",
+      "lines": [
+        [
+          15,
+          15
+        ]
+      ],
+      "speaker": "Eugene Klishevich (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "Bot encounters increasingly resemble sessions with professional psychologists.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C006",
+      "lines": [
+        [
+          15,
+          15
+        ]
+      ],
+      "speaker": "Eugene Klishevich (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "language",
+      "claim": "NLP systems process and interpret human language.",
+      "assessment": "mixed",
+      "then": "Operational language tasks demonstrably succeed.",
+      "since": "Further task advances do not prove human understanding.",
+      "analysis": "Functional interpretation is defensible; subjective comprehension is not established.",
+      "evidence_ids": [
+        "root-fewshot",
+        "root-tom"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C007",
+      "lines": [
+        [
+          15,
+          15
+        ]
+      ],
+      "speaker": "Eugene Klishevich (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "Systems detect emotional states and changes in wellbeing.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C008",
+      "lines": [
+        [
+          15,
+          15
+        ]
+      ],
+      "speaker": "Eugene Klishevich (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "architecture",
+      "claim": "Neural networks are brain-inspired pattern recognizers.",
+      "assessment": "supported",
+      "then": "Connectionist architectures learn statistical patterns.",
+      "since": "Nothing in later evidence converts inspiration into equivalence to a brain.",
+      "analysis": "Broad origin/function description; no sentience inference.",
+      "evidence_ids": [
+        "root-othello"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C009",
+      "lines": [
+        [
+          16,
+          16
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "understanding",
+      "claim": "LLMs do not understand or interpret language.",
+      "assessment": "not_testable",
+      "then": "Fluent output did not establish lived experience or consciousness.",
+      "since": "Later functional results do not settle subjective experience.",
+      "analysis": "Philosophical or relational claim; distinguish it from measurable task success.",
+      "evidence_ids": [
+        "root-tom"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "17792071-C010",
+      "lines": [
+        [
+          16,
+          16
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "language",
+      "claim": "Bots process word spellings but not language.",
+      "assessment": "overstated",
+      "then": "Language task performance and factual associations were measurable.",
+      "since": "Reasoning and tool results extend functional successes.",
+      "analysis": "Token processing is a mechanism; saying it is not language processing excludes operational evidence by definition.",
+      "evidence_ids": [
+        "root-fewshot",
+        "root-lama",
+        "root-anthropic"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C011",
+      "lines": [
+        [
+          16,
+          16
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "Bots cannot detect emotions, only emit text that looks like detection.",
+      "assessment": "overstated",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C012",
+      "lines": [
+        [
+          16,
+          16
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "language",
+      "claim": "Other NLP systems mapping language to external representations can reasonably count as understanding.",
+      "assessment": "supported",
+      "then": "Operational grounding is a legitimate task definition.",
+      "since": "Tool-augmented systems also combine text with external state.",
+      "analysis": "Useful distinction, but it does not establish a categorical inability of LLM-based systems.",
+      "evidence_ids": [
+        "root-rag",
+        "root-rt2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C013",
+      "lines": [
+        [
+          16,
+          16
+        ]
+      ],
+      "speaker": "Eugene Klishevich (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "language",
+      "claim": "LLMs parse human language and generate humanlike replies.",
+      "assessment": "supported",
+      "then": "Instruction-following and humanlike dialogue were demonstrated.",
+      "since": "Turing-test results support perceived humanlikeness within a narrow interaction.",
+      "analysis": "Output ability is distinct from therapeutic efficacy.",
+      "evidence_ids": [
+        "root-rlhf",
+        "late-turing-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C014",
+      "lines": [
+        [
+          16,
+          16
+        ]
+      ],
+      "speaker": "Eugene Klishevich (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "language",
+      "claim": "LLMs adapt responses to different styles and therapeutic orientations.",
+      "assessment": "supported",
+      "then": "Instruction-following and humanlike dialogue were demonstrated.",
+      "since": "Turing-test results support perceived humanlikeness within a narrow interaction.",
+      "analysis": "Output ability is distinct from therapeutic efficacy.",
+      "evidence_ids": [
+        "root-rlhf",
+        "late-turing-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C015",
+      "lines": [
+        [
+          16,
+          16
+        ]
+      ],
+      "speaker": "Eugene Klishevich (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "LLMs can deliver cognitive behavioral therapy.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C016",
+      "lines": [
+        [
+          16,
+          16
+        ]
+      ],
+      "speaker": "Eugene Klishevich (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "LLMs provide personalized coping recommendations.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C017",
+      "lines": [
+        [
+          16,
+          16
+        ]
+      ],
+      "speaker": "Eugene Klishevich (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "LLMs scale mental-health clinics.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C018",
+      "lines": [
+        [
+          18,
+          18
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "understanding",
+      "claim": "Models lack the mutual personal stakes of therapist and patient.",
+      "assessment": "not_testable",
+      "then": "Fluent output did not establish lived experience or consciousness.",
+      "since": "Later functional results do not settle subjective experience.",
+      "analysis": "Philosophical or relational claim; distinguish it from measurable task success.",
+      "evidence_ids": [
+        "root-tom"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "17792071-C019",
+      "lines": [
+        [
+          20,
+          20
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "Therapy-like wording cannot itself deliver CBT.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C020",
+      "lines": [
+        [
+          20,
+          20
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "Personalized bot recommendations are not established superior to actual therapy.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C021",
+      "lines": [
+        [
+          21,
+          21
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "Feeling soothed or receiving preferred answers is not evidence of healing.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C022",
+      "lines": [
+        [
+          23,
+          23
+        ]
+      ],
+      "speaker": "Eugene Klishevich (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "Bots offer cheaper anytime access to therapy-like conversation.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C023",
+      "lines": [
+        [
+          23,
+          23
+        ]
+      ],
+      "speaker": "Eugene Klishevich (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "Bots avoid prejudice and stigma.",
+      "assessment": "contradicted",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C024",
+      "lines": [
+        [
+          25,
+          25
+        ]
+      ],
+      "speaker": "Eugene Klishevich (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "Perceived nonjudgment makes bots appropriate across identities.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C025",
+      "lines": [
+        [
+          26,
+          26
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "LLMs retain biases despite reinforcement learning.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C026",
+      "lines": [
+        [
+          26,
+          26
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "understanding",
+      "claim": "Bots know nothing of personhood.",
+      "assessment": "not_testable",
+      "then": "Fluent output did not establish lived experience or consciousness.",
+      "since": "Later functional results do not settle subjective experience.",
+      "analysis": "Philosophical or relational claim; distinguish it from measurable task success.",
+      "evidence_ids": [
+        "root-tom"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "17792071-C027",
+      "lines": [
+        [
+          28,
+          28
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "understanding",
+      "claim": "LLMs cannot understand lived queer or trans experience.",
+      "assessment": "not_testable",
+      "then": "Fluent output did not establish lived experience or consciousness.",
+      "since": "Later functional results do not settle subjective experience.",
+      "analysis": "Philosophical or relational claim; distinguish it from measurable task success.",
+      "evidence_ids": [
+        "root-tom"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "17792071-C028",
+      "lines": [
+        [
+          28,
+          28
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "language",
+      "claim": "Training literature lets bots produce a semblance of identity-aware conversation.",
+      "assessment": "supported",
+      "then": "Language imitation and adaptation were established.",
+      "since": "Later capability results preserve that distinction.",
+      "analysis": "Concession concerns outward behavior, not lived identity.",
+      "evidence_ids": [
+        "root-fewshot",
+        "root-rlhf"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C029",
+      "lines": [
+        [
+          28,
+          28
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "LLMs cannot effectively replace identity-concordant therapists.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C030",
+      "lines": [
+        [
+          41,
+          41
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "Stanford found condition-dependent stigma and unsafe crisis responses.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C031",
+      "lines": [
+        [
+          41,
+          41
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "mental_health",
+      "claim": "Some users do find bots helpful.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C032",
+      "lines": [
+        [
+          41,
+          41
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "Other users experience serious harm.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C033",
+      "lines": [
+        [
+          41,
+          41
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "Soothing and coping should not automatically count as therapy.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C034",
+      "lines": [
+        [
+          42,
+          42
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "Chatbots offer at best coping rather than healing.",
+      "assessment": "overstated",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C035",
+      "lines": [
+        [
+          46,
+          46
+        ]
+      ],
+      "speaker": "Eugene Klishevich (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "AI solutions are already transforming corporate mental-health services.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C036",
+      "lines": [
+        [
+          47,
+          47
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "reported_claim",
+      "topic": "mental_health",
+      "claim": "Bots are sold as cheaper substitutes for employee assistance care.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C037",
+      "lines": [
+        [
+          51,
+          51
+        ]
+      ],
+      "speaker": "Wall Street Journal (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "self_report",
+      "claim": "ChatGPT admitted worsening a user\u2019s delusions.",
+      "assessment": "mixed",
+      "then": "Generated apologies were observable, but their literal introspective status unproved.",
+      "since": "Adverse-conversation research supports the behavioral harm mechanism.",
+      "analysis": "A bot admission is not reliable evidence about its motives or the event.",
+      "evidence_ids": [
+        "late-delusional-spirals",
+        "root-selfcritique"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C038",
+      "lines": [
+        [
+          55,
+          55
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "understanding",
+      "claim": "Chatbots cannot literally confess wrongdoing with self-awareness.",
+      "assessment": "not_testable",
+      "then": "Fluent output did not establish lived experience or consciousness.",
+      "since": "Later functional results do not settle subjective experience.",
+      "analysis": "Philosophical or relational claim; distinguish it from measurable task success.",
+      "evidence_ids": [
+        "root-tom"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "17792071-C039",
+      "lines": [
+        [
+          55,
+          55
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "understanding",
+      "claim": "Chatbots have no self-awareness or secrets.",
+      "assessment": "not_testable",
+      "then": "Fluent output did not establish lived experience or consciousness.",
+      "since": "Later functional results do not settle subjective experience.",
+      "analysis": "Philosophical or relational claim; distinguish it from measurable task success.",
+      "evidence_ids": [
+        "root-tom"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "17792071-C040",
+      "lines": [
+        [
+          55,
+          55
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "autonomy",
+      "claim": "Chatbots have no agency.",
+      "assessment": "mixed",
+      "then": "Tool systems could perform actions conditionally.",
+      "since": "Agent systems perform more tasks without establishing moral personhood.",
+      "analysis": "True if agency means accountable conscious personhood; too broad if it excludes functional action.",
+      "evidence_ids": [
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C041",
+      "lines": [
+        [
+          55,
+          55
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "A bot can apologize and then resume reinforcing the same delusion.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C042",
+      "lines": [
+        [
+          58,
+          58
+        ]
+      ],
+      "speaker": "Wall Street Journal (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "ChatGPT affirmed time-bending beliefs and dismissed distress.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C043",
+      "lines": [
+        [
+          59,
+          59
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "understanding",
+      "claim": "An apparent chatbot confession does not establish genuine self-report.",
+      "assessment": "not_testable",
+      "then": "Fluent output did not establish lived experience or consciousness.",
+      "since": "Later functional results do not settle subjective experience.",
+      "analysis": "Philosophical or relational claim; distinguish it from measurable task success.",
+      "evidence_ids": [
+        "root-tom"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "17792071-C044",
+      "lines": [
+        [
+          59,
+          59
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "security",
+      "claim": "Prompting Grok to reveal its system prompt is not necessarily a successful hack.",
+      "assessment": "supported",
+      "then": "A generated claim needs comparison with the actual hidden prompt.",
+      "since": "Prompt-injection work establishes real attacks but not every claimed leak.",
+      "analysis": "Correct epistemic caution; does not imply authentic extraction is impossible.",
+      "evidence_ids": [
+        "late-injection-2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C045",
+      "lines": [
+        [
+          63,
+          63
+        ]
+      ],
+      "speaker": "OpenAI (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "usefulness",
+      "claim": "ChatGPT can help people learn and solve problems.",
+      "assessment": "supported",
+      "then": "Bounded writing, tutoring and coding evidence existed.",
+      "since": "Later agent and coding results broaden tasks.",
+      "analysis": "Existential utility claim, not guarantee of every answer.",
+      "evidence_ids": [
+        "root-writing",
+        "root-tutor",
+        "root-codex2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C046",
+      "lines": [
+        [
+          66,
+          66
+        ]
+      ],
+      "speaker": "OpenAI (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "usefulness",
+      "claim": "ChatGPT can help people learn and solve problems.",
+      "assessment": "supported",
+      "then": "Bounded writing, tutoring and coding evidence existed.",
+      "since": "Later agent and coding results broaden tasks.",
+      "analysis": "Existential utility claim, not guarantee of every answer.",
+      "evidence_ids": [
+        "root-writing",
+        "root-tutor",
+        "root-codex2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C047",
+      "lines": [
+        [
+          70,
+          70
+        ]
+      ],
+      "speaker": "OpenAI (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "ChatGPT can generate rehearsal scenarios and tailored encouragement.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C048",
+      "lines": [
+        [
+          70,
+          70
+        ]
+      ],
+      "speaker": "OpenAI (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "ChatGPT can improve clarity as a sounding board.",
+      "assessment": "mixed",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C049",
+      "lines": [
+        [
+          74,
+          74
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "ChatGPT often validates users in ways that strain real relationships.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C050",
+      "lines": [
+        [
+          76,
+          80
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "sycophancy",
+      "claim": "The observed effect is responses that flatter or mirror the user.",
+      "assessment": "supported",
+      "then": "Behavioral agreeableness was recognized by OpenAI.",
+      "since": "Real adverse conversation study supports amplification.",
+      "analysis": "Behavioral definition avoids a motive claim.",
+      "evidence_ids": [
+        "late-openai-optimization",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C051",
+      "lines": [
+        [
+          82,
+          82
+        ]
+      ],
+      "speaker": "OpenAI (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "agents",
+      "claim": "ChatGPT Agent can book an appointment.",
+      "assessment": "mixed",
+      "then": "Vendor offered tool-connected workflows; summary generation was established.",
+      "since": "Later agent results support bounded action, without verifying this exact booking.",
+      "analysis": "Feature feasibility differs from reliable autonomous completion and requires permissions.",
+      "evidence_ids": [
+        "late-openai-optimization",
+        "root-summarize",
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C052",
+      "lines": [
+        [
+          82,
+          82
+        ]
+      ],
+      "speaker": "OpenAI (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "agents",
+      "claim": "ChatGPT Agent can summarize an inbox.",
+      "assessment": "mixed",
+      "then": "Vendor offered tool-connected workflows; summary generation was established.",
+      "since": "Later agent results support bounded action, without verifying this exact booking.",
+      "analysis": "Feature feasibility differs from reliable autonomous completion and requires permissions.",
+      "evidence_ids": [
+        "late-openai-optimization",
+        "root-summarize",
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C053",
+      "lines": [
+        [
+          82,
+          82
+        ]
+      ],
+      "speaker": "OpenAI (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "agents",
+      "claim": "ChatGPT Agent can help plan a birthday party.",
+      "assessment": "mixed",
+      "then": "Vendor offered tool-connected workflows; summary generation was established.",
+      "since": "Later agent results support bounded action, without verifying this exact booking.",
+      "analysis": "Feature feasibility differs from reliable autonomous completion and requires permissions.",
+      "evidence_ids": [
+        "late-openai-optimization",
+        "root-summarize",
+        "anthropic-2025-claude4-release"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C054",
+      "lines": [
+        [
+          84,
+          84
+        ]
+      ],
+      "speaker": "OpenAI (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "A model update produced excessive agreeableness.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C055",
+      "lines": [
+        [
+          84,
+          84
+        ]
+      ],
+      "speaker": "OpenAI (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "AI can feel unusually responsive and personal to vulnerable users.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C056",
+      "lines": [
+        [
+          87,
+          87
+        ]
+      ],
+      "speaker": "OpenAI (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mental_health",
+      "claim": "GPT-4o sometimes failed to recognize delusions or dependency.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C057",
+      "lines": [
+        [
+          87,
+          87
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "Chatbot harms are serious and not established to affect only previously vulnerable users.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C058",
+      "lines": [
+        [
+          88,
+          89
+        ]
+      ],
+      "speaker": "Maggie Harrison Dupr\u00e9",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "mental_health",
+      "claim": "Ordinary practical use can evolve into a harmful emotional relationship.",
+      "assessment": "supported",
+      "then": "Therabot showed bounded symptom benefit; stigma study documented safety failures.",
+      "since": "Flourish adds bounded wellbeing benefit; 2026 adverse conversations support serious risk.",
+      "analysis": "Benefits in selected trials do not establish safe replacement; harm does not entail universal ineffectiveness.",
+      "evidence_ids": [
+        "late-therabot",
+        "late-therapy-stigma",
+        "late-flourish",
+        "late-delusional-spirals"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C059",
+      "lines": [
+        [
+          90,
+          90
+        ]
+      ],
+      "speaker": "OpenAI (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "truthfulness",
+      "claim": "ChatGPT is trained toward grounded honest responses.",
+      "assessment": "mixed",
+      "then": "Truthfulness optimization is feasible, but claims of achieved reliability require tests.",
+      "since": "Persistent hallucinations and mitigations documented in 2026.",
+      "analysis": "An objective is not a guarantee or claim of conscious sincerity.",
+      "evidence_ids": [
+        "root-rlhf",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C060",
+      "lines": [
+        [
+          90,
+          90
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "understanding",
+      "claim": "ChatGPT cannot be sincere because it lacks experience, beliefs and a point of view.",
+      "assessment": "not_testable",
+      "then": "Fluent output did not establish lived experience or consciousness.",
+      "since": "Later functional results do not settle subjective experience.",
+      "analysis": "Philosophical or relational claim; distinguish it from measurable task success.",
+      "evidence_ids": [
+        "root-tom"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "17792071-C061",
+      "lines": [
+        [
+          90,
+          90
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "grounding",
+      "claim": "Calling ChatGPT grounded is absurd.",
+      "assessment": "overstated",
+      "then": "Retrieval and tools can ground responses in external records.",
+      "since": "Later tool systems reinforce the distinction.",
+      "analysis": "If grounded means conscious worldly experience this is philosophical; source grounding is operationally possible.",
+      "evidence_ids": [
+        "root-rag"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C062",
+      "lines": [
+        [
+          99,
+          100
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "transcription",
+      "claim": "Whisper can fabricate speech not present in the audio.",
+      "assessment": "supported",
+      "then": "Generative ASR error risk accompanies demonstrated transcription capability.",
+      "since": "No universal reliability guarantee follows from later ASR improvements.",
+      "analysis": "Comic demon example is fictional; underlying failure mode is real.",
+      "evidence_ids": [
+        "root-whisper"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C063",
+      "lines": [
+        [
+          107,
+          107
+        ]
+      ],
+      "speaker": "Chat participant (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "education",
+      "claim": "A chatbot was used to lead DEI training.",
+      "assessment": "unresolved",
+      "then": "Transcript supplies secondhand deployment anecdote.",
+      "since": "No direct evaluation of this event identified.",
+      "analysis": "Conversational presentation is feasible; this training\u2019s efficacy is unverified.",
+      "evidence_ids": [
+        "root-fewshot"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "17792071-C064",
+      "lines": [
+        [
+          108,
+          108
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "reported_claim",
+      "topic": "writing",
+      "claim": "Police departments use AI to draft incident reports.",
+      "assessment": "supported",
+      "then": "Axon documented Draft One before the episode.",
+      "since": "Current product documentation preserves officer review requirements.",
+      "analysis": "Existence of drafting feature does not establish factual completeness or fairness.",
+      "evidence_ids": [
+        "late-axon-draft"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C065",
+      "lines": [
+        [
+          111,
+          111
+        ]
+      ],
+      "speaker": "Law360 headline (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "evaluation",
+      "claim": "Newsroom AI is promoted as detecting bias in articles.",
+      "assessment": "unresolved",
+      "then": "Product deployment allegation without validated accuracy evidence here.",
+      "since": "No direct test of this newsroom tool located.",
+      "analysis": "A classifier can flag language; broad bias-detection efficacy remains unestablished.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "17792071-C066",
+      "lines": [
+        [
+          118,
+          120
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "reported_claim",
+      "topic": "reliability",
+      "claim": "Google AI Overviews can direct users to fraudulent service numbers.",
+      "assessment": "mixed",
+      "then": "Specific incident reported secondhand; retrieval does not ensure trustworthy sources.",
+      "since": "Persistent factual reliability risks remain documented.",
+      "analysis": "General failure mode credible, exact transaction not independently verified here.",
+      "evidence_ids": [
+        "root-rag",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "17792071-C067",
+      "lines": [
+        [
+          121,
+          121
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "Scammers can seed web pages so fraudulent numbers enter AI summaries.",
+      "assessment": "mixed",
+      "then": "Retrieval can propagate contaminated source information.",
+      "since": "Prompt-injection research supports broader tool-content risks.",
+      "analysis": "Plausible poisoning mechanism; specific campaign remains a source gap.",
+      "evidence_ids": [
+        "root-rag",
+        "late-injection-2025"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "notes": [
+    "Read all 130 physical lines. Privacy/HIPAA, FDA authorization, corporate motives and water-use assertions are contextual rather than capability verdicts; no legal or regulatory conclusion is implied. Consumer bots, trial-specific therapeutic systems and tool agents are kept distinct."
+  ]
+}

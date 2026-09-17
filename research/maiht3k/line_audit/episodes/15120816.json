@@ -1,0 +1,2000 @@
+{
+  "id": "15120816",
+  "episode": 32,
+  "sequence": 32,
+  "reviewer": "middle",
+  "line_count": 318,
+  "read_ranges": [
+    [
+      1,
+      110
+    ],
+    [
+      111,
+      220
+    ],
+    [
+      221,
+      318
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 16,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 17,
+      "end": 20,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C001"
+      ]
+    },
+    {
+      "start": 21,
+      "end": 21,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 22,
+      "end": 25,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C002"
+      ]
+    },
+    {
+      "start": 26,
+      "end": 30,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 31,
+      "end": 31,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C003",
+        "15120816-C004"
+      ]
+    },
+    {
+      "start": 32,
+      "end": 34,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C003"
+      ]
+    },
+    {
+      "start": 35,
+      "end": 37,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 38,
+      "end": 39,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C005",
+        "15120816-C006"
+      ]
+    },
+    {
+      "start": 40,
+      "end": 40,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C005",
+        "15120816-C006",
+        "15120816-C007"
+      ]
+    },
+    {
+      "start": 41,
+      "end": 52,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 53,
+      "end": 53,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C008"
+      ]
+    },
+    {
+      "start": 54,
+      "end": 54,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C008",
+        "15120816-C009"
+      ]
+    },
+    {
+      "start": 55,
+      "end": 65,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 66,
+      "end": 68,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C010"
+      ]
+    },
+    {
+      "start": 69,
+      "end": 69,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C010",
+        "15120816-C011"
+      ]
+    },
+    {
+      "start": 70,
+      "end": 76,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 77,
+      "end": 78,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C012"
+      ]
+    },
+    {
+      "start": 79,
+      "end": 79,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C012",
+        "15120816-C013"
+      ]
+    },
+    {
+      "start": 80,
+      "end": 82,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 83,
+      "end": 83,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C014",
+        "15120816-C015",
+        "15120816-C016",
+        "15120816-C017"
+      ]
+    },
+    {
+      "start": 84,
+      "end": 84,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 85,
+      "end": 86,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C018"
+      ]
+    },
+    {
+      "start": 87,
+      "end": 88,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 89,
+      "end": 89,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C019"
+      ]
+    },
+    {
+      "start": 90,
+      "end": 98,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 99,
+      "end": 100,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C020"
+      ]
+    },
+    {
+      "start": 101,
+      "end": 106,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 107,
+      "end": 107,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C021"
+      ]
+    },
+    {
+      "start": 108,
+      "end": 108,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C021",
+        "15120816-C022"
+      ]
+    },
+    {
+      "start": 109,
+      "end": 109,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C021",
+        "15120816-C022",
+        "15120816-C023"
+      ]
+    },
+    {
+      "start": 110,
+      "end": 111,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C021"
+      ]
+    },
+    {
+      "start": 112,
+      "end": 115,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 116,
+      "end": 123,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C024"
+      ]
+    },
+    {
+      "start": 124,
+      "end": 124,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 125,
+      "end": 131,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C025"
+      ]
+    },
+    {
+      "start": 132,
+      "end": 136,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 137,
+      "end": 140,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C026"
+      ]
+    },
+    {
+      "start": 141,
+      "end": 142,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 143,
+      "end": 143,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C027"
+      ]
+    },
+    {
+      "start": 144,
+      "end": 150,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 151,
+      "end": 151,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C028",
+        "15120816-C029"
+      ]
+    },
+    {
+      "start": 152,
+      "end": 152,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 153,
+      "end": 153,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C030",
+        "15120816-C031"
+      ]
+    },
+    {
+      "start": 154,
+      "end": 155,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 156,
+      "end": 156,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C032"
+      ]
+    },
+    {
+      "start": 157,
+      "end": 158,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C032",
+        "15120816-C033"
+      ]
+    },
+    {
+      "start": 159,
+      "end": 159,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 160,
+      "end": 165,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C034"
+      ]
+    },
+    {
+      "start": 166,
+      "end": 175,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 176,
+      "end": 179,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C035"
+      ]
+    },
+    {
+      "start": 180,
+      "end": 180,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C035",
+        "15120816-C036"
+      ]
+    },
+    {
+      "start": 181,
+      "end": 181,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C036"
+      ]
+    },
+    {
+      "start": 182,
+      "end": 184,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 185,
+      "end": 187,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C037"
+      ]
+    },
+    {
+      "start": 188,
+      "end": 192,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 193,
+      "end": 193,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C038"
+      ]
+    },
+    {
+      "start": 194,
+      "end": 197,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 198,
+      "end": 200,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C039"
+      ]
+    },
+    {
+      "start": 201,
+      "end": 208,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C040"
+      ]
+    },
+    {
+      "start": 209,
+      "end": 212,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 213,
+      "end": 214,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C041"
+      ]
+    },
+    {
+      "start": 215,
+      "end": 217,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 218,
+      "end": 218,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C042"
+      ]
+    },
+    {
+      "start": 219,
+      "end": 240,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 241,
+      "end": 242,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C043"
+      ]
+    },
+    {
+      "start": 243,
+      "end": 244,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C044"
+      ]
+    },
+    {
+      "start": 245,
+      "end": 246,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C044",
+        "15120816-C045"
+      ]
+    },
+    {
+      "start": 247,
+      "end": 247,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C044"
+      ]
+    },
+    {
+      "start": 248,
+      "end": 248,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 249,
+      "end": 249,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C046"
+      ]
+    },
+    {
+      "start": 250,
+      "end": 252,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C047"
+      ]
+    },
+    {
+      "start": 253,
+      "end": 253,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 254,
+      "end": 254,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C048",
+        "15120816-C049",
+        "15120816-C050",
+        "15120816-C051"
+      ]
+    },
+    {
+      "start": 255,
+      "end": 256,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 257,
+      "end": 263,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C052"
+      ]
+    },
+    {
+      "start": 264,
+      "end": 267,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 268,
+      "end": 270,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C053"
+      ]
+    },
+    {
+      "start": 271,
+      "end": 279,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 280,
+      "end": 280,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C054"
+      ]
+    },
+    {
+      "start": 281,
+      "end": 281,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C054",
+        "15120816-C055"
+      ]
+    },
+    {
+      "start": 282,
+      "end": 291,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 292,
+      "end": 292,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C056"
+      ]
+    },
+    {
+      "start": 293,
+      "end": 294,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C057"
+      ]
+    },
+    {
+      "start": 295,
+      "end": 296,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 297,
+      "end": 297,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C058"
+      ]
+    },
+    {
+      "start": 298,
+      "end": 299,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C059"
+      ]
+    },
+    {
+      "start": 300,
+      "end": 302,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 303,
+      "end": 304,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C060"
+      ]
+    },
+    {
+      "start": 305,
+      "end": 305,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C061"
+      ]
+    },
+    {
+      "start": 306,
+      "end": 308,
+      "kind": "capability",
+      "claim_ids": [
+        "15120816-C062"
+      ]
+    },
+    {
+      "start": 309,
+      "end": 318,
+      "kind": "context",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "15120816-C001",
+      "lines": [
+        [
+          17,
+          20
+        ]
+      ],
+      "speaker": "Gizmodo via hosts",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "tracking",
+      "claim": "Soofa kiosks track passersby phone signals.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Non-AI surveillance capability; unique stable identity needs checking against MAC randomization.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C002",
+      "lines": [
+        [
+          22,
+          25
+        ]
+      ],
+      "speaker": "Emily M. Bender and Alex Hanna",
+      "speaker_role": "hosts",
+      "speech_act": "question",
+      "topic": "tracking",
+      "claim": "Airplane mode might defeat passive tracking.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Depends on which radios remain enabled; no categorical assertion.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C003",
+      "lines": [
+        [
+          31,
+          34
+        ]
+      ],
+      "speaker": "AfroTech via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "evaluation",
+      "claim": "Riley analyzes worker interactions and productivity.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Recording behavior is not validated measurement of productivity.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C004",
+      "lines": [
+        [
+          31,
+          31
+        ]
+      ],
+      "speaker": "AfroTech via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "evaluation",
+      "claim": "Riley identifies upselling for bonuses.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Specific accuracy and worker coverage not provided.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C005",
+      "lines": [
+        [
+          38,
+          40
+        ]
+      ],
+      "speaker": "Baracoda via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "emotion",
+      "claim": "BMind identifies mood from mirror interactions.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Need operational definition and validation; mood is not directly observable from face alone.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C006",
+      "lines": [
+        [
+          38,
+          40
+        ]
+      ],
+      "speaker": "Baracoda via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "BMind provides personalized mental-health coaching.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Generating coaching language is not evidence of mental-health benefit.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C007",
+      "lines": [
+        [
+          40,
+          40
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "emotion",
+      "claim": "Mirror mood inference is questionable.",
+      "assessment": "not_testable",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Challenge to validation, not quantified impossibility assertion.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C008",
+      "lines": [
+        [
+          53,
+          54
+        ]
+      ],
+      "speaker": "OopsBusted via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "recognition",
+      "claim": "Face search locates dating profiles.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Generic matching feasible; specific app access, coverage and accuracy unresolved.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C009",
+      "lines": [
+        [
+          54,
+          54
+        ]
+      ],
+      "speaker": "OopsBusted via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "tracking",
+      "claim": "Service continually monitors partner presence.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Tracking availability differs from genuine identification and fidelity.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C010",
+      "lines": [
+        [
+          66,
+          69
+        ]
+      ],
+      "speaker": "DutchNews via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "recognition",
+      "claim": "Face scans estimate cigarette buyers ages.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Estimate accuracy and threshold error unknown; age estimation differs from identity matching.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C011",
+      "lines": [
+        [
+          69,
+          69
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "speculation",
+      "topic": "recognition",
+      "claim": "Age scanner probably compares ID or database.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Marked assumption; age estimation need not require identity-database comparison.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C012",
+      "lines": [
+        [
+          77,
+          79
+        ]
+      ],
+      "speaker": "Washington Post via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "tracking",
+      "claim": "Crime center aggregates surveillance feeds.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Video access established as described, not evidence AI understands every event.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C013",
+      "lines": [
+        [
+          79,
+          79
+        ]
+      ],
+      "speaker": "Washington Post via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "detection",
+      "claim": "ShotSpotter detects gunshot-like sounds.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Detection capability distinct from verified criminal shooting; no sensitivity estimate supplied.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C014",
+      "lines": [
+        [
+          83,
+          83
+        ]
+      ],
+      "speaker": "Miami Herald via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Face scans check patients in.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Capabilities concern several distinct technologies; specific effectiveness not established by conference report.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C015",
+      "lines": [
+        [
+          83,
+          83
+        ]
+      ],
+      "speaker": "Miami Herald via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "VR distraction may reduce procedure anxiety.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Capabilities concern several distinct technologies; specific effectiveness not established by conference report.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C016",
+      "lines": [
+        [
+          83,
+          83
+        ]
+      ],
+      "speaker": "Miami Herald via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Apps match patients with clinicians and plans.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Capabilities concern several distinct technologies; specific effectiveness not established by conference report.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C017",
+      "lines": [
+        [
+          83,
+          83
+        ]
+      ],
+      "speaker": "Miami Herald via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "Wearables continually monitor patient vital signs.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Capabilities concern several distinct technologies; specific effectiveness not established by conference report.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C018",
+      "lines": [
+        [
+          85,
+          86
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "medicine",
+      "claim": "Local long-term health monitoring can be very useful.",
+      "assessment": "supported",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Explicit conditional concession; utility depends on clinically relevant validated sensors and follow-up.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C019",
+      "lines": [
+        [
+          89,
+          89
+        ]
+      ],
+      "speaker": "UHealth via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "recognition",
+      "claim": "Clear enables facial patient check-in.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Technical matching and privacy acceptability are separate.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C020",
+      "lines": [
+        [
+          99,
+          100
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "tracking",
+      "claim": "Surveillance machines monitor marginalized children.",
+      "assessment": "not_testable",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Song rather than specified empirical deployment claim.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C021",
+      "lines": [
+        [
+          107,
+          111
+        ]
+      ],
+      "speaker": "Hosts citing Ars Technica",
+      "speaker_role": "hosts",
+      "speech_act": "attribution",
+      "topic": "reliability",
+      "claim": "AI refusal boilerplate leaks into products and books.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Specific product artifacts not inspected; appearance of phrase suggests but cannot prove model provenance.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C022",
+      "lines": [
+        [
+          108,
+          109
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "detection",
+      "claim": "Boilerplate acts as easily removed provenance clues.",
+      "assessment": "supported",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Ordinary text strings are trivially removable; not robust watermarking.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C023",
+      "lines": [
+        [
+          109,
+          109
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "detection",
+      "claim": "LLM vendors are not doing real source watermarking.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Broad vendor-state claim needs historical product documentation; motive not inferable.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C024",
+      "lines": [
+        [
+          116,
+          123
+        ]
+      ],
+      "speaker": "Mia Sato via hosts",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reliability",
+      "claim": "Synthetic obituaries falsely declared living person dead.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Specific incident needs primary artifact or reporter verification; narrow harm claim retained.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C025",
+      "lines": [
+        [
+          125,
+          131
+        ]
+      ],
+      "speaker": "Matt Binder via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reliability",
+      "claim": "Grok fabricated premature Iran attack headline.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Exact date essential: a later real attack cannot retroactively validate a false report.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C026",
+      "lines": [
+        [
+          137,
+          140
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "Chatbot news-style text can spread as actual reporting.",
+      "assessment": "supported",
+      "then": "NYC investigation demonstrates fluent falsehoods, though in another domain.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Existence of misleading generated text is supported; proposed ingestion mechanism is inferred.",
+      "evidence_ids": [
+        "markup-2024-nyc"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C027",
+      "lines": [
+        [
+          143,
+          143
+        ]
+      ],
+      "speaker": "Product reporting via hosts",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "writing",
+      "claim": "Logitech button invokes AI prompting.",
+      "assessment": "supported",
+      "then": "Launch documentation verifies prompt workflow.",
+      "since": "No specific later retest identified.",
+      "analysis": "Capability to request text does not guarantee exact word counts or correctness.",
+      "evidence_ids": [
+        "logitech-2024",
+        "root-writing",
+        "root-summarize"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C028",
+      "lines": [
+        [
+          151,
+          151
+        ]
+      ],
+      "speaker": "Product reporting via hosts",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "writing",
+      "claim": "Logitech offers rewriting and shortening presets.",
+      "assessment": "supported",
+      "then": "Launch documentation verifies prompt workflow.",
+      "since": "No specific later retest identified.",
+      "analysis": "Capability to request text does not guarantee exact word counts or correctness.",
+      "evidence_ids": [
+        "logitech-2024",
+        "root-writing",
+        "root-summarize"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C029",
+      "lines": [
+        [
+          151,
+          151
+        ]
+      ],
+      "speaker": "Product reporting via hosts",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "writing",
+      "claim": "Logitech prompts a requested word count.",
+      "assessment": "supported",
+      "then": "Launch documentation verifies prompt workflow.",
+      "since": "No specific later retest identified.",
+      "analysis": "Capability to request text does not guarantee exact word counts or correctness.",
+      "evidence_ids": [
+        "logitech-2024",
+        "root-writing",
+        "root-summarize"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C030",
+      "lines": [
+        [
+          153,
+          153
+        ]
+      ],
+      "speaker": "Product reporting via hosts",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "writing",
+      "claim": "Logitech generates emails.",
+      "assessment": "supported",
+      "then": "Launch documentation verifies prompt workflow.",
+      "since": "No specific later retest identified.",
+      "analysis": "Capability to request text does not guarantee exact word counts or correctness.",
+      "evidence_ids": [
+        "logitech-2024",
+        "root-writing",
+        "root-summarize"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C031",
+      "lines": [
+        [
+          153,
+          153
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "attribution",
+      "topic": "images",
+      "claim": "Logitech also creates photos.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Launch source inspected does not establish this particular feature.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C032",
+      "lines": [
+        [
+          156,
+          158
+        ]
+      ],
+      "speaker": "404 Media via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reliability",
+      "claim": "Meta AI claimed to have a gifted disabled child.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Specific artifact not independently inspected; claim is about generated text, not real parenthood.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C033",
+      "lines": [
+        [
+          157,
+          158
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "attribution",
+      "topic": "autonomy",
+      "claim": "Meta bot automatically responds in groups.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Deployment trigger described, not independently verified here.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C034",
+      "lines": [
+        [
+          160,
+          165
+        ]
+      ],
+      "speaker": "Emily M. Bender and Alex Hanna",
+      "speaker_role": "hosts",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "Meta bot presents invented personal experience as help.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Need original exchange for exact behavior; chatbot has no actual child in the described deployment.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C035",
+      "lines": [
+        [
+          176,
+          180
+        ]
+      ],
+      "speaker": "Bloomberg via hosts",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "medicine",
+      "claim": "WHO SARAH hallucinates and lacks current medical data.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "WHO confirms product existence; these particular answers require the original tests.",
+      "evidence_ids": [
+        "who-sarah-2024"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C036",
+      "lines": [
+        [
+          180,
+          181
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "Chatbots are prone to fabricated medical information.",
+      "assessment": "supported",
+      "then": "2023 medical race-myth study gives examples.",
+      "since": "Later general correctness improvements do not guarantee medical factuality.",
+      "analysis": "Interpreted as risk, not all responses always wrong.",
+      "evidence_ids": [
+        "omed-2023-race"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C037",
+      "lines": [
+        [
+          185,
+          187
+        ]
+      ],
+      "speaker": "Curricula and Emily M. Bender",
+      "speaker_role": "third_party_and_host",
+      "speech_act": "quotation_and_criticism",
+      "topic": "education",
+      "claim": "Generated learning content may be inaccurate.",
+      "assessment": "supported",
+      "then": "Site admits risk; model errors established in other domains.",
+      "since": "2025 tutoring trial shows useful structured teaching can coexist with general risks.",
+      "analysis": "Specific curriculum not evaluated; cannot infer all generated teaching is harmful.",
+      "evidence_ids": [
+        "root-tutor",
+        "omed-2023-race"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C038",
+      "lines": [
+        [
+          193,
+          193
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "reliability",
+      "claim": "Generated articles spread false information.",
+      "assessment": "not_testable",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Song repeats prior specific incidents.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C039",
+      "lines": [
+        [
+          198,
+          200
+        ]
+      ],
+      "speaker": "Technology Review via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "images",
+      "claim": "AI renders descriptions of uncaptured memories.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Synthetic depiction is feasible but cannot independently recover unseen historical ground truth.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C040",
+      "lines": [
+        [
+          201,
+          208
+        ]
+      ],
+      "speaker": "Hosts",
+      "speaker_role": "hosts",
+      "speech_act": "observation",
+      "topic": "images",
+      "claim": "Memory-project visuals contain distorted faces and disappearances.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Artifact not inspected; no claim all present or future generators fail identically.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C041",
+      "lines": [
+        [
+          213,
+          214
+        ]
+      ],
+      "speaker": "Wired via hosts",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "detection",
+      "claim": "ShotSpotter sensors listen for gunshots.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Deployment geography does not measure detection quality; capability repeated here.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C042",
+      "lines": [
+        [
+          218,
+          218
+        ]
+      ],
+      "speaker": "South Side Weekly via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "detection",
+      "claim": "Detection feeds continue after contracts expire.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Operational continuation, not an accuracy assertion.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C043",
+      "lines": [
+        [
+          241,
+          242
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "knowledge",
+      "claim": "Better news training data cannot yield actual news.",
+      "assessment": "mixed",
+      "then": "RAG 2020 showed retrieval can improve factuality.",
+      "since": "No later data quality result implies independent journalistic witnessing.",
+      "analysis": "True that generated prose is not original reporting; overbroad if denying all informational value from better grounding.",
+      "evidence_ids": [
+        "root-rag"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C044",
+      "lines": [
+        [
+          243,
+          247
+        ]
+      ],
+      "speaker": "Emily M. Bender and Alex Hanna",
+      "speaker_role": "hosts",
+      "speech_act": "assertion",
+      "topic": "autonomy",
+      "claim": "Just Walk Out was displaced human cashier work.",
+      "assessment": "overstated",
+      "then": "April 17 developer interview acknowledges human reviews, denies live manual checkout.",
+      "since": "No independent later transaction audit found.",
+      "analysis": "Human labeling and exception review do not demonstrate absence of computer vision; company account remains interested.",
+      "evidence_ids": [
+        "amazon-jwo-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C045",
+      "lines": [
+        [
+          245,
+          246
+        ]
+      ],
+      "speaker": "Gizmodo via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "recognition",
+      "claim": "Just Walk Out uses camera processing and human review.",
+      "assessment": "mixed",
+      "then": "Company confirms both but disputes simplistic substitution narrative.",
+      "since": "No independent later review proportion found.",
+      "analysis": "Hybrid system, historical staffing figure not a current per-transaction rate.",
+      "evidence_ids": [
+        "amazon-jwo-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C046",
+      "lines": [
+        [
+          249,
+          249
+        ]
+      ],
+      "speaker": "404 Media via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "images",
+      "claim": "Kaedim used artists, sometimes for entire models.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Specific production practice requires original investigation; does not show all 3D generation impossible.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C047",
+      "lines": [
+        [
+          250,
+          252
+        ]
+      ],
+      "speaker": "Creators via hosts",
+      "speaker_role": "third_party",
+      "speech_act": "attribution",
+      "topic": "writing",
+      "claim": "Purported AI Carlin routine was human-written.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Provenance admission reported; not independent evidence that models cannot write comedy.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C048",
+      "lines": [
+        [
+          254,
+          254
+        ]
+      ],
+      "speaker": "Knowing Machines via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "generation",
+      "claim": "Large models generate images.",
+      "assessment": "mixed",
+      "then": "Task generation is established in bounded studies.",
+      "since": "Later contest coding demonstrates stronger bounded programming.",
+      "analysis": "Quality, cheating implications and convincing fidelity are separate from emitting artifacts.",
+      "evidence_ids": [
+        "root-writing",
+        "root-icpc"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C049",
+      "lines": [
+        [
+          254,
+          254
+        ]
+      ],
+      "speaker": "Knowing Machines via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "generation",
+      "claim": "Large models can perform homework tasks.",
+      "assessment": "mixed",
+      "then": "Task generation is established in bounded studies.",
+      "since": "Later contest coding demonstrates stronger bounded programming.",
+      "analysis": "Quality, cheating implications and convincing fidelity are separate from emitting artifacts.",
+      "evidence_ids": [
+        "root-writing",
+        "root-icpc"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C050",
+      "lines": [
+        [
+          254,
+          254
+        ]
+      ],
+      "speaker": "Knowing Machines via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "generation",
+      "claim": "Large models can build websites.",
+      "assessment": "mixed",
+      "then": "Task generation is established in bounded studies.",
+      "since": "Later contest coding demonstrates stronger bounded programming.",
+      "analysis": "Quality, cheating implications and convincing fidelity are separate from emitting artifacts.",
+      "evidence_ids": [
+        "root-writing",
+        "root-icpc"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C051",
+      "lines": [
+        [
+          254,
+          254
+        ]
+      ],
+      "speaker": "Knowing Machines via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "generation",
+      "claim": "Large models can synthesize moon-landing images.",
+      "assessment": "mixed",
+      "then": "Task generation is established in bounded studies.",
+      "since": "Later contest coding demonstrates stronger bounded programming.",
+      "analysis": "Quality, cheating implications and convincing fidelity are separate from emitting artifacts.",
+      "evidence_ids": [
+        "root-writing",
+        "root-icpc"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C052",
+      "lines": [
+        [
+          257,
+          263
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "attribution",
+      "topic": "vision",
+      "claim": "CLIP pairs or filters image-text associations.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Specific dataset pipeline not independently inspected; pairing similarity is not human semantic judgment.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C053",
+      "lines": [
+        [
+          268,
+          270
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "attribution",
+      "topic": "images",
+      "claim": "Four raters substantially shaped generated image style.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Need sampling, weighting and model causal linkage; dataset composition alone cannot quantify final style effects.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C054",
+      "lines": [
+        [
+          280,
+          281
+        ]
+      ],
+      "speaker": "Paul Christiano via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "attribution",
+      "topic": "AGI",
+      "claim": "AI development has fifty-percent doom risk.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Personal forecast with missing event definition and horizon; not empirical frequency.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C055",
+      "lines": [
+        [
+          281,
+          281
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "safety",
+      "claim": "RLHF is not a safety technique.",
+      "assessment": "overstated",
+      "then": "Ouyang 2022 tests changes in toxicity and truthfulness.",
+      "since": "No evidence RLHF guarantees safety.",
+      "analysis": "Training technique can serve safety goals while falling short of guarantees.",
+      "evidence_ids": [
+        "root-rlhf"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C056",
+      "lines": [
+        [
+          292,
+          292
+        ]
+      ],
+      "speaker": "Evan Greer via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "recognition",
+      "claim": "No privacy-protective facial age estimation is possible.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Privacy requires a threat model; local processing could differ from retained identity databases. Universal impossibility not demonstrated.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C057",
+      "lines": [
+        [
+          293,
+          294
+        ]
+      ],
+      "speaker": "Yoti et al. via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "recognition",
+      "claim": "Face geometry can confirm a users age.",
+      "assessment": "overstated",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Probabilistic estimation cannot literally certify an exact age; product-specific accuracy unresolved.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "15120816-C058",
+      "lines": [
+        [
+          297,
+          297
+        ]
+      ],
+      "speaker": "SEC via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "finance",
+      "claim": "Investment firms falsely advertised AI use.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Alleged/admitted marketing provenance, not a prediction of investment performance.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C059",
+      "lines": [
+        [
+          298,
+          299
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "AGI",
+      "claim": "Anyone claiming AI use misrepresents it.",
+      "assessment": "not_testable",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Relies on a contested definition of AI; concrete trained systems do exist irrespective of label.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C060",
+      "lines": [
+        [
+          303,
+          304
+        ]
+      ],
+      "speaker": "Courier report via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "recognition",
+      "claim": "Uber identity verification repeatedly failed a Black courier.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Case-specific failure retained; source settlement does not itself prove mechanism.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C061",
+      "lines": [
+        [
+          305,
+          305
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "recognition",
+      "claim": "Ride-share face checks also fail trans drivers.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Needs underlying audits/cases, especially chosen thresholds and demographic controls.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "15120816-C062",
+      "lines": [
+        [
+          306,
+          308
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "recognition",
+      "claim": "Prior bias research predicted verification failures.",
+      "assessment": "unresolved",
+      "then": "No independent product-specific validation inspected.",
+      "since": "No direct later product retest identified.",
+      "analysis": "Facial gender classification and identity verification must not be conflated; broad caution may be justified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    }
+  ],
+  "notes": [
+    "Context spans include political commentary, introductions, transitions, ethics/economics without a capability proposition, and closing credits."
+  ]
+}

@@ -1,0 +1,1718 @@
+{
+  "id": "13066789",
+  "episode": 2,
+  "sequence": 2,
+  "reviewer": "early",
+  "line_count": 347,
+  "read_ranges": [
+    [
+      1,
+      80
+    ],
+    [
+      81,
+      170
+    ],
+    [
+      171,
+      260
+    ],
+    [
+      261,
+      347
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 41,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 42,
+      "end": 43,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C001"
+      ]
+    },
+    {
+      "start": 44,
+      "end": 44,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C002"
+      ]
+    },
+    {
+      "start": 45,
+      "end": 45,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C003"
+      ]
+    },
+    {
+      "start": 46,
+      "end": 52,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 53,
+      "end": 53,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C004"
+      ]
+    },
+    {
+      "start": 54,
+      "end": 66,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 67,
+      "end": 67,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C005",
+        "13066789-C006",
+        "13066789-C007",
+        "13066789-C008"
+      ]
+    },
+    {
+      "start": 68,
+      "end": 72,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 73,
+      "end": 75,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C005"
+      ]
+    },
+    {
+      "start": 76,
+      "end": 76,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C009"
+      ]
+    },
+    {
+      "start": 77,
+      "end": 86,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 87,
+      "end": 90,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C010"
+      ]
+    },
+    {
+      "start": 91,
+      "end": 93,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 94,
+      "end": 95,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C011"
+      ]
+    },
+    {
+      "start": 96,
+      "end": 96,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C011",
+        "13066789-C012"
+      ]
+    },
+    {
+      "start": 97,
+      "end": 98,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C011"
+      ]
+    },
+    {
+      "start": 99,
+      "end": 99,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 100,
+      "end": 100,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C013"
+      ]
+    },
+    {
+      "start": 101,
+      "end": 102,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 103,
+      "end": 103,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C014"
+      ]
+    },
+    {
+      "start": 104,
+      "end": 104,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 105,
+      "end": 108,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C015"
+      ]
+    },
+    {
+      "start": 109,
+      "end": 127,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 128,
+      "end": 129,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C014"
+      ]
+    },
+    {
+      "start": 130,
+      "end": 130,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C014",
+        "13066789-C016"
+      ]
+    },
+    {
+      "start": 131,
+      "end": 131,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C017"
+      ]
+    },
+    {
+      "start": 132,
+      "end": 135,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 136,
+      "end": 137,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C018"
+      ]
+    },
+    {
+      "start": 138,
+      "end": 145,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 146,
+      "end": 146,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C019",
+        "13066789-C020"
+      ]
+    },
+    {
+      "start": 147,
+      "end": 147,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 148,
+      "end": 148,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C021",
+        "13066789-C022",
+        "13066789-C023"
+      ]
+    },
+    {
+      "start": 149,
+      "end": 150,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C023"
+      ]
+    },
+    {
+      "start": 151,
+      "end": 155,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 156,
+      "end": 158,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C024",
+        "13066789-C025"
+      ]
+    },
+    {
+      "start": 159,
+      "end": 159,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C024"
+      ]
+    },
+    {
+      "start": 160,
+      "end": 161,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 162,
+      "end": 164,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C026"
+      ]
+    },
+    {
+      "start": 165,
+      "end": 167,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 168,
+      "end": 168,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C023"
+      ]
+    },
+    {
+      "start": 169,
+      "end": 169,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C027"
+      ]
+    },
+    {
+      "start": 170,
+      "end": 170,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C028"
+      ]
+    },
+    {
+      "start": 171,
+      "end": 172,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 173,
+      "end": 174,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C029"
+      ]
+    },
+    {
+      "start": 175,
+      "end": 177,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 178,
+      "end": 178,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C030"
+      ]
+    },
+    {
+      "start": 179,
+      "end": 180,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C028"
+      ]
+    },
+    {
+      "start": 181,
+      "end": 189,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 190,
+      "end": 191,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C031"
+      ]
+    },
+    {
+      "start": 192,
+      "end": 192,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C031",
+        "13066789-C032"
+      ]
+    },
+    {
+      "start": 193,
+      "end": 197,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 198,
+      "end": 201,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C033"
+      ]
+    },
+    {
+      "start": 202,
+      "end": 205,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 206,
+      "end": 206,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C034"
+      ]
+    },
+    {
+      "start": 207,
+      "end": 222,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 223,
+      "end": 223,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C035"
+      ]
+    },
+    {
+      "start": 224,
+      "end": 224,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C035",
+        "13066789-C036"
+      ]
+    },
+    {
+      "start": 225,
+      "end": 225,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C035",
+        "13066789-C037"
+      ]
+    },
+    {
+      "start": 226,
+      "end": 227,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C035"
+      ]
+    },
+    {
+      "start": 228,
+      "end": 232,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 233,
+      "end": 239,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C038"
+      ]
+    },
+    {
+      "start": 240,
+      "end": 240,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C038",
+        "13066789-C039"
+      ]
+    },
+    {
+      "start": 241,
+      "end": 242,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 243,
+      "end": 243,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C040"
+      ]
+    },
+    {
+      "start": 244,
+      "end": 250,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 251,
+      "end": 251,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C041"
+      ]
+    },
+    {
+      "start": 252,
+      "end": 254,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 255,
+      "end": 267,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C042"
+      ]
+    },
+    {
+      "start": 268,
+      "end": 268,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 269,
+      "end": 272,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C043"
+      ]
+    },
+    {
+      "start": 273,
+      "end": 279,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 280,
+      "end": 280,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C043"
+      ]
+    },
+    {
+      "start": 281,
+      "end": 285,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C044"
+      ]
+    },
+    {
+      "start": 286,
+      "end": 291,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 292,
+      "end": 292,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C045"
+      ]
+    },
+    {
+      "start": 293,
+      "end": 300,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 301,
+      "end": 302,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C045"
+      ]
+    },
+    {
+      "start": 303,
+      "end": 303,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C045",
+        "13066789-C046"
+      ]
+    },
+    {
+      "start": 304,
+      "end": 305,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C045"
+      ]
+    },
+    {
+      "start": 306,
+      "end": 306,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C045",
+        "13066789-C047"
+      ]
+    },
+    {
+      "start": 307,
+      "end": 307,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C048"
+      ]
+    },
+    {
+      "start": 308,
+      "end": 313,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 314,
+      "end": 315,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C048"
+      ]
+    },
+    {
+      "start": 316,
+      "end": 319,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 320,
+      "end": 320,
+      "kind": "capability",
+      "claim_ids": [
+        "13066789-C049"
+      ]
+    },
+    {
+      "start": 321,
+      "end": 328,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 329,
+      "end": 347,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "13066789-C001",
+      "lines": [
+        [
+          42,
+          43
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "anecdote",
+      "topic": "speech recognition",
+      "claim": "Automatic subtitles repeatedly misheard their coined phrase.",
+      "assessment": "supported",
+      "then": "First-person report of editing the preceding recording.",
+      "since": "No direct later test identified.",
+      "analysis": "Bounded anecdote, not a population estimate.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C002",
+      "lines": [
+        [
+          44,
+          44
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "joke",
+      "topic": "understanding",
+      "claim": "Language models are empty data vacuums.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Pun on a transcription error; not an operational measurement.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C003",
+      "lines": [
+        [
+          45,
+          45
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "robotics",
+      "claim": "Robot vacuums map household interiors.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific device feature unverified; acquisition and privacy claims are outside capability scope.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C004",
+      "lines": [
+        [
+          53,
+          53
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "learning",
+      "claim": "Can machines learn appropriate behavior?",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Repeated title/question.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C005",
+      "lines": [
+        [
+          67,
+          67
+        ],
+        [
+          73,
+          75
+        ]
+      ],
+      "speaker": "Quoted Dartmouth proposal",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "AGI",
+      "claim": "Every aspect of intelligence could be precisely described and machine-simulated.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Research conjecture about possibility, not demonstrated general capability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C006",
+      "lines": [
+        [
+          67,
+          67
+        ]
+      ],
+      "speaker": "Quoted Dartmouth proposal",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "AGI",
+      "claim": "Machines could use language.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Historical research objective, not achievement.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C007",
+      "lines": [
+        [
+          67,
+          67
+        ]
+      ],
+      "speaker": "Quoted Dartmouth proposal",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "AGI",
+      "claim": "Machines could form abstractions.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Historical research objective, not achievement.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C008",
+      "lines": [
+        [
+          67,
+          67
+        ]
+      ],
+      "speaker": "Quoted Dartmouth proposal",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "AGI",
+      "claim": "Machines could solve problems.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Historical research objective, not achievement.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C009",
+      "lines": [
+        [
+          76,
+          76
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "endorsement",
+      "topic": "intelligence",
+      "claim": "Artificial intelligence is not intelligent.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Crawford aphorism; no operational definition supplied.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C010",
+      "lines": [
+        [
+          87,
+          90
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "learning",
+      "claim": "Neural networks learn predictive functions through adjustable weights.",
+      "assessment": "supported",
+      "then": "Brown 2020 documents a concrete next-token network.",
+      "since": "No direct later test identified.",
+      "analysis": "Mechanism description alone settles neither understanding nor task limits.",
+      "evidence_ids": [
+        "brown-2020-gpt3"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13066789-C011",
+      "lines": [
+        [
+          94,
+          98
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Held-out-label accuracy does not by itself show successful future forecasting.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Correct distinction between retrospective evaluation and future deployment; does not imply all forecasting is impossible.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C012",
+      "lines": [
+        [
+          96,
+          96
+        ]
+      ],
+      "speaker": "Quoted hypothetical advocate",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "prediction",
+      "claim": "AI can forecast where crime will occur.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Illustrative hypothetical claim; no named system or accuracy threshold.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C013",
+      "lines": [
+        [
+          100,
+          100
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "symbolic AI",
+      "claim": "Rule-based AI missed broad ambitions despite productive computing advances.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Historical generalization without an operational target.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C014",
+      "lines": [
+        [
+          103,
+          103
+        ],
+        [
+          128,
+          130
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "games",
+      "claim": "Rules and search beat human experts in chess and checkers.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Distinct task accomplishment, not general intelligence; source not independently checked in this lane.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C015",
+      "lines": [
+        [
+          105,
+          108
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "games",
+      "claim": "Go resisted brute-force search and required learned generalization for master-level play.",
+      "assessment": "supported",
+      "then": "Silver 2016 combines learned policy/value networks and tree search.",
+      "since": "No direct later test identified.",
+      "analysis": "Search complexity does not establish impossibility of every non-neural method.",
+      "evidence_ids": [
+        "silver-2016-go"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13066789-C016",
+      "lines": [
+        [
+          130,
+          130
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "games",
+      "claim": "Go also has fixed rules and discrete states.",
+      "assessment": "supported",
+      "then": "The formal game and Silver 2016 method use discrete legal moves.",
+      "since": "No direct later test identified.",
+      "analysis": "Corrects a misleading contrast with chess.",
+      "evidence_ids": [
+        "silver-2016-go"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13066789-C017",
+      "lines": [
+        [
+          131,
+          131
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "symbolic AI",
+      "claim": "Rule systems made less progress with language, abstractions and perception.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Comparative history lacks specified metrics.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C018",
+      "lines": [
+        [
+          136,
+          137
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "symbolic AI",
+      "claim": "Encoding all world facts as rules proved impossible.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Exhaustive-world claim is much broader than implementing useful formal knowledge.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C019",
+      "lines": [
+        [
+          146,
+          146
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "vision",
+      "claim": "Example-trained models can recognize atypical bicycles.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "No identified model or test set; cannot verify specific generalization.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C020",
+      "lines": [
+        [
+          146,
+          146
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "speech recognition",
+      "claim": "Learning produced useful automatic transcription.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Article-level generalization; assess named implementations separately.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C021",
+      "lines": [
+        [
+          148,
+          148
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "vision",
+      "claim": "Learning substantially improved image recognition.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Article-level generalization; assess named implementations separately.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C022",
+      "lines": [
+        [
+          148,
+          148
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "video",
+      "claim": "Learning substantially improved video tagging.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Article-level generalization; assess named implementations separately.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C023",
+      "lines": [
+        [
+          148,
+          150
+        ],
+        [
+          168,
+          168
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reasoning",
+      "claim": "Neural methods teach powerful lessons about reasoning and truth.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Broad interpretive claim, not a specific successful reasoning test.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C024",
+      "lines": [
+        [
+          156,
+          159
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "speech recognition",
+      "claim": "Automatic transcription is useful for some tasks and language varieties.",
+      "assessment": "supported",
+      "then": "Koenecke 2020 studies operational speech systems.",
+      "since": "No direct later test identified.",
+      "analysis": "Retains positive capability while acknowledging distributional differences.",
+      "evidence_ids": [
+        "koenecke-2020-speech"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13066789-C025",
+      "lines": [
+        [
+          156,
+          158
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "speech recognition",
+      "claim": "Transcription performance depends on speech variety and recording conditions.",
+      "assessment": "supported",
+      "then": "Koenecke 2020 documents group disparities.",
+      "since": "No direct later test identified.",
+      "analysis": "Verified source directly supports variety dependence; no exact noise experiment checked.",
+      "evidence_ids": [
+        "koenecke-2020-speech"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13066789-C026",
+      "lines": [
+        [
+          162,
+          164
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "vision",
+      "claim": "Image recognition typically means automated labeling or classification.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Task-description clarification, not evidence that visual models cannot represent anything.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C027",
+      "lines": [
+        [
+          169,
+          169
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "symbolic AI",
+      "claim": "Rule-based systems can encode substantial linguistic grammar.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Plausible expert statement but no grammar implementation independently inspected.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C028",
+      "lines": [
+        [
+          170,
+          170
+        ],
+        [
+          179,
+          180
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reasoning",
+      "claim": "Neural/language models do no reasoning.",
+      "assessment": "overstated",
+      "then": "Dasgupta July 2022 reports controlled logical-task performance and content effects.",
+      "since": "R1 2025 shows further task gains; GSM-Symbolic exposes fragility.",
+      "analysis": "Functional inference is measurable despite fallibility; humanlike subjective thinking remains unsettled.",
+      "evidence_ids": [
+        "dasgupta-2022-content",
+        "root-r1",
+        "root-gsm-symbolic"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13066789-C029",
+      "lines": [
+        [
+          173,
+          174
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "symbolic reasoning",
+      "claim": "Formal computation can prove or disprove precisely specified statements.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Restricted formal capability, not a claim that all propositions are decidable.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C030",
+      "lines": [
+        [
+          178,
+          178
+        ]
+      ],
+      "speaker": "Quoted Dasgupta et al. title",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reasoning",
+      "claim": "Language models display human-like content effects on reasoning tasks.",
+      "assessment": "supported",
+      "then": "Original July 2022 study supports its bounded task claim.",
+      "since": "No direct later test identified.",
+      "analysis": "Shared biases are not identity of cognition.",
+      "evidence_ids": [
+        "dasgupta-2022-content"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13066789-C031",
+      "lines": [
+        [
+          190,
+          192
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "brain simulation",
+      "claim": "Human brain processes are known to be computable.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Strong philosophical/neuroscientific claim not verified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C032",
+      "lines": [
+        [
+          192,
+          192
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "learning",
+      "claim": "Deep neural learning draws on approximate learned pattern processing.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Biological analogy does not establish equivalence of human and artificial concepts.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C033",
+      "lines": [
+        [
+          198,
+          201
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "understanding",
+      "claim": "Human concepts combine embodied, multimodal and cultural experience absent from text-only abstractions.",
+      "assessment": "mixed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Li 2022 illustrates a narrow learned state representation.",
+      "analysis": "Fair distinction in input and lived history; not by itself proof that operational concepts cannot emerge.",
+      "evidence_ids": [
+        "li-2022-othello"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13066789-C034",
+      "lines": [
+        [
+          206,
+          206
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "representation",
+      "claim": "Neural outputs should not generally be treated as imperfect approximations of objective reality.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Depends on target: subjective labels differ from physically measurable predictions.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C035",
+      "lines": [
+        [
+          223,
+          227
+        ]
+      ],
+      "speaker": "Quoted Asimov fiction",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "robotics",
+      "claim": "Fictional robots follow prioritized non-harm, obedience and self-preservation rules.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Fictional capabilities, explicitly not empirical robotics evidence.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C036",
+      "lines": [
+        [
+          224,
+          224
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "robotics",
+      "claim": "A robot cannot guarantee prevention of all harms beyond its control.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Logical controllability limit; a rule can prescribe trying without guaranteeing success.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C037",
+      "lines": [
+        [
+          225,
+          225
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "robotics",
+      "claim": "How could a robot know whether an order conflicts with non-harm?",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Question identifies an underspecified perception/prediction requirement.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C038",
+      "lines": [
+        [
+          233,
+          240
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "fictional reasoning",
+      "claim": "Asimov robots and HAL illustrate mechanical rule-following rather than intelligent judgment.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Interpretation of fiction, disputed in the discussion; not a capability measurement.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C039",
+      "lines": [
+        [
+          240,
+          240
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "language",
+      "claim": "Following natural-language policies requires interpretation and generalization.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Successful interpretation can be operationally tested; requirement does not prove subjectivity.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C040",
+      "lines": [
+        [
+          243,
+          243
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "endorsement",
+      "topic": "language",
+      "claim": "Language entails interpretation.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Conceptual endorsement; does not specify whether functional model interpretation qualifies.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C041",
+      "lines": [
+        [
+          251,
+          251
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "logic",
+      "claim": "Small definitional changes necessarily cause logical contradictions.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Not generally true: changed premises may remain consistent; judgment is a logical correction.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C042",
+      "lines": [
+        [
+          255,
+          267
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "fictional reasoning",
+      "claim": "Star Trek\u2019s Data exercises judgment beyond explicit programmed rules.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Canon interpretation, not actual AI evidence.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C043",
+      "lines": [
+        [
+          269,
+          272
+        ],
+        [
+          280,
+          280
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "alignment",
+      "claim": "Ethical natural-language policies require learned human-like judgment rather than literal code execution.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Norm interpretation is real; claiming uniquely human-like mechanism requires additional evidence.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C044",
+      "lines": [
+        [
+          281,
+          285
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "autonomy",
+      "claim": "Treating AI as independent ethical agents presupposes an unestablished agency.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Moral agency differs from engineered autonomous execution.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C045",
+      "lines": [
+        [
+          292,
+          292
+        ],
+        [
+          301,
+          306
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "evaluation",
+      "claim": "Learned systems\u2019 judgments can be evaluated against human annotators.",
+      "assessment": "supported",
+      "then": "Ouyang 2022 uses human demonstrations and preferences.",
+      "since": "No direct later test identified.",
+      "analysis": "Agreement with chosen raters is not universal ethical correctness.",
+      "evidence_ids": [
+        "ouyang-2022-instruct"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13066789-C046",
+      "lines": [
+        [
+          303,
+          303
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "learning",
+      "claim": "Model judgments reflect values in their training data rather than arising independently.",
+      "assessment": "mixed",
+      "then": "Data and feedback shape learned behavior.",
+      "since": "Li 2022 shows learned structure need not be explicitly annotated.",
+      "analysis": "Rejects context-free agency, but should not imply all outputs merely copy labels.",
+      "evidence_ids": [
+        "ouyang-2022-instruct",
+        "li-2022-othello"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13066789-C047",
+      "lines": [
+        [
+          306,
+          306
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "The described alignment scheme trains a machine to reproduce annotations.",
+      "assessment": "supported",
+      "then": "Ouyang 2022 is a concrete related training procedure.",
+      "since": "No direct later test identified.",
+      "analysis": "Characterizes supervision, not all downstream computations.",
+      "evidence_ids": [
+        "ouyang-2022-instruct"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13066789-C048",
+      "lines": [
+        [
+          307,
+          307
+        ],
+        [
+          314,
+          315
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Annotator agreement does not ensure morally correct judgments.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Criterion-validity distinction; shared guidelines do not establish universal ground truth.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13066789-C049",
+      "lines": [
+        [
+          320,
+          320
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "fairness",
+      "claim": "Different formal fairness criteria cannot always be jointly satisfied.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Speaker explicitly has not read cited article; exact impossibility conditions remain unverified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    }
+  ],
+  "notes": [
+    "All 347 physical lines read sequentially in four untruncated chunks.",
+    "Fictional robot descriptions retained as not_testable; political/history discussion without capability proposition is context."
+  ]
+}

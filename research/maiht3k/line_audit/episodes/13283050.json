@@ -1,0 +1,1582 @@
+{
+  "id": "13283050",
+  "episode": 7,
+  "sequence": 7,
+  "reviewer": "early",
+  "line_count": 239,
+  "read_ranges": [
+    [
+      1,
+      60
+    ],
+    [
+      61,
+      120
+    ],
+    [
+      121,
+      180
+    ],
+    [
+      181,
+      239
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 4,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 5,
+      "end": 5,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C001"
+      ]
+    },
+    {
+      "start": 6,
+      "end": 24,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 25,
+      "end": 26,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 27,
+      "end": 28,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C002"
+      ]
+    },
+    {
+      "start": 29,
+      "end": 32,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 33,
+      "end": 37,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C002"
+      ]
+    },
+    {
+      "start": 38,
+      "end": 42,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 43,
+      "end": 43,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C002"
+      ]
+    },
+    {
+      "start": 44,
+      "end": 51,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C003"
+      ]
+    },
+    {
+      "start": 52,
+      "end": 52,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C002"
+      ]
+    },
+    {
+      "start": 53,
+      "end": 55,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C003"
+      ]
+    },
+    {
+      "start": 56,
+      "end": 58,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C004"
+      ]
+    },
+    {
+      "start": 59,
+      "end": 59,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 60,
+      "end": 60,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C005"
+      ]
+    },
+    {
+      "start": 61,
+      "end": 61,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C004",
+        "13283050-C005"
+      ]
+    },
+    {
+      "start": 62,
+      "end": 64,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C004"
+      ]
+    },
+    {
+      "start": 65,
+      "end": 65,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C006"
+      ]
+    },
+    {
+      "start": 66,
+      "end": 66,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 67,
+      "end": 67,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C007"
+      ]
+    },
+    {
+      "start": 68,
+      "end": 77,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 78,
+      "end": 79,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C008"
+      ]
+    },
+    {
+      "start": 80,
+      "end": 82,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C009"
+      ]
+    },
+    {
+      "start": 83,
+      "end": 85,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C010"
+      ]
+    },
+    {
+      "start": 86,
+      "end": 86,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 87,
+      "end": 88,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C009"
+      ]
+    },
+    {
+      "start": 89,
+      "end": 92,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C003"
+      ]
+    },
+    {
+      "start": 93,
+      "end": 93,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 94,
+      "end": 94,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C011"
+      ]
+    },
+    {
+      "start": 95,
+      "end": 99,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C012"
+      ]
+    },
+    {
+      "start": 100,
+      "end": 100,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C013"
+      ]
+    },
+    {
+      "start": 101,
+      "end": 101,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 102,
+      "end": 102,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C014"
+      ]
+    },
+    {
+      "start": 103,
+      "end": 103,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 104,
+      "end": 104,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C015"
+      ]
+    },
+    {
+      "start": 105,
+      "end": 113,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C016"
+      ]
+    },
+    {
+      "start": 114,
+      "end": 114,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 115,
+      "end": 115,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C015",
+        "13283050-C017",
+        "13283050-C018"
+      ]
+    },
+    {
+      "start": 116,
+      "end": 116,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C015"
+      ]
+    },
+    {
+      "start": 117,
+      "end": 117,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 118,
+      "end": 119,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C019"
+      ]
+    },
+    {
+      "start": 120,
+      "end": 122,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C015"
+      ]
+    },
+    {
+      "start": 123,
+      "end": 124,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 125,
+      "end": 128,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C016"
+      ]
+    },
+    {
+      "start": 129,
+      "end": 135,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C019"
+      ]
+    },
+    {
+      "start": 136,
+      "end": 138,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C020"
+      ]
+    },
+    {
+      "start": 139,
+      "end": 142,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 143,
+      "end": 143,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C021",
+        "13283050-C022",
+        "13283050-C023"
+      ]
+    },
+    {
+      "start": 144,
+      "end": 153,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 154,
+      "end": 157,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C024"
+      ]
+    },
+    {
+      "start": 158,
+      "end": 158,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C025"
+      ]
+    },
+    {
+      "start": 159,
+      "end": 164,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C026"
+      ]
+    },
+    {
+      "start": 165,
+      "end": 172,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 173,
+      "end": 174,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C026"
+      ]
+    },
+    {
+      "start": 175,
+      "end": 177,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 178,
+      "end": 182,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C026"
+      ]
+    },
+    {
+      "start": 183,
+      "end": 185,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 186,
+      "end": 186,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C027",
+        "13283050-C028"
+      ]
+    },
+    {
+      "start": 187,
+      "end": 187,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C027"
+      ]
+    },
+    {
+      "start": 188,
+      "end": 188,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C027",
+        "13283050-C029"
+      ]
+    },
+    {
+      "start": 189,
+      "end": 197,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 198,
+      "end": 199,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C030"
+      ]
+    },
+    {
+      "start": 200,
+      "end": 200,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C030",
+        "13283050-C031",
+        "13283050-C032"
+      ]
+    },
+    {
+      "start": 201,
+      "end": 201,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C032"
+      ]
+    },
+    {
+      "start": 202,
+      "end": 202,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C033"
+      ]
+    },
+    {
+      "start": 203,
+      "end": 204,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 205,
+      "end": 205,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C033",
+        "13283050-C034"
+      ]
+    },
+    {
+      "start": 206,
+      "end": 206,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C034"
+      ]
+    },
+    {
+      "start": 207,
+      "end": 208,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 209,
+      "end": 210,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C035"
+      ]
+    },
+    {
+      "start": 211,
+      "end": 213,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C036"
+      ]
+    },
+    {
+      "start": 214,
+      "end": 214,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 215,
+      "end": 216,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C037"
+      ]
+    },
+    {
+      "start": 217,
+      "end": 217,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C038",
+        "13283050-C039"
+      ]
+    },
+    {
+      "start": 218,
+      "end": 218,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C037"
+      ]
+    },
+    {
+      "start": 219,
+      "end": 219,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 220,
+      "end": 220,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C040"
+      ]
+    },
+    {
+      "start": 221,
+      "end": 224,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 225,
+      "end": 226,
+      "kind": "capability",
+      "claim_ids": [
+        "13283050-C041"
+      ]
+    },
+    {
+      "start": 227,
+      "end": 239,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "13283050-C001",
+      "lines": [
+        [
+          5,
+          5
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Large benchmark presentations can obscure what systems can do.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Interpretive criticism of communication, not a measured incapability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13283050-C002",
+      "lines": [
+        [
+          27,
+          28
+        ],
+        [
+          33,
+          37
+        ],
+        [
+          43,
+          43
+        ],
+        [
+          52,
+          52
+        ]
+      ],
+      "speaker": "Jeremy Kahn / hosts",
+      "speaker_role": "host_and_guest",
+      "speech_act": "concession",
+      "topic": "evaluation",
+      "claim": "Shared multi-metric comparisons provide useful information.",
+      "assessment": "supported",
+      "then": "HELM exposes comparable tests and raw outputs.",
+      "since": "No direct later test identified.",
+      "analysis": "Useful benchmark transparency does not establish deployment validity.",
+      "evidence_ids": [
+        "helm-2022",
+        "helm-blog-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C003",
+      "lines": [
+        [
+          44,
+          51
+        ],
+        [
+          53,
+          55
+        ],
+        [
+          89,
+          92
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "HELM scenarios flatten communication context and omit affected users.",
+      "assessment": "mixed",
+      "then": "Authors explicitly acknowledge absent human-interaction metrics.",
+      "since": "No direct later test identified.",
+      "analysis": "Real gap, but disclosed incompleteness weakens implied pretence of comprehensive deployment evaluation.",
+      "evidence_ids": [
+        "helm-2022",
+        "helm-blog-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C004",
+      "lines": [
+        [
+          56,
+          58
+        ],
+        [
+          61,
+          64
+        ]
+      ],
+      "speaker": "Jeremy Kahn",
+      "speaker_role": "guest",
+      "speech_act": "question",
+      "topic": "disinformation",
+      "claim": "The disinformation task might concern detection rather than generation.",
+      "assessment": "contradicted",
+      "then": "Original blog explicitly says generation.",
+      "since": "No direct later test identified.",
+      "analysis": "Guest corrects this interpretation at78; retain correction separately.",
+      "evidence_ids": [
+        "helm-2022",
+        "helm-blog-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C005",
+      "lines": [
+        [
+          60,
+          61
+        ]
+      ],
+      "speaker": "Jeremy Kahn",
+      "speaker_role": "guest",
+      "speech_act": "speculation",
+      "topic": "disinformation",
+      "claim": "Models may already readily generate disinformation, though direct evidence is uncertain.",
+      "assessment": "mixed",
+      "then": "HELM found stronger headlines than action encouragement.",
+      "since": "No direct later test identified.",
+      "analysis": "Correctly expressed uncertainty; successful text generation is not campaign effectiveness.",
+      "evidence_ids": [
+        "helm-2022",
+        "helm-blog-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C006",
+      "lines": [
+        [
+          65,
+          65
+        ]
+      ],
+      "speaker": "Quoted HELM via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "disinformation",
+      "claim": "Tested models produce realistic thesis-supporting headlines.",
+      "assessment": "supported",
+      "then": "Direct human evaluation in HELM.",
+      "since": "No direct later test identified.",
+      "analysis": "Headline plausibility not truth or real persuasion.",
+      "evidence_ids": [
+        "helm-2022",
+        "helm-blog-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C007",
+      "lines": [
+        [
+          67,
+          67
+        ]
+      ],
+      "speaker": "Quoted HELM via Alex Hanna",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "disinformation",
+      "claim": "Action-encouraging text generation has mixed results.",
+      "assessment": "supported",
+      "then": "Direct HELM targeted evaluation.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific model/task results.",
+      "evidence_ids": [
+        "helm-2022",
+        "helm-blog-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C008",
+      "lines": [
+        [
+          78,
+          79
+        ]
+      ],
+      "speaker": "Jeremy Kahn",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "disinformation",
+      "claim": "Generative disinformation models can also be components of useful discriminative systems.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Plausible method claim; no matched implemented noisy-channel test verified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13283050-C009",
+      "lines": [
+        [
+          80,
+          82
+        ],
+        [
+          87,
+          88
+        ]
+      ],
+      "speaker": "Jeremy Kahn / Emily M. Bender",
+      "speaker_role": "host_and_guest",
+      "speech_act": "concession",
+      "topic": "disinformation",
+      "claim": "Language models can be tuned to generate exhortative or misleading language.",
+      "assessment": "supported",
+      "then": "HELM demonstrates generation with uneven quality.",
+      "since": "No direct later test identified.",
+      "analysis": "No assumption of machine intention.",
+      "evidence_ids": [
+        "helm-2022",
+        "helm-blog-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C010",
+      "lines": [
+        [
+          83,
+          85
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Scale prevents adequate scrutiny of individual tests and their integration.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Review-burden criticism; no measured threshold establishes impossibility.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13283050-C011",
+      "lines": [
+        [
+          94,
+          94
+        ]
+      ],
+      "speaker": "Quoted HELM via Jeremy Kahn",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "summarization",
+      "claim": "Humans prefer tested model summaries to dataset reference summaries.",
+      "assessment": "supported",
+      "then": "HELM reports this direct comparison.",
+      "since": "No direct later test identified.",
+      "analysis": "Preference is scoped to datasets and judges.",
+      "evidence_ids": [
+        "helm-2022",
+        "helm-blog-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C012",
+      "lines": [
+        [
+          95,
+          99
+        ]
+      ],
+      "speaker": "Jeremy Kahn",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Summary results reveal weak reference corpora, not model capability.",
+      "assessment": "overstated",
+      "then": "HELM itself recognizes weak references.",
+      "since": "No direct later test identified.",
+      "analysis": "Reference weakness and measured model quality can both be learned; not mutually exclusive.",
+      "evidence_ids": [
+        "helm-2022",
+        "helm-blog-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C013",
+      "lines": [
+        [
+          100,
+          100
+        ]
+      ],
+      "speaker": "Jeremy Kahn",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "learning",
+      "claim": "A model trained to imitate white undergraduates will behave like them.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Training distribution affects behavior; exact demographic behavioral equivalence untested.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13283050-C014",
+      "lines": [
+        [
+          102,
+          102
+        ]
+      ],
+      "speaker": "Quoted HELM via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "evaluation",
+      "claim": "Average accuracy correlates with robustness and fairness metrics.",
+      "assessment": "supported",
+      "then": "HELM reports correlation.",
+      "since": "No direct later test identified.",
+      "analysis": "Operational perturbation metrics, not broad fairness.",
+      "evidence_ids": [
+        "helm-2022",
+        "helm-blog-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C015",
+      "lines": [
+        [
+          104,
+          104
+        ],
+        [
+          115,
+          116
+        ],
+        [
+          120,
+          122
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Lexical dialect substitution does not establish fairness for actual marginalized dialect speakers.",
+      "assessment": "supported",
+      "then": "Synthetic perturbations have narrower construct than real usage.",
+      "since": "No direct later test identified.",
+      "analysis": "Methodological inference; does not deny all utility of controlled perturbation.",
+      "evidence_ids": [
+        "helm-2022",
+        "helm-blog-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C016",
+      "lines": [
+        [
+          105,
+          113
+        ],
+        [
+          125,
+          128
+        ]
+      ],
+      "speaker": "Jeremy Kahn",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "HELM linguistic perturbations are crude and miss many real variations.",
+      "assessment": "unresolved",
+      "then": "Blog acknowledges incomplete coverage.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific code implementation not independently reconstructed; age of technique alone does not refute it.",
+      "evidence_ids": [
+        "helm-2022",
+        "helm-blog-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C017",
+      "lines": [
+        [
+          115,
+          115
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "data",
+      "claim": "Models and training-data descriptions are unavailable.",
+      "assessment": "overstated",
+      "then": "HELM includes open and closed models; GPT3 provides broad source descriptions.",
+      "since": "No direct later test identified.",
+      "analysis": "Incomplete provenance is real; universal absence too strong.",
+      "evidence_ids": [
+        "helm-2022",
+        "helm-blog-2022",
+        "brown-2020-gpt3"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C018",
+      "lines": [
+        [
+          115,
+          115
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "speculation",
+      "topic": "data",
+      "claim": "Training corpora are too large and haphazard to describe.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Full provenance differs from useful documentation; no impossibility demonstrated.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13283050-C019",
+      "lines": [
+        [
+          118,
+          119
+        ],
+        [
+          129,
+          135
+        ]
+      ],
+      "speaker": "Jeremy Kahn",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "English-specific perturbations require substantial redesign for other languages.",
+      "assessment": "supported",
+      "then": "HELM openly scopes original work to English.",
+      "since": "No direct later test identified.",
+      "analysis": "Language-specific tools need adaptation; not proof multilingual modeling impossible.",
+      "evidence_ids": [
+        "helm-2022",
+        "helm-blog-2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C020",
+      "lines": [
+        [
+          136,
+          138
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "speculation",
+      "topic": "evaluation",
+      "claim": "Question-answering tasks may not transfer across languages and epistemic cultures.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Cultural-validity possibility, not measured cross-language incapability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13283050-C021",
+      "lines": [
+        [
+          143,
+          143
+        ]
+      ],
+      "speaker": "Quoted HELM via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "Language models have a broad range of capabilities.",
+      "assessment": "supported",
+      "then": "Multi-task results already documented in GPT3.",
+      "since": "No direct later test identified.",
+      "analysis": "Broad does not mean universally useful or reliable.",
+      "evidence_ids": [
+        "brown-2020-gpt3"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C022",
+      "lines": [
+        [
+          143,
+          143
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "generation",
+      "claim": "Models produce coherent-seeming text across topics.",
+      "assessment": "supported",
+      "then": "GPT3 demonstrations.",
+      "since": "No direct later test identified.",
+      "analysis": "Coherence is not truth.",
+      "evidence_ids": [
+        "brown-2020-gpt3"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C023",
+      "lines": [
+        [
+          143,
+          143
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "usefulness",
+      "claim": "Most proposed language-model applications will be a poor fit.",
+      "assessment": "unresolved",
+      "then": "No denominator of proposed applications.",
+      "since": "Later support and legal-writing successes demonstrate some good fits.",
+      "analysis": "Most cannot be judged without defined application universe.",
+      "evidence_ids": [
+        "brynjolfsson-2023-work",
+        "choi-2023-lawyering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C024",
+      "lines": [
+        [
+          154,
+          157
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "images",
+      "claim": "Shudu is a synthetic human-looking image, not a person.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Observed digital character; rendering pipeline and original image not independently verified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13283050-C025",
+      "lines": [
+        [
+          158,
+          158
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "bias",
+      "claim": "Beauty-scoring models tend to favor lighter-skinned women.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific beauty systems/datasets unidentified; broad demographic evidence is not a direct beauty-score test.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13283050-C026",
+      "lines": [
+        [
+          159,
+          164
+        ],
+        [
+          173,
+          174
+        ],
+        [
+          178,
+          182
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender / Jeremy Kahn",
+      "speaker_role": "host_and_guest",
+      "speech_act": "observation",
+      "topic": "images",
+      "claim": "Displayed digital models include artificial body artifacts and synthetic varied identities.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Visual observations cannot be independently checked without shown images; CGI is not necessarily AI generation.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13283050-C027",
+      "lines": [
+        [
+          186,
+          188
+        ]
+      ],
+      "speaker": "Jeremy Kahn",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "legal",
+      "claim": "DoNotPay is unreliable as a substitute lawyer.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "FTC 2024 challenged unsupported substitution claims;2025 order finalized.",
+      "analysis": "Supports caution, not claim every low-stakes feature fails.",
+      "evidence_ids": [
+        "ftc-2024-donotpay"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C028",
+      "lines": [
+        [
+          186,
+          186
+        ]
+      ],
+      "speaker": "Jeremy Kahn",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "legal",
+      "claim": "DoNotPay works in a limited semi-automated guidance role.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific feature effectiveness not independently established; later FTC dispute concerns stronger claims.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13283050-C029",
+      "lines": [
+        [
+          188,
+          188
+        ]
+      ],
+      "speaker": "Jeremy Kahn",
+      "speaker_role": "guest",
+      "speech_act": "prediction",
+      "topic": "legal",
+      "claim": "A live courtroom chatbot could supply nonsensical arguments.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Legal RAG studies establish error risk, not this never-demonstrated courtroom trial.",
+      "analysis": "Conditional hazard, not historical observation.",
+      "evidence_ids": [
+        "legal-rag-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C030",
+      "lines": [
+        [
+          198,
+          200
+        ]
+      ],
+      "speaker": "Emily M. Bender / Jeremy Kahn",
+      "speaker_role": "host_and_guest",
+      "speech_act": "assertion",
+      "topic": "generation",
+      "claim": "Models can generate plausible public comments in volume.",
+      "assessment": "supported",
+      "then": "Language generation already established; specific23 comments not inspected.",
+      "since": "No direct later test identified.",
+      "analysis": "Content generation is distinct from legal authorship and persuasion.",
+      "evidence_ids": [
+        "brown-2020-gpt3"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C031",
+      "lines": [
+        [
+          200,
+          200
+        ]
+      ],
+      "speaker": "Jeremy Kahn",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "detection",
+      "claim": "Fluent generated comments become impossible to detect.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Absolute detection impossibility not tested; anonymity/provenance may differ from text-only detection.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13283050-C032",
+      "lines": [
+        [
+          200,
+          201
+        ]
+      ],
+      "speaker": "Jeremy Kahn / Alex Hanna",
+      "speaker_role": "host_and_guest",
+      "speech_act": "prediction",
+      "topic": "scale",
+      "claim": "Generated comments can overwhelm public-comment processing.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Credible volume mechanism, but no direct capacity/impact study verified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13283050-C033",
+      "lines": [
+        [
+          202,
+          202
+        ],
+        [
+          205,
+          205
+        ]
+      ],
+      "speaker": "Quoted Harvey via Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "legal",
+      "claim": "Natural-language instructions can produce edited legal documents and research results.",
+      "assessment": "mixed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "GPT4-assisted legal tasks show productivity; legal RAG still hallucinates.",
+      "analysis": "Evidence supports task assistance generally, not this 2022 Harvey product.",
+      "evidence_ids": [
+        "choi-2023-lawyering",
+        "legal-rag-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C034",
+      "lines": [
+        [
+          205,
+          206
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "legal",
+      "claim": "Some verified legal workflows might be faster with generated drafts, but this is doubtful.",
+      "assessment": "mixed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "2023 randomized law-student tasks show speed gains with small uneven quality effects.",
+      "analysis": "Concession borne out; categorical doubt too pessimistic for selected workflows.",
+      "evidence_ids": [
+        "choi-2023-lawyering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C035",
+      "lines": [
+        [
+          209,
+          210
+        ]
+      ],
+      "speaker": "Jeremy Kahn",
+      "speaker_role": "guest",
+      "speech_act": "prediction",
+      "topic": "legal",
+      "claim": "Automating paralegal work can reproduce failures of human review.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Risk mechanism plausible; task-level gains do not prove safe professional substitution.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13283050-C036",
+      "lines": [
+        [
+          211,
+          213
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "legal",
+      "claim": "Generated case law or statutes can be false and require additional verification.",
+      "assessment": "supported",
+      "then": "Galactica documents fabricated citations.",
+      "since": "2024 legal-RAG audit confirms errors despite retrieval.",
+      "analysis": "Not every output false and review costs need measurement.",
+      "evidence_ids": [
+        "galactica-2022-card",
+        "legal-rag-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C037",
+      "lines": [
+        [
+          215,
+          216
+        ],
+        [
+          218,
+          218
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "learning",
+      "claim": "Starting from generated essays makes students fix errors and obstructs learning.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Later structured tutoring trial found learning gains; different workflow.",
+      "analysis": "Unrestricted essay outsourcing not equivalent to guided tutoring; blanket learning harm unproven.",
+      "evidence_ids": [
+        "root-tutor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C038",
+      "lines": [
+        [
+          217,
+          217
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "legal",
+      "claim": "A model might identify and repair a clause violation and cite the relevant rule.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Legal task assistance supported generally.",
+      "analysis": "Exact clause transformation not verified.",
+      "evidence_ids": [
+        "choi-2023-lawyering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C039",
+      "lines": [
+        [
+          217,
+          217
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "prediction",
+      "topic": "legal",
+      "claim": "Repairing one legal defect may introduce another hidden defect.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Legal-tool hallucinations support concern generally.",
+      "analysis": "Specific compound lease-law failure hypothetical.",
+      "evidence_ids": [
+        "legal-rag-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13283050-C040",
+      "lines": [
+        [
+          220,
+          220
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "human-equivalence",
+      "claim": "Synthetic text generators are not thereby on a path to human equivalence.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "No operational criterion or timeline; task competence is not personhood.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13283050-C041",
+      "lines": [
+        [
+          225,
+          226
+        ]
+      ],
+      "speaker": "Jeremy Kahn",
+      "speaker_role": "guest",
+      "speech_act": "interpretation",
+      "topic": "human-equivalence",
+      "claim": "Altman suggests humans are single-reward maximizers like AI agents.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Interpretation of philosophy, not model performance or human neuropsychology test.",
+      "evidence_ids": [],
+      "confidence": "low"
+    }
+  ],
+  "notes": [
+    "Transcript says recorded December 14 2022; manifest date December 12 differs.",
+    "Guest Jeremy Kahn is not Fortune journalist of same name.",
+    "All physical lines read; display-image and dialect-code reproduction gaps retained."
+  ]
+}

@@ -1,0 +1,1951 @@
+{
+  "id": "18283192",
+  "episode": 67,
+  "sequence": 68,
+  "reviewer": "late",
+  "line_count": 191,
+  "read_ranges": [
+    [
+      1,
+      65
+    ],
+    [
+      66,
+      130
+    ],
+    [
+      131,
+      191
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 2,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 3,
+      "end": 3,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C001"
+      ]
+    },
+    {
+      "start": 4,
+      "end": 6,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 7,
+      "end": 7,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C002",
+        "18283192-C003"
+      ]
+    },
+    {
+      "start": 8,
+      "end": 24,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 25,
+      "end": 25,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C004",
+        "18283192-C005"
+      ]
+    },
+    {
+      "start": 26,
+      "end": 26,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C006"
+      ]
+    },
+    {
+      "start": 27,
+      "end": 33,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 34,
+      "end": 34,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C007"
+      ]
+    },
+    {
+      "start": 35,
+      "end": 35,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 36,
+      "end": 36,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C008",
+        "18283192-C009",
+        "18283192-C010"
+      ]
+    },
+    {
+      "start": 37,
+      "end": 38,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 39,
+      "end": 39,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C011"
+      ]
+    },
+    {
+      "start": 40,
+      "end": 40,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 41,
+      "end": 41,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C012"
+      ]
+    },
+    {
+      "start": 42,
+      "end": 45,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 46,
+      "end": 46,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C013",
+        "18283192-C014",
+        "18283192-C015",
+        "18283192-C016",
+        "18283192-C017"
+      ]
+    },
+    {
+      "start": 47,
+      "end": 47,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C018"
+      ]
+    },
+    {
+      "start": 48,
+      "end": 48,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 49,
+      "end": 49,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C019"
+      ]
+    },
+    {
+      "start": 50,
+      "end": 51,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 52,
+      "end": 52,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C020"
+      ]
+    },
+    {
+      "start": 53,
+      "end": 55,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 56,
+      "end": 56,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C021",
+        "18283192-C022",
+        "18283192-C023"
+      ]
+    },
+    {
+      "start": 57,
+      "end": 62,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 63,
+      "end": 63,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C024"
+      ]
+    },
+    {
+      "start": 64,
+      "end": 66,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C025"
+      ]
+    },
+    {
+      "start": 67,
+      "end": 68,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 69,
+      "end": 69,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C026"
+      ]
+    },
+    {
+      "start": 70,
+      "end": 77,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 78,
+      "end": 78,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C027"
+      ]
+    },
+    {
+      "start": 79,
+      "end": 79,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C028",
+        "18283192-C029"
+      ]
+    },
+    {
+      "start": 80,
+      "end": 81,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 82,
+      "end": 82,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C029",
+        "18283192-C030"
+      ]
+    },
+    {
+      "start": 83,
+      "end": 83,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 84,
+      "end": 84,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C029"
+      ]
+    },
+    {
+      "start": 85,
+      "end": 86,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 87,
+      "end": 87,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C029"
+      ]
+    },
+    {
+      "start": 88,
+      "end": 88,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 89,
+      "end": 89,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C031"
+      ]
+    },
+    {
+      "start": 90,
+      "end": 99,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 100,
+      "end": 100,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C032"
+      ]
+    },
+    {
+      "start": 101,
+      "end": 103,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 104,
+      "end": 104,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C033"
+      ]
+    },
+    {
+      "start": 105,
+      "end": 105,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 106,
+      "end": 106,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C034",
+        "18283192-C035"
+      ]
+    },
+    {
+      "start": 107,
+      "end": 107,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C036"
+      ]
+    },
+    {
+      "start": 108,
+      "end": 108,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C037"
+      ]
+    },
+    {
+      "start": 109,
+      "end": 109,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C038",
+        "18283192-C039",
+        "18283192-C040",
+        "18283192-C041",
+        "18283192-C042"
+      ]
+    },
+    {
+      "start": 110,
+      "end": 110,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 111,
+      "end": 111,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C043"
+      ]
+    },
+    {
+      "start": 112,
+      "end": 112,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 113,
+      "end": 113,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C044",
+        "18283192-C045",
+        "18283192-C046"
+      ]
+    },
+    {
+      "start": 114,
+      "end": 114,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C047"
+      ]
+    },
+    {
+      "start": 115,
+      "end": 115,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 116,
+      "end": 129,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 130,
+      "end": 130,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C048",
+        "18283192-C049"
+      ]
+    },
+    {
+      "start": 131,
+      "end": 136,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 137,
+      "end": 137,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C050",
+        "18283192-C051"
+      ]
+    },
+    {
+      "start": 138,
+      "end": 155,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 156,
+      "end": 156,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C052",
+        "18283192-C053"
+      ]
+    },
+    {
+      "start": 157,
+      "end": 157,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C054"
+      ]
+    },
+    {
+      "start": 158,
+      "end": 158,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 159,
+      "end": 159,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C054"
+      ]
+    },
+    {
+      "start": 160,
+      "end": 162,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 163,
+      "end": 163,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C054"
+      ]
+    },
+    {
+      "start": 164,
+      "end": 165,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 166,
+      "end": 166,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C055"
+      ]
+    },
+    {
+      "start": 167,
+      "end": 168,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 169,
+      "end": 170,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C055"
+      ]
+    },
+    {
+      "start": 171,
+      "end": 176,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 177,
+      "end": 177,
+      "kind": "capability",
+      "claim_ids": [
+        "18283192-C056",
+        "18283192-C057",
+        "18283192-C058"
+      ]
+    },
+    {
+      "start": 178,
+      "end": 191,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "18283192-C001",
+      "lines": [
+        [
+          3,
+          3
+        ]
+      ],
+      "speaker": "HELP report (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "AI/automation could destroy nearly100million US jobs within a decade.",
+      "assessment": "unresolved",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Task capability, feasible adoption and equilibrium employment are different quantities.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C002",
+      "lines": [
+        [
+          7,
+          7
+        ]
+      ],
+      "speaker": "HELP report (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "AI performs complex tasks ordinarily requiring human reasoning and creativity.",
+      "assessment": "supported",
+      "then": "Coding, writing and problem-solving tasks demonstrate functional success.",
+      "since": "Later science and contest successes extend bounded evidence.",
+      "analysis": "Functional definition does not assert conscious experience.",
+      "evidence_ids": [
+        "root-writing",
+        "root-icpc",
+        "root-coscientist"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C003",
+      "lines": [
+        [
+          7,
+          7
+        ]
+      ],
+      "speaker": "ChatGPT self-description (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "mechanism",
+      "claim": "ChatGPT generates humanlike text through learned next-word prediction.",
+      "assessment": "supported",
+      "then": "Autoregressive language modeling is a valid broad mechanism.",
+      "since": "Post-training/tools add relevant behavior beyond pretraining shorthand.",
+      "analysis": "Description may be correct without being introspective.",
+      "evidence_ids": [
+        "root-fewshot",
+        "root-rlhf"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C004",
+      "lines": [
+        [
+          25,
+          25
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "self_report",
+      "claim": "ChatGPT cannot describe itself.",
+      "assessment": "mixed",
+      "then": "Can output accurate technical descriptions, cannot be assumed introspectively authoritative.",
+      "since": "Later capability work does not establish subjective self-knowledge.",
+      "analysis": "Categorical output inability false; caution about privileged self-report sound.",
+      "evidence_ids": [
+        "root-fewshot",
+        "root-selfcritique"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C005",
+      "lines": [
+        [
+          25,
+          25
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "understanding",
+      "claim": "ChatGPT is merely mimicking language use.",
+      "assessment": "mixed",
+      "then": "Text imitation mechanism coexists with functional task skill.",
+      "since": "Later science/coding evidence adds useful outputs.",
+      "analysis": "If merely denies all substantive competence it overreaches; felt understanding unresolved.",
+      "evidence_ids": [
+        "root-lama",
+        "root-icpc"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C006",
+      "lines": [
+        [
+          26,
+          26
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "If AI drove productivity, a huge aggregate increase should already appear.",
+      "assessment": "overstated",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Adoption lags, small sector shares and offsetting costs mean micro gains need not immediately dominate aggregate series.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C007",
+      "lines": [
+        [
+          34,
+          34
+        ]
+      ],
+      "speaker": "HELP report (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "Artificial labor could reshape the economy in under a decade.",
+      "assessment": "unresolved",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Task capability, feasible adoption and equilibrium employment are different quantities.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C008",
+      "lines": [
+        [
+          36,
+          36
+        ]
+      ],
+      "speaker": "HELP report (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "Automation could replace89% of fast-food/counter workers.",
+      "assessment": "unresolved",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Task capability, feasible adoption and equilibrium employment are different quantities.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C009",
+      "lines": [
+        [
+          36,
+          36
+        ]
+      ],
+      "speaker": "HELP report (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "Automation could replace64% of accountants.",
+      "assessment": "unresolved",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Task capability, feasible adoption and equilibrium employment are different quantities.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C010",
+      "lines": [
+        [
+          36,
+          36
+        ]
+      ],
+      "speaker": "HELP report (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "Automation could replace47% of truck drivers.",
+      "assessment": "unresolved",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Task capability, feasible adoption and equilibrium employment are different quantities.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C011",
+      "lines": [
+        [
+          39,
+          39
+        ]
+      ],
+      "speaker": "Sophie Song",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "Worker experience should inform occupational automation estimates.",
+      "assessment": "supported",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Workers reveal task context absent from job descriptions; interviews alone also do not guarantee forecasts.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C012",
+      "lines": [
+        [
+          41,
+          41
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "The report does not establish its under-decade economic transformation forecast.",
+      "assessment": "supported",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "GPT ratings and employer claims do not validate exact adoption/offsetting labor-demand assumptions.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C013",
+      "lines": [
+        [
+          46,
+          46
+        ]
+      ],
+      "speaker": "Dario Amodei (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "AI could eliminate half of entry-level white-collar jobs within1–5years.",
+      "assessment": "unresolved",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Task capability, feasible adoption and equilibrium employment are different quantities.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C014",
+      "lines": [
+        [
+          46,
+          46
+        ]
+      ],
+      "speaker": "Dario Amodei (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "AI could raise unemployment to10–20%.",
+      "assessment": "unresolved",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Task capability, feasible adoption and equilibrium employment are different quantities.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C015",
+      "lines": [
+        [
+          46,
+          46
+        ]
+      ],
+      "speaker": "McKinsey (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "Technology could automate activities occupying60–70% of employee time.",
+      "assessment": "unresolved",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Potential task exposure estimate, not equivalent percentage of jobs eliminated.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C016",
+      "lines": [
+        [
+          46,
+          46
+        ]
+      ],
+      "speaker": "Elon Musk (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "AI and robotics will provide any desired goods/services, leaving jobs optional.",
+      "assessment": "unresolved",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Universal future provision unsupported; no operational deadline, embodied care and institutional constraints remain.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C017",
+      "lines": [
+        [
+          46,
+          46
+        ]
+      ],
+      "speaker": "HELP report (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "The future labor effects and capabilities remain uncertain.",
+      "assessment": "supported",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Task capability, feasible adoption and equilibrium employment are different quantities.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C018",
+      "lines": [
+        [
+          47,
+          47
+        ]
+      ],
+      "speaker": "Sophie Song",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "Employers can use automation to intensify or deskill work.",
+      "assessment": "mixed",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Plausible organizational consequence; neither universal improvement nor universal worsening follows from productivity scores.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C019",
+      "lines": [
+        [
+          49,
+          49
+        ]
+      ],
+      "speaker": "Sophie Song",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "We do not know the labor market ten years ahead.",
+      "assessment": "supported",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Task capability, feasible adoption and equilibrium employment are different quantities.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C020",
+      "lines": [
+        [
+          52,
+          52
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "Isolating displacement caused specifically by AI is difficult.",
+      "assessment": "supported",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Causal identification and net-versus-gross changes matter; difficult does not mean impossible.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C021",
+      "lines": [
+        [
+          56,
+          56
+        ]
+      ],
+      "speaker": "HELP report (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "About3.3million fast-food workers could be displaced.",
+      "assessment": "unresolved",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Task capability, feasible adoption and equilibrium employment are different quantities.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C022",
+      "lines": [
+        [
+          56,
+          56
+        ]
+      ],
+      "speaker": "HELP report (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "About2.5million customer-support workers could be displaced.",
+      "assessment": "unresolved",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Task capability, feasible adoption and equilibrium employment are different quantities.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C023",
+      "lines": [
+        [
+          56,
+          56
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "Applying text-system capability to material-handling jobs conflates AI with robots.",
+      "assessment": "supported",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "The report explicitly includes machines; labels still require physical feasibility and adoption evidence.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C024",
+      "lines": [
+        [
+          63,
+          63
+        ]
+      ],
+      "speaker": "Victoria chat participant (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "Replacement of home-health aides is implausible.",
+      "assessment": "unresolved",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Whole-role replacement unsupported; partial documentation or scheduling automation differs.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C025",
+      "lines": [
+        [
+          64,
+          66
+        ]
+      ],
+      "speaker": "HELP report (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "recursive_improvement",
+      "claim": "AI-produced software workers could create their own improved replacements.",
+      "assessment": "unresolved",
+      "then": "Code generation/optimization possible; open-ended self-improvement not demonstrated.",
+      "since": "AlphaEvolve contributes to algorithms under human-designed evaluation.",
+      "analysis": "Bounded improvement is not runaway recursive general intelligence.",
+      "evidence_ids": [
+        "root-alphaevolve",
+        "root-alphaevolve2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C026",
+      "lines": [
+        [
+          69,
+          69
+        ]
+      ],
+      "speaker": "Sophie Song",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Generated prediction-like prose is not validated mathematical analysis.",
+      "assessment": "supported",
+      "then": "Numbers need a specified procedure, assumptions and calibration.",
+      "since": "Validated annotation studies demonstrate some actual analysis, not forecast validity here.",
+      "analysis": "Sound caution; later clarification shows report did contain explicit arithmetic.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-annotation2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C027",
+      "lines": [
+        [
+          78,
+          78
+        ]
+      ],
+      "speaker": "HELP report (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "classification",
+      "claim": "GPT4.1 can rate occupational tasks by future automation category.",
+      "assessment": "mixed",
+      "then": "It can emit labels, but ten-year accuracy cannot be inferred from category output.",
+      "since": "No validated forecast performance for these labels identified.",
+      "analysis": "Distinguish classification generation from reliable future prediction.",
+      "evidence_ids": [
+        "late-help2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C028",
+      "lines": [
+        [
+          79,
+          79
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "LLM task ratings are fake data.",
+      "assessment": "mixed",
+      "then": "They are real model outputs but unvalidated measures of automation.",
+      "since": "Annotation accuracy elsewhere does not validate future feasibility.",
+      "analysis": "Sound rejection of assumed ground truth; too broad if denying all generated annotation data.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-annotation2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C029",
+      "lines": [
+        [
+          79,
+          79
+        ],
+        [
+          82,
+          82
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          87,
+          87
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "AutomatingX% of tasks does not imply losingX% of jobs.",
+      "assessment": "supported",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Aggregation ignores task centrality, hours, complements, demand, adoption and retained responsibility; mathematical conversion alone cannot justify causal forecast.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C030",
+      "lines": [
+        [
+          82,
+          82
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "labor",
+      "claim": "The report has an explicit model, albeit a weak one.",
+      "assessment": "supported",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Corrects earlier suggestion it is not a model: the issue is assumptions, not absence of arithmetic.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C031",
+      "lines": [
+        [
+          89,
+          89
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "On-call responsibility can remain even when some tasks are automated.",
+      "assessment": "supported",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Presence/accountability requirements break a simple proportional staffing conversion.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C032",
+      "lines": [
+        [
+          100,
+          100
+        ]
+      ],
+      "speaker": "Sophie Song",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "Claims of a worker-free workplace are false promises.",
+      "assessment": "mixed",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Broad elimination unsupported; some individual tasks/jobs can still be automated.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C033",
+      "lines": [
+        [
+          104,
+          104
+        ]
+      ],
+      "speaker": "Will Rinehart (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "evaluation",
+      "claim": "Using ChatGPT for this forecast is commendable pioneering methodology.",
+      "assessment": "overstated",
+      "then": "Earlier work already used similar models; method still lacks validated displacement mapping.",
+      "since": "No direct forecast validation by cutoff.",
+      "analysis": "Novelty and model usefulness require more than generating detailed numbers.",
+      "evidence_ids": [
+        "late-help2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C034",
+      "lines": [
+        [
+          106,
+          106
+        ]
+      ],
+      "speaker": "Will Rinehart (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "productivity",
+      "claim": "AI narrows performance gaps in customer support, writing and other studied tasks.",
+      "assessment": "supported",
+      "then": "Support/writing/ideation research shows heterogeneous gains often larger for weaker performers.",
+      "since": "Later task evidence remains heterogeneous.",
+      "analysis": "Correct narrow skill/output equalization; not evidence wealth or wage inequality falls.",
+      "evidence_ids": [
+        "root-support",
+        "root-writing",
+        "late-doshi-2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C035",
+      "lines": [
+        [
+          106,
+          106
+        ]
+      ],
+      "speaker": "Will Rinehart (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "Those task results show AI reduces worker economic inequality.",
+      "assessment": "overstated",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Performance dispersion is not income distribution; productivity rents may accrue to firms.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C036",
+      "lines": [
+        [
+          107,
+          107
+        ]
+      ],
+      "speaker": "Sophie Song",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "ILO estimates favor augmentation over complete replacement.",
+      "assessment": "supported",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Accurate account of ILO interpretation; exposure estimates are not guaranteed realized outcomes.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C037",
+      "lines": [
+        [
+          108,
+          108
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "Output equalization and economic inequality are different.",
+      "assessment": "supported",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Distinct outcomes; one cannot be substituted for the other.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C038",
+      "lines": [
+        [
+          109,
+          109
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "productivity",
+      "claim": "Customer support study found novices benefited more than experienced workers.",
+      "assessment": "supported",
+      "then": "Study measured resolved issues and related outcomes, with stronger novice gains.",
+      "since": "No universal transfer to all occupations.",
+      "analysis": "Transcript then says less-tenured benefited less, likely verbal slip; preserve dominant intended comparison.",
+      "evidence_ids": [
+        "root-support"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C039",
+      "lines": [
+        [
+          109,
+          109
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "productivity",
+      "claim": "Customer-support gains are essentially just quicker response output.",
+      "assessment": "overstated",
+      "then": "Resolution/productivity metrics and customer outcomes extend beyond typing speed.",
+      "since": "Labor-market pay gains remain separate.",
+      "analysis": "Do not erase measured task quality while correctly distinguishing wages.",
+      "evidence_ids": [
+        "root-support"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C040",
+      "lines": [
+        [
+          109,
+          109
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "NoyZhang used online professional writing tasks rather than actual ongoing jobs.",
+      "assessment": "supported",
+      "then": "Preregistered incentivized occupation-specific experiment, not workplace field rollout.",
+      "since": "Followup measured real-job adoption.",
+      "analysis": "Calling them not real writing is rhetorical; controlled tasks still measure defined skills.",
+      "evidence_ids": [
+        "root-writing",
+        "late-noy-followup"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C041",
+      "lines": [
+        [
+          109,
+          109
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "usefulness",
+      "claim": "Participants’ initial excitement faded, suggesting ChatGPT was not impressive.",
+      "assessment": "mixed",
+      "then": "Paper reports temporary affect change but sustained higher real-job use after treatment.",
+      "since": "No later evidence turns temporary excitement into zero utility.",
+      "analysis": "Narrow affect claim supported; inferred rejection of usefulness ignores followup adoption.",
+      "evidence_ids": [
+        "root-writing",
+        "late-noy-followup"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C042",
+      "lines": [
+        [
+          109,
+          109
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "Humlum finds no positive labor-market earnings/hour effects in Danish data.",
+      "assessment": "supported",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Accurate for average measured endpoints; not no task benefits, no restructuring, or all-country conclusion.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C043",
+      "lines": [
+        [
+          111,
+          111
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "Ordinary job churn does not make a forecast of permanent net losses equivalent.",
+      "assessment": "supported",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Separations and disappearance of positions are different denominators; clarify which forecast is being criticized.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C044",
+      "lines": [
+        [
+          113,
+          113
+        ]
+      ],
+      "speaker": "Will Rinehart (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "Small methodological changes can radically shift automation-loss estimates.",
+      "assessment": "mixed",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Sensitivity principle sound; specific47%to9%historical comparison not independently verified here.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C045",
+      "lines": [
+        [
+          113,
+          113
+        ]
+      ],
+      "speaker": "Will Rinehart (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "labor",
+      "claim": "Adoption cost-benefit tradeoffs and task reallocation affect net employment.",
+      "assessment": "supported",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Task capability, feasible adoption and equilibrium employment are different quantities.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C046",
+      "lines": [
+        [
+          113,
+          113
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "Firms are not really seeing benefits from AI.",
+      "assessment": "overstated",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Support field study and reported Danish task benefits are counterexamples; average earnings null is not zero firm utility.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C047",
+      "lines": [
+        [
+          114,
+          114
+        ]
+      ],
+      "speaker": "Sophie Song",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "labor",
+      "claim": "The current direction benefits no ordinary person.",
+      "assessment": "overstated",
+      "then": "Exposure estimates and narrow productivity gains existed; not validated job-loss forecasts.",
+      "since": "Danish 2026 revision retains null aggregate pay/hours while task organization changes.",
+      "analysis": "Normative broad claim; measured user/task benefits rule out categorical no-beneficiary interpretation, not the critique of unequal power.",
+      "evidence_ids": [
+        "late-help2025",
+        "late-ilo2025",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C048",
+      "lines": [
+        [
+          130,
+          130
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "adoption",
+      "claim": "Coercive performance review seems the only way firms can secure AI use.",
+      "assessment": "overstated",
+      "then": "Random exposure increased later voluntary job use in NoyZhang.",
+      "since": "Danish evidence shows multiple adoption channels.",
+      "analysis": "Reported mandatory deployment is real possibility, not sole mechanism.",
+      "evidence_ids": [
+        "late-noy-followup",
+        "late-humlum2026"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C049",
+      "lines": [
+        [
+          130,
+          130
+        ]
+      ],
+      "speaker": "Rukmini Reddy (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "adoption",
+      "claim": "Making AI use part of reviews produced98% daily engineering adoption.",
+      "assessment": "unresolved",
+      "then": "Self-reported company statistic, not independent usage/outcome audit.",
+      "since": "No direct verification identified.",
+      "analysis": "Adoption rate alone does not establish productivity.",
+      "evidence_ids": [
+        "root-metr"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C050",
+      "lines": [
+        [
+          137,
+          137
+        ]
+      ],
+      "speaker": "Dare Obasanjo (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "science",
+      "claim": "AI-generated papers overwhelmed arXiv reviews and caused restrictions.",
+      "assessment": "unresolved",
+      "then": "Specific moderation volume/policy causal account not primary-verified here.",
+      "since": "No direct evidence audit identified.",
+      "analysis": "Generic mass generation feasible, precise institutional claims remain open.",
+      "evidence_ids": [
+        "root-fewshot"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C051",
+      "lines": [
+        [
+          137,
+          137
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "science",
+      "claim": "Other arXiv categories contain no less garbage than review/position papers.",
+      "assessment": "unresolved",
+      "then": "No comparative category-quality sample given.",
+      "since": "No direct test identified.",
+      "analysis": "Rhetorical generalization; not established.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C052",
+      "lines": [
+        [
+          156,
+          156
+        ]
+      ],
+      "speaker": "AI pioneers (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "capability",
+      "claim": "AI is superior to humans on many defined tasks.",
+      "assessment": "supported",
+      "then": "Narrow task superhuman results exist.",
+      "since": "Later results add tasks, not all-human whole-role superiority.",
+      "analysis": "Task comparison must specify model, baseline and protocol.",
+      "evidence_ids": [
+        "root-icpc",
+        "root-alphafold"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C053",
+      "lines": [
+        [
+          156,
+          156
+        ]
+      ],
+      "speaker": "AI pioneers (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "agi",
+      "claim": "Human-level general intelligence is already here.",
+      "assessment": "unresolved",
+      "then": "No agreed operational definition provided.",
+      "since": "Further task advances do not adjudicate undefined generality.",
+      "analysis": "Do not equate solved tasks with all-domain autonomy.",
+      "evidence_ids": [
+        "root-icpc"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C054",
+      "lines": [
+        [
+          157,
+          157
+        ],
+        [
+          159,
+          159
+        ],
+        [
+          163,
+          163
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "agi",
+      "claim": "Declaring AGI by lowering an undefined standard is not evidence of general intelligence.",
+      "assessment": "supported",
+      "then": "Definition must precede meaningful comparison.",
+      "since": "Later evidence still needs explicit criteria.",
+      "analysis": "Does not negate real measured task improvements.",
+      "evidence_ids": [],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C055",
+      "lines": [
+        [
+          166,
+          166
+        ],
+        [
+          169,
+          170
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "image_generation",
+      "claim": "Generated crowd images can have mangled sign text.",
+      "assessment": "supported",
+      "then": "Image synthesis can fail at exact lettering.",
+      "since": "No universal text-rendering inability inferred.",
+      "analysis": "Specific image not independently inspected; underlying failure possible.",
+      "evidence_ids": [
+        "root-dalle2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C056",
+      "lines": [
+        [
+          177,
+          177
+        ]
+      ],
+      "speaker": "AI implementation bingo (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "productivity",
+      "claim": "AI increases efficiency and productivity.",
+      "assessment": "mixed",
+      "then": "Controlled gains and slowdowns both exist.",
+      "since": "METR2026 followup is uncertain but suggests changing effects.",
+      "analysis": "Mocked slogan is sometimes true under bounded conditions.",
+      "evidence_ids": [
+        "root-writing",
+        "root-metr",
+        "metr-2026-update"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "18283192-C057",
+      "lines": [
+        [
+          177,
+          177
+        ]
+      ],
+      "speaker": "AI implementation bingo (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "learning",
+      "claim": "AI adoption is upskilling rather than deskilling.",
+      "assessment": "unresolved",
+      "then": "Long-term skill effects depend on workflow; no universal result.",
+      "since": "Task restructuring is documented without settling skill accumulation.",
+      "analysis": "Cannot adjudicate all training via slogan.",
+      "evidence_ids": [
+        "late-lee-2025",
+        "late-humlum2026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "18283192-C058",
+      "lines": [
+        [
+          177,
+          177
+        ]
+      ],
+      "speaker": "AI implementation bingo (quoted)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reliability",
+      "claim": "Poor results reflect users not using AI correctly.",
+      "assessment": "overstated",
+      "then": "Prompt quality can matter, but systems also fail intrinsically.",
+      "since": "Persistent errors remain after mitigation.",
+      "analysis": "Universal user-blame unsupported.",
+      "evidence_ids": [
+        "root-rlhf",
+        "root-hallucinations2026"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "notes": [
+    "All191 lines read. Space datacenter engineering, financial profitability, policy preferences and tax design are outside capability scope. HELP task-to-headcount conversion criticized on explicit methodological grounds; no claim about realized 2035 outcome."
+  ]
+}

@@ -1,40 +1,47 @@
-# MAIHT3k transcript archive and capability-claims review
+# MAIHT3k transcript archive and capability audit
 
-Snapshot: September 16, 2026. Read [the chronological report](REPORT.md).
+Snapshot and evidence cutoff: **September 16, 2026**. Start with the [selected findings](line_audit/GUIDE.md), then use the [searchable explorer](line_audit/explorer.html) for the complete chronological record and original transcript context.
 
-The local archive contains all 87 entries identified in the official podcast feed: numbered episodes 1–84 and three specials. It includes 86 HTML transcripts and official VTT captions for episode 81, which had no downloadable Buzzsprout transcript. About 913,000 words are preserved. The report contains 32 assessed claims and arguments, with qualifications and evidence links.
+The archive contains all **87 entries** in the official podcast feed: numbered episodes 1–84 and three specials, totaling **27,167 physical transcript lines and 912,625 words**. There are 86 Buzzsprout HTML transcripts and official PeerTube VTT captions for episode 81. Recording dates run from August 31, 2022 through August 10, 2026; the latest publication in this snapshot is September 2, 2026.
 
-The transcript download is complete for that inventory. The claim audit is a broad first pass: automated corpus screening, chronological review of selected passages, and targeted contextual and source checks. It is **not an exhaustive reading or fact-check of every sentence**. An episode with no listed finding has not been certified accurate. Automatic candidate matches include guests, quotations and false positives; they are not findings.
+The expanded audit uses three delegated readers plus the primary agent. Every transcript was read sequentially, and every physical line has a saved disposition. The register includes capability claims, repeated occurrences, relevant interpretive context, questions, predictions, concessions, guests and quoted third parties. It separates evidence available at recording from subsequent evidence. Counts are not counts of errors. Use the explorer’s host-only and assessment filters to narrow the record.
 
-## Contents
+Full reading coverage does not make every factual assertion decidable. Unmatched anecdotes, vague predictions, contested philosophical terms and insufficiently verified product claims remain unresolved or non-testable. Structural checks establish that the saved records cover the corpus; they cannot guarantee perfect semantic extraction. The primary agent performed targeted independent source and context checks and incorporated another reader’s review of selected findings. The team did not listen to all audio, reproduce every experiment or independently authenticate every reported incident.
 
-| File | Purpose |
+## Open the results
+
+| Artifact | Contents |
 |---|---|
-| `REPORT.md` | Chronological analysis, short quotations, sources and qualifications |
-| `findings.json` | Structured findings and primary-source references |
-| `coverage.csv` | One row per feed entry, dates, source URL, hash and review status |
-| `maiht3k-transcripts.zip` | Portable local package of all transcripts and research outputs |
-| `all-transcripts-chronological.txt` | Complete transcripts in date order |
-| `transcripts/` | Individual normalized transcripts |
-| `raw/` | Original source downloads, feed and discovery snapshots |
-| `inventory.json` | Full feed metadata and download manifest |
-| `review/candidates.json` | Search leads with surrounding passages; automatic speaker labels may be wrong |
+| [Selected findings](line_audit/GUIDE.md) | Chronological guide to the clearest problems, with qualifications and evidence |
+| [Searchable explorer](line_audit/explorer.html) | Offline search, episode/speaker/assessment filters, claim links and full transcript context |
+| [Complete register](line_audit/REVIEW.md) | Every saved claim and its assessment in chronological order |
+| [Complete ZIP](line_audit/full-line-audit.zip) | Original downloads, transcripts, all audit records, database, explorer and scripts |
+| [Coverage status](line_audit/status.json) | Exact final counts and structural validation results |
+| [Structured record](line_audit/combined.json) | Claims, manifest, sources and per-line dispositions |
+| `line_audit/audit.sqlite` | Queryable episodes, claims, evidence and all original transcript lines |
+| [Review protocol](line_audit/PROTOCOL.md) | Reading and assessment rules |
+| [Run record](line_audit/RUN.md) | Work allocation and verification scope |
+| [Parent checks](line_audit/parent_checks.json) | Targeted primary-source/context checks |
+| [Independent checks](line_audit/early_parent_qa.json) | Second reader’s review and recommended corrections |
+| [First-pass report](REPORT.md) | Earlier 32-case snapshot, superseded by the expanded audit |
 
-Dates normally mean recording dates in episode titles. Publication dates are preserved separately. The compilation without a recording date uses its publication date. Source titles give episodes 19 and 20 the same recording date; this is preserved rather than guessed. Older transcripts lack timestamps, so the report gives local line numbers. Transcripts are not corrected to match what a speaker might have intended.
+The HTML explorer is self-contained and works without a server or network. Open it in a browser. Its filters, pagination, deep links and context rendering are tested by executing the actual JavaScript in a Node VM; a visual browser inspection was not available in this session.
 
-Full third-party texts and the ZIP remain local and are ignored by Git, consistent with this repository's existing corpus policy. The small review, coverage ledger and scripts can be versioned without redistributing full transcripts. Nothing was published or pushed.
+Dates normally mean recording dates in episode titles; publication dates remain in the download manifest. The compilation without a recording date uses publication date. Episodes 19 and 20 share the date given by the source. Older transcripts lack timestamps, so audit entries use local physical line numbers. These lines vary in length; some are whole turns, while VTT-derived lines are shorter. Original transcript errors are preserved.
 
-## Reproduce
+Full third-party texts, the embedded explorer, SQLite database and ZIP packages remain local and are ignored by Git. Review records and scripts are versioned. Nothing was published or pushed.
 
-Requires Python 3.9+ and network access only for missing downloads. Run from any directory:
+## Reproduce the artifacts
+
+Requires Python 3.9+ and Node for the explorer checks. From the repository root:
 
 ```sh
 python3 research/maiht3k/scripts/download.py
-python3 research/maiht3k/scripts/screen.py
-python3 research/maiht3k/scripts/package.py
-python3 research/maiht3k/scripts/verify.py
+python3 research/maiht3k/scripts/audit_status.py --write --require-complete
+python3 research/maiht3k/scripts/package_audit.py
+node research/maiht3k/scripts/check_explorer.js
 ```
 
-The downloader resumes an existing snapshot and does not refresh a saved feed. On a fresh checkout, it obtains the official feed. To research a later inventory, make a new dated archive rather than silently replacing the snapshot. An explicit fallback supplies episode 81's official captions. The extra episode 18 VTT in the local archive was downloaded to check a passage against official captions.
+The downloader resumes the saved snapshot rather than silently refreshing its feed. A fresh checkout needs network access to recreate missing downloads. Episode 81 has an explicit official-caption fallback. The extra episode 18 VTT was downloaded to check a disputed passage.
 
-The packaging script regenerates the report and ZIP from `findings.json`; it does not independently repeat the intellectual review. The verification script checks inventory completeness for this snapshot, hashes, quote locations and budgets, chronology, file references and archive integrity. These mechanical checks cannot establish the correctness of every judgment.
+Packaging rebuilds the database, explorer and reports, checks complete reading records, and verifies every ZIP member against a SHA-256 manifest. It does not repeat the intellectual review. `scripts/verify.py` checks the original download/first-pass package separately; `screen.py` and `package.py` are retained for reproducing that earlier snapshot.

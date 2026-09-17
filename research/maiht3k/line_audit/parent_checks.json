@@ -1,0 +1,140 @@
+[
+  {
+    "claim_id": "15020029-C048",
+    "review": "Confirmed against transcript line 176 and primary paper pages 1-4. 250 inspected explorer entries plus10 randomly selected stable entries;384870 for database-wide symmetry statistics.",
+    "status": "confirmed",
+    "evidence_url": "https://escholarship.org/content/qt9qx9t3kz/qt9qx9t3kz_noSplash_786e60be79df7c925492ce089c970e27.pdf"
+  },
+  {
+    "claim_id": "17654723-C044",
+    "review": "Confirmed by parent reading transcript lines 192-207. The claim under dispute is detection of an invented function by a linter/compiler/test, not universal verification. The narrow capability is ordinary and must be distinguished from blanket correctness.",
+    "status": "confirmed",
+    "evidence_url": "https://www.buzzsprout.com/2126417/17654723/transcript"
+  },
+  {
+    "claim_id": "17654723-C072",
+    "review": "Parent verified saved mixed assessment now explicitly distinguishes prompt-as-guarantee from causal effects of prompting; narrower reading is favored by context.",
+    "status": "corrected_and_confirmed",
+    "evidence_url": "https://www.buzzsprout.com/2126417/17654723/transcript"
+  },
+  {
+    "claim_id": "episode33-attribution",
+    "review": "Parent inspected saved episode 33: Margaret Mitchell comments no longer classified as host claims. Agent also reports checking guest attribution in30/31/35 and splitting combined speakers.",
+    "status": "corrected_and_confirmed"
+  },
+  {
+    "claim_id": "15353671-C030",
+    "review": "Parent compared transcript100-101 with Google May 30 post improvements list. Triggering restrictions explicitly reduce when Overviews appear; source-class restrictions are also documented. Does not establish complete withdrawal or independent product accuracy.",
+    "status": "confirmed",
+    "evidence_url": "https://blog.google/products-and-platforms/products/search/ai-overviews-update-may-2024/"
+  },
+  {
+    "claim_id": "15353671-C059",
+    "review": "Parent compared transcript215-216 with original graph caption and effective-compute discussion. Hanna correctly names compute axis before interpreting ratio as intelligence ratio. This inference is invalid; critique does not establish the forecast itself is sound.",
+    "status": "confirmed",
+    "evidence_url": "https://situational-awareness.ai/from-gpt-4-to-agi/"
+  },
+  {
+    "claim_id": "15438320-C020",
+    "status": "confirmed",
+    "review": "Parent read transcript93–95 and traced Phuong 2024 v1 in-text Wang 2023 reference through bibliography to arxiv2308.11432. Title and abstract explicitly concern autonomous agents. No inference that survey proves unrestricted autonomy.",
+    "evidence_url": "https://arxiv.org/html/2403.13793v1"
+  },
+  {
+    "claim_id": "15900785-C045",
+    "status": "confirmed",
+    "review": "Parent read transcript239–252 and original Table 3. Cost column explicitly total; completed papers21,38,16. Arithmetic gives120/21,250/38,300/16 rather than the quoted totals per paper.",
+    "evidence_url": "https://arxiv.org/html/2408.06292v1"
+  },
+  {
+    "claim_id": "16353749-C071",
+    "status": "confirmed",
+    "review": "Parent read full paragraph456 and September 6v1 abstract/results/table. Feasibility is explicitly a rated outcome. Does not validate completed scientific results or all novelty judgments.",
+    "evidence_url": "https://arxiv.org/html/2409.04109v1"
+  },
+  {
+    "claim_id": "16353749-C073",
+    "status": "confirmed",
+    "review": "Parent verified separate AI-only and human-reranked arms. Human selection is real in one arm, so mixed assessment rather than false across every condition.",
+    "evidence_url": "https://arxiv.org/html/2409.04109v1"
+  },
+  {
+    "claim_id": "19667703-C036",
+    "status": "corrected_and_confirmed",
+    "review": "Parent reread17and99. At99Hanna explicitly does not know what Wolf said and recommends full legal action, not merely a police report. Downgraded to mixed and corrected paraphrase; kept stronger earlier police-avoidance implication at17 separate.",
+    "evidence_url": "https://huggingface.co/blog/security-incident-july-2026"
+  },
+  {
+    "claim_id": "14677380-C060",
+    "status": "corrected_and_confirmed",
+    "review": "Publisher March 5account independently supports BenderMarch4fake-quotation anecdote. Updated mixed to supported, with confirmation explicitly subsequent rather than contemporaneous.",
+    "evidence_url": "https://www.thequint.com/explainers/ai-generated-article-published-by-bihar-news-site-fake-quote-a-wake-up-call"
+  },
+  {
+    "claim_id": "18665005-C069",
+    "status": "confirmed",
+    "review": "Parent read transcript70–81 and HealthBench§4.1–4.2. Physician lead/advisors shaped domains, scenario seeds and rubrics with live training/feedback. Paid annotation did occur, but only-annotation/no-talk description is too narrow. Benchmark participation does not prove clinical efficacy of ChatGPT Health.",
+    "evidence_url": "https://cdn.openai.com/pdf/bd7a39d5-9e9f-47b3-903c-8b847ca650c7/healthbench_paper.pdf"
+  },
+  {
+    "claim_id": "14677380-C018",
+    "review": "Independent recommendation inspected and incorporated where applicable; see early_parent_qa.json. Lines39–46 explicitly distinguish accuracy and agreement; Hanna reads the human accuracy benchmark at41 and explains the distinction again at46. Bender44 most naturally refers to the agreement metric. The current No human comparison paraphrase strips that local scope. Her implication that the whole paper relies only on consistency is misleading, but do not classify this as an unambiguous denial of every human comparison.",
+    "status": "independently_reviewed_and_reconciled"
+  },
+  {
+    "claim_id": "14677380-C056",
+    "review": "Independent recommendation inspected and incorporated where applicable; see early_parent_qa.json. Line190 can concern future norming rather than the validation experiment, so merely pointing to six validation datasets is incomplete rebuttal. The stronger primary contradiction is Trott’s Augmentation vs replacement section: it explicitly recommends retaining human gold standards and humans in the loop, warns of drift without them, and calls complete replacement premature. Some partial substitution is indeed proposed, which the analysis should acknowledge.",
+    "status": "independently_reviewed_and_reconciled"
+  },
+  {
+    "claim_id": "17153034-C009",
+    "review": "Independent recommendation inspected and incorporated where applicable; see early_parent_qa.json. Line72 directly rejects the quoted navigation claim, but the surrounding framing is AGI and emerging technology. Do not paraphrase this as saying no car ever navigates city streets or as endorsing remote continuous driving, which she does not explicitly say. Waymo rider-only operations rebut a categorical inability; real fleet assistance supports part of her caution. The source supports neither AGI nor complete independence from people. Current contradicted is defensible only if the literal narrow denial is retained with this scope caveat.",
+    "status": "independently_reviewed_and_reconciled"
+  },
+  {
+    "claim_id": "17236295-C047",
+    "review": "Independent recommendation inspected and incorporated where applicable; see early_parent_qa.json. Hanna387 makes a displacement inference, but does not explicitly say every reviewer is removed. Announcement retains staff review after owner pre-check, which undercuts the implied elimination of professional review. It does not establish unchanged staffing, workload or decision authority. Thus contradicted and Government reviewers removed are too categorical; mark the specific inference unsupported or overstated without claiming the tool has proven safeguards.",
+    "status": "independently_reviewed_and_reconciled"
+  },
+  {
+    "claim_id": "19667703-C058",
+    "review": "Independent recommendation inspected and incorporated where applicable; see early_parent_qa.json. Line130 explicitly dismisses actual value and131–132 reiterate the inference. Primary experimental use of AlphaFold structures supplies a concrete counterexample; an organizational shift cannot undo that use. Preserve the valid separate point that all protein folding is not solved. Database partnership/expansion supports ongoing resources, but does not independently disprove the specific later FT staffing report or prove every AlphaFold research team continues.",
+    "status": "independently_reviewed_and_reconciled"
+  },
+  {
+    "claim_id": "17654723-C037",
+    "review": "Independent recommendation inspected and incorporated where applicable; see late_highlight_qa.json. The existing verdict bundles two propositions. Her factual claim about deterministic compilation is correct, and probabilistic can reasonably describe an artifact’s provenance. Ptacek explicitly acknowledges stochastic generation and means the produced program can be inspected; treating his paragraph as ignorance of stochastic generation misreads that distinction. But it is too strong to call Bender’s whole technical statement false or imply she explicitly claimed the program re-samples itself at execution. Line183 further clarifies she is talking about probabilistic production.",
+    "status": "independently_reviewed_and_reconciled"
+  },
+  {
+    "claim_id": "18101370-C049",
+    "review": "Independent recommendation inspected and incorporated where applicable; see late_highlight_qa.json. This is explicit categorical language, with no immediate withdrawal. The local target is a financial-document journalism method, not every imaginable task; retain that context in the guide. Controlled ChatGPT writing and human-referenced text classification provide contemporaneous counterexamples to the universal wording. They do not establish that the FT analysis was valid or that journalism should depend on unverified generation.",
+    "status": "independently_reviewed_and_reconciled"
+  },
+  {
+    "claim_id": "18496243-C030",
+    "review": "Independent recommendation inspected and incorporated where applicable; see late_highlight_qa.json. Her last sentence is broad, but the immediate antecedent is a claimed transition toward delegated work, not merely assisted writing. Human-assisted task benefits refute the broad no-usefulness reading; they do not by themselves validate the particular ChatGPT agent capability Turley invokes. The current literal categorical framing suppresses that distinction. No immediate qualification retracts the denial, but the agentic context warrants overstated rather than an unqualified contradicted headline.",
+    "status": "independently_reviewed_and_reconciled"
+  },
+  {
+    "claim_id": "18844094-C077",
+    "review": "Parent read transcript105–110: Hanna expresses confusion rather than asserting impossibility. Changed to mixed/question; closed-loop explanation retained, removed from strongest shortlist.",
+    "status": "corrected_and_confirmed"
+  },
+  {
+    "claim_id": "15554524-C052",
+    "review": "Parent read169–180: data use is conflated with training/fine-tuning despite possibility of context or retrieval. Digital-avatar ambition remains unproved; correction is the narrower technical necessity.",
+    "status": "confirmed"
+  },
+  {
+    "claim_id": "15660976-C019",
+    "review": "Parent read82–88: Bender endorses dismissal based on synthetic generation. Risk of missing details does not imply no useful or faithful summary is possible.",
+    "status": "confirmed"
+  },
+  {
+    "claim_id": "19595620-C026",
+    "review": "Parent read original UNESCO framework pp21–24: elective advanced creation, use justification, proportionality and consent. Does not establish broad curricular opt-out or successful implementation.",
+    "status": "confirmed",
+    "evidence_url": "https://www.cedefop.europa.eu/files/unesco_ai_competency_framework_for_students_.pdf"
+  }
+]

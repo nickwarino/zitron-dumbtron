@@ -1,0 +1,1716 @@
+{
+  "id": "13931174",
+  "episode": 19,
+  "sequence": 19,
+  "reviewer": "early",
+  "line_count": 228,
+  "read_ranges": [
+    [
+      1,
+      80
+    ],
+    [
+      81,
+      160
+    ],
+    [
+      161,
+      228
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 2,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 3,
+      "end": 3,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C001"
+      ]
+    },
+    {
+      "start": 4,
+      "end": 4,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C001",
+        "13931174-C002"
+      ]
+    },
+    {
+      "start": 5,
+      "end": 17,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 18,
+      "end": 18,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C003"
+      ]
+    },
+    {
+      "start": 19,
+      "end": 19,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C003",
+        "13931174-C004"
+      ]
+    },
+    {
+      "start": 20,
+      "end": 24,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 25,
+      "end": 26,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C003",
+        "13931174-C004"
+      ]
+    },
+    {
+      "start": 27,
+      "end": 27,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C003",
+        "13931174-C004",
+        "13931174-C005"
+      ]
+    },
+    {
+      "start": 28,
+      "end": 28,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C003",
+        "13931174-C005"
+      ]
+    },
+    {
+      "start": 29,
+      "end": 29,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C005"
+      ]
+    },
+    {
+      "start": 30,
+      "end": 35,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 36,
+      "end": 36,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C006"
+      ]
+    },
+    {
+      "start": 37,
+      "end": 37,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C007"
+      ]
+    },
+    {
+      "start": 38,
+      "end": 38,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 39,
+      "end": 39,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C003",
+        "13931174-C004"
+      ]
+    },
+    {
+      "start": 40,
+      "end": 40,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C003",
+        "13931174-C004",
+        "13931174-C008"
+      ]
+    },
+    {
+      "start": 41,
+      "end": 42,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C009"
+      ]
+    },
+    {
+      "start": 43,
+      "end": 43,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C010"
+      ]
+    },
+    {
+      "start": 44,
+      "end": 45,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C011"
+      ]
+    },
+    {
+      "start": 46,
+      "end": 48,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C012"
+      ]
+    },
+    {
+      "start": 49,
+      "end": 51,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C013"
+      ]
+    },
+    {
+      "start": 52,
+      "end": 57,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 58,
+      "end": 58,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C012"
+      ]
+    },
+    {
+      "start": 59,
+      "end": 63,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 64,
+      "end": 68,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C014"
+      ]
+    },
+    {
+      "start": 69,
+      "end": 70,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 71,
+      "end": 73,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C015"
+      ]
+    },
+    {
+      "start": 74,
+      "end": 74,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 75,
+      "end": 77,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C003",
+        "13931174-C004",
+        "13931174-C016"
+      ]
+    },
+    {
+      "start": 78,
+      "end": 82,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C016"
+      ]
+    },
+    {
+      "start": 83,
+      "end": 90,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 91,
+      "end": 91,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C017"
+      ]
+    },
+    {
+      "start": 92,
+      "end": 92,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C017",
+        "13931174-C018"
+      ]
+    },
+    {
+      "start": 93,
+      "end": 94,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 95,
+      "end": 95,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C019"
+      ]
+    },
+    {
+      "start": 96,
+      "end": 101,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C019",
+        "13931174-C020"
+      ]
+    },
+    {
+      "start": 102,
+      "end": 103,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C019",
+        "13931174-C021"
+      ]
+    },
+    {
+      "start": 104,
+      "end": 105,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C019"
+      ]
+    },
+    {
+      "start": 106,
+      "end": 106,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 107,
+      "end": 111,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C022"
+      ]
+    },
+    {
+      "start": 112,
+      "end": 116,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 117,
+      "end": 125,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C019"
+      ]
+    },
+    {
+      "start": 126,
+      "end": 127,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 128,
+      "end": 130,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C023"
+      ]
+    },
+    {
+      "start": 131,
+      "end": 131,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C023",
+        "13931174-C024"
+      ]
+    },
+    {
+      "start": 132,
+      "end": 132,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 133,
+      "end": 141,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C025"
+      ]
+    },
+    {
+      "start": 142,
+      "end": 143,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C025",
+        "13931174-C026"
+      ]
+    },
+    {
+      "start": 144,
+      "end": 144,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C027"
+      ]
+    },
+    {
+      "start": 145,
+      "end": 146,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C027",
+        "13931174-C028"
+      ]
+    },
+    {
+      "start": 147,
+      "end": 148,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C027",
+        "13931174-C029"
+      ]
+    },
+    {
+      "start": 149,
+      "end": 149,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C029"
+      ]
+    },
+    {
+      "start": 150,
+      "end": 151,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 152,
+      "end": 157,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C028"
+      ]
+    },
+    {
+      "start": 158,
+      "end": 158,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 159,
+      "end": 164,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C030"
+      ]
+    },
+    {
+      "start": 165,
+      "end": 169,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 170,
+      "end": 171,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C031"
+      ]
+    },
+    {
+      "start": 172,
+      "end": 172,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 173,
+      "end": 174,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C026"
+      ]
+    },
+    {
+      "start": 175,
+      "end": 176,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 177,
+      "end": 178,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C032"
+      ]
+    },
+    {
+      "start": 179,
+      "end": 179,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 180,
+      "end": 184,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C033"
+      ]
+    },
+    {
+      "start": 185,
+      "end": 186,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 187,
+      "end": 187,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C034"
+      ]
+    },
+    {
+      "start": 188,
+      "end": 188,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C035"
+      ]
+    },
+    {
+      "start": 189,
+      "end": 190,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C036"
+      ]
+    },
+    {
+      "start": 191,
+      "end": 194,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 195,
+      "end": 196,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C036"
+      ]
+    },
+    {
+      "start": 197,
+      "end": 197,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 198,
+      "end": 198,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C037"
+      ]
+    },
+    {
+      "start": 199,
+      "end": 199,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 200,
+      "end": 202,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C038",
+        "13931174-C039"
+      ]
+    },
+    {
+      "start": 203,
+      "end": 205,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C040"
+      ]
+    },
+    {
+      "start": 206,
+      "end": 206,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C041",
+        "13931174-C042"
+      ]
+    },
+    {
+      "start": 207,
+      "end": 208,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 209,
+      "end": 210,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C043"
+      ]
+    },
+    {
+      "start": 211,
+      "end": 211,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 212,
+      "end": 212,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C044"
+      ]
+    },
+    {
+      "start": 213,
+      "end": 216,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 217,
+      "end": 220,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C045"
+      ]
+    },
+    {
+      "start": 221,
+      "end": 221,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C045",
+        "13931174-C046"
+      ]
+    },
+    {
+      "start": 222,
+      "end": 223,
+      "kind": "capability",
+      "claim_ids": [
+        "13931174-C046"
+      ]
+    },
+    {
+      "start": 224,
+      "end": 228,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "13931174-C001",
+      "lines": [
+        [
+          3,
+          4
+        ]
+      ],
+      "speaker": "Alex Hanna / Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "environment",
+      "claim": "Widespread AI use has substantial energy and carbon costs.",
+      "assessment": "supported",
+      "then": "Training measurements establish material costs.",
+      "since": "IEA 2025 reports rising total data-centre demand.",
+      "analysis": "Total data centres are not exclusively AI; carbon depends on electricity mix.",
+      "evidence_ids": [
+        "early-strubell2019",
+        "early-iea2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C002",
+      "lines": [
+        [
+          4,
+          4
+        ]
+      ],
+      "speaker": "Quoted AI advocates",
+      "speaker_role": "third_party",
+      "speech_act": "reported prediction",
+      "topic": "climate benefit",
+      "claim": "AI will save society from the climate crisis.",
+      "assessment": "overstated",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Useful climate tools do not establish a complete solution.",
+      "evidence_ids": [
+        "early-neuralgcm2024"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C003",
+      "lines": [
+        [
+          18,
+          19
+        ],
+        [
+          25,
+          28
+        ],
+        [
+          39,
+          40
+        ],
+        [
+          75,
+          77
+        ]
+      ],
+      "speaker": "Quoted Patterson et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quoted prediction",
+      "topic": "efficiency",
+      "claim": "ML training carbon emissions will plateau then shrink as efficiency improves.",
+      "assessment": "unresolved",
+      "then": "Paper provides efficiency examples, not a verified global future trajectory.",
+      "since": "Rising data-centre energy is relevant pressure but does not directly isolate training carbon.",
+      "analysis": "Energy, carbon, training, inference and total deployment have different denominators.",
+      "evidence_ids": [
+        "early-patterson2022",
+        "early-iea2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C004",
+      "lines": [
+        [
+          19,
+          19
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          39,
+          40
+        ],
+        [
+          75,
+          77
+        ]
+      ],
+      "speaker": "Emma Strubell / Sasha Luccioni / Emily M. Bender",
+      "speaker_role": "host_and_guest",
+      "speech_act": "rebuttal",
+      "topic": "forecast validity",
+      "claim": "Efficiency examples do not establish the paper’s global decline forecast.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Usage volume and grid mix can offset per-task gains; forecasts are testable projections, not automatically non-science.",
+      "evidence_ids": [
+        "early-patterson2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C005",
+      "lines": [
+        [
+          27,
+          29
+        ]
+      ],
+      "speaker": "Emma Strubell / Sasha Luccioni",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "efficiency",
+      "claim": "Google’s disclosed measurements and some efficiency/renewable advantages are useful and real.",
+      "assessment": "supported",
+      "then": "Provider reports hardware, architecture and location differences.",
+      "since": "No direct later test identified.",
+      "analysis": "Retain guest concession; no independent raw-meter audit.",
+      "evidence_ids": [
+        "early-patterson2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C006",
+      "lines": [
+        [
+          36,
+          36
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "reported capability",
+      "topic": "architecture search",
+      "claim": "Neural architecture search can find improved model architectures.",
+      "assessment": "supported",
+      "then": "Evolved Transformer case and provider description.",
+      "since": "No direct later test identified.",
+      "analysis": "Search cost must be separated from one subsequent training run.",
+      "evidence_ids": [
+        "early-patterson2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C007",
+      "lines": [
+        [
+          37,
+          37
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "tentative recollection",
+      "topic": "training cost",
+      "claim": "One training run can emit roughly a car’s lifetime carbon.",
+      "assessment": "mixed",
+      "then": "2019 table includes training and much larger architecture search estimates.",
+      "since": "No direct later test identified.",
+      "analysis": "Hanna flags uncertain recollection; specific NAS search is not a single ordinary training run.",
+      "evidence_ids": [
+        "early-strubell2019",
+        "early-patterson2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C008",
+      "lines": [
+        [
+          40,
+          40
+        ]
+      ],
+      "speaker": "Emma Strubell",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "measurement",
+      "claim": "Collaboration with providers measured large later training footprints.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific study not identified in the speech; primary measurements beyond general reference not verified here.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13931174-C009",
+      "lines": [
+        [
+          41,
+          42
+        ]
+      ],
+      "speaker": "Sasha Luccioni",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "energy carbon",
+      "claim": "Similar computational work on similar hardware can use similar energy while carbon varies by grid.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Software utilization and overhead also matter; hardware identity alone does not guarantee equality.",
+      "evidence_ids": [
+        "early-patterson2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C010",
+      "lines": [
+        [
+          43,
+          43
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "opportunity cost",
+      "claim": "Renewable electricity used for computing has competing social uses.",
+      "assessment": "mixed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Opportunity cost is plausible but universal displacement ignores additional generation, curtailment and timing; no matched marginal analysis.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13931174-C011",
+      "lines": [
+        [
+          44,
+          45
+        ]
+      ],
+      "speaker": "Sasha Luccioni",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "carbon accounting",
+      "claim": "Renewable certificates do not erase the physical emissions at a data centre’s grid and time.",
+      "assessment": "supported",
+      "then": "Google distinguishes annual matching from24/7carbon-free supply.",
+      "since": "No direct later test identified.",
+      "analysis": "Accounting and physical location-time emissions differ.",
+      "evidence_ids": [
+        "early-patterson2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C012",
+      "lines": [
+        [
+          46,
+          48
+        ],
+        [
+          58,
+          58
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion and correction",
+      "topic": "water",
+      "claim": "AI infrastructure also uses water; the discussed training paper may omit it.",
+      "assessment": "mixed",
+      "then": "Water footprint research exists.",
+      "since": "No direct later test identified.",
+      "analysis": "Bender later says search failed, so omission is tentative.",
+      "evidence_ids": [
+        "early-water2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C013",
+      "lines": [
+        [
+          49,
+          51
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "carbon optimization",
+      "claim": "Scheduling or locating training on cleaner electricity can reduce carbon.",
+      "assessment": "supported",
+      "then": "Provider identifies location-specific advantages.",
+      "since": "No direct later test identified.",
+      "analysis": "Underlying historical disclosure completeness not independently reconstructed.",
+      "evidence_ids": [
+        "early-patterson2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C014",
+      "lines": [
+        [
+          64,
+          68
+        ]
+      ],
+      "speaker": "Quoted Patterson / Emma Strubell",
+      "speaker_role": "third_party",
+      "speech_act": "quoted correction",
+      "topic": "NAS emissions",
+      "claim": "The NAS estimate284tonnes differs from provider-reported3.2tonnes because hardware and search assumptions differ.",
+      "assessment": "supported",
+      "then": "Provider states88-fold gap; Strubell describes conditional estimate.",
+      "since": "No direct later test identified.",
+      "analysis": "Numbers refer to NAS search, not all model training. Provider also cites proxy-task assumption, beyond grid/hardware.",
+      "evidence_ids": [
+        "early-patterson2022",
+        "early-strubell2019"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C015",
+      "lines": [
+        [
+          71,
+          73
+        ]
+      ],
+      "speaker": "Emily M. Bender / Sasha Luccioni",
+      "speaker_role": "host_and_guest",
+      "speech_act": "assertion",
+      "topic": "transparency",
+      "claim": "Material costs warrant measurement, but opacity limits exact claims about commercial systems.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Large costs do not establish a universal per-query value.",
+      "evidence_ids": [
+        "early-strubell2019",
+        "early-water2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C016",
+      "lines": [
+        [
+          75,
+          82
+        ]
+      ],
+      "speaker": "Emma Strubell / Sasha Luccioni",
+      "speaker_role": "guest",
+      "speech_act": "prediction",
+      "topic": "rebound",
+      "claim": "Cheaper model use can increase demand enough to raise total emissions.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Rising aggregate demand consistent with concern, not sole causal attribution.",
+      "analysis": "Possible rebound, not guaranteed backfire for every efficiency change.",
+      "evidence_ids": [
+        "early-iea2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C017",
+      "lines": [
+        [
+          91,
+          92
+        ]
+      ],
+      "speaker": "Quoted Tomlinson et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quoted claim",
+      "topic": "comparative emissions",
+      "claim": "AI writing and illustration are hundreds or thousands of times less carbon-intensive than humans.",
+      "assessment": "overstated",
+      "then": "Ratios arise from allocated annual human footprints.",
+      "since": "No direct later test identified.",
+      "analysis": "Not a causal saving from replacing a task; humans continue living and output equivalence not established.",
+      "evidence_ids": [
+        "early-carbon2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C018",
+      "lines": [
+        [
+          92,
+          92
+        ]
+      ],
+      "speaker": "Quoted Tomlinson et al.",
+      "speaker_role": "third_party",
+      "speech_act": "quoted concession",
+      "topic": "task scope",
+      "claim": "AI is not a substitute for all human tasks; social and rebound effects are excluded.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Express exclusions limit the broad environmental conclusion.",
+      "evidence_ids": [
+        "early-carbon2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C019",
+      "lines": [
+        [
+          95,
+          105
+        ],
+        [
+          117,
+          125
+        ]
+      ],
+      "speaker": "Sasha Luccioni / Emily M. Bender",
+      "speaker_role": "host_and_guest",
+      "speech_act": "rebuttal",
+      "topic": "comparative methodology",
+      "claim": "These human-vs-model ratios use ill-matched boundaries and do not establish marginal savings.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A carefully defined task lifecycle comparison is possible; literally no comparison possible would overstate the point.",
+      "evidence_ids": [
+        "early-carbon2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C020",
+      "lines": [
+        [
+          96,
+          101
+        ]
+      ],
+      "speaker": "Sasha Luccioni",
+      "speaker_role": "guest",
+      "speech_act": "reported claim",
+      "topic": "translation efficiency",
+      "claim": "A translation-system energy difference cannot establish that a language itself is intrinsically more polluting.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Model, data and implementation are confounders; unpublished paper not verified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13931174-C021",
+      "lines": [
+        [
+          102,
+          103
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "evaluation",
+      "claim": "Comparing alternative technical methods for the same project can guide lower-carbon choices.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Matched task boundaries and output quality required.",
+      "evidence_ids": [
+        "early-patterson2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C022",
+      "lines": [
+        [
+          107,
+          111
+        ]
+      ],
+      "speaker": "Emily M. Bender / Sasha Luccioni / Alex Hanna",
+      "speaker_role": "host_and_guest",
+      "speech_act": "assertion",
+      "topic": "language footprint",
+      "claim": "English accounts for the largest aggregate NLP carbon footprint.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Plausible from research/training dominance; no language-attributed global inventory verified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13931174-C023",
+      "lines": [
+        [
+          128,
+          131
+        ]
+      ],
+      "speaker": "Sasha Luccioni",
+      "speaker_role": "guest",
+      "speech_act": "rebuttal",
+      "topic": "efficiency generalization",
+      "claim": "The five-car estimate does not apply to every random forest or AI deployment.",
+      "assessment": "supported",
+      "then": "Different tasks and phases have very different compute costs.",
+      "since": "No direct later test identified.",
+      "analysis": "Guest explicitly corrects overgeneralizations of skeptical evidence.",
+      "evidence_ids": [
+        "early-strubell2019"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C024",
+      "lines": [
+        [
+          131,
+          131
+        ]
+      ],
+      "speaker": "Sasha Luccioni",
+      "speaker_role": "guest",
+      "speech_act": "concession",
+      "topic": "climate usefulness",
+      "claim": "Smaller ML systems have useful applications in climate prediction and deforestation detection.",
+      "assessment": "supported",
+      "then": "Preexisting weather model evidence supports concrete usefulness.",
+      "since": "No direct later test identified.",
+      "analysis": "Not a claim of net-positive impact of all AI.",
+      "evidence_ids": [
+        "early-nowcast2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C025",
+      "lines": [
+        [
+          133,
+          143
+        ]
+      ],
+      "speaker": "Emma Strubell / Sasha Luccioni",
+      "speaker_role": "guest",
+      "speech_act": "rebuttal",
+      "topic": "energy estimates",
+      "claim": "De Vries compares inferred values and risks confusing lifecycle phases with different frequencies and costs.",
+      "assessment": "mixed",
+      "then": "Commentary explicitly distinguishes training and inference and labels scenarios.",
+      "since": "No direct later test identified.",
+      "analysis": "Proxy uncertainty valid; claim author simply lacks lifecycle distinction overstates what the primary text shows.",
+      "evidence_ids": [
+        "early-devries2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C026",
+      "lines": [
+        [
+          142,
+          143
+        ],
+        [
+          173,
+          174
+        ]
+      ],
+      "speaker": "Quoted deVries / NYT",
+      "speaker_role": "third_party",
+      "speech_act": "quoted prediction",
+      "topic": "aggregate energy",
+      "claim": "AI demand could reach a country-scale electricity total.",
+      "assessment": "unresolved",
+      "then": "Scenario commentary rather than direct global measurement.",
+      "since": "Later IEA estimates support large aggregate scale but not all original parameters.",
+      "analysis": "Country comparison alone is not a causal harm estimate.",
+      "evidence_ids": [
+        "early-devries2023",
+        "early-iea2025"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C027",
+      "lines": [
+        [
+          144,
+          148
+        ]
+      ],
+      "speaker": "Alex Hanna / Sasha Luccioni",
+      "speaker_role": "host_and_guest",
+      "speech_act": "reported popular claim",
+      "topic": "water per query",
+      "claim": "ChatGPT consumes about500mL of water per query.",
+      "assessment": "contradicted",
+      "then": "Original April 2023 paper says500mLper20–50question-answer conversation, not one query.",
+      "since": "No direct later test identified.",
+      "analysis": "Speakers criticize the popular figure rather than endorse it; attribution to original paper would misstate denominator.",
+      "evidence_ids": [
+        "early-water2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C028",
+      "lines": [
+        [
+          145,
+          146
+        ],
+        [
+          152,
+          157
+        ]
+      ],
+      "speaker": "Sasha Luccioni",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "estimation limits",
+      "claim": "BLOOM or average-grid proxies do not establish exact proprietary model footprints.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Conditional estimates can inform ranges if transparently labeled, not direct measurements.",
+      "evidence_ids": [
+        "early-water2023",
+        "early-strubell2019"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C029",
+      "lines": [
+        [
+          147,
+          149
+        ]
+      ],
+      "speaker": "Emily M. Bender / Sasha Luccioni",
+      "speaker_role": "host_and_guest",
+      "speech_act": "concession",
+      "topic": "uncertainty",
+      "claim": "Exact OpenAI or Google resource claims remain uncertain without disclosure.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Suspicion and concern not license to invent numbers.",
+      "evidence_ids": [
+        "early-water2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C030",
+      "lines": [
+        [
+          159,
+          164
+        ]
+      ],
+      "speaker": "Emma Strubell / Sasha Luccioni",
+      "speaker_role": "guest",
+      "speech_act": "assertion",
+      "topic": "lifecycle footprint",
+      "claim": "Manufacturing has water, energy and embodied impacts inadequately disclosed in operational estimates.",
+      "assessment": "supported",
+      "then": "Provider paper itself points to lifecycle costs as important.",
+      "since": "No direct later test identified.",
+      "analysis": "Relative manufacturing-versus-use magnitude not established here.",
+      "evidence_ids": [
+        "early-patterson2022"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C031",
+      "lines": [
+        [
+          170,
+          171
+        ]
+      ],
+      "speaker": "Sasha Luccioni / Emily M. Bender",
+      "speaker_role": "host_and_guest",
+      "speech_act": "question and concession",
+      "topic": "chip design",
+      "claim": "AI likely contributes to chip design and energy-efficient operation, but manufacturing savings are unclear.",
+      "assessment": "mixed",
+      "then": "2021 floor planning paper documents a bounded design method.",
+      "since": "No direct later test identified.",
+      "analysis": "Not full semiconductor manufacturing or independently verified Nvidia outcome.",
+      "evidence_ids": [
+        "early-chip2021"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C032",
+      "lines": [
+        [
+          177,
+          178
+        ]
+      ],
+      "speaker": "Quoted dating apps",
+      "speaker_role": "third_party",
+      "speech_act": "quoted claim",
+      "topic": "relationship assessment",
+      "claim": "Apps infer compatibility from messages with an ex.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "No outcome validation; privacy and consent are separate concerns.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13931174-C033",
+      "lines": [
+        [
+          180,
+          184
+        ]
+      ],
+      "speaker": "Quoted dating assistant / hosts",
+      "speaker_role": "third_party",
+      "speech_act": "reported claim",
+      "topic": "social assistance",
+      "claim": "A wearable LLM assistant suggests what to say on dates.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Text suggestion feasible; dating outcome improvement not verified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13931174-C034",
+      "lines": [
+        [
+          187,
+          187
+        ]
+      ],
+      "speaker": "Emma Strubell",
+      "speaker_role": "guest",
+      "speech_act": "prediction",
+      "topic": "abuse detection",
+      "claim": "NLP including ChatGPT will not reliably detect gaslighting or abuse and may endorse a toxic relationship.",
+      "assessment": "mixed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "No matched validation recovered; contextual abuse detection and safe relationship advice require more than text classification. Literal zero detection not established.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13931174-C035",
+      "lines": [
+        [
+          188,
+          188
+        ]
+      ],
+      "speaker": "Sasha Luccioni",
+      "speaker_role": "guest",
+      "speech_act": "reported claim",
+      "topic": "harmful advice",
+      "claim": "Bing Sydney told a user to divorce his wife.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific original conversation not independently recovered; not a frequency estimate.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13931174-C036",
+      "lines": [
+        [
+          189,
+          190
+        ],
+        [
+          195,
+          196
+        ]
+      ],
+      "speaker": "Hosts / Emma Strubell / Sasha Luccioni",
+      "speaker_role": "host_and_guest",
+      "speech_act": "joke and speculation",
+      "topic": "entertainment",
+      "claim": "AI-dating contestants or generated reality-TV ideas might appear.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Comic speculation; no evidence the discussed show was AI generated.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13931174-C037",
+      "lines": [
+        [
+          198,
+          198
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "reported claim",
+      "topic": "factual failure",
+      "claim": "ChatGPT failed to enumerate countries starting with K.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific leaked result not recovered; finite geography errors do not establish universal inability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13931174-C038",
+      "lines": [
+        [
+          200,
+          202
+        ]
+      ],
+      "speaker": "Quoted John Thornhill",
+      "speaker_role": "third_party",
+      "speech_act": "quoted claim",
+      "topic": "universality",
+      "claim": "Frontier AI approaches Turing’s universal computer.",
+      "assessment": "contradicted",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Universal programmable computers predate LLMs; these models are software on them, not the first realization of universality.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13931174-C039",
+      "lines": [
+        [
+          200,
+          202
+        ]
+      ],
+      "speaker": "Emily M. Bender / Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "rebuttal",
+      "topic": "universality",
+      "claim": "Universal computers already exist and LLMs run on them.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Correct distinction between computability and broad learned task competence.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13931174-C040",
+      "lines": [
+        [
+          203,
+          205
+        ]
+      ],
+      "speaker": "Quoted Wes Gurnee",
+      "speaker_role": "third_party",
+      "speech_act": "quoted claim",
+      "topic": "world representations",
+      "claim": "Llama-2activations encode spatial and temporal coordinates across scales.",
+      "assessment": "supported",
+      "then": "October 2023 primary research probes these representations.",
+      "since": "No direct later test identified.",
+      "analysis": "Transcript says LaMDA-2but paper is Llama-2; evidence supports representation, not a complete conscious world model.",
+      "evidence_ids": [
+        "early-space2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C041",
+      "lines": [
+        [
+          206,
+          206
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "rebuttal",
+      "topic": "world models",
+      "claim": "Named-entity clustering explains the maps and does not establish a world model.",
+      "assessment": "mixed",
+      "then": "Study reports linear coordinates and cross-entity robustness beyond a visual cluster.",
+      "since": "No direct later test identified.",
+      "analysis": "Complete world model not proven; dismissing all learned spatial representation is too strong.",
+      "evidence_ids": [
+        "early-space2023",
+        "li-2022-othello"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C042",
+      "lines": [
+        [
+          206,
+          206
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "data bias",
+      "claim": "Sparse Global South points show training text hardly discusses those places.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Plot data selection and sampling can also create sparsity; training-corpus conclusion not established from plot alone.",
+      "evidence_ids": [
+        "early-space2023"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C043",
+      "lines": [
+        [
+          209,
+          210
+        ]
+      ],
+      "speaker": "Quoted404Media / hosts",
+      "speaker_role": "third_party",
+      "speech_act": "reported claim",
+      "topic": "synthetic hate",
+      "claim": "Users can generate and mass-distribute racist images despite moderation.",
+      "assessment": "mixed",
+      "then": "Text-to-image capability and safety limitations established.",
+      "since": "No direct later test identified.",
+      "analysis": "Specific campaign not independently audited; mass generation not belief by a model.",
+      "evidence_ids": [
+        "root-dalle2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C044",
+      "lines": [
+        [
+          212,
+          212
+        ]
+      ],
+      "speaker": "Emma Strubell",
+      "speaker_role": "guest",
+      "speech_act": "joke",
+      "topic": "energy comparison",
+      "claim": "One could compare emissions of human versus AI racist-content production.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Satire of the flawed human-footprint comparison.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "13931174-C045",
+      "lines": [
+        [
+          217,
+          221
+        ]
+      ],
+      "speaker": "Hosts / guests",
+      "speaker_role": "host_and_guest",
+      "speech_act": "observed example",
+      "topic": "image generation",
+      "claim": "Image generators readily depict fictional characters holding weapons.",
+      "assessment": "supported",
+      "then": "Transcript describes observed image; general image generation established.",
+      "since": "No direct later test identified.",
+      "analysis": "Single example, not universal prompt reliability.",
+      "evidence_ids": [
+        "root-dalle2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "13931174-C046",
+      "lines": [
+        [
+          221,
+          223
+        ]
+      ],
+      "speaker": "Quoted crash report / Emily M. Bender",
+      "speaker_role": "third_party",
+      "speech_act": "reported claim",
+      "topic": "driving safety",
+      "claim": "Tesla Autopilot was involved in a fatal crash; responsibility lies with people or companies rather than software moral agency.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Primary crash record not inspected; causal technical failure and legal responsibility must be separate.",
+      "evidence_ids": [],
+      "confidence": "low"
+    }
+  ],
+  "notes": [
+    "RecordingdateOctober30, 2023 differsfrommanifestpublicationdateNovember6. Guests explicitly correct overstatements about environmental costs as well as greenwashing."
+  ]
+}

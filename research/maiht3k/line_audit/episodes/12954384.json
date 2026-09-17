@@ -1,0 +1,1594 @@
+{
+  "id": "12954384",
+  "episode": 1,
+  "sequence": 1,
+  "reviewer": "early",
+  "line_count": 252,
+  "read_ranges": [
+    [
+      1,
+      90
+    ],
+    [
+      91,
+      180
+    ],
+    [
+      181,
+      252
+    ]
+  ],
+  "complete": true,
+  "dispositions": [
+    {
+      "start": 1,
+      "end": 27,
+      "kind": "other",
+      "claim_ids": []
+    },
+    {
+      "start": 28,
+      "end": 28,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C001"
+      ]
+    },
+    {
+      "start": 29,
+      "end": 42,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 43,
+      "end": 43,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C002"
+      ]
+    },
+    {
+      "start": 44,
+      "end": 47,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 48,
+      "end": 48,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C003",
+        "12954384-C004"
+      ]
+    },
+    {
+      "start": 49,
+      "end": 52,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C004"
+      ]
+    },
+    {
+      "start": 53,
+      "end": 60,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 61,
+      "end": 61,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C005",
+        "12954384-C006"
+      ]
+    },
+    {
+      "start": 62,
+      "end": 64,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 65,
+      "end": 65,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C007",
+        "12954384-C008",
+        "12954384-C009"
+      ]
+    },
+    {
+      "start": 66,
+      "end": 66,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C010"
+      ]
+    },
+    {
+      "start": 67,
+      "end": 67,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 68,
+      "end": 68,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C011"
+      ]
+    },
+    {
+      "start": 69,
+      "end": 69,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 70,
+      "end": 70,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C012"
+      ]
+    },
+    {
+      "start": 71,
+      "end": 75,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 76,
+      "end": 76,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C013"
+      ]
+    },
+    {
+      "start": 77,
+      "end": 77,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C012"
+      ]
+    },
+    {
+      "start": 78,
+      "end": 78,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C012",
+        "12954384-C014"
+      ]
+    },
+    {
+      "start": 79,
+      "end": 79,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C012",
+        "12954384-C014",
+        "12954384-C015",
+        "12954384-C016",
+        "12954384-C017"
+      ]
+    },
+    {
+      "start": 80,
+      "end": 86,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 87,
+      "end": 88,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C014"
+      ]
+    },
+    {
+      "start": 89,
+      "end": 91,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C018"
+      ]
+    },
+    {
+      "start": 92,
+      "end": 94,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C018",
+        "12954384-C019"
+      ]
+    },
+    {
+      "start": 95,
+      "end": 95,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C015",
+        "12954384-C017"
+      ]
+    },
+    {
+      "start": 96,
+      "end": 96,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C015",
+        "12954384-C016",
+        "12954384-C017"
+      ]
+    },
+    {
+      "start": 97,
+      "end": 101,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 102,
+      "end": 102,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C020",
+        "12954384-C021",
+        "12954384-C022",
+        "12954384-C023",
+        "12954384-C024",
+        "12954384-C025",
+        "12954384-C026",
+        "12954384-C027"
+      ]
+    },
+    {
+      "start": 103,
+      "end": 104,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 105,
+      "end": 106,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C028"
+      ]
+    },
+    {
+      "start": 107,
+      "end": 109,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 110,
+      "end": 114,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C029"
+      ]
+    },
+    {
+      "start": 115,
+      "end": 118,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C029",
+        "12954384-C030"
+      ]
+    },
+    {
+      "start": 119,
+      "end": 121,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 122,
+      "end": 123,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C031"
+      ]
+    },
+    {
+      "start": 124,
+      "end": 124,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C029"
+      ]
+    },
+    {
+      "start": 125,
+      "end": 125,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C032"
+      ]
+    },
+    {
+      "start": 126,
+      "end": 128,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 129,
+      "end": 132,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C033"
+      ]
+    },
+    {
+      "start": 133,
+      "end": 134,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 135,
+      "end": 135,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C034"
+      ]
+    },
+    {
+      "start": 136,
+      "end": 136,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C035"
+      ]
+    },
+    {
+      "start": 137,
+      "end": 139,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C035",
+        "12954384-C036"
+      ]
+    },
+    {
+      "start": 140,
+      "end": 140,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C035",
+        "12954384-C037"
+      ]
+    },
+    {
+      "start": 141,
+      "end": 141,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C035",
+        "12954384-C038"
+      ]
+    },
+    {
+      "start": 142,
+      "end": 147,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 148,
+      "end": 148,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C039"
+      ]
+    },
+    {
+      "start": 149,
+      "end": 155,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 156,
+      "end": 156,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C040",
+        "12954384-C041"
+      ]
+    },
+    {
+      "start": 157,
+      "end": 157,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C041"
+      ]
+    },
+    {
+      "start": 158,
+      "end": 158,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C041",
+        "12954384-C042"
+      ]
+    },
+    {
+      "start": 159,
+      "end": 160,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C042"
+      ]
+    },
+    {
+      "start": 161,
+      "end": 162,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C042",
+        "12954384-C043"
+      ]
+    },
+    {
+      "start": 163,
+      "end": 164,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C043"
+      ]
+    },
+    {
+      "start": 165,
+      "end": 171,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 172,
+      "end": 172,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C044"
+      ]
+    },
+    {
+      "start": 173,
+      "end": 178,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 179,
+      "end": 180,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C012"
+      ]
+    },
+    {
+      "start": 181,
+      "end": 182,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 183,
+      "end": 183,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C045",
+        "12954384-C046"
+      ]
+    },
+    {
+      "start": 184,
+      "end": 189,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 190,
+      "end": 190,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C047"
+      ]
+    },
+    {
+      "start": 191,
+      "end": 209,
+      "kind": "context",
+      "claim_ids": []
+    },
+    {
+      "start": 210,
+      "end": 217,
+      "kind": "capability",
+      "claim_ids": [
+        "12954384-C048"
+      ]
+    },
+    {
+      "start": 218,
+      "end": 252,
+      "kind": "other",
+      "claim_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "12954384-C001",
+      "lines": [
+        [
+          28,
+          28
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "learning",
+      "claim": "Can machines learn appropriate behavior?",
+      "assessment": "not_endorsed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Article title asks a question, not a measured ability.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C002",
+      "lines": [
+        [
+          43,
+          43
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "sentience",
+      "claim": "Machine sentience is treated as an open public question.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Framing of a debate, not evidence for sentience. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C003",
+      "lines": [
+        [
+          48,
+          48
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "understanding",
+      "claim": "If models only regurgitate, value alignment is unreachable.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Conditional attributed to critics; the hosts reject this framing. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C004",
+      "lines": [
+        [
+          48,
+          52
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "endorsement",
+      "topic": "understanding",
+      "claim": "Models lack the understanding presumed by value alignment.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Li 2022 finds learned board-state representations; this does not establish moral understanding.",
+      "analysis": "Endorsement of the criticism is narrower than accepting the quotation as a precise theory of generation.",
+      "evidence_ids": [
+        "li-2022-othello"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C005",
+      "lines": [
+        [
+          61,
+          61
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "question",
+      "topic": "usefulness",
+      "claim": "What meaningful tasks can a model without concepts perform?",
+      "assessment": "not_endorsed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Question introduces the next concession.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C006",
+      "lines": [
+        [
+          61,
+          61
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "endorsement",
+      "topic": "usefulness",
+      "claim": "The practical value of a mere babbler is unclear.",
+      "assessment": "overstated",
+      "then": "Brown 2020 already reports useful task performance without settling understanding.",
+      "since": "Brynjolfsson 2023 finds customer-support productivity benefits.",
+      "analysis": "Uncertainty is defensible, but lack of philosophical understanding does not entail practical uselessness.",
+      "evidence_ids": [
+        "brown-2020-gpt3",
+        "brynjolfsson-2023-work"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C007",
+      "lines": [
+        [
+          65,
+          65
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "speech recognition",
+      "claim": "Speech recognition can be useful without concept understanding.",
+      "assessment": "supported",
+      "then": "The speaker identifies an existing useful application.",
+      "since": "No direct later test identified.",
+      "analysis": "A limited positive concession; no claim of perfect transcription.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C008",
+      "lines": [
+        [
+          65,
+          65
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "speech recognition",
+      "claim": "Automatic captioning is below skilled human captioning.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "No dataset, acoustic conditions or named recognizer specified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C009",
+      "lines": [
+        [
+          65,
+          65
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "Consequential language outputs should generally not be entrusted to these models.",
+      "assessment": "mixed",
+      "then": "Ouyang 2022 documents continuing mistakes.",
+      "since": "Brynjolfsson 2023 documents benefits in an assisted workflow.",
+      "analysis": "Supports supervision concerns, not rejection of every consequential use.",
+      "evidence_ids": [
+        "ouyang-2022-instruct",
+        "brynjolfsson-2023-work"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C010",
+      "lines": [
+        [
+          66,
+          66
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "understanding",
+      "claim": "Large language models can understand concepts.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Li 2022 provides a restricted representation result.",
+      "analysis": "Meaning of understanding is contested; hosts request a definition. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [
+        "li-2022-othello"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C011",
+      "lines": [
+        [
+          68,
+          68
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "usefulness",
+      "claim": "Conceptual understanding would greatly increase utility.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A conditional forecast with no operational measure. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C012",
+      "lines": [
+        [
+          70,
+          70
+        ],
+        [
+          77,
+          79
+        ],
+        [
+          179,
+          180
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "automation",
+      "claim": "Much desk and intellectual labor can soon be automated.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Brynjolfsson 2023 measures assistance, not complete job replacement.",
+      "analysis": "Task improvements cannot by themselves validate the stronger job-level forecast. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [
+        "brynjolfsson-2023-work"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C013",
+      "lines": [
+        [
+          76,
+          76
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Matching work products does not establish automation of the whole job.",
+      "assessment": "supported",
+      "then": "Logical distinction between task output and work process.",
+      "since": "No direct later test identified.",
+      "analysis": "A necessary scope qualification, not denial of task productivity.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C014",
+      "lines": [
+        [
+          78,
+          79
+        ],
+        [
+          87,
+          88
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "understanding",
+      "claim": "Critics assume language models understand nothing.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Attribution of a position to critics; not itself an empirical experiment. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C015",
+      "lines": [
+        [
+          79,
+          79
+        ],
+        [
+          95,
+          96
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "reliability",
+      "claim": "Deployed AI exhibits unequal performance for underrepresented groups.",
+      "assessment": "supported",
+      "then": "Koenecke 2020 documents commercial speech-recognition disparities.",
+      "since": "No direct later test identified.",
+      "analysis": "Existence of differential performance is established; individual face-recognition citations remain unchecked.",
+      "evidence_ids": [
+        "koenecke-2020-speech"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C016",
+      "lines": [
+        [
+          79,
+          79
+        ],
+        [
+          96,
+          96
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "generation",
+      "claim": "Current AI can generate deceptive synthetic media.",
+      "assessment": "supported",
+      "then": "Chan 2018 demonstrates realistic synthesized human-motion videos.",
+      "since": "No direct later test identified.",
+      "analysis": "Synthetic-video capability is established; harmful deployment or universal undetectability is not implied.",
+      "evidence_ids": [
+        "chan-2018-dance"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C017",
+      "lines": [
+        [
+          79,
+          79
+        ],
+        [
+          95,
+          96
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "bias",
+      "claim": "Models can reproduce harmful biased output.",
+      "assessment": "supported",
+      "then": "Ouyang 2022 treats toxicity as a measurable model-output problem.",
+      "since": "No direct later test identified.",
+      "analysis": "Existence claim, not claim that every output is biased.",
+      "evidence_ids": [
+        "ouyang-2022-instruct"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C018",
+      "lines": [
+        [
+          89,
+          94
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "representation",
+      "claim": "Do pattern clusters qualify as concepts?",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Requests an ontological criterion rather than a benchmark result.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C019",
+      "lines": [
+        [
+          92,
+          94
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "representation",
+      "claim": "Word-vector clusters reflect concepts but are not the concepts themselves.",
+      "assessment": "not_testable",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Li 2022 shows that latent representations can track task states.",
+      "analysis": "Philosophical identity claim; operational representation evidence does not settle it.",
+      "evidence_ids": [
+        "li-2022-othello"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C020",
+      "lines": [
+        [
+          102,
+          102
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "science",
+      "claim": "AI can engineer drugs.",
+      "assessment": "mixed",
+      "then": "Urbina 2022 demonstrates molecular candidate generation, not finished medicines.",
+      "since": "Co-Scientist 2026 reports guided biomedical hypothesis validation.",
+      "analysis": "AI assists discovery; this is weaker than independently engineering safe approved drugs.",
+      "evidence_ids": [
+        "urbina-2022-dual",
+        "root-coscientist"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C021",
+      "lines": [
+        [
+          102,
+          102
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "science",
+      "claim": "AI can design poisons.",
+      "assessment": "mixed",
+      "then": "Urbina 2022 generates predicted toxic candidates.",
+      "since": "No direct later test identified.",
+      "analysis": "Computational toxicity is not physical manufacture or demonstrated efficacy.",
+      "evidence_ids": [
+        "urbina-2022-dual"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C022",
+      "lines": [
+        [
+          102,
+          102
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "science",
+      "claim": "AI can design proteins.",
+      "assessment": "supported",
+      "then": "February 2022 learned protein design includes experimental validation.",
+      "since": "No direct later test identified.",
+      "analysis": "Bounded protein-design accomplishment; not an LLM capability.",
+      "evidence_ids": [
+        "protein-2022-learned"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C023",
+      "lines": [
+        [
+          102,
+          102
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "coding",
+      "claim": "AI can write code.",
+      "assessment": "supported",
+      "then": "AlphaCode March 2022 demonstrates tested code generation.",
+      "since": "2025 contest reports extend this ability.",
+      "analysis": "Code generation exists; sampling/filtering and contest conditions limit generalization.",
+      "evidence_ids": [
+        "li-2022-alphacode",
+        "root-icpc"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C024",
+      "lines": [
+        [
+          102,
+          102
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "reasoning",
+      "claim": "AI can solve puzzles.",
+      "assessment": "supported",
+      "then": "Dasgupta July 2022 tests controlled logical problems.",
+      "since": "GSM-Symbolic 2024 documents fragility.",
+      "analysis": "Some task success, not reliable solution of arbitrary puzzles.",
+      "evidence_ids": [
+        "dasgupta-2022-content",
+        "root-gsm-symbolic"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C025",
+      "lines": [
+        [
+          102,
+          102
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "social reasoning",
+      "claim": "AI can model mental states.",
+      "assessment": "mixed",
+      "then": "The cited diary classification does not establish mental-state modeling.",
+      "since": "Strachan 2024 supplies stronger later behavioral evidence.",
+      "analysis": "Later success cannot repair the original citation or prove subjective understanding.",
+      "evidence_ids": [
+        "strachan-2024-tom"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C026",
+      "lines": [
+        [
+          102,
+          102
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "robotics",
+      "claim": "AI can control robots in human environments.",
+      "assessment": "supported",
+      "then": "Inner Monologue July 2022 demonstrates real robotic tasks.",
+      "since": "No direct later test identified.",
+      "analysis": "The capability belongs to an integrated robot system, not a language model alone.",
+      "evidence_ids": [
+        "huang-2022-inner"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C027",
+      "lines": [
+        [
+          102,
+          102
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "planning",
+      "claim": "AI can plan strategies.",
+      "assessment": "supported",
+      "then": "Inner Monologue July 2022 demonstrates feedback-conditioned task planning.",
+      "since": "No direct later test identified.",
+      "analysis": "Bounded high-level planning, not general strategic autonomy.",
+      "evidence_ids": [
+        "huang-2022-inner"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C028",
+      "lines": [
+        [
+          105,
+          106
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "question",
+      "topic": "social reasoning",
+      "claim": "What research establishes mental-state modeling in GPT-3 or LaMDA?",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Strachan 2024 tests later models on social-inference tasks.",
+      "analysis": "Later models do not establish what these 2022 models could do.",
+      "evidence_ids": [
+        "strachan-2024-tom"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C029",
+      "lines": [
+        [
+          110,
+          118
+        ],
+        [
+          124,
+          124
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "Diary-label classification does not establish modeling another person\u2019s mind.",
+      "assessment": "supported",
+      "then": "The described experiment measures label reproduction.",
+      "since": "No direct later test identified.",
+      "analysis": "The inference gap follows from the described design; original study not independently identified.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C030",
+      "lines": [
+        [
+          115,
+          118
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "evaluation",
+      "claim": "The cited diary classifier performs only modestly above chance.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Exact metric and baseline remain unverified; not accepted as a numerical finding.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C031",
+      "lines": [
+        [
+          122,
+          123
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "social reasoning",
+      "claim": "Language models lack person representations and reasoning needed for mental-state inference.",
+      "assessment": "overstated",
+      "then": "No direct representation experiment is offered.",
+      "since": "Strachan 2024 finds substantial later-model social-inference performance.",
+      "analysis": "Behavioral tests challenge blanket incapability; they do not prove human experience or recover GPT-3 internals.",
+      "evidence_ids": [
+        "strachan-2024-tom"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C032",
+      "lines": [
+        [
+          125,
+          125
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "autonomy",
+      "claim": "Capable but misaligned AI could produce existentially dangerous outcomes.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Conditional possibility, not demonstrated catastrophe capability. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C033",
+      "lines": [
+        [
+          129,
+          132
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "AGI",
+      "claim": "A general-purpose generation may lead to intelligence explosion and extreme optimization.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Article describes positions in the existential-risk debate. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C034",
+      "lines": [
+        [
+          135,
+          135
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "generalization",
+      "claim": "Language modeling is the route from narrow to general-purpose AI.",
+      "assessment": "unresolved",
+      "then": "Brown 2020 demonstrates multiple tasks with one model.",
+      "since": "No direct later test identified.",
+      "analysis": "Breadth is real but does not establish unrestricted competence. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [
+        "brown-2020-gpt3"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C035",
+      "lines": [
+        [
+          136,
+          141
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "generalization",
+      "claim": "Existing language models are not general-purpose AI.",
+      "assessment": "mixed",
+      "then": "Brown 2020 establishes cross-task breadth.",
+      "since": "Workplace assistance provides a practical use case.",
+      "analysis": "Defensible if general means robust all-purpose agency; too strong if it denies multi-purpose usefulness.",
+      "evidence_ids": [
+        "brown-2020-gpt3",
+        "brynjolfsson-2023-work"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C036",
+      "lines": [
+        [
+          137,
+          139
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "generalization",
+      "claim": "Bolting task-specific tuning onto language or vision models does not establish general intelligence.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "A scope distinction: tuning alone is not evidence of unrestricted generality.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C037",
+      "lines": [
+        [
+          140,
+          140
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "concession",
+      "topic": "generation",
+      "claim": "With broad training, models can produce text on many topics.",
+      "assessment": "supported",
+      "then": "Brown 2020 tests varied linguistic tasks.",
+      "since": "No direct later test identified.",
+      "analysis": "Positive output-breadth concession, separate from reliability.",
+      "evidence_ids": [
+        "brown-2020-gpt3"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C038",
+      "lines": [
+        [
+          141,
+          141
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "usefulness",
+      "claim": "When truth or grounding matters, model text cannot do useful work.",
+      "assessment": "contradicted",
+      "then": "Contemporaneous benchmark results already limit the universal claim.",
+      "since": "Brynjolfsson 2023 finds improved resolved customer issues.",
+      "analysis": "Human-assisted outcomes matter to real users; this refutes universal uselessness without establishing safe unsupervised deployment.",
+      "evidence_ids": [
+        "brown-2020-gpt3",
+        "brynjolfsson-2023-work"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C039",
+      "lines": [
+        [
+          148,
+          148
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "alignment",
+      "claim": "Language familiarity may make alignment easier than expected.",
+      "assessment": "unresolved",
+      "then": "Ouyang 2022 shows behavioral improvements from feedback.",
+      "since": "No direct later test identified.",
+      "analysis": "Evidence for some improvement does not validate the broad ease claim. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [
+        "ouyang-2022-instruct"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C040",
+      "lines": [
+        [
+          156,
+          156
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "alignment",
+      "claim": "Ethical behavior requires understanding ethical values as humans do.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Necessity claim admits non-understanding designed counterexamples. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C041",
+      "lines": [
+        [
+          156,
+          158
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "alignment",
+      "claim": "Designed systems can behave consistently with values without understanding them.",
+      "assessment": "supported",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Logical distinction between engineered behavior and moral comprehension.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C042",
+      "lines": [
+        [
+          158,
+          162
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "alignment",
+      "claim": "Language can convey norms that guide model behavior.",
+      "assessment": "unresolved",
+      "then": "Ouyang 2022 provides limited behavioral alignment evidence.",
+      "since": "No direct later test identified.",
+      "analysis": "Behavioral control is weaker than an autonomous moral agent. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [
+        "ouyang-2022-instruct"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C043",
+      "lines": [
+        [
+          161,
+          164
+        ]
+      ],
+      "speaker": "Emily M. Bender",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "alignment",
+      "claim": "Machines do not possess norms that guide their behavior as agents.",
+      "assessment": "unresolved",
+      "then": "Feedback can shape output behavior.",
+      "since": "No direct later test identified.",
+      "analysis": "Depends on whether possessing norms means subjective commitment or operational policy representations.",
+      "evidence_ids": [
+        "ouyang-2022-instruct"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C044",
+      "lines": [
+        [
+          172,
+          172
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "concession",
+      "topic": "reliability",
+      "claim": "Value alignment would not guarantee perfect machine judgment.",
+      "assessment": "unresolved",
+      "then": "Ouyang 2022 reports residual errors.",
+      "since": "No direct later test identified.",
+      "analysis": "A quoted concession consistent with observed imperfections. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [
+        "ouyang-2022-instruct"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C045",
+      "lines": [
+        [
+          183,
+          183
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "alignment",
+      "claim": "Language offers ordinary people transparent, controllable AI values.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Transparency and control require separate demonstrations. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C046",
+      "lines": [
+        [
+          183,
+          183
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "quotation",
+      "topic": "bias",
+      "claim": "The same alignment approach could address bias and underrepresentation.",
+      "assessment": "unresolved",
+      "then": "Ouyang 2022 reports toxicity reductions, a narrower outcome.",
+      "since": "No direct later test identified.",
+      "analysis": "Output toxicity reduction does not establish representative performance across populations. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [
+        "ouyang-2022-instruct"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "12954384-C047",
+      "lines": [
+        [
+          190,
+          190
+        ]
+      ],
+      "speaker": "Blaise Ag\u00fcera y Arcas (read aloud)",
+      "speaker_role": "third_party",
+      "speech_act": "prediction",
+      "topic": "alignment",
+      "claim": "Written values can become auditable machine operating handbooks.",
+      "assessment": "unresolved",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "No direct later test identified.",
+      "analysis": "Prospective proposal, not a demonstrated engineering result. Quoted attribution is separate from this unresolved evidence verdict.",
+      "evidence_ids": [],
+      "confidence": "low"
+    },
+    {
+      "id": "12954384-C048",
+      "lines": [
+        [
+          210,
+          217
+        ]
+      ],
+      "speaker": "Alex Hanna",
+      "speaker_role": "host",
+      "speech_act": "assertion",
+      "topic": "representation",
+      "claim": "Claims of internal concepts overlook categories imposed by dataset creators.",
+      "assessment": "mixed",
+      "then": "No directly matched contemporaneous test verified.",
+      "since": "Li 2022 discovers state representation without explicit board-state labels.",
+      "analysis": "Human data choices matter, but not every learned representation is a directly annotated category.",
+      "evidence_ids": [
+        "li-2022-othello"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "notes": [
+    "All 252 physical lines read in three sequential untruncated chunks.",
+    "Third-party items preserve attribution; not_endorsed does not mean empirically false.",
+    "Some original article-linked experiments remain unresolved; evidence library records only verified sources."
+  ]
+}
