@@ -91,6 +91,7 @@ def main():
     claim_lookup = {c['id']: c for c in claims}
     guide = [
         '# Start here: the clearest capability errors', '',
+        '[Start with the sweeping LLM claims](BOLD_CLAIMS.md): direct quotations about usefulness, information, learning, reasoning and real work. The selections below focus more on source-reading errors and specific overstatements.', '',
         'The strongest criticism is a recurring move from legitimate limitations to categorical incapability, combined with several direct misreadings of the research being criticized. This record does not support treating everything skeptical as wrong.', '',
         f"Coverage: {status['episodes_complete']}/{len(manifest)} complete transcripts; "
         f"{status['reviewed_lines']:,}/{status['total_lines']:,} lines; "

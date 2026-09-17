@@ -1,5 +1,7 @@
 # Start here: the clearest capability errors
 
+[Start with the sweeping LLM claims](BOLD_CLAIMS.md): direct quotations about usefulness, information, learning, reasoning and real work. The selections below focus more on source-reading errors and specific overstatements.
+
 The strongest criticism is a recurring move from legitimate limitations to categorical incapability, combined with several direct misreadings of the research being criticized. This record does not support treating everything skeptical as wrong.
 
 Coverage: 87/87 complete transcripts; 27,167/27,167 lines; 912,625/912,625 words. The full register contains 5,233 entries, including repetitions, guests, quotations, supported claims and unresolved assertions. These are not 5,233 errors.

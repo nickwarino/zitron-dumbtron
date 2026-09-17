@@ -1,6 +1,6 @@
 # MAIHT3k transcript archive and capability audit
 
-Snapshot and evidence cutoff: **September 16, 2026**. Start with the [selected findings](line_audit/GUIDE.md), then use the [searchable explorer](line_audit/explorer.html) for the complete chronological record and original transcript context.
+Snapshot and evidence cutoff: **September 16, 2026**. Start with [the sweeping LLM claims](line_audit/BOLD_CLAIMS.md) and the [source-reading findings](line_audit/GUIDE.md), then use the [searchable explorer](line_audit/explorer.html) for the complete chronological record and original transcript context.
 
 The archive contains all **87 entries** in the official podcast feed: numbered episodes 1–84 and three specials, totaling **27,167 physical transcript lines and 912,625 words**. There are 86 Buzzsprout HTML transcripts and official PeerTube VTT captions for episode 81. Recording dates run from August 31, 2022 through August 10, 2026; the latest publication in this snapshot is September 2, 2026.
 
@@ -12,6 +12,7 @@ Full reading coverage does not make every factual assertion decidable. Unmatched
 
 | Artifact | Contents |
 |---|---|
+| [Sweeping LLM claims](line_audit/BOLD_CLAIMS.md) | 18 forceful claims with exact short quotations, context and evidence |
 | [Selected findings](line_audit/GUIDE.md) | Chronological guide to the clearest problems, with qualifications and evidence |
 | [Searchable explorer](line_audit/explorer.html) | Offline search, episode/speaker/assessment filters, claim links and full transcript context |
 | [Complete register](line_audit/REVIEW.md) | Every saved claim and its assessment in chronological order |

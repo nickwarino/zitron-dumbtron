@@ -1,0 +1,423 @@
+[
+  {
+    "claim_id": "12954384-C038",
+    "episode": 1,
+    "date": "2022-08-31",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        141,
+        141
+      ]
+    ],
+    "title": "No usefulness once truth matters",
+    "quotes": [
+      "as soon as the outcome matters",
+      "it's clear that it can't"
+    ],
+    "context": "The antecedent is doing useful work on topics about which a model produces text; she also disputes general-purpose AI.",
+    "judgment": "A blanket exclusion of consequential usefulness is contradicted by later measured support-work benefits. The intervention helps human workers; it does not establish safe unattended advice.",
+    "evidence_ids": [
+      "root-support"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/12954384/transcript"
+  },
+  {
+    "claim_id": "13066789-C028",
+    "episode": 2,
+    "date": "2022-09-06",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        170,
+        170
+      ],
+      [
+        179,
+        180
+      ]
+    ],
+    "title": "No reasoning",
+    "quotes": [
+      "And language models don't reason so."
+    ],
+    "context": "Her own categorical response during discussion of a reasoning paper.",
+    "judgment": "As an operational claim about drawing correct inferences, this is too broad. Contemporaneous chain-of-thought experiments and later reinforcement-learning results demonstrate task competence and improvement. These do not establish subjective deliberation.",
+    "evidence_ids": [
+      "wei-2022-cot",
+      "root-r1"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/13066789/transcript"
+  },
+  {
+    "claim_id": "13237698-C022",
+    "episode": 6,
+    "date": "2022-11-23",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        105,
+        107
+      ],
+      [
+        256,
+        258
+      ]
+    ],
+    "title": "No information beyond word distributions",
+    "quotes": [
+      "no access to truth or any kind of information beyond information about the distribution of word forms in their training data."
+    ],
+    "context": "Bender states this about LMs generally while criticizing Galactica.",
+    "judgment": "Factual information can be encoded in parameters trained to predict text. Pre-existing factual-relation probes challenge the claimed restriction. They do not make every answer true or the model an authoritative source.",
+    "evidence_ids": [
+      "root-lama"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/13237698/transcript"
+  },
+  {
+    "claim_id": "13675879-C053",
+    "episode": 16,
+    "date": "2023-08-28",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        170,
+        170
+      ]
+    ],
+    "title": "Meaningful work should not start with ChatGPT",
+    "quotes": [
+      "if your work is actually meaningful you do not want to start with ChatGPT output."
+    ],
+    "context": "Reaction to a policy-writing exercise; the sentence generalizes to meaningful work.",
+    "judgment": "Overbroad advice. A randomized professional-writing study published the previous month found useful assistance. The result concerns selected tasks and human users, not every writing assignment.",
+    "evidence_ids": [
+      "root-writing"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/13675879/transcript"
+  },
+  {
+    "claim_id": "14505215-C021",
+    "episode": 26,
+    "date": "2024-02-05",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        100,
+        100
+      ]
+    ],
+    "title": "Teach students that ChatGPT is useless",
+    "quotes": [
+      "useless as a source of information."
+    ],
+    "context": "She proposes an assignment demonstrating this conclusion in response to the ASU partnership.",
+    "judgment": "Unreliability warrants verification; it does not entail zero informational value. Factual probing and retrieval-backed question answering already supplied counterevidence.",
+    "evidence_ids": [
+      "root-lama",
+      "root-rag"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/14505215/transcript"
+  },
+  {
+    "claim_id": "14505215-C033",
+    "episode": 26,
+    "date": "2024-02-05",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        132,
+        132
+      ]
+    ],
+    "title": "LLMs cannot produce original research",
+    "quotes": [
+      "Large language models can't do that."
+    ],
+    "context": "The immediately preceding sentence describes becoming trained as a researcher and producing original research through a PhD.",
+    "judgment": "FunSearch had already generated evaluated new mathematical constructions by December 2023. It rebuts excluding all original contributions, not the narrower proposition that an LLM cannot independently complete a PhD.",
+    "evidence_ids": [
+      "root-funsearch"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/14505215/transcript"
+  },
+  {
+    "claim_id": "15020029-C058",
+    "episode": 31,
+    "date": "2024-04-15",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        209,
+        209
+      ]
+    ],
+    "title": "Always garbage",
+    "quotes": [
+      "It is always garbage out. Just sometimes it happens to look like it makes sense."
+    ],
+    "context": "Bender rejects a defense of Galactica, explaining the problem through its being synthetic text.",
+    "judgment": "The extension from a flawed product to generated text as inherently worthless is indefensible as a literal capability claim. Measured writing benefits and verified mathematical constructions distinguish utility from merely sounding plausible.",
+    "evidence_ids": [
+      "root-writing",
+      "root-funsearch"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/15020029/transcript"
+  },
+  {
+    "claim_id": "15554524-C067",
+    "episode": 38,
+    "date": "2024-07-29",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        292,
+        292
+      ]
+    ],
+    "title": "ChatGPT is not an information source",
+    "quotes": [
+      "ChatGPT is not a source of information about anything other than the distribution of word forms in text"
+    ],
+    "context": "She adds that it is not useful even for that because the training texts are unknown.",
+    "judgment": "The claim confuses the prediction objective with what the model can encode and recover. Factual relation probes are a direct counterexample to information being limited to word-form statistics. This does not remove the need for provenance and verification.",
+    "evidence_ids": [
+      "root-lama",
+      "root-fewshot"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/15554524/transcript"
+  },
+  {
+    "claim_id": "16095327-C011",
+    "episode": 44,
+    "date": "2024-10-28",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        54,
+        54
+      ]
+    ],
+    "title": "The model learns nothing",
+    "quotes": [
+      "The model isn't learning anything, and it is certainly not thinking."
+    ],
+    "context": "Response to a description of reinforcement learning for o1; she also criticizes anthropomorphic language.",
+    "judgment": "A literal denial of statistical learning is false: training changes generalizing behavior. January 2025 DeepSeek-R1 supplied further public examples of reinforcement-learning improvements. Whether that entails human-like thinking is a separate question.",
+    "evidence_ids": [
+      "root-r1"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/16095327/transcript"
+  },
+  {
+    "claim_id": "16481095-C068",
+    "episode": 48,
+    "date": "2025-01-13",
+    "speaker": "Alex Hanna",
+    "lines": [
+      [
+        360,
+        360
+      ]
+    ],
+    "title": "No worthwhile real-world applications",
+    "quotes": [
+      "you're not getting to real world applications."
+    ],
+    "context": "Immediately before Hanna agrees, Bender asks which real-world applications are worth anything. Hanna characterizes the changes as synthetic text spreading into products.",
+    "judgment": "Writing experiments and support-work evidence were already public. The broad absence claim fails; questions about which deployments repay their costs remain empirical.",
+    "evidence_ids": [
+      "root-writing",
+      "root-support"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/16481095/transcript"
+  },
+  {
+    "claim_id": "16566739-C048",
+    "episode": 49,
+    "date": "2025-01-20",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        363,
+        363
+      ]
+    ],
+    "title": "Probably never many uses",
+    "quotes": [
+      "my prediction is that we will probably never have very many."
+    ],
+    "context": "The subject is use cases for synthetic text. She immediately concedes a possible anti-scam chatbot application.",
+    "judgment": "This is explicitly a pessimistic forecast with hedges, not a claim of literally zero uses. Existing writing/support results and later designed tutoring results cut against its direction, but many has no specified threshold.",
+    "evidence_ids": [
+      "root-writing",
+      "root-support",
+      "root-tutor"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/16566739/transcript"
+  },
+  {
+    "claim_id": "16819394-C030",
+    "episode": 52,
+    "date": "2025-03-03",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        375,
+        375
+      ]
+    ],
+    "title": "Therapy would never be a good idea",
+    "quotes": [
+      "even at first blush, this would never be a good idea, even if you could actually program in all the EBPs"
+    ],
+    "context": "EBPs means evidence-based practices. She invokes an audience comment about users rewarding sycophantic therapists; consumer incentives are part of the objection.",
+    "judgment": "A monitored, expert-tuned chatbot trial published March 27, 2025, later that month, found symptom benefits against a waitlist. That weakens universal rejection; it does not validate generic ChatGPT therapy or replace an active-therapist comparison.",
+    "evidence_ids": [
+      "therabot2025"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/16819394/transcript"
+  },
+  {
+    "claim_id": "17459349-C010",
+    "episode": null,
+    "date": "2025-05-08",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        37,
+        37
+      ]
+    ],
+    "title": "Worse than nothing, perhaps in every case",
+    "quotes": [
+      "it is worse than nothing, maybe even all cases."
+    ],
+    "context": "She discusses replacing human education and care with automated products, first saying many or most cases and then possibly all.",
+    "judgment": "The universal possibility has concrete counterexamples: the March 2025 monitored mental-health trial and June 2025 tutoring study. Neither supports replacing whole professions or validates all commercial products.",
+    "evidence_ids": [
+      "early-therabot2025",
+      "root-tutor"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/17459349/transcript"
+  },
+  {
+    "claim_id": "18101370-C049",
+    "episode": 65,
+    "date": "2025-10-20",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        105,
+        105
+      ]
+    ],
+    "title": "Not a solution to anything",
+    "quotes": [
+      "ChatGPT is not actually gonna be a solution to anything."
+    ],
+    "context": "The immediate context is a Financial Times analysis using ChatGPT. Her preceding sentence says a story requiring its assistance cannot be written.",
+    "judgment": "One of the cleanest universal overclaims. Existing writing and text-classification results contradict it without proving this particular journalism method valid or necessary.",
+    "evidence_ids": [
+      "root-writing",
+      "late-annotation2023"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/18101370/transcript"
+  },
+  {
+    "claim_id": "18496243-C030",
+    "episode": 70,
+    "date": "2025-12-15",
+    "speaker": "Alex Hanna",
+    "lines": [
+      [
+        65,
+        65
+      ]
+    ],
+    "title": "Cannot do real work",
+    "quotes": [
+      "it can't do that. It can't do real work"
+    ],
+    "context": "Hanna is responding to ChatGPT product leadership describing delegated work, so autonomy is part of the claim.",
+    "judgment": "Useful assistance is already established, and METR documents agents completing some bounded software tasks. Neither validates this exact ChatGPT product or reliable automation of entire jobs. This remains an overstatement rather than a clean product-specific falsification.",
+    "evidence_ids": [
+      "root-writing",
+      "root-support",
+      "late-timehorizon"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/18496243/transcript"
+  },
+  {
+    "claim_id": "19387382-C004",
+    "episode": 79,
+    "date": "2026-05-11",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        10,
+        10
+      ]
+    ],
+    "title": "LLMs are not capable",
+    "quotes": [
+      "And no, they're not capable. Like, how?"
+    ],
+    "context": "She objects to a Yale Budget Lab passage describing increasingly capable LLMs. Earlier in the episode she allows possible programming utility; preserve that inconsistency.",
+    "judgment": "Executable coding results and measured training gains contradict a literal incapability denial. The earlier concession prevents describing her position in this episode as uniformly denying every capability.",
+    "evidence_ids": [
+      "root-codex2021",
+      "root-r1"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/19387382/transcript"
+  },
+  {
+    "claim_id": "19444934-C025",
+    "episode": 80,
+    "date": "2026-06-01",
+    "speaker": "Alex Hanna",
+    "lines": [
+      [
+        89,
+        89
+      ]
+    ],
+    "title": "Usefulness is a myth",
+    "quotes": [
+      "one of the myths of this between both Altman and Bezos is that the technology is useful."
+    ],
+    "context": "In the same episode Bender rejects the intervening claims of consumer benefit, better scientific tools and production efficiency in an investment argument. They correctly distinguish investment value from usefulness, then reject the usefulness premise.",
+    "judgment": "Demonstrated assistance and verifier-backed scientific work make blanket nonutility untenable. This says nothing by itself about whether investment valuations, energy costs or profits are justified.",
+    "evidence_ids": [
+      "root-writing",
+      "root-support",
+      "root-funsearch"
+    ],
+    "transcript_url": "https://www.buzzsprout.com/2126417/19444934/transcript"
+  },
+  {
+    "claim_id": "19535278-C019",
+    "episode": 81,
+    "date": "2026-06-29",
+    "speaker": "Emily M. Bender",
+    "lines": [
+      [
+        117,
+        117
+      ]
+    ],
+    "title": "No reasoning or recall",
+    "quotes": [
+      "Again, there's no reasoning happening.",
+      "There's no recall happening."
+    ],
+    "context": "Bender interrupts a medical benchmark abstract. Elsewhere the episode raises valid concerns about tiny simulations and missing patient-outcome evidence.",
+    "judgment": "Operational inference and factual retrieval are measured capabilities; denying them by rejecting mental-state vocabulary does not explain those results. The evidence does not establish subjective cognition or safe emergency deployment.",
+    "evidence_ids": [
+      "root-r1",
+      "root-lama"
+    ],
+    "transcript_url": "https://peertube.dair-institute.org/lazy-static/video-captions/b5b65229-a660-4421-8b13-36471442357f-en.vtt"
+  }
+]
