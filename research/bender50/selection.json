@@ -8,26 +8,27 @@
       "category": "Utility & productivity"
     },
     {
-      "id": "19667703-C058",
-      "title": "AlphaFold is not actually valuable",
-      "why": "A team reorganization is not a test of scientific usefulness. Published research explicitly used AlphaFold predictions in its analysis. That is a concrete counterexample to dismissing its value, even though the slogan that all protein folding is solved is overstated.",
-      "stakes": "Scientific tools can be transformative through bounded contributions. This case concerns AI beyond LLMs and tests whether clear scientific utility receives credit at all.",
-      "category": "Science & discovery"
-    },
-    {
-      "id": "13237698-C022",
-      "title": "A model contains word distributions, not information",
-      "why": "Word distributions can encode recoverable facts and relationships. The training format does not make the information content disappear. Her accompanying account of desired outputs as happenstance also fails to explain systematic performance differences between models and training methods.",
-      "stakes": "If the claim were right in the operational sense, language models could not become useful information-processing components. That is a much stronger proposition than saying they are unreliable authorities.",
-      "category": "Information & representation",
-      "defense": "A base language model lacks an external truth check and dependable provenance. Recovering facts from its parameters does not make it a trustworthy general database or establish human knowledge."
-    },
-    {
       "id": "17927752-C035",
       "title": "A sensible answer is just chance",
       "why": "Model behavior depends systematically on learned parameters, context and training. The occurrence of errors does not make every correct answer accidental. This claim substitutes a description of stochastic generation for an assessment of actual reliability.",
       "stakes": "A technology whose successes are systematic can improve and support workflows; one whose successes are mere luck cannot.",
       "category": "Information & representation"
+    },
+    {
+      "id": "15554524-C067",
+      "title": "ChatGPT carries no useful factual information",
+      "why": "After criticizing an institutional dual-use review, Bender expands the objection into a general denial of informational content beyond word distributions. Factual probes and medical question-answering evaluations show that trained models encode recoverable relationships about the world. Later GPT-4 diagnostic-vignette results provide product-family evidence. These findings contradict informational emptiness without validating the institutional review or making generated answers authoritative.",
+      "stakes": "The distinction determines whether models can contribute to research and information work when their outputs are checked against reliable sources.",
+      "defense": "Unknown provenance and fabricated answers are serious problems for a sensitive institutional assessment. The cited medical evaluations involve bounded tests; the physician trial did not establish that giving doctors access improved their performance. Other-model findings cannot alone establish every capability of the particular ChatGPT version used.",
+      "category": "Information & representation",
+      "qualified": false
+    },
+    {
+      "id": "19667703-C058",
+      "title": "AlphaFold is not actually valuable",
+      "why": "A team reorganization is not a test of scientific usefulness. Published research explicitly used AlphaFold predictions in its analysis. That is a concrete counterexample to dismissing its value, even though the slogan that all protein folding is solved is overstated.",
+      "stakes": "Scientific tools can be transformative through bounded contributions. This case concerns AI beyond LLMs and tests whether clear scientific utility receives credit at all.",
+      "category": "Science & discovery"
     },
     {
       "id": "15180482-C025",
@@ -37,41 +38,11 @@
       "category": "Agents & engineering"
     },
     {
-      "id": "13867500-C045",
-      "title": "All the task success comes from the user",
-      "why": "Users supply context and interpret language, but that does not account for all measurable performance. Controlled writing and deployed support studies find differences attributable to model assistance. Human participation does not make the tool’s contribution vanish.",
-      "stakes": "This explanation can make any demonstrated capability disappear by assigning every success to the evaluator. It blocks meaningful comparisons of what the systems contribute.",
-      "category": "Reasoning & learning"
-    },
-    {
-      "id": "13066789-C028",
-      "title": "Language models do no reasoning",
-      "why": "If reasoning means carrying out evaluated multi-step inferences, categorical denial is too strong. Controlled reasoning tasks and verifiable results support some functional competence. If it instead means human conscious thought, those results do not settle the question; the criticism depends on keeping the operational reading explicit.",
-      "stakes": "Reasoning over new problems is central to usefulness beyond memorized phrases. The contested term should not substitute for examining performance and generalization.",
-      "category": "Reasoning & learning",
-      "qualified": true
-    },
-    {
-      "id": "13237698-C016",
-      "title": "A language model cannot be designed for accuracy",
-      "why": "Accuracy and guaranteed accuracy are different engineering goals. Retrieval, appropriate training objectives and evaluation can systematically improve factual performance. None promises an infallible model, but they defeat the claim that accuracy cannot be a design target.",
-      "stakes": "The supposed impossibility would make investment in grounding, verification and better training pointless. It therefore bears directly on prospects for improvement.",
-      "category": "Information & representation"
-    },
-    {
-      "id": "15180482-C042",
-      "title": "LLMs are designed only to continue text, not to do varied tasks",
-      "why": "This mistakes an output mechanism for the entire design objective. Instruction tuning explicitly trains systems to follow varied requests. A model can still generate tokens sequentially while being optimized to translate, classify, summarize or solve a problem.",
-      "stakes": "Whether a common model can support many tasks is central to the general-purpose technology question.",
-      "category": "Progress & generality",
-      "qualified": true
-    },
-    {
-      "id": "16095327-C011",
-      "title": "The model is not learning anything",
-      "why": "In the ordinary technical sense, training changes a model so that its behavior improves on an objective. Reinforcement-learning results provide observable evidence of such adaptation. Denying human-like thought does not establish that no learning occurs.",
-      "stakes": "Learning is the mechanism by which capability can improve. Collapsing statistical learning into a dispute about human thought obscures the central technical question.",
-      "category": "Reasoning & learning"
+      "id": "14282708-C015",
+      "title": "Testing ChatGPT’s capabilities wastes time because we know it cannot do the tasks",
+      "why": "Capability is an empirical question. Existing successes and failures show why task-specific evaluation is necessary. A mechanism-based declaration that the answer is already known cannot replace experiments, particularly when system design changes the result.",
+      "stakes": "Rejecting the value of evaluation makes it difficult to notice genuine progress or determine where deployment is actually justified.",
+      "category": "Progress & generality"
     },
     {
       "id": "16894001-C085",
@@ -89,37 +60,70 @@
     },
     {
       "id": "19387382-C004",
-      "title": "LLMs are not increasingly capable",
-      "why": "There is measurable progress on specified software tasks and agent evaluations. That does not establish smooth improvement everywhere, imminent AGI or positive value for every user. The unqualified rejection discards narrower performance evidence it should address.",
+      "title": "LLMs are not capable",
+      "why": "By 11 May 2026, published evaluations already documented completed software tasks and measurable progress in the difficulty of tasks agents could finish. A blanket rejection of capability is contradicted by that operational evidence. Uncertainty about economy-wide gains does not erase demonstrated capabilities.",
       "stakes": "The trajectory of capability is central to whether a useful but limited technology can expand into more demanding work.",
-      "category": "Progress & generality"
+      "category": "Progress & generality",
+      "defense": "The surrounding discussion concerns speculative macroeconomic forecasts, and she earlier concedes that programming tools might help. That supports reading the line as rhetorical overstatement rather than a consistent claim of literally zero ability. It does not make the unqualified dismissal accurate."
     },
     {
-      "id": "19444934-C008",
-      "title": "Useful services, scientific tools and efficiency gains all seem false",
-      "why": "These are separable empirical claims, and bounded counterexamples already existed in assisted work and scientific research. Accepting that AI firms may be overvalued does not require denying that their tools can deliver real benefits.",
-      "stakes": "This is one of the broadest dismissals in the pool: it rejects several major channels through which AI could have transformative effects.",
+      "id": "13066789-C028",
+      "title": "Language models do no reasoning",
+      "why": "If reasoning means carrying out evaluated multi-step inferences, categorical denial is too strong. Controlled reasoning tasks and verifiable results support some functional competence. If it instead means human conscious thought, those results do not settle the question; the criticism depends on keeping the operational reading explicit.",
+      "stakes": "Reasoning over new problems is central to usefulness beyond memorized phrases. The contested term should not substitute for examining performance and generalization.",
+      "category": "Reasoning & learning",
+      "qualified": true
+    },
+    {
+      "id": "13675879-C053",
+      "title": "Meaningful work should never start with ChatGPT",
+      "why": "The usefulness of a draft is an empirical workflow question. An already-published writing experiment found benefits in selected professional tasks. The need for expert review does not establish that every meaningful task must begin from a blank page.",
+      "stakes": "The claim directly discourages assistive adoption in knowledge work, where partial acceleration can matter even without automating a whole occupation.",
       "category": "Utility & productivity"
     },
     {
-      "id": "14282708-C015",
-      "title": "Testing ChatGPT’s capabilities wastes time because we know it cannot do the tasks",
-      "why": "Capability is an empirical question. Existing successes and failures show why task-specific evaluation is necessary. A mechanism-based declaration that the answer is already known cannot replace experiments, particularly when system design changes the result.",
-      "stakes": "Rejecting the value of evaluation makes it difficult to notice genuine progress or determine where deployment is actually justified.",
-      "category": "Progress & generality"
+      "id": "15180482-C042",
+      "title": "LLMs are designed only to continue text, not to do varied tasks",
+      "why": "This mistakes an output mechanism for the entire design objective. Instruction tuning explicitly trains systems to follow varied requests. A model can still generate tokens sequentially while being optimized to translate, classify, summarize or solve a problem.",
+      "stakes": "Whether a common model can support many tasks is central to the general-purpose technology question.",
+      "category": "Progress & generality",
+      "qualified": true
     },
     {
-      "id": "EXT-01",
-      "title": "Generative AI cannot complete information-economy tasks",
-      "why": "This coauthored claim makes the need for verification do too much work. Reviewed assistance can still produce useful outputs and improve a workflow. The writing and customer-support studies undermine broad incapacity, while leaving the stronger question of autonomous end-to-end completion open.",
-      "stakes": "Information work is a major channel of potential economic impact. Whether people remain involved does not settle whether the technology matters.",
-      "category": "Utility & productivity"
+      "id": "16095327-C011",
+      "title": "The model is not learning anything",
+      "why": "In the ordinary technical sense, training changes a model so that its behavior improves on an objective. Reinforcement-learning results provide observable evidence of such adaptation. Denying human-like thought does not establish that no learning occurs.",
+      "stakes": "Learning is the mechanism by which capability can improve. Collapsing statistical learning into a dispute about human thought obscures the central technical question.",
+      "category": "Reasoning & learning"
     },
     {
-      "id": "15660976-C019",
-      "title": "It only looks like summarizing",
-      "why": "A system can produce a shorter, faithful account of a source without possessing human communicative intent. Evaluated summarization research predates this remark. Errors and omissions remain important; they distinguish better summaries from worse ones rather than proving the function absent.",
-      "stakes": "Summarization is a broad information-work task, and denying the function outright dismisses many possible gains in reading and synthesis.",
+      "id": "16353749-C084",
+      "title": "Search with many submissions is not actually finding solutions",
+      "why": "A verified solution remains a solution when found through sampling and selection. A huge submission budget can make a human comparison misleading or a method uneconomical; it does not make successful problem solving nonexistent.",
+      "stakes": "Search can turn weak individual attempts into useful results. Dismissing that route by analogy misses an important engineering method.",
+      "category": "Reasoning & learning"
+    },
+    {
+      "id": "19444934-C012",
+      "title": "Treating broad dismissal of AI benefits as settled",
+      "why": "The preceding exchange matters: Bender accepts that sellers can profit and inventions can be overpriced, while rejecting the intervening claims of useful services, scientific tools and production efficiencies. She then portrays her dismissal as securely established. Randomized writing benefits and validated, human-guided scientific contributions contradict that breadth. The criticism concerns the denial of operational benefits, rather than whether technology companies deserve their valuations.",
+      "stakes": "Conflating investment excess with absent usefulness obscures the possibility that a financially overvalued technology still changes important work.",
+      "defense": "The statement is rhetorical and its referent includes an expansive industry narrative. Selected task gains do not establish economy-wide transformation, sound valuations or net social benefit. The cited developer trial also found a slowdown in its setting, so productivity effects remain heterogeneous.",
+      "category": "Utility & productivity",
+      "qualified": true
+    },
+    {
+      "id": "13867500-C045",
+      "title": "All the task success comes from the user",
+      "why": "Users supply context and interpret language, but that does not account for all measurable performance. Controlled writing and deployed support studies find differences attributable to model assistance. Human participation does not make the tool’s contribution vanish.",
+      "stakes": "This explanation can make any demonstrated capability disappear by assigning every success to the evaluator. It blocks meaningful comparisons of what the systems contribute.",
+      "category": "Reasoning & learning"
+    },
+    {
+      "id": "13237698-C016",
+      "title": "A language model cannot be designed for accuracy",
+      "why": "Accuracy and guaranteed accuracy are different engineering goals. Retrieval, appropriate training objectives and evaluation can systematically improve factual performance. None promises an infallible model, but they defeat the claim that accuracy cannot be a design target.",
+      "stakes": "The supposed impossibility would make investment in grounding, verification and better training pointless. It therefore bears directly on prospects for improvement.",
       "category": "Information & representation"
     },
     {
@@ -130,18 +134,11 @@
       "category": "Information & representation"
     },
     {
-      "id": "13675879-C053",
-      "title": "Meaningful work should never start with ChatGPT",
-      "why": "The usefulness of a draft is an empirical workflow question. An already-published writing experiment found benefits in selected professional tasks. The need for expert review does not establish that every meaningful task must begin from a blank page.",
-      "stakes": "The claim directly discourages assistive adoption in knowledge work, where partial acceleration can matter even without automating a whole occupation.",
+      "id": "EXT-01",
+      "title": "Generative AI cannot complete information-economy tasks",
+      "why": "This coauthored claim makes the need for verification do too much work. Reviewed assistance can still produce useful outputs and improve a workflow. The writing and customer-support studies undermine broad incapacity, while leaving the stronger question of autonomous end-to-end completion open.",
+      "stakes": "Information work is a major channel of potential economic impact. Whether people remain involved does not settle whether the technology matters.",
       "category": "Utility & productivity"
-    },
-    {
-      "id": "14282708-C033",
-      "title": "Successful tasks are probably memorized or only look successful",
-      "why": "Contamination is a real reason to question particular benchmarks. It does not exhaust the possible explanations of success: systems can generalize, and new outputs can be independently checked. The proposed either-or explanation fails as a general account.",
-      "stakes": "If every success is assigned to memorization or illusion, genuinely new capabilities become impossible to recognize.",
-      "category": "Reasoning & learning"
     },
     {
       "id": "15438320-C023",
@@ -149,6 +146,13 @@
       "why": "In an operational sense, a prompt can specify a task, constraints and a desired response format, and instruction-trained systems can respond accordingly. Describing its physical representation as a string does not negate that function. This does not imply conscious obedience or guaranteed compliance.",
       "stakes": "Prompt-based control is one mechanism that lets a single model support varied tasks. Denying it by definition obscures both useful control and real failure modes.",
       "category": "Agents & engineering"
+    },
+    {
+      "id": "17583296-C050",
+      "title": "The educational promise is entirely fictitious",
+      "why": "There is an evidentiary difference between exaggerated promises of replacing teachers and carefully designed tutoring assistance. Controlled learning-outcome evidence provides a counterexample to dismissing the whole promise as imaginary, while leaving product-specific and long-term questions open.",
+      "stakes": "Education is a consequential potential application. Blanket claims can obscure the conditions under which technology helps or harms learning.",
+      "category": "Education & care"
     },
     {
       "id": "17654723-C066",
@@ -165,13 +169,6 @@
       "category": "Progress & generality"
     },
     {
-      "id": "19087169-C042",
-      "title": "Language-model training only asks which word came next",
-      "why": "This is a reasonable description of a major pretraining objective, but an incomplete description of the language systems under discussion in 2026. Post-training can use task outcomes and verifiable rewards. Language being open-ended does not prevent feedback on bounded tasks.",
-      "stakes": "It understates the mechanisms available to improve reasoning and tool use beyond simply collecting more text.",
-      "category": "Reasoning & learning"
-    },
-    {
       "id": "19314168-C016",
       "title": "Agents connected to software take random actions",
       "why": "Stochastic choice does not mean arbitrary action independent of the task. Agent evaluations measure conditional success and failure in specified environments. Poor reliability is real, but describing all actions as random obscures the structure and capabilities being tested.",
@@ -179,11 +176,46 @@
       "category": "Agents & engineering"
     },
     {
-      "id": "13068571-C042",
-      "title": "Adding memory is a category error",
-      "why": "Persistent state, retrieval and externally stored conversation history are engineering mechanisms. They need not resemble human autobiographical memory to make past information available to a language-model system.",
-      "stakes": "Dismissing such mechanisms in principle understates how system design can overcome the limitations of a single model invocation.",
+      "id": "14282708-C033",
+      "title": "Successful tasks are probably memorized or only look successful",
+      "why": "Contamination is a real reason to question particular benchmarks. It does not exhaust the possible explanations of success: systems can generalize, and new outputs can be independently checked. The proposed either-or explanation fails as a general account.",
+      "stakes": "If every success is assigned to memorization or illusion, genuinely new capabilities become impossible to recognize.",
+      "category": "Reasoning & learning"
+    },
+    {
+      "id": "15660976-C019",
+      "title": "It only looks like summarizing",
+      "why": "A system can produce a shorter, faithful account of a source without possessing human communicative intent. Evaluated summarization research predates this remark. Errors and omissions remain important; they distinguish better summaries from worse ones rather than proving the function absent.",
+      "stakes": "Summarization is a broad information-work task, and denying the function outright dismisses many possible gains in reading and synthesis.",
+      "category": "Information & representation"
+    },
+    {
+      "id": "19227311-C047",
+      "title": "An internal encoding cannot control how human-like the output appears",
+      "why": "Interventions on learned activations can change model behavior, and the cited persona-steering work directly tests that mechanism. An internal numerical representation need not be a human personality to influence the character of generated text.",
+      "stakes": "Steerable internal behavior matters for controllability and system design, though it does not demonstrate feelings or reliable universal alignment.",
       "category": "Agents & engineering"
+    },
+    {
+      "id": "19087169-C042",
+      "title": "Language-model training only asks which word came next",
+      "why": "This is a reasonable description of a major pretraining objective, but an incomplete description of the language systems under discussion in 2026. Post-training can use task outcomes and verifiable rewards. Language being open-ended does not prevent feedback on bounded tasks.",
+      "stakes": "It understates the mechanisms available to improve reasoning and tool use beyond simply collecting more text.",
+      "category": "Reasoning & learning"
+    },
+    {
+      "id": "17927752-C034",
+      "title": "Improved versions are fundamentally all the same inside",
+      "why": "A shared architecture or persistent hallucination risk does not imply unchanged capability. Changes to training, learned parameters, retrieval and surrounding tools can produce measurable differences. Old failure examples remain instructive without settling what every later version can do.",
+      "stakes": "The claim encourages treating the technology as static, a consequential error when deciding whether limitations are improving or persisting.",
+      "category": "Progress & generality"
+    },
+    {
+      "id": "13570555-C012",
+      "title": "LLMs have no basis in reality",
+      "why": "On the literal information-content reading, this is too broad: text can carry facts about the world, and models can encode relationships from it. Direct sensory grounding and dependable provenance are different requirements, neither supplied merely by a fluent answer.",
+      "stakes": "A claim of no connection to reality would undermine essentially every factual application. The criticism is qualified because a narrower grounding claim is defensible.",
+      "category": "Information & representation"
     },
     {
       "id": "14059868-C023",
@@ -195,28 +227,6 @@
       "qualified": true
     },
     {
-      "id": "15517978-C043",
-      "title": "Curated scientific input still only yields paper-like artifacts",
-      "why": "The strongest criticism is the inference that the training material cannot matter because the output is synthetic. Scientific usefulness requires evaluation, but generated outputs can participate in checked calculations, research synthesis and discovery. Fluent paper-shaped text alone would not establish any of that.",
-      "stakes": "This dismisses a potential route to scientific contribution before testing the resulting work. It is weaker evidence against the specific healthcare product than against a broad impossibility argument.",
-      "category": "Science & discovery",
-      "qualified": true
-    },
-    {
-      "id": "17927752-C034",
-      "title": "Improved versions are fundamentally all the same inside",
-      "why": "A shared architecture or persistent hallucination risk does not imply unchanged capability. Changes to training, learned parameters, retrieval and surrounding tools can produce measurable differences. Old failure examples remain instructive without settling what every later version can do.",
-      "stakes": "The claim encourages treating the technology as static, a consequential error when deciding whether limitations are improving or persisting.",
-      "category": "Progress & generality"
-    },
-    {
-      "id": "13068571-C019",
-      "title": "Cloze questions can only test word distributions",
-      "why": "A fill-in-the-blank format can test whether a system recovers a factual relation. The format alone does not make that information irrelevant. It is still insufficient to certify deep understanding, broad competence or freedom from training contamination.",
-      "stakes": "Dismissing an entire evaluation format by mechanism can conceal useful distinctions between factual competence and failure.",
-      "category": "Information & representation"
-    },
-    {
       "id": "16990314-C042",
       "title": "If medical document synthesis saved time, nobody checked it",
       "why": "The inference does not follow: generation plus checking can take less time than doing everything manually. The claimed oncology workflow still needs its own quality evaluation; evidence from other reviewed workflows rebuts the necessity of her inference, not every concern about this product.",
@@ -224,32 +234,21 @@
       "category": "Education & care"
     },
     {
-      "id": "13570555-C012",
-      "title": "LLMs have no basis in reality",
-      "why": "On the literal information-content reading, this is too broad: text can carry facts about the world, and models can encode relationships from it. Direct sensory grounding and dependable provenance are different requirements, neither supplied merely by a fluent answer.",
-      "stakes": "A claim of no connection to reality would undermine essentially every factual application. The criticism is qualified because a narrower grounding claim is defensible.",
-      "category": "Information & representation"
+      "id": "16646605-C026",
+      "title": "Reducing AI research and products to ideology",
+      "why": "In a discussion of Altman and the relationship between research and product development, Bender categorically characterizes AI and AGI as ideological projects rather than empirical inquiry or products. Taken literally across AI, that excludes testable work such as speech recognition, protein-structure prediction and controlled studies of writing assistance. Those results establish real research and functionality; they do not validate an AGI program or every use of the AI label.",
+      "stakes": "A categorical dismissal of the field can prevent separate evaluation of concrete systems and the political or commercial narratives surrounding them.",
+      "defense": "This is partly a dispute over labels and the aims of a particular corporate program. Bender elsewhere accepts useful, narrowly specified machine learning. If her target here is only the grand AI/AGI vision, the empirical contradiction is substantially weaker. AlphaFold is specialized AI, not an LLM.",
+      "category": "Progress & generality",
+      "qualified": true
     },
     {
-      "id": "16481095-C038",
-      "title": "Next-token output rules out retrieving or executing procedures",
-      "why": "Describing the emitted tokens does not identify all computations that produced them. Learned internal computations and external procedures are both possible in different systems. That does not establish Chollet’s particular account of the opaque model being discussed.",
-      "stakes": "Mechanism-based dismissal can obscure how computation, search and tools expand what a language-model system can accomplish.",
-      "category": "Reasoning & learning"
-    },
-    {
-      "id": "19227311-C047",
-      "title": "An internal encoding cannot control how human-like the output appears",
-      "why": "Interventions on learned activations can change model behavior, and the cited persona-steering work directly tests that mechanism. An internal numerical representation need not be a human personality to influence the character of generated text.",
-      "stakes": "Steerable internal behavior matters for controllability and system design, though it does not demonstrate feelings or reliable universal alignment.",
-      "category": "Agents & engineering"
-    },
-    {
-      "id": "16353749-C084",
-      "title": "Search with many submissions is not actually finding solutions",
-      "why": "A verified solution remains a solution when found through sampling and selection. A huge submission budget can make a human comparison misleading or a method uneconomical; it does not make successful problem solving nonexistent.",
-      "stakes": "Search can turn weak individual attempts into useful results. Dismissing that route by analogy misses an important engineering method.",
-      "category": "Reasoning & learning"
+      "id": "15517978-C043",
+      "title": "Curated scientific input still only yields paper-like artifacts",
+      "why": "The strongest criticism is the inference that the training material cannot matter because the output is synthetic. Scientific usefulness requires evaluation, but generated outputs can participate in checked calculations, research synthesis and discovery. Fluent paper-shaped text alone would not establish any of that.",
+      "stakes": "This dismisses a potential route to scientific contribution before testing the resulting work. It is weaker evidence against the specific healthcare product than against a broad impossibility argument.",
+      "category": "Science & discovery",
+      "qualified": true
     },
     {
       "id": "16481095-C047",
@@ -259,32 +258,34 @@
       "category": "Progress & generality"
     },
     {
-      "id": "17153034-C009",
-      "title": "Current self-driving cars cannot navigate city streets",
-      "why": "Driverless urban service is an operational capability even when restricted to an operating domain and supported by remote assistance. Such support and occasional failures limit the claim of autonomy; they do not erase the navigation performed by the vehicle.",
-      "stakes": "This concerns AI beyond language models and a direct automation of physical-world work. It tests whether bounded autonomy receives appropriate credit.",
+      "id": "17153034-C025",
+      "title": "Rejecting a mixed package of representational claims",
+      "why": "Bender rejects a passage that combines learned internal representations with sweeping claims about impersonating authors and exceptional text prediction. Primary studies had already recovered factual relations from language models and identified task-relevant internal circuitry; controlled Othello experiments also found causally useful state representations. Those bounded findings make a blanket rejection too strong. They do not substantiate every part of the passage she challenges.",
+      "stakes": "Whether predictive training can produce useful internal representations is central to assessing learning and generalization beyond surface imitation.",
+      "defense": "The source bundles stronger assertions than these studies establish, including unrestricted author imitation and an inadequately specified human comparison. Requesting citations is appropriate. Narrow circuits and a controlled game representation establish neither consciousness nor comprehensive human-like understanding.",
+      "category": "Information & representation",
+      "qualified": true
+    },
+    {
+      "id": "13068571-C019",
+      "title": "Cloze questions can only test word distributions",
+      "why": "A fill-in-the-blank format can test whether a system recovers a factual relation. The format alone does not make that information irrelevant. It is still insufficient to certify deep understanding, broad competence or freedom from training contamination.",
+      "stakes": "Dismissing an entire evaluation format by mechanism can conceal useful distinctions between factual competence and failure.",
+      "category": "Information & representation"
+    },
+    {
+      "id": "13068571-C042",
+      "title": "Adding memory is a category error",
+      "why": "Persistent state, retrieval and externally stored conversation history are engineering mechanisms. They need not resemble human autobiographical memory to make past information available to a language-model system.",
+      "stakes": "Dismissing such mechanisms in principle understates how system design can overcome the limitations of a single model invocation.",
       "category": "Agents & engineering"
     },
     {
-      "id": "19387382-C002",
-      "title": "Programming may be the only helpful application",
-      "why": "The concession about coding is real and should be preserved. The restrictive part is the suggestion that it may be the one helpful use, despite already available writing and customer-support evidence. The conversational hedge makes this weaker than a categorical denial.",
-      "stakes": "Breadth across domains matters to general-purpose impact; restricting the useful cases to programming understates that breadth.",
-      "category": "Utility & productivity"
-    },
-    {
-      "id": "16353749-C071",
-      "title": "The research-idea study did not evaluate feasibility",
-      "why": "The cited study included feasibility ratings. That is a direct correction to her description, although ratings are much weaker evidence than successfully carrying out a proposed experiment. This entry ranks below broad utility claims because its immediate scope is one study.",
-      "stakes": "Misdescribing the evaluation makes evidence about AI-assisted scientific ideation look less informative than it actually is.",
-      "category": "Science & discovery"
-    },
-    {
-      "id": "13867500-C035",
-      "title": "Digital inputs and outputs cannot be sensory or motor modalities",
-      "why": "Robotic systems can encode camera observations and physical actions digitally. The fact that an interface carries bytes does not make the underlying sensing or control disappear. It remains fair to distinguish this functional usage from biological experience.",
-      "stakes": "The claim limits apparent AI capability by the representation used, rather than by what an embodied system can actually observe and do.",
-      "category": "Agents & engineering"
+      "id": "16481095-C038",
+      "title": "Next-token output rules out retrieving or executing procedures",
+      "why": "Describing the emitted tokens does not identify all computations that produced them. Learned internal computations and external procedures are both possible in different systems. That does not establish Chollet’s particular account of the opaque model being discussed.",
+      "stakes": "Mechanism-based dismissal can obscure how computation, search and tools expand what a language-model system can accomplish.",
+      "category": "Reasoning & learning"
     },
     {
       "id": "17459349-C052",
@@ -303,24 +304,51 @@
       "qualified": true
     },
     {
-      "id": "19667703-C061",
-      "title": "AlphaFold works only near the center of its training distribution",
-      "why": "Published testing included difficult targets without closely similar known structures. That challenges a simple interpolation-only account. It does not mean distribution shift, disorder or alternative conformations cease to be important limits.",
-      "stakes": "Generalization to unfamiliar structures is part of the scientific value proposition, so understating it changes the assessment of what has been achieved.",
-      "category": "Science & discovery"
+      "id": "15900785-C058",
+      "title": "Numeric errors become a claim of inability",
+      "why": "The preceding passage describes intermittent failures when comparing results. Bender turns that limitation into a general inability to compare numbers. The error is that stronger inference: unreliable performance does not establish absence of the operation. This criticism does not show that Sakana was ready for unattended scientific work.",
+      "stakes": "Scientific automation should be assessed by error rates, verification and the tasks it can complete. Treating an elementary failure as total incapacity obscures those distinctions.",
+      "defense": "This is a sarcastic response to an ambitious automation pitch. In context, inability can mean inability to perform reliably enough for the proposed use. The developer paper warns against trusting its conclusions without checking, and a later independent evaluation found serious defects. There is no direct numerical-comparison accuracy audit in the cited evidence.",
+      "category": "Science & discovery",
+      "qualified": true
+    },
+    {
+      "id": "15900785-C035",
+      "title": "Reducing an experimental workflow to text generation",
+      "why": "The documented Sakana system uses generated proposals and code to search literature, execute experiments and revise work using results. Reducing the system to prose generation omits those operations. The relevant counterexample is the engineered workflow, not a bare model acting without software or human-defined constraints.",
+      "stakes": "An assistant can contribute to research through constrained experiment execution without possessing human agency or conducting all of science independently.",
+      "defense": "Her immediate objection targets anthropomorphic descriptions of unrestricted exploration. The search starts from human templates and prompts, and she reads the experimental-execution description immediately afterward. The later independent evaluation found poor research quality and human involvement; operational execution does not establish reliable autonomous inquiry.",
+      "category": "Science & discovery",
+      "qualified": true
+    },
+    {
+      "id": "18101370-C053",
+      "title": "Rejecting the analysis before examining its results",
+      "why": "Controlled studies show that LLM classifications can be tested against reference labels and can support useful text analysis. Bender instead dismisses the FT findings without examining the results, while treating conventional alternatives as methodologically sound. Either approach needs validation; the model category alone does not establish fabricated findings.",
+      "stakes": "This substitutes a prior judgment about the tool for examination of the classifications, error rates and checks that determine whether a journalistic analysis is trustworthy.",
+      "defense": "The episode raises legitimate concerns about incomplete methodological disclosure and reproducibility, and the FT description says its results were checked without establishing how well. The cited annotation studies do not replicate the FT dataset or validate its particular conclusions. The correction concerns categorical rejection, not a finding that the FT analysis was accurate.",
+      "category": "Information & representation",
+      "qualified": true
+    },
+    {
+      "id": "17713221-C027",
+      "title": "AI cannot refer to a general-purpose technology",
+      "why": "General-purpose technology does not mean a machine that performs literally every job or solves every social problem. A reusable platform can have multiple significant applications while retaining severe limitations. The absolute exclusion confuses breadth of application with universality.",
+      "stakes": "This is directly about how to classify transformative potential: a technology need not be AGI to affect many industries.",
+      "category": "Progress & generality"
+    },
+    {
+      "id": "17153034-C009",
+      "title": "Current self-driving cars cannot navigate city streets",
+      "why": "Driverless urban service is an operational capability even when restricted to an operating domain and supported by remote assistance. Such support and occasional failures limit the claim of autonomy; they do not erase the navigation performed by the vehicle.",
+      "stakes": "This concerns AI beyond language models and a direct automation of physical-world work. It tests whether bounded autonomy receives appropriate credit.",
+      "category": "Agents & engineering"
     },
     {
       "id": "16174384-C021",
       "title": "A chatbot cannot identify a misconception without a personal connection",
       "why": "Recognizing a pattern in a student answer is separable from having a human relationship with that student. A particular tutor may misdiagnose misconceptions, but lack of subjective connection does not prove the functional task impossible.",
       "stakes": "Adaptive feedback is a major proposed educational benefit. Its value should be judged through learning outcomes and error rates.",
-      "category": "Education & care"
-    },
-    {
-      "id": "17583296-C050",
-      "title": "The educational promise is entirely fictitious",
-      "why": "There is an evidentiary difference between exaggerated promises of replacing teachers and carefully designed tutoring assistance. Controlled learning-outcome evidence provides a counterexample to dismissing the whole promise as imaginary, while leaving product-specific and long-term questions open.",
-      "stakes": "Education is a consequential potential application. Blanket claims can obscure the conditions under which technology helps or harms learning.",
       "category": "Education & care"
     },
     {
@@ -331,88 +359,78 @@
       "category": "Information & representation"
     },
     {
+      "id": "18496243-C031",
+      "title": "Endorsing the dismissal of delegated work",
+      "why": "Hanna explicitly rejects a ChatGPT executive’s account of a transition to delegated work; Bender immediately dismisses that account as imaginary. Her endorsement is inferred from the exchange. Earlier METR and computer-use evaluations demonstrate completion of some bounded delegated tasks, contradicting an unrestricted claim that such work cannot be done.",
+      "stakes": "Delegation concerns whether a configured system can finish assigned steps, not whether it has human intentions or can reliably replace an entire worker.",
+      "defense": "The categorical inability statement is Hanna’s, not Bender’s own sentence. The executive refers to a particular ChatGPT product and a broad transition, which the cited agent studies do not directly validate. Task failures, declining reliability on longer assignments and METR’s developer slowdown study leave broad productivity and dependable delegation unsettled.",
+      "category": "Agents & engineering",
+      "qualified": true
+    },
+    {
       "id": "17065555-C052",
       "title": "LLM benchmarks have no construct validity",
       "why": "Many human-style intelligence labels overreach, but evaluations of narrow observable tasks can still be meaningful. A blanket dismissal confuses doubts about broad psychological constructs with the ability to measure whether a system completed a specified task.",
       "stakes": "Without valid task-level comparisons, neither capability progress nor deployment failures can be assessed sensibly.",
       "category": "Progress & generality"
-    },
-    {
-      "id": "19314168-C065",
-      "title": "Emotion-related internal findings are merely word associations",
-      "why": "The research concerns representations associated with emotion concepts and their effects on behavior. Reducing that to ordinary word co-occurrence overlooks the intervention evidence. None of it establishes that the model experiences an emotion.",
-      "stakes": "The consequential issue is whether internal representations can predict or steer behavior, which matters for understanding and controlling systems.",
-      "category": "Information & representation"
-    },
-    {
-      "id": "16353749-C073",
-      "title": "Human filtering explains the research-idea comparison",
-      "why": "Human reranking was one study condition, but there was also an AI-only condition. Leaving that arm out makes the comparison sound more dependent on human selection than the design establishes. Human framing and evaluation still limit any claim of autonomous science.",
-      "stakes": "The omission changes what readers can infer about machine contributions to idea generation, though this remains one bounded study rather than proof of scientific transformation.",
-      "category": "Science & discovery"
-    },
-    {
-      "id": "15120816-C055",
-      "title": "RLHF is not a safety technique",
-      "why": "A training method can serve safety objectives while also having other uses and serious limitations. Human-feedback training has changed measured truthfulness and harmful-output behavior. Calling it a machine-learning setup does not exclude that safety function.",
-      "stakes": "Whether behavior can be shaped and risks reduced matters to practical deployment. The claim should be separated from the much more defensible objection that RLHF is not a complete safety solution.",
-      "category": "Agents & engineering"
     }
   ],
   "decisions": {
     "12954384-C038": "Repeated proposition; represented by 15020029-C058",
-    "16481095-C067": "Repeated proposition; represented by 15020029-C058",
-    "18101370-C049": "Repeated proposition; represented by 15020029-C058",
-    "15554524-C067": "Repeated proposition; represented by 13237698-C022",
-    "EXT-06": "Repeated proposition; represented by 17927752-C035",
-    "16174384-C063": "Repeated proposition; represented by 13237698-C022",
+    "14505215-C021": "Repeated proposition; represented by 15554524-C067",
     "14282708-C014": "Repeated proposition; represented by 15020029-C058",
-    "13237698-C058": "Repeated proposition; represented by 13066789-C028",
-    "14235115-C029": "Repeated proposition; represented by 15020029-C058",
-    "19227311-C041": "Repeated proposition; represented by 13237698-C022",
-    "14505215-C021": "Repeated proposition; represented by 13237698-C022",
+    "16481095-C067": "Repeated proposition; represented by 15020029-C058",
     "15353671-C051": "Repeated proposition; represented by 15020029-C058",
+    "16174384-C063": "Repeated proposition; represented by 15554524-C067",
+    "13237698-C022": "Repeated proposition; represented by 15554524-C067",
+    "18101370-C049": "Repeated proposition; represented by 15020029-C058",
+    "19444934-C008": "Repeated proposition; represented by 19444934-C012",
+    "13237698-C058": "Repeated proposition; represented by 13066789-C028",
     "16819394-C036": "Repeated proposition; represented by 16894001-C085",
-    "13675879-C002": "Repeated proposition; represented by 13237698-C022",
-    "13365502-C021": "Repeated proposition; represented by 13237698-C016",
-    "13867500-C029": "Repeated proposition; represented by 15180482-C042",
+    "13675879-C002": "Repeated proposition; represented by 15554524-C067",
+    "19227311-C038": "Repeated proposition; represented by 15020029-C058",
     "19535278-C019": "Repeated proposition; represented by 13066789-C028",
-    "19535278-C021": "Repeated proposition; represented by 13237698-C022",
-    "19444934-C012": "Repeated proposition; represented by 19444934-C008",
-    "17792071-C010": "Excluded on source review: The passage explicitly distinguishes situated language understanding from processing spellings. Treating this terminological claim as an independently falsified operational denial overstates what the evidence establishes; fuller capability denials are ranked elsewhere.",
-    "13237698-C018": "Repeated proposition; represented by 16894001-C085",
-    "14597462-C048": "Excluded on source review: Rejection of a predicted interface better than books is not refuted by evidence that some retrieval interfaces are useful. The candidate paraphrase turns a disputed ambitious forecast into a categorical impossibility claim.",
+    "14235115-C029": "Repeated proposition; represented by 15020029-C058",
+    "EXT-06": "Repeated proposition; represented by 17927752-C035",
+    "13365502-C021": "Repeated proposition; represented by 13237698-C016",
     "17459349-C016": "Repeated proposition; represented by 15020029-C058",
-    "16481095-C029": "Repeated proposition; represented by 16481095-C038",
-    "EXT-07": "Repeated proposition; represented by 13867500-C045",
-    "13237698-C020": "Repeated proposition; represented by 14282708-C015",
+    "13237698-C018": "Repeated proposition; represented by 16894001-C085",
+    "19535278-C021": "Repeated proposition; represented by 15554524-C067",
+    "EXT-02": "Repeated proposition; represented by 17583296-C050",
+    "13867500-C029": "Repeated proposition; represented by 15180482-C042",
     "13704618-C014": "Repeated proposition; represented by 19387382-C004",
+    "19227311-C041": "Repeated proposition; represented by 15554524-C067",
+    "13675879-C009": "Repeated proposition; represented by 14282708-C015",
+    "13237698-C020": "Repeated proposition; represented by 14282708-C015",
+    "13365502-C025": "Repeated proposition; represented by 14282708-C015",
+    "13675879-C023": "Repeated proposition; represented by 13066789-C028",
+    "EXT-07": "Repeated proposition; represented by 13867500-C045",
+    "14505215-C033": "Repeated proposition; represented by 15517978-C043",
+    "18135214-C030": "Repeated proposition; represented by 15517978-C043",
+    "17583296-C008": "Repeated proposition; represented by 17583296-C050",
+    "13474942-C046": "Repeated proposition; represented by 16353749-C084",
+    "13675879-C020": "Repeated proposition; represented by 15517978-C043",
+    "16481095-C029": "Repeated proposition; represented by 16481095-C038",
+    "16735740-C050": "Repeated proposition; represented by 13066789-C028",
+    "19314168-C065": "Repeated proposition; represented by 19314168-C064",
+    "18135214-C024": "Repeated proposition; represented by 15660976-C019",
+    "14677380-C013": "Repeated proposition; represented by 14416779-C028",
+    "13199202-C026": "Repeated proposition; represented by 14677380-C047",
+    "17459349-C044": "Repeated proposition; represented by EXT-03",
+    "19022825-C029": "Repeated proposition; represented by 13570555-C012",
+    "13704618-C048": "Repeated proposition; represented by 13068571-C019",
+    "13068571-C040": "Repeated proposition; represented by EXT-05",
+    "19387382-C045": "Repeated proposition; represented by 15438320-C023",
+    "15660976-C056": "Repeated proposition; represented by 15517978-C043",
+    "15808784-C039": "Repeated proposition; represented by 17583296-C050",
+    "17583296-C026": "Repeated proposition; represented by 18749317-C026",
+    "13347091-C054": "Repeated proposition; represented by 17065555-C052",
     "15020029-C027": "Excluded on source review: The statement explains the cause of institutional adoption pressure. Technical advances in other systems do not establish what caused that pressure; insufficiently direct contradiction for this ranking.",
-    "15438320-C009": "Excluded on source review: The key clause is unfinished and the surrounding exchange includes an objection to attributed intent. A firm claim about inability to take operational actions cannot safely be isolated here.",
     "15180482-C044": "Excluded on source review: The one-word rejection targets a compound assertion about reasoned strategic deception. CICERO's documented architecture alone does not establish that specific mentalistic claim; insufficiently direct counterevidence.",
     "15180482-C055": "Excluded on source review: Cited digital-evolution examples show unexpected strategies under optimization, but do not cleanly establish a newly acquired goal. The operational-versus-subjective definition and fixed-objective distinction make the present contradiction too weak.",
-    "13675879-C009": "Repeated proposition; represented by 14282708-C015",
-    "17583296-C008": "Repeated proposition; represented by 17583296-C050",
-    "EXT-02": "Repeated proposition; represented by 17583296-C050",
-    "13474942-C046": "Repeated proposition; represented by 16353749-C084",
-    "16735740-C050": "Repeated proposition; represented by 13066789-C028",
-    "18135214-C030": "Repeated proposition; represented by 15517978-C043",
-    "19087169-C015": "Repeated proposition; represented by 18429157-C051",
-    "13365502-C025": "Repeated proposition; represented by 14282708-C015",
-    "13704618-C048": "Repeated proposition; represented by 13068571-C019",
-    "19022825-C029": "Repeated proposition; represented by 13570555-C012",
-    "13675879-C020": "Repeated proposition; represented by 15517978-C043",
-    "19227311-C038": "Repeated proposition; represented by 15020029-C058",
-    "14677380-C013": "Repeated proposition; represented by 14416779-C028",
-    "15660976-C056": "Repeated proposition; represented by 15517978-C043",
-    "18135214-C024": "Repeated proposition; represented by 15660976-C019",
-    "19314168-C049": "Repeated proposition; represented by 18496243-C015",
-    "14677380-C038": "Repeated proposition; represented by 14677380-C047",
-    "17583296-C026": "Repeated proposition; represented by 18749317-C026",
-    "19314168-C064": "Repeated proposition; represented by 19314168-C065",
-    "15808784-C039": "Repeated proposition; represented by 17583296-C050",
-    "19387382-C045": "Repeated proposition; represented by 15438320-C023",
-    "13199202-C026": "Repeated proposition; represented by 14677380-C047"
+    "14597462-C048": "Excluded on source review: Rejection of a predicted interface better than books is not refuted by evidence that some retrieval interfaces are useful. The candidate paraphrase turns a disputed ambitious forecast into a categorical impossibility claim.",
+    "17792071-C010": "Excluded on source review: The passage explicitly distinguishes situated language understanding from processing spellings. Treating this terminological claim as an independently falsified operational denial overstates what the evidence establishes; fuller capability denials are ranked elsewhere.",
+    "15438320-C009": "Excluded on source review: The key clause is unfinished and the surrounding exchange includes an objection to attributed intent. A firm claim about inability to take operational actions cannot safely be isolated here."
   },
-  "method": "Median of three independent products; published thresholds and tie rules; highest eligible representative per deduplication group or explorer family."
+  "method": "Median of three independent min(100, W × C × (1 + A ÷ 20)) scores; published thresholds and tie rules; highest eligible representative per deduplication group or explorer family."
 }

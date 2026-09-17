@@ -1,0 +1,34 @@
+{
+  "15900785-C058": {
+    "title": "Numeric errors become a claim of inability",
+    "why": "The preceding passage describes intermittent failures when comparing results. Bender turns that limitation into a general inability to compare numbers. The error is that stronger inference: unreliable performance does not establish absence of the operation. This criticism does not show that Sakana was ready for unattended scientific work.",
+    "stakes": "Scientific automation should be assessed by error rates, verification and the tasks it can complete. Treating an elementary failure as total incapacity obscures those distinctions.",
+    "defense": "This is a sarcastic response to an ambitious automation pitch. In context, inability can mean inability to perform reliably enough for the proposed use. The developer paper warns against trusting its conclusions without checking, and a later independent evaluation found serious defects. There is no direct numerical-comparison accuracy audit in the cited evidence.",
+    "category": "Science & discovery",
+    "qualified": true
+  },
+  "15900785-C035": {
+    "title": "Reducing an experimental workflow to text generation",
+    "why": "The documented Sakana system uses generated proposals and code to search literature, execute experiments and revise work using results. Reducing the system to prose generation omits those operations. The relevant counterexample is the engineered workflow, not a bare model acting without software or human-defined constraints.",
+    "stakes": "An assistant can contribute to research through constrained experiment execution without possessing human agency or conducting all of science independently.",
+    "defense": "Her immediate objection targets anthropomorphic descriptions of unrestricted exploration. The search starts from human templates and prompts, and she reads the experimental-execution description immediately afterward. The later independent evaluation found poor research quality and human involvement; operational execution does not establish reliable autonomous inquiry.",
+    "category": "Science & discovery",
+    "qualified": true
+  },
+  "18101370-C053": {
+    "title": "Rejecting the analysis before examining its results",
+    "why": "Controlled studies show that LLM classifications can be tested against reference labels and can support useful text analysis. Bender instead dismisses the FT findings without examining the results, while treating conventional alternatives as methodologically sound. Either approach needs validation; the model category alone does not establish fabricated findings.",
+    "stakes": "This substitutes a prior judgment about the tool for examination of the classifications, error rates and checks that determine whether a journalistic analysis is trustworthy.",
+    "defense": "The episode raises legitimate concerns about incomplete methodological disclosure and reproducibility, and the FT description says its results were checked without establishing how well. The cited annotation studies do not replicate the FT dataset or validate its particular conclusions. The correction concerns categorical rejection, not a finding that the FT analysis was accurate.",
+    "category": "Information & representation",
+    "qualified": true
+  },
+  "18496243-C031": {
+    "title": "Endorsing the dismissal of delegated work",
+    "why": "Hanna explicitly rejects a ChatGPT executive’s account of a transition to delegated work; Bender immediately dismisses that account as imaginary. Her endorsement is inferred from the exchange. Earlier METR and computer-use evaluations demonstrate completion of some bounded delegated tasks, contradicting an unrestricted claim that such work cannot be done.",
+    "stakes": "Delegation concerns whether a configured system can finish assigned steps, not whether it has human intentions or can reliably replace an entire worker.",
+    "defense": "The categorical inability statement is Hanna’s, not Bender’s own sentence. The executive refers to a particular ChatGPT product and a broad transition, which the cited agent studies do not directly validate. Task failures, declining reliability on longer assignments and METR’s developer slowdown study leave broad productivity and dependable delegation unsettled.",
+    "category": "Agents & engineering",
+    "qualified": true
+  }
+}

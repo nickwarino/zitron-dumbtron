@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "date": "2026-09-16",
+  "formula": "min(100, wrongness * consequence * (1 + arrogance / 20))",
+  "consensus": "median of three individual scores",
+  "scale": {
+    "wrongness": [
+      0,
+      10
+    ],
+    "consequence": [
+      0,
+      10
+    ],
+    "arrogance": [
+      0,
+      10
+    ],
+    "score": [
+      0,
+      100
+    ]
+  },
+  "frozen_candidate_sha256": "e98103e89798a5d41bad713e956702b3e69dc29ef4e20664d7e762ddf66c9839",
+  "rubric_sha256": "68a22daeeb69e01fa40cd2bfb1d08eaa71a917c246a6f326695d97fff7947edc",
+  "judges": {
+    "empirical": "/root/arrogance_empirical",
+    "context": "/root/arrogance_context",
+    "transformative": "/root/arrogance_impact"
+  },
+  "prior_round": "history/v1/",
+  "note": "Fresh agents did not receive prior numerical scores or each other's ratings. Same candidate pool; revised rubric includes a new arrogance dimension and clarifies the operational scope of categorical capability denials.",
+  "aggregation_correction": "Initial W*C*A/10 aggregation would discount baseline severity unless A=10. Before publication all judges mechanically recomputed the final bounded uplift formula while preserving independent dimension assessments.",
+  "judgment_sha256": {
+    "empirical": "91ff65767d8339662dd81096ea61b0751d44a366eaba0c64e2edc5ad4f69552e",
+    "context": "645a6eb1b784808c88b9f04fe06cda7fc3b8dc32650f132920682b769c2f24e4",
+    "transformative": "05cc332d84dafa4e0c54f1a7dc815307f9ec1e89bcac5077f5f89e113e6c1b54"
+  },
+  "selected_count": 50,
+  "selected_at_ceiling": 25,
+  "new_selected_ids": [
+    "15554524-C067",
+    "15900785-C035",
+    "15900785-C058",
+    "16646605-C026",
+    "17153034-C025",
+    "17713221-C027",
+    "18101370-C053",
+    "18496243-C031",
+    "19444934-C012"
+  ]
+}

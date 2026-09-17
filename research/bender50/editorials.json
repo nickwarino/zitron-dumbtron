@@ -25,10 +25,12 @@
     "defense": "A base language model lacks an external truth check and dependable provenance. Recovering facts from its parameters does not make it a trustworthy general database or establish human knowledge."
   },
   "15554524-C067": {
-    "title": "ChatGPT provides no information beyond word forms",
-    "why": "The fact that a model represents information through numerical relationships does not confine its outputs to facts about spelling or word frequency. Factual probing and evaluated applications demonstrate recoverable information about other subjects.",
-    "stakes": "This rejects a central use of the technology: helping people retrieve, combine and work with information, while checking the result.",
-    "category": "Information & representation"
+    "title": "ChatGPT carries no useful factual information",
+    "why": "After criticizing an institutional dual-use review, Bender expands the objection into a general denial of informational content beyond word distributions. Factual probes and medical question-answering evaluations show that trained models encode recoverable relationships about the world. Later GPT-4 diagnostic-vignette results provide product-family evidence. These findings contradict informational emptiness without validating the institutional review or making generated answers authoritative.",
+    "stakes": "The distinction determines whether models can contribute to research and information work when their outputs are checked against reliable sources.",
+    "defense": "Unknown provenance and fabricated answers are serious problems for a sensitive institutional assessment. The cited medical evaluations involve bounded tests; the physician trial did not establish that giving doctors access improved their performance. Other-model findings cannot alone establish every capability of the particular ChatGPT version used.",
+    "category": "Information & representation",
+    "qualified": false
   },
   "13237698-C016": {
     "title": "A language model cannot be designed for accuracy",
@@ -85,10 +87,11 @@
     "category": "Science & discovery"
   },
   "19387382-C004": {
-    "title": "LLMs are not increasingly capable",
-    "why": "There is measurable progress on specified software tasks and agent evaluations. That does not establish smooth improvement everywhere, imminent AGI or positive value for every user. The unqualified rejection discards narrower performance evidence it should address.",
+    "title": "LLMs are not capable",
+    "why": "By 11 May 2026, published evaluations already documented completed software tasks and measurable progress in the difficulty of tasks agents could finish. A blanket rejection of capability is contradicted by that operational evidence. Uncertainty about economy-wide gains does not erase demonstrated capabilities.",
     "stakes": "The trajectory of capability is central to whether a useful but limited technology can expand into more demanding work.",
-    "category": "Progress & generality"
+    "category": "Progress & generality",
+    "defense": "The surrounding discussion concerns speculative macroeconomic forecasts, and she earlier concedes that programming tools might help. That supports reading the line as rhetorical overstatement rather than a consistent claim of literally zero ability. It does not make the unqualified dismissal accurate."
   },
   "13704618-C014": {
     "title": "There is no evidence for a capability-improvement trajectory",
@@ -384,5 +387,61 @@
     "why": "A training method can serve safety objectives while also having other uses and serious limitations. Human-feedback training has changed measured truthfulness and harmful-output behavior. Calling it a machine-learning setup does not exclude that safety function.",
     "stakes": "Whether behavior can be shaped and risks reduced matters to practical deployment. The claim should be separated from the much more defensible objection that RLHF is not a complete safety solution.",
     "category": "Agents & engineering"
+  },
+  "19444934-C012": {
+    "title": "Treating broad dismissal of AI benefits as settled",
+    "why": "The preceding exchange matters: Bender accepts that sellers can profit and inventions can be overpriced, while rejecting the intervening claims of useful services, scientific tools and production efficiencies. She then portrays her dismissal as securely established. Randomized writing benefits and validated, human-guided scientific contributions contradict that breadth. The criticism concerns the denial of operational benefits, rather than whether technology companies deserve their valuations.",
+    "stakes": "Conflating investment excess with absent usefulness obscures the possibility that a financially overvalued technology still changes important work.",
+    "defense": "The statement is rhetorical and its referent includes an expansive industry narrative. Selected task gains do not establish economy-wide transformation, sound valuations or net social benefit. The cited developer trial also found a slowdown in its setting, so productivity effects remain heterogeneous.",
+    "category": "Utility & productivity",
+    "qualified": true
+  },
+  "16646605-C026": {
+    "title": "Reducing AI research and products to ideology",
+    "why": "In a discussion of Altman and the relationship between research and product development, Bender categorically characterizes AI and AGI as ideological projects rather than empirical inquiry or products. Taken literally across AI, that excludes testable work such as speech recognition, protein-structure prediction and controlled studies of writing assistance. Those results establish real research and functionality; they do not validate an AGI program or every use of the AI label.",
+    "stakes": "A categorical dismissal of the field can prevent separate evaluation of concrete systems and the political or commercial narratives surrounding them.",
+    "defense": "This is partly a dispute over labels and the aims of a particular corporate program. Bender elsewhere accepts useful, narrowly specified machine learning. If her target here is only the grand AI/AGI vision, the empirical contradiction is substantially weaker. AlphaFold is specialized AI, not an LLM.",
+    "category": "Progress & generality",
+    "qualified": true
+  },
+  "17153034-C025": {
+    "title": "Rejecting a mixed package of representational claims",
+    "why": "Bender rejects a passage that combines learned internal representations with sweeping claims about impersonating authors and exceptional text prediction. Primary studies had already recovered factual relations from language models and identified task-relevant internal circuitry; controlled Othello experiments also found causally useful state representations. Those bounded findings make a blanket rejection too strong. They do not substantiate every part of the passage she challenges.",
+    "stakes": "Whether predictive training can produce useful internal representations is central to assessing learning and generalization beyond surface imitation.",
+    "defense": "The source bundles stronger assertions than these studies establish, including unrestricted author imitation and an inadequately specified human comparison. Requesting citations is appropriate. Narrow circuits and a controlled game representation establish neither consciousness nor comprehensive human-like understanding.",
+    "category": "Information & representation",
+    "qualified": true
+  },
+  "15900785-C058": {
+    "title": "Numeric errors become a claim of inability",
+    "why": "The preceding passage describes intermittent failures when comparing results. Bender turns that limitation into a general inability to compare numbers. The error is that stronger inference: unreliable performance does not establish absence of the operation. This criticism does not show that Sakana was ready for unattended scientific work.",
+    "stakes": "Scientific automation should be assessed by error rates, verification and the tasks it can complete. Treating an elementary failure as total incapacity obscures those distinctions.",
+    "defense": "This is a sarcastic response to an ambitious automation pitch. In context, inability can mean inability to perform reliably enough for the proposed use. The developer paper warns against trusting its conclusions without checking, and a later independent evaluation found serious defects. There is no direct numerical-comparison accuracy audit in the cited evidence.",
+    "category": "Science & discovery",
+    "qualified": true
+  },
+  "15900785-C035": {
+    "title": "Reducing an experimental workflow to text generation",
+    "why": "The documented Sakana system uses generated proposals and code to search literature, execute experiments and revise work using results. Reducing the system to prose generation omits those operations. The relevant counterexample is the engineered workflow, not a bare model acting without software or human-defined constraints.",
+    "stakes": "An assistant can contribute to research through constrained experiment execution without possessing human agency or conducting all of science independently.",
+    "defense": "Her immediate objection targets anthropomorphic descriptions of unrestricted exploration. The search starts from human templates and prompts, and she reads the experimental-execution description immediately afterward. The later independent evaluation found poor research quality and human involvement; operational execution does not establish reliable autonomous inquiry.",
+    "category": "Science & discovery",
+    "qualified": true
+  },
+  "18101370-C053": {
+    "title": "Rejecting the analysis before examining its results",
+    "why": "Controlled studies show that LLM classifications can be tested against reference labels and can support useful text analysis. Bender instead dismisses the FT findings without examining the results, while treating conventional alternatives as methodologically sound. Either approach needs validation; the model category alone does not establish fabricated findings.",
+    "stakes": "This substitutes a prior judgment about the tool for examination of the classifications, error rates and checks that determine whether a journalistic analysis is trustworthy.",
+    "defense": "The episode raises legitimate concerns about incomplete methodological disclosure and reproducibility, and the FT description says its results were checked without establishing how well. The cited annotation studies do not replicate the FT dataset or validate its particular conclusions. The correction concerns categorical rejection, not a finding that the FT analysis was accurate.",
+    "category": "Information & representation",
+    "qualified": true
+  },
+  "18496243-C031": {
+    "title": "Endorsing the dismissal of delegated work",
+    "why": "Hanna explicitly rejects a ChatGPT executive’s account of a transition to delegated work; Bender immediately dismisses that account as imaginary. Her endorsement is inferred from the exchange. Earlier METR and computer-use evaluations demonstrate completion of some bounded delegated tasks, contradicting an unrestricted claim that such work cannot be done.",
+    "stakes": "Delegation concerns whether a configured system can finish assigned steps, not whether it has human intentions or can reliably replace an entire worker.",
+    "defense": "The categorical inability statement is Hanna’s, not Bender’s own sentence. The executive refers to a particular ChatGPT product and a broad transition, which the cited agent studies do not directly validate. Task failures, declining reliability on longer assignments and METR’s developer slowdown study leave broad productivity and dependable delegation unsettled.",
+    "category": "Agents & engineering",
+    "qualified": true
   }
 }
